@@ -1,0 +1,2034 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Таслалтын алдаа ба Тейлорын цуваа – Инженерүүдэд зориулсан тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./e1.html" rel="next">
+<link href="./3.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./4.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Инженерүүдэд зориулсан тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-4-1" id="toc-sec-4-1" class="nav-link active" data-scroll-target="#sec-4-1"><span class="header-section-number">4.1</span> Тейлорын цуваа</a>
+  <ul class="collapse">
+  <li><a href="#sec-4-1-1" id="toc-sec-4-1-1" class="nav-link" data-scroll-target="#sec-4-1-1"><span class="header-section-number">4.1.1</span> Тейлорын цувааны задаргааны үлдэгдэл</a></li>
+  <li><a href="#sec-4-1-2" id="toc-sec-4-1-2" class="nav-link" data-scroll-target="#sec-4-1-2"><span class="header-section-number">4.1.2</span> Таслалтын алдааг үнэлэхэд Тейлорын цувааг ашиглах нь</a></li>
+  <li><a href="#sec-4-1-3" id="toc-sec-4-1-3" class="nav-link" data-scroll-target="#sec-4-1-3"><span class="header-section-number">4.1.3</span> Тоон дифференциалчлал</a></li>
+  </ul></li>
+  <li><a href="#sec-4-2" id="toc-sec-4-2" class="nav-link" data-scroll-target="#sec-4-2"><span class="header-section-number">4.2</span> Алдааны тархалт</a>
+  <ul class="collapse">
+  <li><a href="#sec-4-2-1" id="toc-sec-4-2-1" class="nav-link" data-scroll-target="#sec-4-2-1"><span class="header-section-number">4.2.1</span> Нэг хувьсагчийн функцүүд</a></li>
+  <li><a href="#sec-4-2-2" id="toc-sec-4-2-2" class="nav-link" data-scroll-target="#sec-4-2-2"><span class="header-section-number">4.2.2</span> Олон хувьсагчийн функцүүд</a></li>
+  <li><a href="#sec-4-2-3" id="toc-sec-4-2-3" class="nav-link" data-scroll-target="#sec-4-2-3"><span class="header-section-number">4.2.3</span> Тогтвортой байдал ба нөхцөл байдал</a></li>
+  </ul></li>
+  <li><a href="#sec-4-3" id="toc-sec-4-3" class="nav-link" data-scroll-target="#sec-4-3"><span class="header-section-number">4.3</span> Нийт тоон алдаа</a>
+  <ul class="collapse">
+  <li><a href="#sec-4-3-1" id="toc-sec-4-3-1" class="nav-link" data-scroll-target="#sec-4-3-1"><span class="header-section-number">4.3.1</span> Тоон дифференциалчлалын алдааны шинжилгээ</a></li>
+  <li><a href="#sec-4-3-2" id="toc-sec-4-3-2" class="nav-link" data-scroll-target="#sec-4-3-2"><span class="header-section-number">4.3.2</span> Тоон алдааг хянах нь</a></li>
+  </ul></li>
+  <li><a href="#sec-4-4" id="toc-sec-4-4" class="nav-link" data-scroll-target="#sec-4-4"><span class="header-section-number">4.4</span> Бүдүүлэг алдаа, томьёоллын алдаа ба өгөгдлийн тодорхойгүй байдал</a>
+  <ul class="collapse">
+  <li><a href="#sec-4-4-1" id="toc-sec-4-4-1" class="nav-link" data-scroll-target="#sec-4-4-1"><span class="header-section-number">4.4.1</span> Бүдүүлэг алдаа</a></li>
+  <li><a href="#sec-4-4-2" id="toc-sec-4-4-2" class="nav-link" data-scroll-target="#sec-4-4-2"><span class="header-section-number">4.4.2</span> Томьёоллын алдаа</a></li>
+  <li><a href="#sec-4-4-3" id="toc-sec-4-4-3" class="nav-link" data-scroll-target="#sec-4-4-3"><span class="header-section-number">4.4.3</span> Өгөгдлийн тодорхойгүй байдал</a></li>
+  </ul></li>
+  <li><a href="#sec-4-problems" id="toc-sec-4-problems" class="nav-link" data-scroll-target="#sec-4-problems"><span class="header-section-number">4.5</span> Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch4" class="quarto-section-identifier"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><em>Таслалтын алдаа</em> (truncation errors) нь математикийн яг процедурын оронд ойролцоолол ашигласнаас үүдэн гардаг алдаа юм. Жишээлбэл, <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> бүлэгт бид унаж буй шүхэрчний хурдны уламжлалыг дараах хэлбэрийн төгсгөлөг хуваагдсан ялгаврын тэгшитгэлээр ойролцоолсон <a href="1.html#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a>:</p>
+<p><span id="eq-4-1"><span class="math display">\[
+\frac{dv}{dt} \cong \frac{\Delta v}{\Delta t} = \frac{v(t_{i+1}) - v(t_i)}{t_{i+1} - t_i}
+\tag{4.1}\]</span></span></p>
+<p>Ялгаврын тэгшитгэл нь уламжлалын үнэн утгыг зөвхөн ойролцоолдог тул тоон шийдэд таслалтын алдаа орж ирсэн (<a href="1.html#fig-1-4" class="quarto-xref">Зураг&nbsp;<span>1.4</span></a> зургийг санаарай). Ийм алдаануудын шинж чанарын талаар гүнзгий ойлголт авахын тулд бид одоо тоон аргуудад функцүүдийг ойролцоо хэлбэрээр илэрхийлэхэд өргөн ашиглагддаг математик томьёолол болох <em>Тейлорын цуваа</em> руу шилжье.</p>
+<section id="sec-4-1" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="sec-4-1"><span class="header-section-number">4.1</span> Тейлорын цуваа</h2>
+<p>Тейлорын теорем (Хайрцаг 4.1) болон түүнтэй холбоотой томьёо болох Тейлорын цуваа нь тоон аргуудыг судлахад асар их ач холбогдолтой. Үндсэндээ <em>Тейлорын цуваа</em> (Taylor series) нь нэг цэг дээрх функцийн утга болон түүний уламжлалуудаар дамжуулан өөр нэг цэг дээрх функцийн утгыг урьдчилан таамаглах хэрэгслийг олгодог. Ялангуяа уг теорем нь аливаа гөлгөр функцийг олон гишүүнтээр ойролцоолж болно гэдгийг өгүүлдэг.</p>
+<p>Тейлорын цувааны талаар ойлголт авах ашигтай арга бол түүнийг гишүүн гишүүнээр нь байгуулах явдал юм. Жишээлбэл, цувааны эхний гишүүн нь:</p>
+<p><span id="eq-4-2"><span class="math display">\[
+f(x_{i+1}) \cong f(x_i)
+\tag{4.2}\]</span></span></p>
+<p><em>Тэгдүгээр эрэмбийн ойролцоолол</em> (zero-order approximation) гэж нэрлэгддэг энэхүү хамаарал нь шинэ цэг дээрх <span class="math inline">\(f\)</span>-ийн утга нь хуучин цэг дээрх утгатайгаа ижил болохыг заана. Хэрэв <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span> хоорондоо ойрхон бол шинэ утга нь хуучин утгатайгаа төстэй байх магадлалтай тул энэ үр дүн нь зөн совингийн хувьд ойлгомжтой юм.</p>
+<p>Хэрэв ойролцоолж буй функц нь үнэхээр тогтмол бол <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a> тэгшитгэл нь төгс үнэлгээг өгнө. Гэвч хэрэв функц завсар дээр бага ч болов өөрчлөгддөг бол илүү сайн үнэлгээ гарган авахын тулд Тейлорын цувааны нэмэлт гишүүд шаардлагатай.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Хайрцаг 4.1: Тейлорын теорем
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Тейлорын теорем</strong></p>
+<p>Хэрэв <span class="math inline">\(f\)</span> функц болон түүний эхний <span class="math inline">\(n + 1\)</span> уламжлалууд нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийг агуулсан завсар дээр тасралтгүй бол <span class="math inline">\(x\)</span> цэг дээрх функцийн утга дараах байдлаар өгөгдөнө:</p>
+<p><span id="eq-b4-1-1"><span class="math display">\[
+f(x) = f(a) + f'(a)(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \frac{f^{(3)}(a)}{3!}(x - a)^3 + \cdots + \frac{f^{(n)}(a)}{n!}(x - a)^n + R_n
+\tag{4.3}\]</span></span></p>
+<p>үүнд үлдэгдэл <span class="math inline">\(R_n\)</span> нь дараах байдлаар тодорхойлогдоно:</p>
+<p><span id="eq-b4-1-2"><span class="math display">\[
+R_n = \int_a^x \frac{(x - t)^n}{n!} f^{(n+1)}(t)\, dt
+\tag{4.4}\]</span></span></p>
+<p>үүнд <span class="math inline">\(t\)</span> нь завсрын (dummy) хувьсагч юм. <a href="#eq-b4-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.3</span></a> тэгшитгэлийг <em>Тейлорын цуваа</em> буюу <em>Тейлорын томьёо</em> гэж нэрлэдэг. Хэрэв үлдэгдлийг орхигдуулбал <a href="#eq-b4-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.3</span></a> тэгшитгэлийн баруун тал нь <span class="math inline">\(f(x)\)</span>-ийн Тейлорын олон гишүүнтийн ойролцоолол болно. Үндсэндээ теорем нь аливаа гөлгөр функцийг олон гишүүнтээр ойролцоолж болохыг өгүүлдэг.</p>
+<p><a href="#eq-b4-1-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.4</span></a> тэгшитгэл нь үлдэгдлийг илэрхийлэх <em>интеграл хэлбэр</em> хэмээх нэг арга юм. Интегралын дундаж утгын теорем дээр үндэслэн өөр нэг томьёоллыг гарган авч болно.</p>
+<p><strong>Интегралын дундаж утгын нэгдүгээр теорем</strong></p>
+<p>Хэрэв <span class="math inline">\(g\)</span> функц нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийг агуулсан завсар дээр тасралтгүй бөгөөд интегралчлагддаг бол <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийн хооронд дараах нөхцөлийг хангах <span class="math inline">\(\xi\)</span> цэг оршин байна:</p>
+<p><span id="eq-b4-1-3"><span class="math display">\[
+\int_a^x g(t)\, dt = g(\xi)(x - a)
+\tag{4.5}\]</span></span></p>
+<p>Өөрөөр хэлбэл, энэ теорем нь интегралыг <span class="math inline">\(g(\xi)\)</span> функцийн дундаж утгыг завсрын урт <span class="math inline">\(x - a\)</span>-аар үржүүлснээр илэрхийлж болохыг өгүүлдэг. Дундаж утга нь тухайн завсрын хамгийн бага болон хамгийн их утгын хооронд орших ёстой тул функц уг дундаж утгыг авах <span class="math inline">\(x = \xi\)</span> цэг оршин байна.</p>
+<p>Нэгдүгээр теорем нь үнэн хэрэгтээ интегралын дундаж утгын хоёрдугаар теоремын тусгай тохиолдол юм.</p>
+<p><strong>Интегралын дундаж утгын хоёрдугаар теорем</strong></p>
+<p>Хэрэв <span class="math inline">\(g\)</span> ба <span class="math inline">\(h\)</span> функцүүд нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийг агуулсан завсар дээр тасралтгүй бөгөөд интегралчлагддаг ба <span class="math inline">\(h\)</span> нь уг завсарт тэмдгээ өөрчлөхгүй бол <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийн хооронд дараах нөхцөлийг хангах <span class="math inline">\(\xi\)</span> цэг оршин байна:</p>
+<p><span id="eq-b4-1-4"><span class="math display">\[
+\int_a^x g(t)h(t)\, dt = g(\xi)\int_a^x h(t)\, dt
+\tag{4.6}\]</span></span></p>
+<p>Ийнхүү <a href="#eq-b4-1-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.5</span></a> тэгшитгэл нь <span class="math inline">\(h(t) = 1\)</span> үед <a href="#eq-b4-1-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.6</span></a> тэгшитгэлтэй эквивалент байна.</p>
+<p>Хоёрдугаар теоремыг <a href="#eq-b4-1-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.4</span></a> тэгшитгэлд</p>
+<p><span class="math display">\[
+g(t) = f^{(n+1)}(t) \qquad h(t) = \frac{(x - t)^n}{n!}
+\]</span></p>
+<p>гэж авч хэрэглэж болно. <span class="math inline">\(t\)</span> нь <span class="math inline">\(a\)</span>-аас <span class="math inline">\(x\)</span> хүртэл өөрчлөгдөхөд <span class="math inline">\(h(t)\)</span> нь тасралтгүй бөгөөд тэмдгээ өөрчлөхгүй. Тиймээс хэрэв <span class="math inline">\(f^{(n+1)}(t)\)</span> тасралтгүй бол интегралын дундаж утгын теорем биелж:</p>
+<p><span class="math display">\[
+R_n = \frac{f^{(n+1)}(\xi)}{(n + 1)!}(x - a)^{n+1}
+\]</span></p>
+<p>болно. Энэ тэгшитгэлийг үлдэгдлийн <em>уламжлалын</em> буюу <em>Лагранжийн хэлбэр</em> гэж нэрлэдэг.</p>
+</div>
+</div>
+<p>Жишээлбэл, дараагийн гишүүнийг нэмснээр <em>нэгдүгээр эрэмбийн ойролцоолол</em> (first-order approximation) гарган авна:</p>
+<p><span id="eq-4-3"><span class="math display">\[
+f(x_{i+1}) \cong f(x_i) + f'(x_i)(x_{i+1} - x_i)
+\tag{4.7}\]</span></span></p>
+<p>Нэмэлт нэгдүгээр эрэмбийн гишүүн нь <span class="math inline">\(f'(x_i)\)</span> налалтыг <span class="math inline">\(x_{i+1}\)</span> ба <span class="math inline">\(x_i\)</span>-ийн ялгавраар үржүүлснээс бүрдэнэ. Ийнхүү илэрхийлэл нь одоо шулуун шугамын хэлбэрт орсон бөгөөд <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд функцийн өсөлт эсвэл бууралтыг урьдчилан таамаглах чадвартай боллоо.</p>
+<p><a href="#eq-4-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.7</span></a> тэгшитгэл нь өөрчлөлтийг таамаглаж чадах боловч зөвхөн шулуун шугамын буюу <em>шугаман</em> (linear) чиг хандлагын хувьд л яг байна. Тиймээс функцэд байж болох муруйлтын зарим хэсгийг тусгахын тулд цуваанд <em>хоёрдугаар эрэмбийн</em> гишүүн нэмнэ:</p>
+<p><span id="eq-4-4"><span class="math display">\[
+f(x_{i+1}) \cong f(x_i) + f'(x_i)(x_{i+1} - x_i) + \frac{f''(x_i)}{2!}(x_{i+1} - x_i)^2
+\tag{4.8}\]</span></span></p>
+<p>Үүнтэй ижил аргаар нэмэлт гишүүдийг оруулснаар Тейлорын цувааны бүрэн задаргааг гарган авч болно:</p>
+<p><span class="math display">\[
+f(x_{i+1}) = f(x_i) + f'(x_i)(x_{i+1} - x_i) + \frac{f''(x_i)}{2!}(x_{i+1} - x_i)^2 + \frac{f^{(3)}(x_i)}{3!}(x_{i+1} - x_i)^3 + \cdots\]</span> <span id="eq-4-5"><span class="math display">\[+ \frac{f^{(n)}(x_i)}{n!}(x_{i+1} - x_i)^n + R_n
+\tag{4.9}\]</span></span></p>
+<p><a href="#eq-4-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.9</span></a> тэгшитгэл нь төгсгөлгүй цуваа тул <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a>–<a href="#eq-4-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.8</span></a> тэгшитгэлд ашигласан ойролцоо тэнцэтгэлийн тэмдгийн оронд тэнцүүгийн тэмдэг орсон болохыг анхаарна уу. <span class="math inline">\(n + 1\)</span>-ээс хязгааргүй хүртэлх бүх гишүүнийг тооцохын тулд үлдэгдэл гишүүнийг оруулсан:</p>
+<p><span id="eq-4-6"><span class="math display">\[
+R_n = \frac{f^{(n+1)}(\xi)}{(n + 1)!}(x_{i+1} - x_i)^{n+1}
+\tag{4.10}\]</span></span></p>
+<p>үүнд <span class="math inline">\(n\)</span> индекс нь энэ бол <span class="math inline">\(n\)</span>-р эрэмбийн ойролцооллын үлдэгдэл болохыг илтгэх ба <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд хаа нэгтээ орших <span class="math inline">\(x\)</span>-ийн утга юм. <span class="math inline">\(\xi\)</span>-г оруулж ирсэн нь маш чухал тул бид түүний гаргалгаанд бүтэн дэд бүлэг (<a href="#sec-4-1-1" class="quarto-xref"><span>Хэсэг 4.1.1</span></a> хэсэг) зориулах болно. Одоохондоо алдааг яг тодорхойлох боломжийг олгодог ийм утга оршин байдаг гэдгийг мэдэж байхад хангалттай.</p>
+<p>Алхмын хэмжээг <span class="math inline">\(h = x_{i+1} - x_i\)</span> гэж тодорхойлоод <a href="#eq-4-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.9</span></a> тэгшитгэлийг дараах байдлаар бичиж Тейлорын цувааг хялбарчлах нь ихэвчлэн тохиромжтой байдаг:</p>
+<p><span class="math display">\[
+f(x_{i+1}) = f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \cdots\]</span> <span id="eq-4-7"><span class="math display">\[+ \frac{f^{(n)}(x_i)}{n!}h^n + R_n
+\tag{4.11}\]</span></span></p>
+<p>үүнд үлдэгдэл гишүүн нь одоо:</p>
+<p><span id="eq-4-8"><span class="math display">\[
+R_n = \frac{f^{(n+1)}(\xi)}{(n + 1)!}h^{n+1}
+\tag{4.12}\]</span></span></p>
+<p>болно.</p>
+<div id="exm-4-1" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.1 (Олон гишүүнтийн Тейлорын цувааны ойролцоолол)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Тэгдүгээрээс дөрөвдүгээр эрэмбэ хүртэлх Тейлорын цувааны задаргааг ашиглан</p>
+<p><span class="math display">\[
+f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2
+\]</span></p>
+<p>функцийг <span class="math inline">\(x_i = 0\)</span> цэгээс <span class="math inline">\(h = 1\)</span> алхмаар ойролцоол. Өөрөөр хэлбэл, <span class="math inline">\(x_{i+1} = 1\)</span> цэг дээрх функцийн утгыг урьдчилан таамагла.</p>
+<p><strong>Бодолт.</strong> Бид мэдэгдэж буй функцтэй ажиллаж байгаа тул <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(1\)</span>-ийн хооронд <span class="math inline">\(f(x)\)</span>-ийн утгуудыг тооцоолж чадна. Үр дүнгээс (<a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a>) харахад функц <span class="math inline">\(f(0) = 1.2\)</span>-оос эхэлж, доош муруйсаар <span class="math inline">\(f(1) = 0.2\)</span> хүрдэг. Иймд бидний таамаглахыг оролдож буй үнэн утга нь <span class="math inline">\(0.2\)</span> юм.</p>
+<p><span class="math inline">\(n = 0\)</span> үеийн Тейлорын цувааны ойролцоолол нь <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a>:</p>
+<p><span class="math display">\[
+f(x_{i+1}) \cong 1.2
+\]</span></p>
+<div id="fig-4-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.1: <span class="math inline">\(f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2\)</span> функцийг <span class="math inline">\(x = 1\)</span> цэг дээр тэгдүгээр, нэгдүгээр, болон хоёрдугаар эрэмбийн Тейлорын цувааны задаргаагаар ойролцоолох нь.
+</figcaption>
+</figure>
+</div>
+<p>Ийнхүү <a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a> зурагт үзүүлсэнчлэн тэгдүгээр эрэмбийн ойролцоолол нь тогтмол байна. Энэ томьёоллыг ашиглахад <span class="math inline">\(x = 1\)</span> цэг дээр дараах таслалтын алдаа гарна <a href="3.html#eq-3-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>3.2</span></a>:</p>
+<p><span class="math display">\[
+E_t = 0.2 - 1.2 = -1.0
+\]</span></p>
+<p><span class="math inline">\(n = 1\)</span> үед нэгдүгээр уламжлалыг олж, <span class="math inline">\(x = 0\)</span> цэг дээр тооцоолох ёстой:</p>
+<p><span class="math display">\[
+f'(0) = -0.4(0.0)^3 - 0.45(0.0)^2 - 1.0(0.0) - 0.25 = -0.25
+\]</span></p>
+<p>Тиймээс нэгдүгээр эрэмбийн ойролцоолол нь <a href="#eq-4-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.7</span></a>:</p>
+<p><span class="math display">\[
+f(x_{i+1}) \cong 1.2 - 0.25h
+\]</span></p>
+<p>бөгөөд үүнийг ашиглан <span class="math inline">\(f(1) = 0.95\)</span> гэж тооцоолж болно. Үүний үр дүнд ойролцоолол нь налуу шулуун шугам хэлбэрээр функцийн доош чиглэсэн траекторыг тусгаж эхэлнэ (<a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a>). Энэ нь таслалтын алдааг дараах хэмжээнд хүртэл бууруулна:</p>
+<p><span class="math display">\[
+E_t = 0.2 - 0.95 = -0.75
+\]</span></p>
+<p><span class="math inline">\(n = 2\)</span> үед хоёрдугаар уламжлалыг <span class="math inline">\(x = 0\)</span> цэг дээр тооцоолбол:</p>
+<p><span class="math display">\[
+f''(0) = -1.2(0.0)^2 - 0.9(0.0) - 1.0 = -1.0
+\]</span></p>
+<p>Тиймээс <a href="#eq-4-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.8</span></a> тэгшитгэлийн дагуу:</p>
+<p><span class="math display">\[
+f(x_{i+1}) \cong 1.2 - 0.25h - 0.5h^2
+\]</span></p>
+<p>бөгөөд <span class="math inline">\(h = 1\)</span>-ийг орлуулбал <span class="math inline">\(f(1) = 0.45\)</span> болно. Хоёрдугаар уламжлалыг оруулснаар одоо доош чиглэсэн муруйлт нэмэгдэж, <a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a> зурагт харагдаж байгаачлан үнэлгээ сайжирна. Таслалтын алдаа цааш буурч <span class="math inline">\(0.2 - 0.45 = -0.25\)</span> болно.</p>
+<p>Нэмэлт гишүүд нь ойролцооллыг бүр ч илүү сайжруулна. Үнэн хэрэгтээ гурав болон дөрөвдүгээр уламжлалуудыг оруулснаар бидний анх эхэлсэн яг ижил тэгшитгэл гарч ирнэ:</p>
+<p><span class="math display">\[
+f(x) = 1.2 - 0.25h - 0.5h^2 - 0.15h^3 - 0.1h^4
+\]</span></p>
+<p>үүнд үлдэгдэл гишүүн нь</p>
+<p><span class="math display">\[
+R_4 = \frac{f^{(5)}(\xi)}{5!}h^5 = 0
+\]</span></p>
+<p>учир нь дөрөвдүгээр эрэмбийн олон гишүүнтийн тавдугаар уламжлал тэгтэй тэнцүү. Иймээс дөрөвдүгээр уламжлал хүртэлх Тейлорын цувааны задаргаа нь <span class="math inline">\(x_{i+1} = 1\)</span> цэг дээр яг үнэлгээг өгнө:</p>
+<p><span class="math display">\[
+f(1) = 1.2 - 0.25(1) - 0.5(1)^2 - 0.15(1)^3 - 0.1(1)^4 = 0.2
+\]</span></p>
+</div>
+<p>Ерөнхийдөө <span class="math inline">\(n\)</span>-р эрэмбийн Тейлорын цувааны задаргаа нь <span class="math inline">\(n\)</span>-р эрэмбийн олон гишүүнтийн хувьд яг байна. Экспоненциал болон синусоид зэрэг бусад дифференциалчлагддаг, тасралтгүй функцүүдийн хувьд төгсгөлөг тооны гишүүн нь яг үнэлгээг өгөхгүй. Нэмэгдэх гишүүн бүр хэчнээн бага байсан ч ойролцооллыг тодорхой хэмжээгээр сайжруулахад хувь нэмэр оруулна. Энэ шинж чанарыг <a href="#exm-4-2" class="quarto-xref">Жишээ&nbsp;<span>4.2</span></a> жишээн дээр харуулна. Зөвхөн төгсгөлгүй олон гишүүн нэмсэн үед л цуваа яг үр дүнг өгнө.</p>
+<p>Хэдийгээр дээрх нь үнэн боловч Тейлорын цувааны задаргааны практик ач холбогдол нь ихэнх тохиолдолд цөөн хэдэн гишүүн оруулахад л практик зорилгод хангалттай үнэн утгад ойрхон ойролцоолол гардагт оршино. “Хангалттай ойрхон” болохын тулд хэдэн гишүүн шаардлагатайг үнэлэх нь задаргааны үлдэгдэл гишүүн дээр үндэслэнэ. Үлдэгдэл гишүүн нь <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийн ерөнхий хэлбэртэй болохыг санаарай. Энэ хамаарал нь хоёр том сул талтай. Нэгдүгээрт, <span class="math inline">\(\xi\)</span> нь яг мэдэгддэггүй бөгөөд зөвхөн <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд хаа нэгтээ оршдог. Хоёрдугаарт, <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийг тооцоолохын тулд бид <span class="math inline">\(f(x)\)</span>-ийн <span class="math inline">\((n + 1)\)</span>-р уламжлалыг тодорхойлох шаардлагатай. Үүнийг хийхийн тулд бид <span class="math inline">\(f(x)\)</span>-ийг мэдэх ёстой. Гэвч хэрэв бид <span class="math inline">\(f(x)\)</span>-ийг мэддэг байсан бол энэ нөхцөлд Тейлорын цувааны задаргаа хийх ямар ч шаардлагагүй байхсан!</p>
+<p>Энэ бэрхшээлийг үл харгалзан <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэл нь таслалтын алдааны талаар ойлголт авахад тустай хэвээр байна. Учир нь бид тэгшитгэл дэх <span class="math inline">\(h\)</span> гишүүнийг удирдаж <em>чадна</em>. Өөрөөр хэлбэл, бид <span class="math inline">\(x\)</span>-ээс хэр хол зайд <span class="math inline">\(f(x)\)</span>-ийг тооцоолохоо сонгож чадах бөгөөд задаргаанд хэдэн гишүүн оруулахаа хянаж чадна. Иймээс <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийг ихэвчлэн дараах байдлаар илэрхийлдэг:</p>
+<p><span class="math display">\[
+R_n = O(h^{n+1})
+\]</span></p>
+<p>үүнд <span class="math inline">\(O(h^{n+1})\)</span> тэмдэглэгээ нь таслалтын алдаа <span class="math inline">\(h^{n+1}\)</span>-ийн эрэмбийнх болохыг илэрхийлнэ. Өөрөөр хэлбэл, алдаа нь алхмын хэмжээ <span class="math inline">\(h\)</span>-ийн <span class="math inline">\((n + 1)\)</span>-р зэрэгтэй пропорциональ байна. Хэдийгээр энэ ойролцоолол нь <span class="math inline">\(h^{n+1}\)</span>-ийг үржүүлж буй уламжлалуудын хэмжээний талаар юу ч хэлдэггүй боловч Тейлорын цувааны задаргаанд суурилсан тоон аргуудын харьцангуй алдааг үнэлэхэд туйлын ашигтай. Жишээлбэл, хэрэв алдаа нь <span class="math inline">\(O(h)\)</span> бол алхмын хэмжээг хоёр дахин багасгахад алдаа хоёр дахин багасна. Нөгөө талаас, хэрэв алдаа нь <span class="math inline">\(O(h^2)\)</span> бол алхмын хэмжээг хоёр дахин багасгахад алдаа дөрөв дахин багасна.</p>
+<p>Ерөнхийдөө Тейлорын цуваанд гишүүн нэмэх тусам таслалтын алдаа багасна гэж бид үзэж болно. Олон тохиолдолд, хэрэв <span class="math inline">\(h\)</span> хангалттай бага бол нэгдүгээр болон бусад бага эрэмбийн гишүүд нь алдааны дийлэнх хувийг эзэлдэг. Иймд хангалттай үнэлгээ авахад цөөн хэдэн гишүүн л шаардлагатай. Энэ шинж чанарыг дараах жишээгээр харуулав.</p>
+<div id="exm-4-2" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.2 (Төгсгөлгүй тооны уламжлалтай функцийг ойролцоолоход Тейлорын цувааны задаргаа ашиглах нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_i = \pi/4\)</span> цэг дээрх <span class="math inline">\(f(x)\)</span>-ийн утга болон түүний уламжлалууд дээр үндэслэн <span class="math inline">\(n = 0\)</span>-ээс <span class="math inline">\(6\)</span> хүртэлх Тейлорын цувааны задаргааг ашиглаж <span class="math inline">\(f(x) = \cos x\)</span> функцийг <span class="math inline">\(x_{i+1} = \pi/3\)</span> цэг дээр ойролцоол. Энэ нь <span class="math inline">\(h = \pi/3 - \pi/4 = \pi/12\)</span> гэсэн үг болохыг анхаарна уу.</p>
+<p><strong>Бодолт.</strong> <a href="#exm-4-1" class="quarto-xref">Жишээ&nbsp;<span>4.1</span></a> жишээний адилаар бид үнэн функцийг мэдэж байгаа тул зөв утга болох <span class="math inline">\(f(\pi/3) = 0.5\)</span>-ийг тодорхойлж чадна.</p>
+<p>Тэгдүгээр эрэмбийн ойролцоолол нь <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a>:</p>
+<p><span class="math display">\[
+f\left(\frac{\pi}{3}\right) \cong \cos\left(\frac{\pi}{4}\right) = 0.707106781
+\]</span></p>
+<p>энэ нь дараах харьцангуй хувийн алдаанд харгалзана:</p>
+<p><span class="math display">\[
+\varepsilon_t = \frac{0.5 - 0.707106781}{0.5} 100\% = -41.4\%
+\]</span></p>
+<p>Нэгдүгээр эрэмбийн ойролцооллын хувьд <span class="math inline">\(f'(x) = -\sin x\)</span> байх нэгдүгээр уламжлалын гишүүнийг нэмнэ:</p>
+<p><span class="math display">\[
+f\left(\frac{\pi}{3}\right) \cong \cos\left(\frac{\pi}{4}\right) - \sin\left(\frac{\pi}{4}\right)\left(\frac{\pi}{12}\right) = 0.521986659
+\]</span></p>
+<p>үүний алдаа нь <span class="math inline">\(\varepsilon_t = -4.40\%\)</span> болно.</p>
+<p>Хоёрдугаар эрэмбийн ойролцооллын хувьд <span class="math inline">\(f''(x) = -\cos x\)</span> байх хоёрдугаар уламжлалын гишүүнийг нэмнэ:</p>
+<p><span class="math display">\[
+f\left(\frac{\pi}{3}\right) \cong \cos\left(\frac{\pi}{4}\right) - \sin\left(\frac{\pi}{4}\right)\left(\frac{\pi}{12}\right) - \frac{\cos(\pi/4)}{2}\left(\frac{\pi}{12}\right)^2 = 0.497754491
+\]</span></p>
+<p>үүний алдаа нь <span class="math inline">\(\varepsilon_t = 0.449\%\)</span> болно. Ийнхүү нэмэлт гишүүдийг оруулснаар үнэлгээ сайжирч байна.</p>
+<p>Энэ үйл явцыг үргэлжлүүлж, үр дүнг <a href="#tbl-4-1" class="quarto-xref">Хүснэгт&nbsp;<span>4.1</span></a> хүснэгтэд жагсаан харуулж болно. <a href="#exm-4-1" class="quarto-xref">Жишээ&nbsp;<span>4.1</span></a> жишээний олон гишүүнтийн тохиолдлоос ялгаатай нь уламжлалууд хэзээ ч тэг болохгүй байгааг анхаарна уу. Тиймээс нэмэлт гишүүн бүр үнэлгээнд тодорхой сайжруулалт авчирна. Гэвч сайжруулалтын дийлэнх хэсэг нь эхний гишүүд дээр гарч байгааг мөн анзаараарай. Энэ тохиолдолд бид гуравдугаар эрэмбийн гишүүнийг нэмэхэд л алдаа <span class="math inline">\(2.62 \times 10^{-2}\)</span> хувь болж буурах ба энэ нь бид үнэн утгын <span class="math inline">\(99.9738\%\)</span>-д хүрсэн гэсэн үг юм. Иймээс цааш илүү олон гишүүн нэмэх нь алдааг улам бууруулах боловч сайжруулалт нь өчүүхэн бага болно.</p>
+<div id="tbl-4-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-4-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;4.1: <span class="math inline">\(\pi/4\)</span> суурь цэгийг ашиглан <span class="math inline">\(x_{i+1} = \pi/3\)</span> цэг дээр <span class="math inline">\(f(x) = \cos x\)</span> функцийн Тейлорын цувааны ойролцоолол. Ойролцооллын янз бүрийн эрэмбэ (<span class="math inline">\(n\)</span>)-ийн утгуудыг харуулав.
+</figcaption>
+<div aria-describedby="tbl-4-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Эрэмбэ <span class="math inline">\(n\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f^{(n)}(x)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(\pi/3)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><span class="math inline">\(\cos x\)</span></td>
+<td style="text-align: center;">0.707106781</td>
+<td style="text-align: center;"><span class="math inline">\(-41.4\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"><span class="math inline">\(-\sin x\)</span></td>
+<td style="text-align: center;">0.521986659</td>
+<td style="text-align: center;"><span class="math inline">\(-4.4\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"><span class="math inline">\(-\cos x\)</span></td>
+<td style="text-align: center;">0.497754491</td>
+<td style="text-align: center;"><span class="math inline">\(0.449\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;"><span class="math inline">\(\sin x\)</span></td>
+<td style="text-align: center;">0.499869147</td>
+<td style="text-align: center;"><span class="math inline">\(2.62 \times 10^{-2}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;"><span class="math inline">\(\cos x\)</span></td>
+<td style="text-align: center;">0.500007551</td>
+<td style="text-align: center;"><span class="math inline">\(-1.51 \times 10^{-3}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;"><span class="math inline">\(-\sin x\)</span></td>
+<td style="text-align: center;">0.500000304</td>
+<td style="text-align: center;"><span class="math inline">\(-6.08 \times 10^{-5}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;"><span class="math inline">\(-\cos x\)</span></td>
+<td style="text-align: center;">0.499999988</td>
+<td style="text-align: center;"><span class="math inline">\(2.44 \times 10^{-6}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<section id="sec-4-1-1" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="sec-4-1-1"><span class="header-section-number">4.1.1</span> Тейлорын цувааны задаргааны үлдэгдэл</h3>
+<p>Тоон алдааг үнэлэхэд Тейлорын цувааг бодитоор хэрхэн ашигладгийг харуулахаасаа өмнө бид <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлд яагаад <span class="math inline">\(\xi\)</span> аргументыг оруулснаа тайлбарлах ёстой. Математик гаргалгааг Хайрцаг 4.1-д үзүүлсэн. Одоо бид арай илүү харааны тайлбар дээр үндэслэсэн өөр нэг тайлбарыг боловсруулъя. Дараа нь энэ тусгай тохиолдлыг илүү ерөнхий томьёолол руу өргөтгөж болно.</p>
+<p>Бид Тейлорын цувааны задаргааг <a href="#eq-4-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.11</span></a> тэгдүгээр эрэмбийн гишүүний дараа тасалж дараах илэрхийллийг гарган авсан гэж үзье:</p>
+<p><span class="math display">\[
+f(x_{i+1}) \cong f(x_i)
+\]</span></p>
+<p>Энэхүү тэгдүгээр эрэмбийн таамаглалын харааны дүрслэлийг <a href="#fig-4-2" class="quarto-xref">Зураг&nbsp;<span>4.2</span></a> зурагт харуулав. Зураг дээр мөн харуулсан энэ таамаглалын үлдэгдэл буюу алдаа нь таслагдсан гишүүдийн төгсгөлгүй цуваанаас бүрдэнэ:</p>
+<p><span class="math display">\[
+R_0 = f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \cdots
+\]</span></p>
+<p>Үлдэгдэлтэй энэ төгсгөлгүй цувааны хэлбэрээр ажиллах нь тохиромжгүй болох нь ойлгомжтой. Нэг хялбарчлал бол үлдэгдлийг өөрийг нь таслах явдал юм:</p>
+<p><span id="eq-4-9"><span class="math display">\[
+R_0 \cong f'(x_i)h
+\tag{4.13}\]</span></span></p>
+<div id="fig-4-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.2: Тэгдүгээр эрэмбийн Тейлорын цувааны таамаглал болон үлдэгдлийн график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<p>Өмнөх хэсэгт дурдсанчлан бага эрэмбийн уламжлалууд нь ихэвчлэн өндөр эрэмбийн гишүүдээс илүү их хувийг үлдэгдэлд эзэлдэг боловч орхигдуулсан хоёрдугаар болон түүнээс дээш эрэмбийн гишүүдийн улмаас энэ үр дүн яг биш хэвээр байна. Энэхүү “яг бус” байдлыг <a href="#eq-4-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.13</span></a> тэгшитгэлд ашигласан ойролцоо тэнцэтгэлийн тэмдэг (<span class="math inline">\(\cong\)</span>) илэрхийлж байна.</p>
+<p>Ойролцооллыг яг тэнцэтгэл болгон хувиргах өөр нэг хялбарчлал нь график ойлголт дээр үндэслэнэ. <a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a> зурагт үзүүлсэнчлэн <em>уламжлалын дундаж утгын теорем</em> (derivative mean-value theorem) нь хэрэв <span class="math inline">\(f(x)\)</span> функц болон түүний нэгдүгээр уламжлал нь <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> хүртэлх завсар дээр тасралтгүй бол <span class="math inline">\(f(x_i)\)</span> болон <span class="math inline">\(f(x_{i+1})\)</span> цэгүүдийг холбосон шулуунтай параллель налалттай (<span class="math inline">\(f'(\xi)\)</span>-ээр тэмдэглэсэн) дор хаяж нэг цэг функц дээр оршин байна гэж өгүүлдэг. <span class="math inline">\(\xi\)</span> параметр нь энэ налалт үүсэх <span class="math inline">\(x\)</span>-ийн утгыг тэмдэглэнэ (<a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a>). Энэ теоремын физик жишээ бол хэрэв та хоёр цэгийн хооронд ямар нэг дундаж хурдтайгаар аялсан бол аяллын явцад яг тэр дундаж хурдаар хөдөлж байсан дор хаяж нэг агшин байх ёстой.</p>
+<p>Энэ теоремыг ашигласнаар <a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a> зурагт харуулсанчлан <span class="math inline">\(f'(\xi)\)</span> налалт нь өндөрлөг <span class="math inline">\(R_0\)</span>-ийг суурь <span class="math inline">\(h\)</span>-д хуваасантай тэнцүү болохыг хялбархан харж болно:</p>
+<p><span class="math display">\[
+f'(\xi) = \frac{R_0}{h}
+\]</span></p>
+<p>үүнийг хувирган бичвэл:</p>
+<p><span id="eq-4-10"><span class="math display">\[
+R_0 = f'(\xi)h
+\tag{4.14}\]</span></span></p>
+<p>Ийнхүү бид <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийн тэгдүгээр эрэмбийн хувилбарыг гарган авлаа. Илүү өндөр эрэмбийн хувилбарууд нь зүгээр л <a href="#eq-4-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.14</span></a> тэгшитгэлийг гарган авахад ашигласан үндэслэлийн логик өргөтгөл юм. Нэгдүгээр эрэмбийн хувилбар нь:</p>
+<p><span id="eq-4-11"><span class="math display">\[
+R_1 = \frac{f''(\xi)}{2!}h^2
+\tag{4.15}\]</span></span></p>
+<div id="fig-4-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-3.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.3: Уламжлалын дундаж утгын теоремын график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<p>Энэ тохиолдолд <span class="math inline">\(\xi\)</span>-ийн утга нь <a href="#eq-4-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.15</span></a> тэгшитгэлийг яг болгодог хоёрдугаар уламжлалд харгалзах <span class="math inline">\(x\)</span>-ийн утгатай таарна. Үүнтэй төстэй илүү өндөр эрэмбийн хувилбаруудыг <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлээс гарган авч болно.</p>
+</section>
+<section id="sec-4-1-2" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="sec-4-1-2"><span class="header-section-number">4.1.2</span> Таслалтын алдааг үнэлэхэд Тейлорын цувааг ашиглах нь</h3>
+<p>Хэдийгээр Тейлорын цуваа нь энэ номын туршид таслалтын алдааг үнэлэхэд туйлын ашигтай байх боловч энэ задаргааг тоон аргуудад бодитоор хэрхэн хэрэглэдэг нь танд хараахан тодорхой биш байж магадгүй. Үнэн хэрэгтээ бид үүнийг унаж буй шүхэрчний жишээн дээрээ аль хэдийн хийчихсэн. <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a> болон <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнүүдийн зорилго нь хурдыг хугацааны функцээр урьдчилан таамаглах явдал байсныг санаарай. Өөрөөр хэлбэл, бид <span class="math inline">\(v(t)\)</span>-г тодорхойлохыг сонирхож байсан. <a href="#eq-4-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.9</span></a> тэгшитгэлийн дагуу <span class="math inline">\(v(t)\)</span>-г Тейлорын цуваагаар задалж болно:</p>
+<p><span id="eq-4-12"><span class="math display">\[
+v(t_{i+1}) = v(t_i) + v'(t_i)(t_{i+1} - t_i) + \frac{v''(t_i)}{2!}(t_{i+1} - t_i)^2 + \cdots + R_n
+\tag{4.16}\]</span></span></p>
+<p>Одоо цувааг нэгдүгээр уламжлалын гишүүний дараа тасалъя:</p>
+<p><span id="eq-4-13"><span class="math display">\[
+v(t_{i+1}) = v(t_i) + v'(t_i)(t_{i+1} - t_i) + R_1
+\tag{4.17}\]</span></span></p>
+<p><a href="#eq-4-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.17</span></a> тэгшитгэлийг <span class="math inline">\(v'(t_i)\)</span>-ийн хувьд бодвол:</p>
+<p><span id="eq-4-14"><span class="math display">\[
+v'(t_i) = \underbrace{\frac{v(t_{i+1}) - v(t_i)}{t_{i+1} - t_i}}_{\substack{\text{Нэгдүгээр эрэмбийн} \\ \text{ойролцоолол}}} - \underbrace{\frac{R_1}{t_{i+1} - t_i}}_{\substack{\text{Таслалтын} \\ \text{алдаа}}}
+\tag{4.18}\]</span></span></p>
+<p><a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлийн эхний хэсэг нь <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнд уламжлалыг ойролцоолоход ашигласан яг ижил хамаарал юм <a href="1.html#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a>. Гэвч Тейлорын цувааны хандлагын ачаар бид одоо уламжлалын энэхүү ойролцоололтой холбоотой таслалтын алдааны үнэлгээг гарган авлаа. <a href="#eq-4-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.10</span></a> болон <a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлүүдийг ашиглавал:</p>
+<p><span id="eq-4-15"><span class="math display">\[
+\frac{R_1}{t_{i+1} - t_i} = \frac{v''(\xi)}{2!}(t_{i+1} - t_i)
+\tag{4.19}\]</span></span></p>
+<p>буюу</p>
+<p><span id="eq-4-16"><span class="math display">\[
+\frac{R_1}{t_{i+1} - t_i} = O(t_{i+1} - t_i)
+\tag{4.20}\]</span></span></p>
+<p>гарна. Ийнхүү уламжлалын үнэлгээ <a href="1.html#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a> нь <span class="math inline">\(t_{i+1} - t_i\)</span> эрэмбийн таслалтын алдаатай байна. Өөрөөр хэлбэл, бидний уламжлалын ойролцооллын алдаа нь алхмын хэмжээтэй пропорциональ байх ёстой. Иймээс хэрэв бид алхмын хэмжээг хоёр дахин багасгавал уламжлалын алдаа хоёр дахин багасна гэж хүлээж болно.</p>
+<div id="exm-4-3" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.3 (Тейлорын цувааны ойролцоололд шугаман бус байдал болон алхмын хэмжээний үзүүлэх нөлөө)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-4-4" class="quarto-xref">Зураг&nbsp;<span>4.4</span></a> зурагт <span class="math inline">\(x = 1\)</span>-ээс <span class="math inline">\(2\)</span> хүртэлх мужид <span class="math inline">\(m = 1, 2, 3\)</span>, ба <span class="math inline">\(4\)</span> утгуудын хувьд</p>
+<p><span id="eq-e4-3-1"><span class="math display">\[
+f(x) = x^m
+\tag{4.21}\]</span></span></p>
+<p>функцийн графикийг харуулав. <span class="math inline">\(m = 1\)</span> үед функц шугаман байгаа бөгөөд <span class="math inline">\(m\)</span> ихсэх тусам функцэд илүү их муруйлт буюу шугаман бус байдал (nonlinearity) орж ирж байгааг анхаарна уу.</p>
+<div id="fig-4-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-4.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.4: <span class="math inline">\(m = 1, 2, 3\)</span>, ба <span class="math inline">\(4\)</span> үеийн <span class="math inline">\(f(x) = x^m\)</span> функцийн график. <span class="math inline">\(m\)</span> ихсэх тусам функц улам шугаман бус болж байгааг анхаарна уу.
+</figcaption>
+</figure>
+</div>
+<p>Зэрэг <span class="math inline">\(m\)</span> болон алхмын хэмжээ <span class="math inline">\(h\)</span>-ийн янз бүрийн утгуудын хувьд энэ функцийг ойролцоолоход нэгдүгээр эрэмбийн Тейлорын цувааг ашигла.</p>
+<p><strong>Бодолт.</strong> <a href="#eq-e4-3-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.21</span></a> тэгшитгэлийг нэгдүгээр эрэмбийн Тейлорын цувааны задаргаагаар дараах байдлаар ойролцоолж болно:</p>
+<p><span id="eq-e4-3-2"><span class="math display">\[
+f(x_{i+1}) = f(x_i) + m x_i^{m-1} h
+\tag{4.22}\]</span></span></p>
+<p>үүний үлдэгдэл нь:</p>
+<p><span class="math display">\[
+R_1 = \frac{f''(x_i)}{2!}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \frac{f^{(4)}(x_i)}{4!}h^4 + \cdots
+\]</span></p>
+<p>Эхлээд бид <span class="math inline">\(m\)</span> ихсэх тусам буюу функц илүү шугаман бус болох тусам ойролцоолол хэрхэн ажиллаж байгааг шалгаж болно. <span class="math inline">\(m = 1\)</span> үед <span class="math inline">\(x = 2\)</span> цэг дээрх функцийн бодит утга нь <span class="math inline">\(2\)</span> байна. Тейлорын цуваа дараах утгыг өгнө:</p>
+<p><span class="math display">\[
+f(2) = 1 + 1(1) = 2
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+R_1 = 0
+\]</span></p>
+<p>Шугаман функцийн хоёрдугаар болон түүнээс дээш уламжлалууд тэг тул үлдэгдэл тэг байна. Иймд хүлээгдэж байсанчлан үндсэн функц шугаман байх үед нэгдүгээр эрэмбийн Тейлорын цувааны задаргаа төгс байна.</p>
+<p><span class="math inline">\(m = 2\)</span> үед бодит утга нь <span class="math inline">\(f(2) = 2^2 = 4\)</span> байна. Нэгдүгээр эрэмбийн Тейлорын цувааны ойролцоолол нь:</p>
+<p><span class="math display">\[
+f(2) = 1 + 2(1) = 3
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+R_1 = \frac{2}{2}(1)^2 + 0 + 0 + \cdots = 1
+\]</span></p>
+<p>Ийнхүү функц нь парабол тул шулуун шугамын ойролцоолол зөрүү үүсгэж байна. Үлдэгдэл нь яг тодорхойлогдож байгааг анхаарна уу.</p>
+<p><span class="math inline">\(m = 3\)</span> үед бодит утга нь <span class="math inline">\(f(2) = 2^3 = 8\)</span> байна. Тейлорын цувааны ойролцоолол нь:</p>
+<p><span class="math display">\[
+f(2) = 1 + 3(1)^2(1) = 4
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+R_1 = \frac{6}{2}(1)^2 + \frac{6}{6}(1)^3 + 0 + 0 + \cdots = 4
+\]</span></p>
+<p>Дахин хэлэхэд Тейлорын цуваанаас яг тодорхойлж болох зөрүү гарч байна.</p>
+<p><span class="math inline">\(m = 4\)</span> үед бодит утга нь <span class="math inline">\(f(2) = 2^4 = 16\)</span> байна. Тейлорын цувааны ойролцоолол нь:</p>
+<p><span class="math display">\[
+f(2) = 1 + 4(1)^3(1) = 5
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+R_1 = \frac{12}{2}(1)^2 + \frac{24}{6}(1)^3 + \frac{24}{24}(1)^4 + 0 + 0 + \cdots = 11
+\]</span></p>
+<p>Эдгээр дөрвөн тохиолдол дээр үндэслэн функц илүү шугаман бус болох тусам <span class="math inline">\(R_1\)</span> ихсэж байгааг бид ажиглаж байна. Цаашлаад <span class="math inline">\(R_1\)</span> нь зөрүүг яг таг тайлбарлаж байна. Энэ нь <a href="#eq-e4-3-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.21</span></a> тэгшитгэл төгсгөлөг тооны уламжлалтай энгийн нэг гишүүнт байгаатай холбоотой. Энэ нь Тейлорын цувааны үлдэгдлийг бүрэн тодорхойлох боломжийг олгодог.</p>
+<p>Дараа нь бид <span class="math inline">\(m = 4\)</span> тохиолдолд <a href="#eq-e4-3-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.22</span></a> тэгшитгэлийг авч үзэж, алхмын хэмжээ <span class="math inline">\(h\)</span> өөрчлөгдөхөд <span class="math inline">\(R_1\)</span> хэрхэн өөрчлөгдөхийг ажиглая. <span class="math inline">\(m = 4\)</span> үед <a href="#eq-e4-3-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.22</span></a> тэгшитгэл нь:</p>
+<p><span class="math display">\[
+f(x + h) = f(x) + 4x_i^3 h
+\]</span></p>
+<p>Хэрэв <span class="math inline">\(x = 1\)</span> бол <span class="math inline">\(f(1) = 1\)</span> байх ба энэ тэгшитгэлийг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+f(1 + h) = 1 + 4h
+\]</span></p>
+<p>үүний үлдэгдэл нь:</p>
+<p><span class="math display">\[
+R_1 = 6h^2 + 4h^3 + h^4
+\]</span></p>
+<div id="fig-4-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-5.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.5: <span class="math inline">\(f(x) = x^4\)</span> функцийн нэгдүгээр эрэмбийн Тейлорын цувааны ойролцооллын үлдэгдэл <span class="math inline">\(R_1\)</span>-ийг алхмын хэмжээ <span class="math inline">\(h\)</span>-ээс хамааруулсан давхар логарифм (log-log) график. <span class="math inline">\(h\)</span> багасах тусам алдаа <span class="math inline">\(h^2\)</span>-тай пропорциональ болдгийг харуулахын тулд 2 налалттай шулууныг мөн үзүүлэв.
+</figcaption>
+</figure>
+</div>
+<div id="tbl-4-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-4-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;4.2: <span class="math inline">\(f(x) = x^4\)</span> функцийн яг утгыг нэгдүгээр эрэмбийн Тейлорын цувааны ойролцоололтой харьцуулсан нь. Функц болон ойролцооллыг хоёуланг нь <span class="math inline">\(x = 1\)</span> байх <span class="math inline">\(x + h\)</span> цэг дээр тооцоолсон.
+</figcaption>
+<div aria-describedby="tbl-4-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(h\)</span></th>
+<th style="text-align: left;">Яг утга</th>
+<th style="text-align: left;">Нэгдүгээр эрэмбийн ойролцоолол</th>
+<th style="text-align: left;"><span class="math inline">\(R_1\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.5</td>
+<td style="text-align: left;">5.0625</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">2.0625</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0.25</td>
+<td style="text-align: left;">2.441406</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">0.441406</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.125</td>
+<td style="text-align: left;">1.601807</td>
+<td style="text-align: left;">1.5</td>
+<td style="text-align: left;">0.101807</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0.0625</td>
+<td style="text-align: left;">1.274429</td>
+<td style="text-align: left;">1.25</td>
+<td style="text-align: left;">0.024429</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.03125</td>
+<td style="text-align: left;">1.130982</td>
+<td style="text-align: left;">1.125</td>
+<td style="text-align: left;">0.005982</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0.015625</td>
+<td style="text-align: left;">1.063980</td>
+<td style="text-align: left;">1.0625</td>
+<td style="text-align: left;">0.001480</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Энэ нь <span class="math inline">\(h\)</span> багасах тусам зөрүү багасна гэсэн дүгнэлтэд хүргэнэ. Мөн <span class="math inline">\(h\)</span>-ийн хангалттай бага утгуудад алдаа нь <span class="math inline">\(h^2\)</span>-тай пропорциональ болох ёстой. Өөрөөр хэлбэл, <span class="math inline">\(h\)</span>-ийг хоёр дахин багасгахад алдаа дөрөв дахин багасна. Энэ зүй тогтлыг <a href="#tbl-4-2" class="quarto-xref">Хүснэгт&nbsp;<span>4.2</span></a> хүснэгт болон <a href="#fig-4-5" class="quarto-xref">Зураг&nbsp;<span>4.5</span></a> зураг баталж байна.</p>
+<p>Ийнхүү бид <span class="math inline">\(m\)</span> нь <span class="math inline">\(1\)</span> рүү ойртох болон <span class="math inline">\(h\)</span> багасах тусам нэгдүгээр эрэмбийн Тейлорын цувааны ойролцооллын алдаа багасна гэж дүгнэнэ. Зөн совингийн хувьд энэ нь бидний ойролцоолж буй функц сонирхож буй завсар дээрээ шулуун шугамтай илүү төстэй болох тусам Тейлорын цуваа илүү нарийвчлалтай болдог гэсэн үг юм. Үүнд завсрын хэмжээг багасгах эсвэл <span class="math inline">\(m\)</span>-ийг багасган функцийг “тэгшлэх” замаар хүрч болно. Мэдээж бидний шинжилж буй функцүүд ихэвчлэн физик бодлогын нөхцөлөөр тодорхойлогддог тул хоёр дахь сонголт бодит амьдрал дээр ихэвчлэн боломжгүй байдаг. Иймээс бид тэдгээрийн шугаман бус байдлыг удирдаж чадахгүй бөгөөд бидний цорын ганц гарц бол алхмын хэмжээг багасгах эсвэл Тейлорын цувааны задаргаанд нэмэлт гишүүд оруулах явдал юм.</p>
+</div>
+</section>
+<section id="sec-4-1-3" class="level3" data-number="4.1.3">
+<h3 data-number="4.1.3" class="anchored" data-anchor-id="sec-4-1-3"><span class="header-section-number">4.1.3</span> Тоон дифференциалчлал</h3>
+<p><a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлд тоон аргуудад албан ёсны нэр өгсөн байдаг — үүнийг <em>төгсгөлөг хуваагдсан ялгавар</em> (finite divided difference) гэж нэрлэдэг. Үүнийг ерөнхийд нь дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-4-17"><span class="math display">\[
+f'(x_i) = \frac{f(x_{i+1}) - f(x_i)}{x_{i+1} - x_i} + O(x_{i+1} - x_i)
+\tag{4.23}\]</span></span></p>
+<p>эсвэл</p>
+<p><span id="eq-4-18"><span class="math display">\[
+f'(x_i) = \frac{\Delta f_i}{h} + O(h)
+\tag{4.24}\]</span></span></p>
+<p>үүнд <span class="math inline">\(\Delta f_i\)</span>-ийг <em>нэгдүгээр урагш ялгавар</em> (first forward difference) гэж нэрлэх ба <span class="math inline">\(h\)</span>-ийг алхмын хэмжээ буюу ойролцоолол хийж буй завсрын урт гэнэ. Энэ нь уламжлалыг үнэлэхийн тулд <span class="math inline">\(i\)</span> болон <span class="math inline">\(i + 1\)</span> цэгийн өгөгдлийг ашигладаг тул “урагш” (forward) ялгавар гэж нэрлэгдэнэ (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) a). Бүхэлдээ <span class="math inline">\(\Delta f / h\)</span> гишүүнийг <em>нэгдүгээр төгсгөлөг хуваагдсан ялгавар</em> (first finite divided difference) гэж нэрлэдэг.</p>
+<p>Энэхүү урагш хуваагдсан ялгавар нь уламжлалыг тоон аргаар ойролцоолохын тулд Тейлорын цуваанаас гарган авч болох олон аргын зөвхөн нэг нь юм. Жишээлбэл, <a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлийн гаргалгаатай төстэй аргаар нэгдүгээр уламжлалын хойш (backward) болон төвийн (centered) ялгаврын ойролцооллуудыг гарган авч болно. Эхнийх нь <span class="math inline">\(x_{i-1}\)</span> болон <span class="math inline">\(x_i\)</span> цэгүүдийн утгыг ашигладаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) b) бол хоёр дахь нь уламжлалыг үнэлж буй цэгийн хоёр талд ижил зайд орших утгуудыг ашигладаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) c). Тейлорын цувааны илүү өндөр эрэмбийн гишүүдийг оруулснаар нэгдүгээр уламжлалын илүү нарийвчлалтай ойролцооллуудыг гарган авч болно. Эцэст нь дээрх бүх хувилбарыг хоёрдугаар, гуравдугаар болон түүнээс дээш эрэмбийн уламжлалуудын хувьд ч боловсруулж болно. Дараагийн хэсгүүдэд эдгээр тохиолдлын заримыг хэрхэн гарган авдгийг товч харуулъя.</p>
+<p><strong>Нэгдүгээр уламжлалын хойш ялгаврын ойролцоолол (Backward Difference Approximation of the First Derivative).</strong> Одоогийн утга дээр үндэслэн өмнөх утгыг тооцоолохын тулд Тейлорын цувааг хойш нь задалж болно:</p>
+<p><span id="eq-4-19"><span class="math display">\[
+f(x_{i-1}) = f(x_i) - f'(x_i)h + \frac{f''(x_i)}{2!}h^2 - \cdots
+\tag{4.25}\]</span></span></p>
+<p>Энэ тэгшитгэлийг нэгдүгээр уламжлалын дараа тасалж хувирган бичвэл:</p>
+<p><span id="eq-4-20"><span class="math display">\[
+f'(x_i) \cong \frac{f(x_i) - f(x_{i-1})}{h} = \frac{\nabla f_i}{h}
+\tag{4.26}\]</span></span></p>
+<p>үүнд алдаа нь <span class="math inline">\(O(h)\)</span> бөгөөд <span class="math inline">\(\nabla f_i\)</span>-ийг <em>нэгдүгээр хойш ялгавар</em> (first backward difference) гэж нэрлэнэ. График дүрслэлийг <a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a> b) зургаас үзнэ үү.</p>
+<div id="fig-4-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-6.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.6: Нэгдүгээр уламжлалын (a) урагш, (b) хойш, болон (c) төвийн төгсгөлөг хуваагдсан ялгаврын ойролцооллуудын график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<p><strong>Нэгдүгээр уламжлалын төвийн ялгаврын ойролцоолол (Centered Difference Approximation of the First Derivative).</strong> Нэгдүгээр уламжлалыг ойролцоолох гурав дахь арга бол урагш Тейлорын цувааны задаргаанаас <a href="#eq-4-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.25</span></a> тэгшитгэлийг хасах явдал юм:</p>
+<p><span id="eq-4-21"><span class="math display">\[
+f(x_{i+1}) = f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \cdots
+\tag{4.27}\]</span></span></p>
+<p>үүнээс:</p>
+<p><span class="math display">\[
+f(x_{i+1}) = f(x_{i-1}) + 2f'(x_i)h + \frac{2f^{(3)}(x_i)}{3!}h^3 + \cdots
+\]</span></p>
+<p>гарах ба үүнийг <span class="math inline">\(f'(x_i)\)</span>-ийн хувьд бодвол:</p>
+<p><span class="math display">\[
+f'(x_i) = \frac{f(x_{i+1}) - f(x_{i-1})}{2h} - \frac{f^{(3)}(x_i)}{6}h^2 - \cdots
+\]</span></p>
+<p>буюу</p>
+<p><span id="eq-4-22"><span class="math display">\[
+f'(x_i) = \frac{f(x_{i+1}) - f(x_{i-1})}{2h} - O(h^2)
+\tag{4.28}\]</span></span></p>
+<p><a href="#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a> тэгшитгэл нь нэгдүгээр уламжлалын <em>төвийн ялгаврын</em> (centered difference) дүрслэл юм. <span class="math inline">\(h\)</span> эрэмбийн алдаатай байсан урагш болон хойш ойролцооллуудаас ялгаатай нь таслалтын алдаа <span class="math inline">\(h^2\)</span> эрэмбийнх байгааг анхаарна уу. Иймээс Тейлорын цувааны шинжилгээ нь төвийн ялгавар бол уламжлалын илүү нарийвчлалтай дүрслэл гэдэг практик мэдээллийг өгч байна (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) c). Жишээлбэл, урагш эсвэл хойш ялгавар ашиглах үед алхмын хэмжээг хоёр дахин багасгахад таслалтын алдаа ойролцоогоор хоёр дахин багасдаг бол төвийн ялгаврын хувьд алдаа дөрөв дахин багасна.</p>
+<div id="exm-4-4" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.4 (Уламжлалын төгсгөлөг хуваагдсан ялгаврын ойролцооллууд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(O(h)\)</span> эрэмбийн урагш болон хойш ялгаврын ойролцооллууд, мөн <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгаврын ойролцооллыг ашиглан</p>
+<p><span class="math display">\[
+f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.25
+\]</span></p>
+<p>функцийн <span class="math inline">\(x = 0.5\)</span> цэг дээрх нэгдүгээр уламжлалыг <span class="math inline">\(h = 0.5\)</span> алхмын хэмжээгээр үнэл. Тооцооллыг <span class="math inline">\(h = 0.25\)</span> алхмаар давтан хий. Уламжлалыг шууд дараах байдлаар тооцоолж болох ба</p>
+<p><span class="math display">\[
+f'(x) = -0.4x^3 - 0.45x^2 - 1.0x - 0.25
+\]</span></p>
+<p>үүгээр үнэн утга нь <span class="math inline">\(f'(0.5) = -0.9125\)</span> гэж гарна.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(h = 0.5\)</span> үед функцийн утгуудыг тооцоолбол:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_{i-1} &amp;= 0 &amp;&amp; f(x_{i-1}) = 1.2 \\
+x_i &amp;= 0.5 &amp;&amp; f(x_i) = 0.925 \\
+x_{i+1} &amp;= 1.0 &amp;&amp; f(x_{i+1}) = 0.2
+\end{aligned}
+\]</span></p>
+<p>Эдгээр утгыг ашиглан урагш хуваагдсан ялгаврыг <a href="#eq-4-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.23</span></a> тооцоолбол:</p>
+<p><span class="math display">\[
+f'(0.5) \cong \frac{0.2 - 0.925}{0.5} = -1.45 \qquad |\varepsilon_t| = 58.9\%
+\]</span></p>
+<p>хойш хуваагдсан ялгавар <a href="#eq-4-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.26</span></a>:</p>
+<p><span class="math display">\[
+f'(0.5) \cong \frac{0.925 - 1.2}{0.5} = -0.55 \qquad |\varepsilon_t| = 39.7\%
+\]</span></p>
+<p>мөн төвийн хуваагдсан ялгавар <a href="#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a>:</p>
+<p><span class="math display">\[
+f'(0.5) \cong \frac{0.2 - 1.2}{1.0} = -1.0 \qquad |\varepsilon_t| = 9.6\%
+\]</span></p>
+<p><span class="math inline">\(h = 0.25\)</span> үед:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_{i-1} &amp;= 0.25 &amp;&amp; f(x_{i-1}) = 1.10351563 \\
+x_i &amp;= 0.5 &amp;&amp; f(x_i) = 0.925 \\
+x_{i+1} &amp;= 0.75 &amp;&amp; f(x_{i+1}) = 0.63632813
+\end{aligned}
+\]</span></p>
+<p>үүнээс урагш хуваагдсан ялгавар:</p>
+<p><span class="math display">\[
+f'(0.5) \cong \frac{0.63632813 - 0.925}{0.25} = -1.155 \qquad |\varepsilon_t| = 26.5\%
+\]</span></p>
+<p>хойш хуваагдсан ялгавар:</p>
+<p><span class="math display">\[
+f'(0.5) \cong \frac{0.925 - 1.10351563}{0.25} = -0.714 \qquad |\varepsilon_t| = 21.7\%
+\]</span></p>
+<p>мөн төвийн хуваагдсан ялгавар:</p>
+<p><span class="math display">\[
+f'(0.5) \cong \frac{0.63632813 - 1.10351563}{0.5} = -0.934 \qquad |\varepsilon_t| = 2.4\%
+\]</span></p>
+<p>Хоёр алхмын хэмжээний аль алинд нь төвийн ялгаврын ойролцоолол нь урагш болон хойш ялгавраас илүү нарийвчлалтай байна. Мөн Тейлорын цувааны шинжилгээний таамагласнаар алхмын хэмжээг хоёр дахин багасгахад хойш болон урагш ялгаврын алдаа ойролцоогоор хоёр дахин, харин төвийн ялгаврын алдаа дөрөв дахин багасаж байна.</p>
+</div>
+<p><strong>Өндөр эрэмбийн уламжлалуудын төгсгөлөг ялгаврын ойролцооллууд (Finite Difference Approximations of Higher Derivatives).</strong> Нэгдүгээр уламжлалаас гадна Тейлорын цувааны задаргааг өндөр эрэмбийн уламжлалуудын тоон үнэлгээг гарган авахад ашиглаж болно. Үүний тулд <span class="math inline">\(f(x_{i+2})\)</span>-ийг <span class="math inline">\(f(x_i)\)</span>-ээр илэрхийлсэн урагш Тейлорын цувааны задаргааг бичье:</p>
+<p><span id="eq-4-23"><span class="math display">\[
+f(x_{i+2}) = f(x_i) + f'(x_i)(2h) + \frac{f''(x_i)}{2!}(2h)^2 + \cdots
+\tag{4.29}\]</span></span></p>
+<p><a href="#eq-4-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.27</span></a> тэгшитгэлийг <span class="math inline">\(2\)</span>-оор үржүүлээд <a href="#eq-4-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.29</span></a> тэгшитгэлээс хасвал:</p>
+<p><span class="math display">\[
+f(x_{i+2}) - 2f(x_{i+1}) = -f(x_i) + f''(x_i)h^2 + \cdots
+\]</span></p>
+<p>үүнийг <span class="math inline">\(f''(x_i)\)</span>-ийн хувьд бодвол:</p>
+<p><span id="eq-4-24"><span class="math display">\[
+f''(x_i) = \frac{f(x_{i+2}) - 2f(x_{i+1}) + f(x_i)}{h^2} + O(h)
+\tag{4.30}\]</span></span></p>
+<p>Энэ хамаарлыг <em>хоёрдугаар урагш төгсгөлөг хуваагдсан ялгавар</em> (second forward finite divided difference) гэж нэрлэнэ. Үүнтэй төстэй хувиргалтуудыг ашиглан хойш хувилбарыг:</p>
+<p><span class="math display">\[
+f''(x_i) = \frac{f(x_i) - 2f(x_{i-1}) + f(x_{i-2})}{h^2} + O(h)
+\]</span></p>
+<p>болон төвийн хувилбарыг:</p>
+<p><span class="math display">\[
+f''(x_i) = \frac{f(x_{i+1}) - 2f(x_i) + f(x_{i-1})}{h^2} + O(h^2)
+\]</span></p>
+<p>гарган авч болно. Нэгдүгээр уламжлалын ойролцооллуудын нэгэн адил төвийн ялгавар нь илүү нарийвчлалтай. Мөн төвийн хувилбарыг өөрөөр дараах байдлаар илэрхийлж болохыг анхаарна уу:</p>
+<p><span class="math display">\[
+f''(x_i) \cong \frac{\dfrac{f(x_{i+1}) - f(x_i)}{h} - \dfrac{f(x_i) - f(x_{i-1})}{h}}{h}
+\]</span></p>
+<p>Ийнхүү хоёрдугаар уламжлал нь уламжлалын уламжлал байдагтай яг адилаар хоёрдугаар хуваагдсан ялгаврын ойролцоолол нь хоёр нэгдүгээр хуваагдсан ялгаврын ялгавар байна.</p>
+<p>Бид 23-р бүлэгт тоон дифференциалчлалын сэдэв рүү эргэн орох болно. Тейлорын цуваа тоон аргуудад яагаад чухал болохыг харуулах маш сайн жишээ учраас бид энэ сэдвийг энд танилцууллаа. Түүнчлэн энэ хэсэгт танилцуулсан хэд хэдэн томьёог 23-р бүлгээс өмнө ашиглах болно.</p>
+</section>
+</section>
+<section id="sec-4-2" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-4-2"><span class="header-section-number">4.2</span> Алдааны тархалт</h2>
+<p>Энэ хэсгийн зорилго нь тоонууд дахь алдаа математик функцүүдээр дамжин хэрхэн тархдагийг судлах явдал юм. Жишээлбэл, хэрэв бид алдаатай хоёр тоог үржүүлбэл үржвэрийн алдааг үнэлэхийг хүснэ.</p>
+<section id="sec-4-2-1" class="level3" data-number="4.2.1">
+<h3 data-number="4.2.1" class="anchored" data-anchor-id="sec-4-2-1"><span class="header-section-number">4.2.1</span> Нэг хувьсагчийн функцүүд</h3>
+<p>Бидэнд <span class="math inline">\(x\)</span> хэмээх ганц үл хамаарах хувьсагчаас хамаарах <span class="math inline">\(f(x)\)</span> функц өгөгдсөн гэж үзье. <span class="math inline">\(\tilde{x}\)</span> нь <span class="math inline">\(x\)</span>-ийн ойролцоолол байг. Тиймээс бид <span class="math inline">\(x\)</span> ба <span class="math inline">\(\tilde{x}\)</span>-ийн хоорондох зөрүү нь функцийн утгад хэрхэн нөлөөлөхийг үнэлэхийг хүсэж байна. Өөрөөр хэлбэл, бид дараах хэмжигдэхүүнийг үнэлэхийг хүснэ:</p>
+<p><span class="math display">\[
+\Delta f(\tilde{x}) = |f(x) - f(\tilde{x})|
+\]</span></p>
+<p><span class="math inline">\(\Delta f(\tilde{x})\)</span>-ийг тооцоолоход тулгардаг бэрхшээл нь <span class="math inline">\(x\)</span> мэдэгдэхгүй тул <span class="math inline">\(f(x)\)</span> мэдэгдэхгүй байгаа явдал юм. Хэрэв <span class="math inline">\(\tilde{x}\)</span> нь <span class="math inline">\(x\)</span>-д ойрхон бөгөөд <span class="math inline">\(f(\tilde{x})\)</span> нь тасралтгүй, дифференциалчлагддаг бол бид энэ бэрхшээлийг даван туулж чадна. Хэрэв эдгээр нөхцөл биелбэл <span class="math inline">\(f(\tilde{x})\)</span>-ийн орчимд <span class="math inline">\(f(x)\)</span>-ийг тооцоолоход Тейлорын цувааг ашиглаж болно:</p>
+<p><span class="math display">\[
+f(x) = f(\tilde{x}) + f'(\tilde{x})(x - \tilde{x}) + \frac{f''(\tilde{x})}{2}(x - \tilde{x})^2 + \cdots
+\]</span></p>
+<p>Хоёрдугаар болон түүнээс дээш эрэмбийн гишүүдийг орхигдуулан хувирган бичвэл:</p>
+<p><span class="math display">\[
+f(x) - f(\tilde{x}) \cong f'(\tilde{x})(x - \tilde{x})
+\]</span></p>
+<p>буюу</p>
+<p><span id="eq-4-25"><span class="math display">\[
+\Delta f(\tilde{x}) = |f'(\tilde{x})|\Delta \tilde{x}
+\tag{4.31}\]</span></span></p>
+<p>үүнд <span class="math inline">\(\Delta f(\tilde{x}) = |f(x) - f(\tilde{x})|\)</span> нь функцийн алдааны үнэлгээ, харин <span class="math inline">\(\Delta \tilde{x} = |x - \tilde{x}|\)</span> нь <span class="math inline">\(x\)</span>-ийн алдааны үнэлгээг илэрхийлнэ. <a href="#eq-4-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.31</span></a> тэгшитгэл нь функцийн уламжлал болон үл хамаарах хувьсагчийн алдааны үнэлгээ өгөгдсөн үед <span class="math inline">\(f(x)\)</span>-ийн алдааг ойролцоолох боломжийг олгодог. <a href="#fig-4-7" class="quarto-xref">Зураг&nbsp;<span>4.7</span></a> зурагт энэ үйлдлийн график дүрслэлийг харуулав.</p>
+<div id="fig-4-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-7.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.7: Нэгдүгээр эрэмбийн алдааны тархалтын график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<div id="exm-4-5" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.5 (Нэг хувьсагчийн функц дэх алдааны тархалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(\tilde{x} = 2.5\)</span> утга <span class="math inline">\(\Delta \tilde{x} = 0.01\)</span> алдаатай өгөгдсөн бол <span class="math inline">\(f(x) = x^3\)</span> функцэд гарах алдааг үнэл.</p>
+<p><strong>Бодолт.</strong> <a href="#eq-4-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.31</span></a> тэгшитгэлийг ашиглавал:</p>
+<p><span class="math display">\[
+\Delta f(\tilde{x}) \cong 3(2.5)^2(0.01) = 0.1875
+\]</span></p>
+<p><span class="math inline">\(f(2.5) = 15.625\)</span> тул бид</p>
+<p><span class="math display">\[
+f(2.5) = 15.625 \pm 0.1875
+\]</span></p>
+<p>буюу үнэн утга нь <span class="math inline">\(15.4375\)</span>-аас <span class="math inline">\(15.8125\)</span>-ийн хооронд оршино гэж таамаглана. Үнэн хэрэгтээ хэрэв <span class="math inline">\(x\)</span> бодитоор <span class="math inline">\(2.49\)</span> байсан бол функц <span class="math inline">\(15.4382\)</span>, харин <span class="math inline">\(x = 2.51\)</span> байсан бол <span class="math inline">\(15.8132\)</span> болох байсан. Энэ тохиолдолд нэгдүгээр эрэмбийн алдааны шинжилгээ нь үнэн алдаанд нэлээд ойр үнэлгээг өгч байна.</p>
+</div>
+</section>
+<section id="sec-4-2-2" class="level3" data-number="4.2.2">
+<h3 data-number="4.2.2" class="anchored" data-anchor-id="sec-4-2-2"><span class="header-section-number">4.2.2</span> Олон хувьсагчийн функцүүд</h3>
+<p>Дээрх хандлагыг нэгээс олон үл хамаарах хувьсагчаас хамаарах функцүүд рүү ерөнхийлж болно. Үүнийг Тейлорын цувааны олон хувьсагчийн хувилбараар гүйцэтгэнэ. Жишээлбэл, хэрэв бидэнд <span class="math inline">\(u\)</span> ба <span class="math inline">\(v\)</span> гэсэн хоёр үл хамаарах хувьсагчийн функц байвал Тейлорын цувааг дараах байдлаар бичиж болно:</p>
+<p><span id="eq-4-26"><span class="math display">\[
+\begin{aligned}
+f(u_{i+1}, v_{i+1}) &amp;= f(u_i, v_i) + \frac{\partial f}{\partial u}(u_{i+1} - u_i) + \frac{\partial f}{\partial v}(v_{i+1} - v_i) \\
+&amp;\quad + \frac{1}{2!}\left[\frac{\partial^2 f}{\partial u^2}(u_{i+1} - u_i)^2 + 2\frac{\partial^2 f}{\partial u \partial v}(u_{i+1} - u_i)(v_{i+1} - v_i) + \frac{\partial^2 f}{\partial v^2}(v_{i+1} - v_i)^2\right] + \cdots
+\end{aligned}
+\tag{4.32}\]</span></span></p>
+<p>үүнд бүх тухайн уламжлалыг <span class="math inline">\(i\)</span> суурь цэг дээр тооцоолно. Хоёрдугаар болон түүнээс дээш эрэмбийн бүх гишүүнийг орхигдуулбал <a href="#eq-4-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.32</span></a> тэгшитгэлийг дараах байдлаар бодож болно:</p>
+<p><span class="math display">\[
+\Delta f(\tilde{u}, \tilde{v}) = \left|\frac{\partial f}{\partial u}\right|\Delta \tilde{u} + \left|\frac{\partial f}{\partial v}\right|\Delta \tilde{v}
+\]</span></p>
+<p>үүнд <span class="math inline">\(\Delta \tilde{u}\)</span> ба <span class="math inline">\(\Delta \tilde{v}\)</span> нь харгалзан <span class="math inline">\(u\)</span> ба <span class="math inline">\(v\)</span>-ийн алдааны үнэлгээнүүд юм.</p>
+<p><span class="math inline">\(\Delta \tilde{x}_1, \Delta \tilde{x}_2, \dots, \Delta \tilde{x}_n\)</span> алдаатай <span class="math inline">\(n\)</span> ширхэг үл хамаарах хувьсагч <span class="math inline">\(\tilde{x}_1, \tilde{x}_2, \dots, \tilde{x}_n\)</span>-ийн хувьд дараах ерөнхий хамаарал биелнэ:</p>
+<p><span id="eq-4-27"><span class="math display">\[
+\Delta f(\tilde{x}_1, \tilde{x}_2, \dots, \tilde{x}_n) \cong \left|\frac{\partial f}{\partial x_1}\right|\Delta \tilde{x}_1 + \left|\frac{\partial f}{\partial x_2}\right|\Delta \tilde{x}_2 + \cdots + \left|\frac{\partial f}{\partial x_n}\right|\Delta \tilde{x}_n
+\tag{4.33}\]</span></span></p>
+<div id="exm-4-6" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.6 (Олон хувьсагчийн функц дэх алдааны тархалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дарвуулт завины шурагны оройн хазайлт <span class="math inline">\(y\)</span> нь</p>
+<p><span class="math display">\[
+y = \frac{FL^4}{8EI}
+\]</span></p>
+<p>үүнд <span class="math inline">\(F\)</span> нь жигд хажуугийн ачаалал (<span class="math inline">\(\text{Н/м}\)</span>), <span class="math inline">\(L\)</span> нь өндөр (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(E\)</span> нь уян харимхайн модуль (<span class="math inline">\(\text{Н/м}^2\)</span>), <span class="math inline">\(I\)</span> нь инерцийн момент (<span class="math inline">\(\text{м}^4\)</span>). Дараах өгөгдөл өгөгдсөн үед <span class="math inline">\(y\)</span>-ийн алдааг үнэл:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\tilde{F} &amp;= 750\ \text{Н/м} &amp; \Delta \tilde{F} &amp;= 30\ \text{Н/м} \\
+\tilde{L} &amp;= 9\ \text{м} &amp; \Delta \tilde{L} &amp;= 0.03\ \text{м} \\
+\tilde{E} &amp;= 7.5 \times 10^9\ \text{Н/м}^2 &amp; \Delta \tilde{E} &amp;= 5 \times 10^7\ \text{Н/м}^2 \\
+\tilde{I} &amp;= 0.0005\ \text{м}^4 &amp; \Delta \tilde{I} &amp;= 0.000005\ \text{м}^4
+\end{aligned}
+\]</span></p>
+<p><strong>Бодолт.</strong> <a href="#eq-4-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.33</span></a> тэгшитгэлийг ашиглавал:</p>
+<p><span class="math display">\[
+\Delta y(\tilde{F}, \tilde{L}, \tilde{E}, \tilde{I}) = \left|\frac{\partial y}{\partial F}\right|\Delta \tilde{F} + \left|\frac{\partial y}{\partial L}\right|\Delta \tilde{L} + \left|\frac{\partial y}{\partial E}\right|\Delta \tilde{E} + \left|\frac{\partial y}{\partial I}\right|\Delta \tilde{I}
+\]</span></p>
+<p>буюу</p>
+<p><span class="math display">\[
+\Delta y(\tilde{F}, \tilde{L}, \tilde{E}, \tilde{I}) \cong \frac{\tilde{L}^4}{8\tilde{E}\tilde{I}}\Delta \tilde{F} + \frac{\tilde{F}\tilde{L}^3}{2\tilde{E}\tilde{I}}\Delta \tilde{L} + \frac{\tilde{F}\tilde{L}^4}{8\tilde{E}^2\tilde{I}}\Delta \tilde{E} + \frac{\tilde{F}\tilde{L}^4}{8\tilde{E}\tilde{I}^2}\Delta \tilde{I}
+\]</span></p>
+<p>Харгалзах утгуудыг орлуулбал:</p>
+<p><span class="math display">\[
+\Delta y = 0.006561 + 0.002187 + 0.001094 + 0.00164 = 0.011482
+\]</span></p>
+<p>Тиймээс <span class="math inline">\(y = 0.164025 \pm 0.011482\)</span> байна. Өөрөөр хэлбэл, <span class="math inline">\(y\)</span> нь <span class="math inline">\(0.152543\)</span>-аас <span class="math inline">\(0.175507\ \text{м}\)</span>-ийн хооронд байна. Хувьсагчдын хязгаарын утгуудыг тэгшитгэлд орлуулан яг хамгийн бага утга:</p>
+<p><span class="math display">\[
+y_{\min} = \frac{720(8.97)^4}{8(7.55 \times 10^9)0.000505} = 0.152818
+\]</span></p>
+<p>болон яг хамгийн их утга:</p>
+<p><span class="math display">\[
+y_{\max} = \frac{780(9.03)^4}{8(7.45 \times 10^9)0.000495} = 0.175790
+\]</span></p>
+<p>гарган авснаар эдгээр үнэлгээний үнэн зөвийг шалгаж болно. Ийнхүү нэгдүгээр эрэмбийн үнэлгээнүүд нь яг утгуудад нэлээд ойр байна.</p>
+</div>
+<p><a href="#eq-4-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.33</span></a> тэгшитгэлийг түгээмэл математик үйлдлүүдийн алдааны тархалтын хамаарлыг тодорхойлоход ашиглаж болно. Үр дүнг <a href="#tbl-4-3" class="quarto-xref">Хүснэгт&nbsp;<span>4.3</span></a> хүснэгтэд нэгтгэн харуулав. Эдгээр томьёоны гаргалгааг бид гэрийн даалгаврын бодлого болгон үлдээе.</p>
+<div id="tbl-4-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-4-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;4.3: Нарийвчлалгүй <span class="math inline">\(\tilde{u}\)</span> ба <span class="math inline">\(\tilde{v}\)</span> тоонуудтай хийх түгээмэл математик үйлдлүүдийн алдааны үнэлсэн хязгаарууд.
+</figcaption>
+<div aria-describedby="tbl-4-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 35%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Үйлдэл</th>
+<th style="text-align: center;">Илэрхийлэл</th>
+<th style="text-align: center;">Үнэлсэн алдаа</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Нэмэх</td>
+<td style="text-align: center;"><span class="math inline">\(\Delta(\tilde{u} + \tilde{v})\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\Delta\tilde{u} + \Delta\tilde{v}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Хасах</td>
+<td style="text-align: center;"><span class="math inline">\(\Delta(\tilde{u} - \tilde{v})\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\Delta\tilde{u} + \Delta\tilde{v}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Үржих</td>
+<td style="text-align: center;"><span class="math inline">\(\Delta(\tilde{u} \times \tilde{v})\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(|\tilde{u}|\Delta\tilde{v} + |\tilde{v}|\Delta\tilde{u}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Хуваах</td>
+<td style="text-align: center;"><span class="math inline">\(\Delta\left(\dfrac{\tilde{u}}{\tilde{v}}\right)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\dfrac{|\tilde{u}|\Delta\tilde{v} + |\tilde{v}|\Delta\tilde{u}}{|\tilde{v}|^2}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Нэмж дурдахад нэгдүгээр эрэмбийн алдааны шинжилгээ нь параметрийн тодорхойгүй байдлын тооцоололд үзүүлэх нөлөөллийн дээд хязгаарыг өгдөг болохыг анхаарна уу. Өөрөөр хэлбэл, энэ нь боломжит үр дүнгийн мужийн (хамгийн ихээс хамгийн багыг хассан) үнэлгээг гаргадаг. Тавдугаар хэсгийн удиртгалд бид илүү сайн тодорхойгүй байдлын үнэлгээ өгдөг дэвшилтэт Монте-Карлогийн аргуудыг тайлбарлах болно. Гэсэн хэдий ч энд тайлбарласан нэгдүгээр эрэмбийн алдааны шинжилгээ нь тооцооллын тодорхойгүй байдалд мэдрэг байдлыг тоон хэмжээгээр илэрхийлэхэд Тейлорын цувааг хэрхэн ашиглаж болохыг харуулсан сайхан жишээ болж байна.</p>
+</section>
+<section id="sec-4-2-3" class="level3" data-number="4.2.3">
+<h3 data-number="4.2.3" class="anchored" data-anchor-id="sec-4-2-3"><span class="header-section-number">4.2.3</span> Тогтвортой байдал ба нөхцөл байдал</h3>
+<p>Математикийн бодлогын <em>нөхцөл байдал</em> (condition) нь түүний оролтын утгуудын өөрчлөлтөд хэр мэдрэг байхтай холбоотой. Хэрэв оролтын утгуудын тодорхойгүй байдал нь тоон аргын улмаас асар ихээр өсгөгдөж байвал уг тооцооллыг <em>тоон хувьд тогтворгүй</em> (numerically unstable) гэж нэрлэдэг.</p>
+<p>Эдгээр санааг нэгдүгээр эрэмбийн Тейлорын цуваа ашиглан судалж болно:</p>
+<p><span class="math display">\[
+f(x) = f(\tilde{x}) + f'(\tilde{x})(x - \tilde{x})
+\]</span></p>
+<p>Энэ хамаарлыг ашиглан <span class="math inline">\(f(x)\)</span>-ийн <em>харьцангуй алдааг</em> дараах байдлаар үнэлж болно:</p>
+<p><span class="math display">\[
+\frac{f(x) - f(\tilde{x})}{f(x)} \cong \frac{f'(\tilde{x})(x - \tilde{x})}{f(\tilde{x})}
+\]</span></p>
+<p><span class="math inline">\(x\)</span>-ийн <em>харьцангуй алдаа</em> нь дараах байдлаар өгөгдөнө:</p>
+<p><span class="math display">\[
+\frac{x - \tilde{x}}{\tilde{x}}
+\]</span></p>
+<p><em>Нөхцөлийн тоог</em> (condition number) эдгээр харьцангуй алдааны харьцаагаар тодорхойлж болно:</p>
+<p><span id="eq-4-28"><span class="math display">\[
+\text{Нөхцөлийн тоо} = \frac{\tilde{x} f'(\tilde{x})}{f(\tilde{x})}
+\tag{4.34}\]</span></span></p>
+<p>Нөхцөлийн тоо нь <span class="math inline">\(x\)</span> дэх тодорхойгүй байдал <span class="math inline">\(f(x)\)</span>-ээр хэр зэрэг өсгөгдөж байгааг хэмжих үзүүлэлт юм. <span class="math inline">\(1\)</span> гэсэн утга нь функцийн харьцангуй алдаа нь <span class="math inline">\(x\)</span>-ийн харьцангуй алдаатай ижил болохыг илтгэнэ. <span class="math inline">\(1\)</span>-ээс их утга нь харьцангуй алдаа өсгөгдөж байгааг, харин <span class="math inline">\(1\)</span>-ээс бага утга нь буурч байгааг харуулна. Маш их утгатай функцүүдийг <em>муу нөхцөлтэй</em> (ill-conditioned) гэж нэрлэдэг. <a href="#eq-4-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.34</span></a> тэгшитгэлийн нөхцөлийн тооны утгыг ихэсгэдэг хүчин зүйлсийн аливаа хослол нь <span class="math inline">\(f(x)\)</span>-ийг тооцоолоход гарах тодорхойгүй байдлыг өсгөх хандлагатай байна.</p>
+<div id="exm-4-7" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.7 (Нөхцөлийн тоо)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах тохиолдлуудын хувьд нөхцөлийн тоог тооцоолж, тайлбарла:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f(x) &amp;= \tan x \qquad \tilde{x} = \frac{\pi}{2} + 0.1\left(\frac{\pi}{2}\right) \\
+f(x) &amp;= \tan x \qquad \tilde{x} = \frac{\pi}{2} + 0.01\left(\frac{\pi}{2}\right)
+\end{aligned}
+\]</span></p>
+<p><strong>Бодолт.</strong> Нөхцөлийн тоог дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+\text{Нөхцөлийн тоо} = \frac{\tilde{x}(1/\cos^2 x)}{\tan \tilde{x}}
+\]</span></p>
+<p><span class="math inline">\(\tilde{x} = \pi/2 + 0.1(\pi/2)\)</span> үед:</p>
+<p><span class="math display">\[
+\text{Нөхцөлийн тоо} = \frac{1.7279(40.86)}{-6.314} = -11.2
+\]</span></p>
+<p>Иймд функц нь муу нөхцөлтэй байна. <span class="math inline">\(\tilde{x} = \pi/2 + 0.01(\pi/2)\)</span> үед нөхцөл байдал бүр ч дордоно:</p>
+<p><span class="math display">\[
+\text{Нөхцөлийн тоо} = \frac{1.5865(4053)}{-63.66} = -101
+\]</span></p>
+<p>Энэ тохиолдолд муу нөхцөлтэй байдлын гол шалтгаан нь уламжлал болж байна. <span class="math inline">\(\pi/2\)</span>-ийн орчимд тангенс эерэг болон сөрөг хязгааргүй рүү тэмүүлдэг тул энэ нь бүрэн ойлгомжтой юм.</p>
+</div>
+</section>
+</section>
+<section id="sec-4-3" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="sec-4-3"><span class="header-section-number">4.3</span> Нийт тоон алдаа</h2>
+<p><em>Нийт тоон алдаа</em> (total numerical error) нь таслалтын болон тоймлолтын алдааны нийлбэр юм. Ерөнхийдөө тоймлолтын алдааг багасгах цорын ганц арга бол компьютерийн утгатай цифрийн тоог нэмэгдүүлэх явдал юм. Цаашлаад бид хасах үйлдлийн усталт эсвэл шинжилгээн дэх тооцооллын тоо нэмэгдсэний улмаас тоймлолтын алдаа <em>өсдөг</em> болохыг тэмдэглэсэн. Үүний эсрэгээр <a href="#exm-4-4" class="quarto-xref">Жишээ&nbsp;<span>4.4</span></a> жишээ нь алхмын хэмжээг багасгаснаар таслалтын алдааг бууруулж болдгийг харуулсан. Алхмын хэмжээг багасгах нь хасах үйлдлийн усталт эсвэл тооцооллын тоо өсөхөд хүргэдэг тул тоймлолтын алдаа <em>өсөхийн</em> хэрээр таслалтын алдаа <em>буурдаг</em>. Тиймээс бид дараах бэрхшээлтэй тулгардаг: нийт алдааны нэг бүрэлдэхүүн хэсгийг багасгах стратеги нь нөгөө бүрэлдэхүүн хэсгийг нь нэмэгдүүлэхэд хүргэдэг. Тооцоололд бид таслалтын алдааг багасгахын тулд алхмын хэмжээг багасгаж болох ч ингэснээр тоймлолтын алдаа шийдэд давамгайлж эхлэн нийт алдаа өсөж болно! Ийнхүү бидний эмчилгээ нь өөрөө асуудал болж хувирдаг (<a href="#fig-4-8" class="quarto-xref">Зураг&nbsp;<span>4.8</span></a>). Бидний өмнө тулгардаг нэг сорилт бол тодорхой тооцоололд тохирох алхмын хэмжээг тодорхойлох явдал юм. Бид их хэмжээний таслалтын алдаа гаргахгүйгээр тооцооллын хэмжээ болон тоймлолтын алдааг багасгахын тулд том алхмын хэмжээ сонгохыг хүсдэг. Хэрэв нийт алдаа нь <a href="#fig-4-8" class="quarto-xref">Зураг&nbsp;<span>4.8</span></a> зурагт үзүүлсэн шиг байвал гол сорилт нь тоймлолтын алдаа алхмын хэмжээг багасгахын ашиг тусыг үгүй хийж эхлэх <em>үр өгөөж буурах цэгийг</em> (point of diminishing returns) тодорхойлох явдал юм.</p>
+<p>Гэвч бодит тохиолдлуудад ихэнх компьютерууд тоймлолтын алдаа давамгайлахгүй байх хангалттай олон утгатай цифр хадгалдаг тул ийм нөхцөл байдал харьцангуй ховор тохиолддог. Гэсэн хэдий ч тэдгээр нь заримдаа тохиолддог бөгөөд зарим компьютержсан тоон аргуудыг ашиглан олж авч болох нарийвчлалд абсолют хязгаар тавьдаг нэг төрлийн “тоон тодорхойгүй байдлын зарчим”-ыг сануулдаг. Дараагийн хэсэгт бид ийм нэгэн тохиолдлыг судална.</p>
+<div id="fig-4-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-8.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.8: Тоон аргын явцад заримдаа үүсдэг тоймлолтын болон таслалтын алдааны хоорондох харилцан буултын график дүрслэл. Тоймлолтын алдаа алхмын хэмжээг багасгахын ашиг тусыг үгүй хийж эхлэх үр өгөөж буурах цэгийг харуулав.
+</figcaption>
+</figure>
+</div>
+<section id="sec-4-3-1" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="sec-4-3-1"><span class="header-section-number">4.3.1</span> Тоон дифференциалчлалын алдааны шинжилгээ</h3>
+<p><a href="#sec-4-1-3" class="quarto-xref"><span>Хэсэг 4.1.3</span></a> хэсэгт тайлбарласанчлан нэгдүгээр уламжлалын төвийн ялгаврын ойролцооллыг дараах байдлаар бичиж болно <a href="#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a>:</p>
+<p><span id="eq-4-29"><span class="math display">\[
+f'(x_i) = \underbrace{\frac{f(x_{i+1}) - f(x_{i-1})}{2h}}_{\substack{\text{Төгсгөлөг ялгаврын} \\ \text{ойролцоолол}}} - \underbrace{\frac{f^{(3)}(\xi)}{6}h^2}_{\substack{\text{Таслалтын} \\ \text{алдаа}}}
+\tag{4.35}\]</span></span></p>
+<p>Ийнхүү төгсгөлөг ялгаврын ойролцооллын хүртвэр дэх хоёр функцийн утга тоймлолтын алдаагүй бол цорын ганц алдаа нь таслалтаас үүдэлтэй байна.</p>
+<p>Гэвч бид дижитал компьютер ашиглаж байгаа тул функцийн утгууд дараах байдлаар тоймлолтын алдаа агуулдаг:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f(x_{i-1}) &amp;= \tilde{f}(x_{i-1}) + e_{i-1} \\
+f(x_{i+1}) &amp;= \tilde{f}(x_{i+1}) + e_{i+1}
+\end{aligned}
+\]</span></p>
+<p>үүнд <span class="math inline">\(\tilde{f}\)</span>-үүд нь тоймлогдсон функцийн утгууд, <span class="math inline">\(e\)</span>-үүд нь холбогдох тоймлолтын алдаанууд юм. Эдгээр утгыг <a href="#eq-4-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.35</span></a> тэгшитгэлд орлуулбал:</p>
+<p><span class="math display">\[
+f'(x_i) = \underbrace{\frac{\tilde{f}(x_{i+1}) - \tilde{f}(x_{i-1})}{2h}}_{\substack{\text{Төгсгөлөг ялгаврын} \\ \text{ойролцоолол}}} + \underbrace{\frac{e_{i+1} - e_{i-1}}{2h}}_{\substack{\text{Тоймлолтын} \\ \text{алдаа}}} - \underbrace{\frac{f^{(3)}(\xi)}{6}h^2}_{\substack{\text{Таслалтын} \\ \text{алдаа}}}
+\]</span></p>
+<p>Төгсгөлөг ялгаврын ойролцооллын нийт алдаа нь алхмын хэмжээ багасах тусам өсдөг тоймлолтын алдаа болон алхмын хэмжээ багасах тусам буурдаг таслалтын алдаанаас бүрдэж байгааг бид харж болно.</p>
+<p>Тоймлолтын алдааны бүрэлдэхүүн бүрийн абсолют утга <span class="math inline">\(\varepsilon\)</span> дээд хязгаартай гэж үзвэл <span class="math inline">\(e_{i+1} - e_{i-1}\)</span> ялгаврын хамгийн их боломжит утга нь <span class="math inline">\(2\varepsilon\)</span> байна. Цаашлаад гуравдугаар уламжлалын хамгийн их абсолют утга нь <span class="math inline">\(M\)</span> гэж үзье. Тэгвэл нийт алдааны абсолют утгын дээд хязгаарыг дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-4-30"><span class="math display">\[
+\text{Нийт алдаа} = \left|f'(x_i) - \frac{\tilde{f}(x_{i+1}) - \tilde{f}(x_{i-1})}{2h}\right| \le \frac{\varepsilon}{h} + \frac{h^2 M}{6}
+\tag{4.36}\]</span></span></p>
+<p><a href="#eq-4-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.36</span></a> тэгшитгэлээс уламжлал авч, тэгтэй тэнцүүлэн бодсоноор оновчтой алхмын хэмжээг тодорхойлж болно:</p>
+<p><span id="eq-4-31"><span class="math display">\[
+h_{\text{opt}} = \sqrt[3]{\frac{3\varepsilon}{M}}
+\tag{4.37}\]</span></span></p>
+<div id="exm-4-8" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.8 (Тоон дифференциалчлал дахь тоймлолтын болон таслалтын алдаа)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-4-4" class="quarto-xref">Жишээ&nbsp;<span>4.4</span></a> жишээн дээр бид <span class="math inline">\(x = 0.5\)</span> цэг дээр дараах функцийн нэгдүгээр уламжлалыг үнэлэхийн тулд <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгаврын ойролцооллыг ашигласан:</p>
+<p><span class="math display">\[
+f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2
+\]</span></p>
+<p><span class="math inline">\(h = 1\)</span>-ээс эхлэн ижил тооцооллыг гүйцэтгэ. Дараа нь алхмын хэмжээ багасах тусам тоймлолтын алдаа хэрхэн давамгайлж эхэлдгийг харуулахын тулд алхмын хэмжээг дараалан <span class="math inline">\(10\)</span> дахин хуваа. Үр дүнгээ <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлтэй холбон тайлбарла. Уламжлалын үнэн утга <span class="math inline">\(-0.9125\)</span> болохыг санаарай.</p>
+<p><strong>Бодолт.</strong> Бид тооцооллыг хийж, үр дүнг графикаар зурах программ боловсруулж болно. Энэ жишээний хувьд бид үүнийг MATLAB программ хангамжийн M-файлаар хийсэн. Бид функц болон түүний аналитик уламжлалыг хоёуланг нь аргумент болгон дамжуулж байгааг анхаарна уу. Нэмж дурдахад функц нь үр дүнгийн графикийг үүсгэнэ.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="va">diffex</span>(<span class="va">func</span><span class="op">,</span><span class="va">dfunc</span><span class="op">,</span><span class="va">x</span><span class="op">,</span><span class="va">n</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">format</span> <span class="va">long</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="va">dftrue</span><span class="op">=</span><span class="va">dfunc</span>(<span class="va">x</span>)<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="va">h</span><span class="op">=</span><span class="fl">1</span><span class="op">;</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="va">H</span>(<span class="fl">1</span>)<span class="op">=</span><span class="va">h</span><span class="op">;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="va">D</span>(<span class="fl">1</span>)<span class="op">=</span>(<span class="va">func</span>(<span class="va">x</span><span class="op">+</span><span class="va">h</span>)<span class="op">-</span><span class="va">func</span>(<span class="va">x</span><span class="op">-</span><span class="va">h</span>))<span class="op">/</span>(<span class="fl">2</span><span class="op">*</span><span class="va">h</span>)<span class="op">;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="va">E</span>(<span class="fl">1</span>)<span class="op">=</span><span class="va">abs</span>(<span class="va">dftrue</span><span class="op">-</span><span class="va">D</span>(<span class="fl">1</span>))<span class="op">;</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="kw">for</span> <span class="va">i</span><span class="op">=</span><span class="fl">2</span><span class="op">:</span><span class="va">n</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  <span class="va">h</span><span class="op">=</span><span class="va">h</span><span class="op">/</span><span class="fl">10</span><span class="op">;</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  <span class="va">H</span>(<span class="va">i</span>)<span class="op">=</span><span class="va">h</span><span class="op">;</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  <span class="va">D</span>(<span class="va">i</span>)<span class="op">=</span>(<span class="va">func</span>(<span class="va">x</span><span class="op">+</span><span class="va">h</span>)<span class="op">-</span><span class="va">func</span>(<span class="va">x</span><span class="op">-</span><span class="va">h</span>))<span class="op">/</span>(<span class="fl">2</span><span class="op">*</span><span class="va">h</span>)<span class="op">;</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>  <span class="va">E</span>(<span class="va">i</span>)<span class="op">=</span><span class="va">abs</span>(<span class="va">dftrue</span><span class="op">-</span><span class="va">D</span>(<span class="va">i</span>))<span class="op">;</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="kw">end</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="va">L</span><span class="op">=</span>[<span class="va">H</span><span class="op">'</span> <span class="va">D</span><span class="op">'</span> <span class="va">E</span><span class="op">'</span>]<span class="op">';</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="va">fprintf</span>(<span class="ss">' step size finite difference   true error\n'</span>)<span class="op">;</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="va">fprintf</span>(<span class="ss">'%14.10f %16.14f %16.13f\n'</span><span class="op">,</span><span class="va">L</span>)<span class="op">;</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="va">loglog</span>(<span class="va">H</span><span class="op">,</span><span class="va">E</span>)<span class="op">,</span><span class="va">xlabel</span>(<span class="ss">'Step Size'</span>)<span class="op">,</span><span class="va">ylabel</span>(<span class="ss">'Error'</span>)</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="va">title</span>(<span class="ss">'Plot of Error Versus Step Size'</span>)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="va">format</span> <span class="va">short</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>M-файлыг дараах командуудаар ажиллуулж болно:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span> <span class="va">ff</span><span class="op">=@</span>(<span class="va">x</span>) <span class="op">-</span><span class="fl">0.1</span><span class="op">*</span><span class="va">x</span><span class="op">^</span><span class="fl">4</span><span class="op">-</span><span class="fl">0.15</span><span class="op">*</span><span class="va">x</span><span class="op">^</span><span class="fl">3</span><span class="op">-</span><span class="fl">0.5</span><span class="op">*</span><span class="va">x</span><span class="op">^</span><span class="fl">2</span><span class="op">-</span><span class="fl">0.25</span><span class="op">*</span><span class="va">x</span><span class="op">+</span><span class="fl">1.2</span><span class="op">;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span> <span class="va">df</span><span class="op">=@</span>(<span class="va">x</span>) <span class="op">-</span><span class="fl">0.4</span><span class="op">*</span><span class="va">x</span><span class="op">^</span><span class="fl">3</span><span class="op">-</span><span class="fl">0.45</span><span class="op">*</span><span class="va">x</span><span class="op">^</span><span class="fl">2</span><span class="op">-</span><span class="va">x</span><span class="op">-</span><span class="fl">0.25</span><span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span> <span class="va">diffex</span>(<span class="va">ff</span><span class="op">,</span><span class="va">df</span><span class="op">,</span><span class="fl">0.5</span><span class="op">,</span><span class="fl">11</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Функцийг ажиллуулахад графикийн (<a href="#fig-4-9" class="quarto-xref">Зураг&nbsp;<span>4.9</span></a>) хамт дараах тоон гаралт үүснэ:</p>
+<pre class="text"><code>  step size     finite difference     true error
+ 1.0000000000  -1.26250000000000  0.3500000000000
+ 0.1000000000  -0.91600000000000  0.0035000000000
+ 0.0100000000  -0.91253500000000  0.0000350000000
+ 0.0010000000  -0.91250035000001  0.0000003500000
+ 0.0001000000  -0.91250000349985  0.0000000034998
+ 0.0000100000  -0.91250000003318  0.0000000000332
+ 0.0000010000  -0.91250000000054  0.0000000000005
+ 0.0000001000  -0.91249999945031  0.0000000005497
+ 0.0000000100  -0.91250000333609  0.0000000033361
+ 0.0000000010  -0.91250001998944  0.0000000199894
+ 0.0000000001  -0.91250007550059  0.0000000755006</code></pre>
+<div id="fig-4-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-4-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-4-9.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-4-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.9: Алхмын хэмжээнээс хамаарах алдааны график.
+</figcaption>
+</figure>
+</div>
+<p>Үр дүн нь хүлээгдэж байсан шиг гарлаа. Эхэндээ тоймлолтын алдаа маш бага байгаа бөгөөд үнэлгээнд таслалтын алдаа давамгайлж байна. Иймээс <a href="#eq-4-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.36</span></a> тэгшитгэлийн дагуу бид алхмыг <span class="math inline">\(10\)</span>-д хуваах бүрд нийт алдаа <span class="math inline">\(100\)</span> дахин буурч байна. Гэвч <span class="math inline">\(h = 0.0001\)</span>-ээс эхлэн тоймлолтын алдаа орж ирэн алдаа буурах хурдыг сааруулж байгааг бид харж байна. Хамгийн бага алдаанд <span class="math inline">\(h = 10^{-6}\)</span> үед хүрч байна. Энэ цэгээс цааш тоймлолтын алдаа давамгайлж эхэлснээр алдаа өсөж байна.</p>
+<p>Бид хялбархан дифференциалчлагддаг функцтэй ажиллаж байгаа тул эдгээр үр дүн <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлтэй нийцэж байгаа эсэхийг мөн шалгаж болно. Эхлээд бид функцийн гуравдугаар уламжлалыг тооцоолж <span class="math inline">\(M\)</span>-ийг үнэлнэ:</p>
+<p><span class="math display">\[
+M = |f^{(3)}(0.5)| = |-2.4(0.5) - 0.9| = 2.1
+\]</span></p>
+<p>MATLAB нь 10-тын суурьтай ойролцоогоор 15-аас 16 цифрийн нягтралтай тул тоймлолтын алдааны дээд хязгаарын бүдүүвч үнэлгээ нь ойролцоогоор <span class="math inline">\(\varepsilon = 0.5 \times 10^{-16}\)</span> байна. Эдгээр утгыг <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлд орлуулбал:</p>
+<p><span class="math display">\[
+h_{\text{opt}} = \sqrt[3]{\frac{3(0.5 \times 10^{-16})}{2.1}} = 4.3 \times 10^{-6}
+\]</span></p>
+<p>энэ нь бидний компьютерийн программаар гарган авсан <span class="math inline">\(1 \times 10^{-6}\)</span> гэсэн үр дүнтэй ижил эрэмбийнх байна.</p>
+</div>
+</section>
+<section id="sec-4-3-2" class="level3" data-number="4.3.2">
+<h3 data-number="4.3.2" class="anchored" data-anchor-id="sec-4-3-2"><span class="header-section-number">4.3.2</span> Тоон алдааг хянах нь</h3>
+<p>Ихэнх практик тохиолдолд бид тоон аргуудтай холбоотой яг алдааг мэддэггүй. Мэдээж үүний онцгой тохиолдол нь бид тоон ойролцооллыг шаардлагагүй болгодог яг шийдийг олсон үе юм. Тиймээс инженерийн ихэнх хэрэглээнд бид тооцооллынхоо алдааны ямар нэг үнэлгээгээр хязгаарлагдах ёстой.</p>
+<p>Бүх бодлогын тоон алдааг үнэлэх системтэй бөгөөд ерөнхий хандлага байдаггүй. Олон тохиолдолд алдааны үнэлгээ нь инженерийн туршлага, дүгнэлт дээр үндэслэдэг.</p>
+<p>Хэдийгээр алдааны шинжилгээ нь тодорхой хэмжээнд урлаг боловч бидний санал болгож болох хэд хэдэн практик программчлалын зөвлөмж бий. Нэн тэргүүнд хоёр бараг тэнцүү тоог хасахаас зайлсхий. Ингэж хийхэд утгатай цифрийн алдагдал бараг үргэлж гардаг. Заримдаа та хасах үйлдлийн усталтаас зайлсхийхийн тулд бодлогоо өөрчлөн зохион байгуулах эсвэл дахин томьёолж болно. Хэрэв энэ боломжгүй бол өргөтгөсөн нягтралтай арифметик ашиглах нь зүйтэй. Цаашлаад тоонуудыг нэмэх, хасахдаа тэдгээрийг эрэмбэлж, хамгийн бага тоонуудтай нь эхэлж ажиллах нь хамгийн сайн. Энэ нь утгатай цифр алдагдахаас сэргийлнэ.</p>
+<p>Эдгээр тооцооллын зөвлөмжөөс гадна онолын томьёолол ашиглан нийт тоон алдааг урьдчилан таамаглахыг оролдож болно. Тейлорын цуваа нь таслалтын болон тоймлолтын алдааны аль алиныг нь шинжлэх бидний үндсэн хэрэгсэл юм. Энэ бүлэгт хэд хэдэн жишээ үзүүлсэн. Нийт тоон алдааг урьдчилан таамаглах нь дунд зэргийн хэмжээтэй бодлогуудад ч маш төвөгтэй бөгөөд хэт гутранги (pessimistic) байх хандлагатай байдаг. Тиймээс үүнийг ихэвчлэн зөвхөн жижиг хэмжээний даалгаварт л оролддог.</p>
+<p>Тоон тооцооллоо урагшлуулж, үр дүнгийнхээ нарийвчлалыг үнэлэхийг хичээх нь түгээмэл хандлага юм. Үүнийг заримдаа үр дүн нь ямар нэг нөхцөл эсвэл тэгшитгэлийг хангаж байгаа эсэхийг шалгах замаар хийж болно. Эсвэл үр дүнг анхны тэгшитгэлд буцаан орлуулж, үнэхээр хангаж байгаа эсэхийг шалгах боломжтой.</p>
+<p>Эцэст нь та тооцооллын алдаа болон болзошгүй муу нөхцөлтэй бодлогуудын талаарх ойлголтоо нэмэгдүүлэхийн тулд тоон туршилт хийхэд бэлэн байх ёстой. Ийм туршилтууд нь тооцооллыг өөр алхмын хэмжээ эсвэл аргаар давтан хийж, үр дүнг харьцуулах явдлыг багтааж болно. Бид загварын параметр эсвэл оролтын утгыг өөрчлөхөд шийд маань хэрхэн өөрчлөгдөж байгааг харахын тулд мэдрэг байдлын шинжилгээ ашиглаж болно. Бид өөр онолын үндэслэлтэй, өөр тооцооллын стратеги дээр суурилсан, эсвэл өөр нийлэлтийн шинж чанар, тогтвортой байдлын үзүүлэлттэй өөр тоон алгоритмуудыг туршиж үзэхийг хүсэж болно.</p>
+<p>Тоон тооцооллын үр дүн туйлын чухал бөгөөд хүний амь нас эрсдэх эсвэл эдийн засгийн ноцтой үр дагаварт хүргэж болзошгүй үед тусгай урьдчилан сэргийлэх арга хэмжээ авах нь зохистой. Үүнд хоёр буюу түүнээс дээш бие даасан бүлгээр ижил бодлогыг бодуулж, үр дүнг нь харьцуулах явдал орж болно.</p>
+<p>Алдааны гүйцэтгэх үүрэг нь энэ номын бүх хэсэгт анхаарал хандуулах, шинжлэх сэдэв байх болно. Бид эдгээр судалгааг тухайн хэсгүүдэд нь үлдээе.</p>
+</section>
+</section>
+<section id="sec-4-4" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="sec-4-4"><span class="header-section-number">4.4</span> Бүдүүлэг алдаа, томьёоллын алдаа ба өгөгдлийн тодорхойгүй байдал</h2>
+<p>Дараах алдааны эх үүсвэрүүд нь энэ ном дахь ихэнх тоон аргуудтай шууд холбоогүй боловч загварчлалын ажлын амжилтад заримдаа асар их нөлөө үзүүлдэг. Тиймээс бодит амьдралын бодлогуудад тоон аргуудыг хэрэглэхдээ эдгээрийг үргэлж санаж байх ёстой.</p>
+<section id="sec-4-4-1" class="level3" data-number="4.4.1">
+<h3 data-number="4.4.1" class="anchored" data-anchor-id="sec-4-4-1"><span class="header-section-number">4.4.1</span> Бүдүүлэг алдаа</h3>
+<p>Бид бүгд <em>бүдүүлэг алдаа</em> (gross errors буюу blunders)-тай танил. Компьютерийн эхэн үед буруу тоон үр дүн заримдаа компьютерийн өөрийнх нь эвдрэл гэмтэлтэй холбоотой байж болдог байв. Өнөөдөр энэ алдааны эх үүсвэр гарах магадлал маш бага бөгөөд ихэнх бүдүүлэг алдаа нь хүний төгс бус байдлаас үүдэлтэй байдаг.</p>
+<p>Бүдүүлэг алдаа нь математик загварчлалын үйл явцын аль ч үе шатанд гарч болох бөгөөд алдааны бусад бүх бүрэлдэхүүн хэсэгт нөлөөлж болно. Тэдгээрээс зөвхөн суурь зарчмуудын баттай мэдлэг болон бодлогын шийдэлдээ хандах, зохион бүтээх нямбай хандлагаар л зайлсхийж чадна.</p>
+<p>Тоон аргуудын хэлэлцүүлэгт бүдүүлэг алдааг ихэвчлэн орхигдуулдаг. Энэ нь бид хэчнээн хичээсэн ч алдаа гаргах нь тодорхой хэмжээнд зайлшгүй байдагтай холбоотой нь эргэлзээгүй. Гэсэн хэдий ч бид тэдгээрийн гарах магадлалыг багасгах хэд хэдэн арга бий гэдэгт итгэдэг. Ялангуяа <a href="2.html" class="quarto-xref"><span>Chapter 2</span></a> бүлэгт дурдсан программчлалын сайн дадлууд нь программчлалын бүдүүлэг алдааг багасгахад туйлын ашигтай. Түүнчлэн тодорхой нэг тоон арга зөв ажиллаж байгаа эсэхийг шалгах энгийн аргууд ихэвчлэн байдаг. Энэ номын туршид бид тоон тооцооллын үр дүнг шалгах аргуудыг авч үзэх болно.</p>
+</section>
+<section id="sec-4-4-2" class="level3" data-number="4.4.2">
+<h3 data-number="4.4.2" class="anchored" data-anchor-id="sec-4-4-2"><span class="header-section-number">4.4.2</span> Томьёоллын алдаа</h3>
+<p><em>Томьёоллын</em> буюу <em>загварын алдаа</em> (formulation буюу model errors) нь бүрэн бус математик загвартай холбоотой хазайлтыг хэлнэ. Үл тоомсорлож болох томьёоллын алдааны жишээ бол Ньютоны хоёрдугаар хууль харьцангуйн онолын нөлөөллийг тооцдоггүй явдал юм. Унаж буй шүхэрчний бодлоготой холбоотой хугацаа болон орон зайн хэмжээс дээр эдгээр алдаа маш бага тул энэ нь <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a> жишээний шийдийн хангалттай байдлыг бууруулдаггүй.</p>
+<p>Гэвч агаарын эсэргүүцэл нь <a href="1.html#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> тэгшитгэл шиг уналтын хурдтай шууд пропорциональ биш, харин хурдны квадратын функц байсан гэж үзье. Хэрэв ийм байсан бол <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> бүлэгт гарган авсан аналитик болон тоон шийдүүд хоёулаа томьёоллын алдаанаас болж буруу болох байсан. Томьёоллын алдааны талаарх цаашдын авч үзэлт нь номын үлдсэн хэсгийн инженерийн зарим хэрэглээнүүдэд багтсан болно. Та эдгээр асуудлыг сайтар ойлгож, хэрэв муу боловсруулсан загвартай ажиллаж байгаа бол ямар ч тоон арга хангалттай үр дүн өгөхгүй гэдгийг ухамсарлах хэрэгтэй.</p>
+</section>
+<section id="sec-4-4-3" class="level3" data-number="4.4.3">
+<h3 data-number="4.4.3" class="anchored" data-anchor-id="sec-4-4-3"><span class="header-section-number">4.4.3</span> Өгөгдлийн тодорхойгүй байдал</h3>
+<p>Загвар үндэслэж буй физик өгөгдлийн тодорхойгүй байдлаас болж шинжилгээнд заримдаа алдаа орж ирдэг. Жишээлбэл, бид нэг хүнийг олон удаа үсэргэж, тодорхой хугацааны дараа хурдыг нь хэмжих замаар унаж буй шүхэрчний загварыг шалгахыг хүссэн гэж үзье. Шүхэрчин зарим үсрэлт дээр бусдаасаа илүү хурдан унах тул эдгээр хэмжилтэд тодорхойгүй байдал гарах нь гарцаагүй. Эдгээр алдаа нь нарийвчлалгүй болон нягтралгүй байдлын аль алиныг нь харуулж болно. Хэрэв бидний багаж хэрэгсэл хурдыг байнга дутуу эсвэл илүү үнэлж байвал бид нарийвчлалгүй буюу хазайлттай төхөөрөмжтэй ажиллаж байна. Нөгөө талаас хэрэв хэмжилтүүд санамсаргүй байдлаар их эсвэл бага гарч байвал бид нягтралын асуудалтай тулгарч байна.</p>
+<p>Хэмжилтийн алдааг өгөгдлийн тодорхой шинж чанаруудын талаар аль болох их мэдээлэл өгөх нэг буюу хэд хэдэн сайн сонгосон статистик үзүүлэлтээр нэгтгэн тоон хэмжээгээр илэрхийлж болно. Эдгээр тайлбар статистикийг ихэвчлэн (1) өгөгдлийн тархалтын төвийн байрлал болон (2) өгөгдлийн тархалтын зэргийг илэрхийлэхээр сонгодог. Иймд тэдгээр нь харгалзан хазайлт болон нягтралгүй байдлын хэмжүүрийг өгдөг. Бид Тавдугаар хэсэгт өгөгдлийн тодорхойгүй байдлыг тодорхойлох сэдэв рүү эргэн орох болно.</p>
+<p>Хэдийгээр та бүдүүлэг алдаа, томьёоллын алдаа, болон тодорхойгүй өгөгдлийн талаар мэдэж байх ёстой ч загвар байгуулахад ашиглагддаг тоон аргуудыг ихэнх тохиолдолд эдгээр алдаанаас тусад нь судалж болно. Тиймээс энэ номын ихэнх хэсэгт бид бүдүүлэг алдаа гаргаагүй, сайн загвартай, мөн алдаагүй хэмжилтүүдтэй ажиллаж байна гэж үзнэ. Ийм нөхцөлд бид хүндрүүлэх хүчин зүйлсгүйгээр тоон алдааг судалж чадна.</p>
+</section>
+</section>
+<section id="sec-4-problems" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="sec-4-problems"><span class="header-section-number">4.5</span> Бодлогууд</h2>
+<p><strong>4.1</strong> Дараах төгсгөлгүй цувааг <span class="math inline">\(e^x\)</span>-ийг ойролцоолоход ашиглаж болно:</p>
+<p><span class="math display">\[
+e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{3!} + \cdots + \frac{x^n}{n!}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Энэхүү Маклорены цувааны задаргаа нь <span class="math inline">\(x_i = 0\)</span> ба <span class="math inline">\(h = x\)</span> үед Тейлорын цувааны задаргааны <a href="#eq-4-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.11</span></a> тусгай тохиолдол болохыг батал.</li>
+<li><strong>(b)</strong> <span class="math inline">\(x_i = 0.2\)</span> үед <span class="math inline">\(x_{i+1} = 1\)</span> цэг дээр <span class="math inline">\(f(x) = e^{-x}\)</span> функцийг үнэлэхийн тулд Тейлорын цувааг ашигла. Тэгдүгээр, нэгдүгээр, хоёрдугаар, болон гуравдугаар эрэмбийн хувилбаруудыг ашиглаж, тохиолдол бүрийн хувьд <span class="math inline">\(|\varepsilon_t|\)</span>-ийг тооцоол.</li>
+</ul>
+<p><strong>4.2</strong> <span class="math inline">\(\cos x\)</span>-ийн Маклорены цувааны задаргаа нь:</p>
+<p><span class="math display">\[
+\cos x = 1 - \frac{x^2}{2} + \frac{x^4}{4!} - \frac{x^6}{6!} + \frac{x^8}{8!} - \cdots
+\]</span></p>
+<p>Хамгийн энгийн хувилбар болох <span class="math inline">\(\cos x = 1\)</span>-ээс эхлэн нэг удаад нэг гишүүн нэмж <span class="math inline">\(\cos(\pi/6)\)</span>-г үнэл. Шинэ гишүүн нэмэх бүрийн дараа үнэн болон ойролцоо харьцангуй хувийн алдааг тооцоол. Үнэн утгыг тодорхойлохын тулд тооны машинаа ашигла. Ойролцоо алдааны үнэлгээний абсолют утга хоёр утгатай цифрт харгалзах алдааны шалгуураас бага болтол гишүүдийг нэм.</p>
+<p><strong>4.3</strong> Бодлого 4.2-той ижил тооцооллыг хий, гэхдээ <span class="math inline">\(\sin(\pi/6)\)</span>-г үнэлэхийн тулд <span class="math inline">\(\sin x\)</span>-ийн Маклорены цувааны задаргааг ашигла:</p>
+<p><span class="math display">\[
+\sin x = x - \frac{x^3}{3!} + \frac{x^5}{5!} - \frac{x^7}{7!} + \cdots
+\]</span></p>
+<p><strong>4.4</strong> <span class="math inline">\(|x| \le 1\)</span> үед арктангенсийн Маклорены цувааны задаргаа дараах байдлаар тодорхойлогдоно:</p>
+<p><span class="math display">\[
+\arctan x = \sum_{n=0}^{\infty} \frac{(-1)^n}{2n + 1} x^{2n+1}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Эхний дөрвөн гишүүнийг (<span class="math inline">\(n = 0, \dots, 3\)</span>) бич.</li>
+<li><strong>(b)</strong> Хамгийн энгийн хувилбар болох <span class="math inline">\(\arctan x = x\)</span>-ээс эхлэн нэг удаад нэг гишүүн нэмж <span class="math inline">\(\arctan(\pi/4)\)</span>-ийг үнэл. Шинэ гишүүн нэмэх бүрийн дараа үнэн болон ойролцоо харьцангуй хувийн алдааг тооцоол. Үнэн утгыг тодорхойлохын тулд тооны машинаа ашигла. Ойролцоо алдааны үнэлгээний абсолют утга хоёр утгатай цифрт харгалзах алдааны шалгуураас бага болтол гишүүдийг нэм.</li>
+</ul>
+<p><strong>4.5</strong> <span class="math inline">\(x = 1\)</span> суурь цэгийг ашиглан тэгдүгээрээс гуравдугаар эрэмбэ хүртэлх Тейлорын цувааны задаргаагаар</p>
+<p><span class="math display">\[
+f(x) = 25x^3 - 6x^2 + 7x - 88
+\]</span></p>
+<p>функцийн <span class="math inline">\(f(2.5)\)</span> утгыг урьдчилан таамагла. Ойролцоолол бүрийн хувьд үнэн харьцангуй хувийн алдаа <span class="math inline">\(\varepsilon_t\)</span>-ийг тооцоол.</p>
+<p><strong>4.6</strong> <span class="math inline">\(x = 1\)</span> суурь цэгийг ашиглан тэгдүгээрээс дөрөвдүгээр эрэмбэ хүртэлх Тейлорын цувааны задаргаагаар <span class="math inline">\(f(x) = \ln x\)</span> функцийн <span class="math inline">\(f(2.5)\)</span> утгыг урьдчилан таамагла. Ойролцоолол бүрийн хувьд үнэн харьцангуй хувийн алдаа <span class="math inline">\(\varepsilon_t\)</span>-ийг тооцоол. Үр дүнгийнхээ утгыг тайлбарла.</p>
+<p><strong>4.7</strong> Бодлого 4.5-д авч үзсэн функцийн нэгдүгээр уламжлалыг үнэлэхийн тулд <span class="math inline">\(O(h)\)</span> эрэмбийн урагш болон хойш ялгаврын ойролцоолол, мөн <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгаврын ойролцооллыг ашигла. Уламжлалыг <span class="math inline">\(x = 2\)</span> цэг дээр <span class="math inline">\(h = 0.2\)</span> алхмын хэмжээгээр тооцоол. Үр дүнгээ уламжлалын үнэн утгатай харьцуул. Тейлорын цувааны задаргааны үлдэгдэл гишүүн дээр үндэслэн үр дүнгээ тайлбарла.</p>
+<p><strong>4.8</strong> Бодлого 4.5-д авч үзсэн функцийн хоёрдугаар уламжлалыг үнэлэхийн тулд <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгаврын ойролцооллыг ашигла. Тооцооллыг <span class="math inline">\(x = 2\)</span> цэг дээр <span class="math inline">\(h = 0.25\)</span> ба <span class="math inline">\(0.125\)</span> алхмын хэмжээгээр гүйцэтгэ. Үнэлгээгээ хоёрдугаар уламжлалын үнэн утгатай харьцуул. Тейлорын цувааны задаргааны үлдэгдэл гишүүн дээр үндэслэн үр дүнгээ тайлбарла.</p>
+<p><strong>4.9</strong> Гадаргуугаас цацрах энергийн хурд <span class="math inline">\(H\)</span>-ийг үнэлэхэд Стефан-Больцманы хуулийг ашиглаж болно:</p>
+<p><span class="math display">\[
+H = A e \sigma T^4
+\]</span></p>
+<p>үүнд <span class="math inline">\(H\)</span> нь ваттаар, <span class="math inline">\(A\)</span> нь гадаргуугийн талбай (<span class="math inline">\(\text{м}^2\)</span>), <span class="math inline">\(e\)</span> нь гадаргуугийн цацруулах шинж чанарыг илэрхийлэх цацрагийн чадвар (нэгжгүй), <span class="math inline">\(\sigma\)</span> нь Стефан-Больцманы тогтмол (<span class="math inline">\(= 5.67 \times 10^{-8}\ \text{Вт}\cdot\text{м}^{-2}\cdot\text{К}^{-4}\)</span>), <span class="math inline">\(T\)</span> нь абсолют температур (<span class="math inline">\(\text{К}\)</span>). <span class="math inline">\(A = 0.15\ \text{м}^2\)</span>, <span class="math inline">\(e = 0.90\)</span>, ба <span class="math inline">\(T = 650 \pm 25\)</span> байх ган хавтангийн хувьд <span class="math inline">\(H\)</span>-ийн алдааг тодорхойл. Үр дүнгээ яг алдаатай харьцуул. Тооцооллыг <span class="math inline">\(T = 650 \pm 45\)</span> үед давтан хий. Үр дүнгээ тайлбарла.</p>
+<p><strong>4.10</strong> Бодлого 4.9-ийг давтан бод, гэхдээ радиус <span class="math inline">\(= 0.15 \pm 0.02\ \text{м}\)</span>, <span class="math inline">\(e = 0.90 \pm 0.04\)</span>, ба <span class="math inline">\(T = 550 \pm 17.5\)</span> байх зэс бөмбөрцгийн хувьд бод.</p>
+<p><strong>4.11</strong> Унаж буй шүхэрчний хурдыг <a href="1.html#eq-1-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.10</span></a> тэгшитгэлээр тооцоолж болдгийг санаарай:</p>
+<p><span class="math display">\[
+v(t) = \frac{gm}{c}\left(1 - e^{-(c/m)t}\right)
+\]</span></p>
+<p>Хэрэв <span class="math inline">\(g = 9.81\)</span> ба <span class="math inline">\(m = 50\)</span>, харин <span class="math inline">\(c = 12.5 \pm 1.5\)</span> бол <span class="math inline">\(t = 6\)</span> үеийн <span class="math inline">\(v\)</span>-ийн алдааг үнэлэхэд нэгдүгээр эрэмбийн алдааны шинжилгээ ашигла.</p>
+<p><strong>4.12</strong> Бодлого 4.11-ийг <span class="math inline">\(g = 9.81\)</span>, <span class="math inline">\(t = 6\)</span>, <span class="math inline">\(c = 12.5 \pm 1.5\)</span>, ба <span class="math inline">\(m = 50 \pm 2.5\)</span> үед давтан бод.</p>
+<p><strong>4.13</strong> Дараах функцүүдийн нөхцөлийн тоог тооцоолж, тайлбарла:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(f(x) = \sqrt{|x - 1|} + 1 \qquad x = 1.00001\)</span> үед</li>
+<li><strong>(b)</strong> <span class="math inline">\(f(x) = e^{-x} \qquad x = 10\)</span> үед</li>
+<li><strong>(c)</strong> <span class="math inline">\(f(x) = \sqrt{x^2 + 1} - x \qquad x = 300\)</span> үед</li>
+<li><strong>(d)</strong> <span class="math inline">\(f(x) = \dfrac{e^{-x} - 1}{x} \qquad x = 0.001\)</span> үед</li>
+<li><strong>(e)</strong> <span class="math inline">\(f(x) = \dfrac{\sin x}{1 + \cos x} \qquad x = 1.0001\pi\)</span> үед</li>
+</ul>
+<p><strong>4.14</strong> <a href="#sec-4-2" class="quarto-xref"><span>Хэсэг 4.2</span></a> хэсгийн санаануудыг ашиглан <a href="#tbl-4-3" class="quarto-xref">Хүснэгт&nbsp;<span>4.3</span></a> хүснэгтийн хамаарлуудыг гарган ав.</p>
+<p><strong>4.15</strong> Хэрэв <span class="math inline">\(f(x) = ax^2 + bx + c\)</span> бол <a href="#eq-4-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.8</span></a> тэгшитгэл нь <span class="math inline">\(x\)</span>-ийн бүх утгын хувьд яг биелэхийг батал.</p>
+<p><strong>4.16</strong> Тэгш өнцөгт сувгийн Маннингийн томьёог дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+Q = \frac{1}{n}\frac{(BH)^{5/3}}{(B + 2H)^{2/3}}\sqrt{S}
+\]</span></p>
+<p>үүнд <span class="math inline">\(Q\)</span> нь урсгал (<span class="math inline">\(\text{м}^3/\text{с}\)</span>), <span class="math inline">\(n\)</span> нь барзгарын коэффициент, <span class="math inline">\(B\)</span> нь өргөн (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(H\)</span> нь гүн (<span class="math inline">\(\text{м}\)</span>), <span class="math inline">\(S\)</span> нь налуу. Та энэ томьёог өргөн <span class="math inline">\(= 20\ \text{м}\)</span>, гүн <span class="math inline">\(= 0.3\ \text{м}\)</span> гэдгийг мэдэж буй горхинд хэрэглэж байна. Харамсалтай нь та барзгар болон налууг зөвхөн <span class="math inline">\(\pm 10\%\)</span> нарийвчлалтайгаар мэдэж байна. Өөрөөр хэлбэл, барзгар нь ойролцоогоор <span class="math inline">\(0.03\)</span> (<span class="math inline">\(0.027\)</span>-оос <span class="math inline">\(0.033\)</span> мужид) ба налуу нь <span class="math inline">\(0.0003\)</span> (<span class="math inline">\(0.00027\)</span>-оос <span class="math inline">\(0.00033\)</span> мужид) гэдгийг та мэднэ. Эдгээр хоёр хүчин зүйл тус бүрд урсгалын таамаглал хэр мэдрэг байгааг тодорхойлохын тулд нэгдүгээр эрэмбийн алдааны шинжилгээ ашигла. Аль нэгийг нь илүү нарийвчлалтай хэмжихийг оролдох хэрэгтэй вэ?</p>
+<p><strong>4.17</strong> <span class="math inline">\(|x| &lt; 1\)</span> үед</p>
+<p><span class="math display">\[
+\frac{1}{1 - x} = 1 + x + x^2 + x^3 + \cdots
+\]</span></p>
+<p>болохыг мэднэ. <span class="math inline">\(x = 0.1\)</span> үед энэ цувааны хувьд Бодлого 4.1-ийг давтан бод.</p>
+<p><strong>4.18</strong> Пуужин <a href="#fig-p4-18" class="quarto-xref">Зураг&nbsp;<span>4.10</span></a> зурагт үзүүлсэнчлэн босоо тэнхлэгтэй <span class="math inline">\(\phi_0\)</span> өнцөг үүсгэн <span class="math inline">\(v_0\)</span> анхны хурдтайгаар газраас хөөрөв. Хүссэн хамгийн их өндөр нь <span class="math inline">\(\alpha R\)</span> бөгөөд <span class="math inline">\(R\)</span> нь дэлхийн радиус. Механикийн хуулиудаар дараах илэрхийллийг харуулж болно:</p>
+<p><span class="math display">\[
+\sin \phi_0 = (1 + \alpha)\sqrt{1 - \frac{\alpha}{1 + \alpha}\left(\frac{v_e}{v_0}\right)^2}
+\]</span></p>
+<div id="fig-p4-18" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p4-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-p4-18.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p4-18-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4.10: Пуужингийн хөөрөлтийн бүдүүвч.
+</figcaption>
+</figure>
+</div>
+<p>үүнд <span class="math inline">\(v_e\)</span> нь пуужингийн сансрын хоёрдугаар хурд (escape velocity). Пуужинг харваж, төлөвлөсөн хамгийн их өндөрт <span class="math inline">\(\pm 2\%\)</span> нарийвчлалтайгаар хүрэхийг хүсэж байна. Хэрэв <span class="math inline">\(v_e/v_0 = 2\)</span> ба <span class="math inline">\(\alpha = 0.25\)</span> бол <span class="math inline">\(\phi_0\)</span>-ийн утгын мужийг тодорхойл.</p>
+<p><strong>4.19</strong> Гаригийн огторгуйн координатыг тооцоолохын тулд бид дараах функцийг бодох шаардлагатай:</p>
+<p><span class="math display">\[
+f(x) = x - 1 - 0.5\sin x
+\]</span></p>
+<p><span class="math inline">\([0, \pi]\)</span> завсар дээр суурь цэгийг <span class="math inline">\(a = x_i = \pi/2\)</span> гэж ав. Заасан завсар дээр хамгийн ихдээ <span class="math inline">\(0.015\)</span> алдаа өгөх хамгийн өндөр эрэмбийн Тейлорын цувааны задаргааг тодорхойл. Алдаа нь өгөгдсөн функц болон тухайн Тейлорын цувааны задаргааны ялгаврын абсолют утгатай тэнцүү. (<em>Зөвлөмж:</em> Графикаар бод.)</p>
+<p><strong>4.20</strong> <span class="math inline">\([-2, 2]\)</span> завсар дээр <span class="math inline">\(h = 0.25\)</span> үед <span class="math inline">\(f(x) = x^3 - 2x + 4\)</span> функцийг авч үз. Аль ойролцоолол хамгийн нарийвчлалтай болохыг графикаар харуулахын тулд нэгдүгээр болон хоёрдугаар уламжлалын урагш, хойш, болон төвийн төгсгөлөг ялгаврын ойролцооллуудыг ашигла. Нэгдүгээр уламжлалын бүх гурван төгсгөлөг ялгаврын ойролцооллыг онолын уламжлалын хамт нэг график дээр зурж, хоёрдугаар уламжлалын хувьд мөн адил хий.</p>
+<p><strong>4.21</strong> <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлийг гарган ав.</p>
+<p><strong>4.22</strong> <a href="#exm-4-8" class="quarto-xref">Жишээ&nbsp;<span>4.8</span></a> жишээг давтан бод, гэхдээ <span class="math inline">\(x = \pi/6\)</span> цэг дээр <span class="math inline">\(f(x) = \cos(x)\)</span> функцийн хувьд бод.</p>
+<p><strong>4.23</strong> <a href="#exm-4-8" class="quarto-xref">Жишээ&nbsp;<span>4.8</span></a> жишээг давтан бод, гэхдээ урагш хуваагдсан ялгаврын <a href="#eq-4-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.23</span></a> хувьд бод.</p>
+<p><strong>4.24</strong> Бодлого 4.3-т тайлбарласанчлан синус функцийн Маклорены цувааны задаргааг тооцоолох сайн бүтэцлэгдсэн программ боловсруул. Функц нь дараах шинж чанаруудтай байх ёстой:</p>
+<ul>
+<li>Харьцангуй алдаа нь зогсоох шалгуур (<code>es</code>)-аас бага болох эсвэл хамгийн их итерацийн тоо (<code>maxit</code>)-ноос хэтрэх хүртэл давтана. Хэрэглэгчид эдгээр параметрийн утгыг зааж өгөх боломж олгоно.</li>
+<li>Хэрэв хэрэглэгч заагаагүй бол <code>es</code> (<span class="math inline">\(= 0.000001\)</span>) болон <code>maxit</code> (<span class="math inline">\(= 100\)</span>)-ийн анхдагч (default) утгуудыг агуулна.</li>
+<li><span class="math inline">\(\sin x\)</span>-ийн үнэлгээ, ойролцоо харьцангуй алдаа, итерацийн тоо, болон үнэн харьцангуй алдааг (суурилагдсан синус функц дээр үндэслэн тооцоолж болно) буцаана.</li>
+</ul>
+<p><strong>4.25</strong> Ламинар урсгалын нөхцөлд шингэн дотор тунаж буй бөмбөрцөг хэсгийн тогтворжсон хурдыг <em>Стоксын хуулиар</em> тооцоолж болно:</p>
+<p><span class="math display">\[
+v_s = \frac{g}{18}\left(\frac{\rho_s - \rho_f}{\mu}\right)d^2
+\]</span></p>
+<p>үүнд <span class="math inline">\(g\)</span> нь чөлөөт уналтын хурдатгал (<span class="math inline">\(= 981\ \text{см}\cdot\text{с}^{-2}\)</span>), <span class="math inline">\(\rho_s\)</span> ба <span class="math inline">\(\rho_f\)</span> нь харгалзан хэсэг болон шингэний нягт (<span class="math inline">\(\text{г}\cdot\text{см}^{-3}\)</span>), <span class="math inline">\(\mu\)</span> нь динамик зуурамтгай чанар (<span class="math inline">\(\text{г}\cdot\text{см}^{-1}\cdot\text{с}^{-1}\)</span>), <span class="math inline">\(d\)</span> нь бөмбөрцгийн диаметр (<span class="math inline">\(\text{см}\)</span>). Танд усанд (<span class="math inline">\(\mu = 0.013\ \text{г}\cdot\text{см}^{-1}\cdot\text{с}^{-1}\)</span> ба <span class="math inline">\(\rho_f = 0.99973\ \text{г}\cdot\text{см}^{-3}\)</span>) тунаж буй фитопланктоны эс (<span class="math inline">\(d = 30\ \mu\text{м}\)</span>, <span class="math inline">\(\rho_s = 1.027\ \text{г}\cdot\text{см}^{-3}\)</span>) болон шаврын хэсэг (<span class="math inline">\(d = 30\ \mu\text{м}\)</span>, <span class="math inline">\(\rho_s = 2.65\ \text{г}\cdot\text{см}^{-3}\)</span>) гэсэн хоёр төрлийн бөмбөрцөг хэсэг байна гэж үзье. Эдгээр хэсэг тус бүрийн хувьд <strong>(a)</strong> тунах хурдыг тооцоолж, <strong>(b)</strong> тунах хурдны хувьд нэгдүгээр эрэмбийн алдааны шинжилгээ хий. <strong>(b)</strong> хэсгийн хувьд <span class="math inline">\(\rho_s, \rho_f, \mu\)</span>, ба <span class="math inline">\(d\)</span> параметрүүд нь дундаж утгаасаа <span class="math inline">\(\pm 2\%\)</span> тодорхойгүй байдалтай гэж үз.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./3.html" class="pagination-link" aria-label="Ойролцоолол ба тоймлолтын алдаа">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./e1.html" class="pagination-link" aria-label="I хэсэг: Төгсгөлийн үг">
+        <span class="nav-page-text">I хэсэг: Төгсгөлийн үг</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
