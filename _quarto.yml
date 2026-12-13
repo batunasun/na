@@ -4,17 +4,23 @@ project:
 lang: mn
 
 book:
-  title: "Номын гарчиг"
-  subtitle: "Дэд гарчиг"
-  author: "Д.Батнасан"
-  #cover-image: images/cover.png
+  title: "Инженерүүдэд зориулсан тоон аргууд"
+  #subtitle: "Дэд гарчиг"
+  author: "Steven C. Chapra,Raymond P. Canale"
+  cover-image: images/cover.jpeg
   #favicon: images/must-logo.png
   sidebar:
     logo: images/must-logo.png
   chapters:
     - index.qmd
-    #- 01-introduction.qmd
-    #- appendix.qmd
+    - p1.qmd
+    - 1.qmd
+    - 2.qmd
+    - 3.qmd
+    - 4.qmd
+    - e1.qmd
+    #- 6.qmd
+    #- 7.qmd
 
 format:
   html:
@@ -26,3 +32,12 @@ format:
     toc: true
     number-sections: true
     code-copy: true
+
+language:
+  crossref-fig-title: "Зураг"
+  crossref-tbl-title: "Хүснэгт"
+  crossref-eq-prefix: "Тэгшитгэл"
+  crossref-fig-prefix: "Зураг"
+  crossref-tbl-prefix: "Хүснэгт"
+  crossref-sec-prefix: "Хэсэг"
+  crossref-exm-prefix: "Жишээ"
