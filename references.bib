@@ -1,32 +1,994 @@
-% ==============================================================================
-% НОМ ЗҮЙН ЭХ СУРВАЛЖ БҮРТГЭХ ЗААВАР (BibTeX)
-%
-% 1. Текст дотор эш татах:
-%    .qmd файл дотор @knuth84 гэж бичвэл (Knuth 1984) болж автоматаар холбогдоно.
-%
-% 2. Номын төгсгөлд ном зүйн жагсаалт гаргах:
-%    - _quarto.yml файлд: bibliography: references.bib мөрийг нэмнэ.
-%    - references.qmd файл үүсгэж дотор нь дараах кодыг бичнэ:
-%      # Ном зүй {.unnumbered}
-%      ::: {#refs}
-%      :::
-%
-% 3. Эх сурвалж нэмэх жишээ (идэвхжүүлэх бол урд талын '%' тэмдгийг авна):
-% @article{knuth84,
-%   author = {Knuth, Donald E.},
-%   title = {Literate Programming},
-%   year = {1984},
-%   issue_date = {May 1984},
-%   publisher = {Oxford University Press, Inc.},
-%   address = {USA},
-%   volume = {27},
-%   number = {2},
-%   issn = {0010-4620},
-%   url = {https://doi.org/10.1093/comjnl/27.2.97},
-%   doi = {10.1093/comjnl/27.2.97},
-%   journal = {Comput. J.},
-%   month = may,
-%   pages = {97–111},
-%   numpages = {15}
-% }
-% ==============================================================================
+% Эх номын ном зүй (Chapra and Canale). Эх хэлээр нь хадгалав.
+% biblio.qmd дээр nocite: '@*' ашиглан бүгдийг жагсаана.
+
+@book{alkhafaji1986,
+  author = {Al-Khafaji, A. W. and Tooley, J. R.},
+  title = {Numerical Methods in Engineering Practice},
+  publisher = {Holt, Rinehart {and} Winston},
+  address = {New York},
+  year = {1986}
+}
+
+@book{allaire1985,
+  author = {Allaire, P. E.},
+  title = {Basics of the Finite Element Method},
+  publisher = {William C. Brown},
+  address = {Dubuque, IA},
+  year = {1985}
+}
+
+@book{ames1977,
+  author = {Ames, W. F.},
+  title = {Numerical Methods for Partial Differential Equations},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1977}
+}
+
+@book{ang1975,
+  author = {Ang, A. H.-S. and Tang, W. H.},
+  title = {Probability Concepts in Engineering Planning and Design, Vol. 1: Basic Principles},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1975}
+}
+
+@book{atkinson1978,
+  author = {Atkinson, K. E.},
+  title = {An Introduction to Numerical Analysis},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1978}
+}
+
+@book{atkinson1983,
+  author = {Atkinson, L. V. and Harley, P. J.},
+  title = {An Introduction to Numerical Methods with Pascal},
+  publisher = {Addison-Wesley},
+  address = {Reading, MA},
+  year = {1983}
+}
+
+@book{baker1983,
+  author = {Baker, A. J.},
+  title = {Finite Element Computational Fluid Mechanics},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1983}
+}
+
+@book{bathe1976,
+  author = {Bathe, K.-J. and Wilson, E. L.},
+  title = {Numerical Methods in Finite Element Analysis},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1976}
+}
+
+@misc{booth1958,
+  author = {Booth, G. W. and Peterson, T. L.},
+  title = {Nonlinear Estimation},
+  howpublished = {I.B.M. Share Program Pa. No. 687 WLNL1},
+  year = {1958}
+}
+
+@book{boyce1992,
+  author = {Boyce, W. E. and DiPrima, R. C.},
+  title = {Elementary Differential Equations and Boundary Value Problems},
+  edition = {5},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1992}
+}
+
+@article{branscomb1982,
+  author = {Branscomb, L. M.},
+  title = {Electronics and Computers: An Overview},
+  journal = {Science},
+  volume = {215},
+  pages = {755},
+  year = {1982}
+}
+
+@book{brent1973,
+  author = {Brent, R. P.},
+  title = {Algorithms for Minimization Without Derivatives},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1973}
+}
+
+@book{brigham1974,
+  author = {Brigham, E. O.},
+  title = {The Fast Fourier Transform},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1974}
+}
+
+@book{burden2005,
+  author = {Burden, R. L. and Faires, J. D.},
+  title = {Numerical Analysis},
+  edition = {8},
+  publisher = {PWS Publishing},
+  address = {Boston},
+  year = {2005}
+}
+
+@article{butcher1964,
+  author = {Butcher, J. C.},
+  title = {On Runge-Kutta Processes of Higher Order},
+  journal = {J. Austral. Math. Soc.},
+  volume = {4},
+  pages = {179},
+  year = {1964}
+}
+
+@book{carnahan1969,
+  author = {Carnahan, B. and Luther, H. A. and Wilkes, J. O.},
+  title = {Applied Numerical Methods},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1969}
+}
+
+@article{cash1990,
+  author = {Cash, J. R. and Karp, A. H.},
+  journal = {ACM Transactions on Mathematical Software},
+  volume = {16},
+  pages = {201--222},
+  year = {1990}
+}
+
+@book{chapra1997,
+  author = {Chapra, S. C.},
+  title = {Surface Water-Quality Modeling},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1997}
+}
+
+@book{chapra2007,
+  author = {Chapra, S. C.},
+  title = {Applied Numerical Methods with MATLAB},
+  edition = {2},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {2007}
+}
+
+@book{cheney2008,
+  author = {Cheney, W. and Kincaid, D.},
+  title = {Numerical Mathematics and Computing},
+  edition = {6},
+  publisher = {Brooks/Cole},
+  address = {Monterey, CA},
+  year = {2008}
+}
+
+@book{chirlian1969,
+  author = {Chirlian, P. M.},
+  title = {Basic Network Theory},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1969}
+}
+
+@article{cooley1977,
+  author = {Cooley, J. W. and Lewis, P. A. W. and Welch, P. D.},
+  title = {Historical Notes on the Fast Fourier Transform},
+  journal = {IEEE Trans. Audio Electroacoust.},
+  volume = {AU-15},
+  number = {2},
+  pages = {76--79},
+  year = {1977}
+}
+
+@book{dantzig1963,
+  author = {Dantzig, G. B.},
+  title = {Linear Programming and Extensions},
+  publisher = {Princeton University Press},
+  address = {Princeton, NJ},
+  year = {1963}
+}
+
+@book{davis1962,
+  author = {Davis, H. T.},
+  title = {Introduction to Nonlinear Differential and Integral Equations},
+  publisher = {Dover},
+  address = {New York},
+  year = {1962}
+}
+
+@book{davis1991,
+  author = {Davis, L.},
+  title = {Handbook of Genetic Algorithms},
+  publisher = {Van Nostrand Reinhold},
+  address = {New York},
+  year = {1991}
+}
+
+@book{davis1975,
+  author = {Davis, P. J. and Rabinowitz, P.},
+  title = {Methods of Numerical Integration},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1975}
+}
+
+@book{dennis1996,
+  author = {Dennis, J. E. and Schnabel, R. B.},
+  title = {Numerical Methods for Unconstrained Optimization and Nonlinear Equations},
+  publisher = {Society for Industrial {and} Applied Mathematics (SIAM)},
+  address = {Philadelphia, PA},
+  year = {1996}
+}
+
+@incollection{dekker1969,
+  author = {Dekker, T. J.},
+  title = {Finding a Zero by Means of Successive Linear Interpolation},
+  booktitle = {Constructive Aspects of the Fundamental Theorem of Algebra},
+  editor = {Dejon, B. and Henrici, P.},
+  publisher = {Wiley-Interscience},
+  address = {New York},
+  pages = {37--48},
+  year = {1969}
+}
+
+@article{dijkstra1968,
+  author = {Dijkstra, E. W.},
+  title = {Go To Statement Considered Harmful},
+  journal = {Commun. ACM},
+  volume = {11},
+  number = {3},
+  pages = {147--148},
+  year = {1968}
+}
+
+@book{draper1981,
+  author = {Draper, N. R. and Smith, H.},
+  title = {Applied Regression Analysis},
+  edition = {2},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1981}
+}
+
+@article{enright1975,
+  author = {Enright, W. H. and Hull, T. E. and Lindberg, B.},
+  title = {Comparing Numerical Methods for Stiff Systems of ODE's},
+  journal = {BIT},
+  volume = {15},
+  pages = {10},
+  year = {1975}
+}
+
+@book{fadeev1963,
+  author = {Fadeev, D. K. and Fadeeva, V. N.},
+  title = {Computational Methods of Linear Algebra},
+  publisher = {Freeman},
+  address = {San Francisco},
+  year = {1963}
+}
+
+@book{ferziger1981,
+  author = {Ferziger, J. H.},
+  title = {Numerical Methods for Engineering Application},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1981}
+}
+
+@book{fletcher1980,
+  author = {Fletcher, R.},
+  title = {Practical Methods of Optimization: 1: Unconstrained Optimization},
+  publisher = {Wiley},
+  address = {Chichester, UK},
+  year = {1980}
+}
+
+@book{fletcher1981,
+  author = {Fletcher, R.},
+  title = {Practical Methods of Optimization: 2: Constrained Optimization},
+  publisher = {Wiley},
+  address = {Chichester},
+  year = {1981}
+}
+
+@book{forsythe1960,
+  author = {Forsythe, G. E. and Wasow, W. R.},
+  title = {Finite-Difference Methods for Partial Differential Equations},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1960}
+}
+
+@book{forsythe1977,
+  author = {Forsythe, G. E. and Malcolm, M. A. and Moler, C. B.},
+  title = {Computer Methods for Mathematical Computation},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1977}
+}
+
+@article{fylstra1998,
+  author = {Fylstra, D. and Lasdon, L. S. and Watson, J. and Waren, A.},
+  title = {Design and Use of the Microsoft Excel Solver},
+  journal = {Interfaces},
+  volume = {28},
+  number = {5},
+  pages = {29--55},
+  year = {1998}
+}
+
+@book{gabel1987,
+  author = {Gabel, R. A. and Roberts, R. A.},
+  title = {Signals and Linear Systems},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1987}
+}
+
+@book{gear1971,
+  author = {Gear, C. W.},
+  title = {Numerical Initial-Value Problems in Ordinary Differential Equations},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1971}
+}
+
+@book{gerald2004,
+  author = {Gerald, C. F. and Wheatley, P. O.},
+  title = {Applied Numerical Analysis},
+  edition = {7},
+  publisher = {Addison-Wesley},
+  address = {Reading, MA},
+  year = {2004}
+}
+
+@book{gill1981,
+  author = {Gill, P. E. and Murray, W. and Wright, M. H.},
+  title = {Practical Optimization},
+  publisher = {Academic Press},
+  address = {London},
+  year = {1981}
+}
+
+@book{gladwell1979,
+  author = {Gladwell, J. and Wait, R.},
+  title = {A Survey of Numerical Methods of Partial Differential Equations},
+  publisher = {Oxford University Press},
+  address = {New York},
+  year = {1979}
+}
+
+@book{goldberg1989,
+  author = {Goldberg, D. E.},
+  title = {Genetic Algorithms in Search, Optimization and Machine Learning},
+  publisher = {Addison-Wesley},
+  address = {Reading, MA},
+  year = {1989}
+}
+
+@book{guest1961,
+  author = {Guest, P. G.},
+  title = {Numerical Methods of Curve Fitting},
+  publisher = {Cambridge University Press},
+  address = {New York},
+  year = {1961}
+}
+
+@book{hammersley1964,
+  author = {Hammersley, J. M. and Handscomb, D. C.},
+  title = {Monte Carlo Methods},
+  publisher = {Methuen},
+  address = {London},
+  year = {1964}
+}
+
+@book{hamming1973,
+  author = {Hamming, R. W.},
+  title = {Numerical Methods for Scientists and Engineers},
+  edition = {2},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1973}
+}
+
+@article{hartley1961,
+  author = {Hartley, H. O.},
+  title = {The Modified Gauss-Newton Method for Fitting Non-linear Regression Functions by Least Squares},
+  journal = {Technometrics},
+  volume = {3},
+  pages = {269--280},
+  year = {1961}
+}
+
+@book{hayt1986,
+  author = {Hayt, W. H. and Kemmerly, J. E.},
+  title = {Engineering Circuit Analysis},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1986}
+}
+
+@article{heideman1984,
+  author = {Heideman, M. T. and Johnson, D. H. and Burrus, C. S.},
+  title = {Gauss and the History of the Fast Fourier Transform},
+  journal = {IEEE ASSP Mag.},
+  volume = {1},
+  number = {4},
+  pages = {14--21},
+  year = {1984}
+}
+
+@book{henrici1964,
+  author = {Henrici, P. H.},
+  title = {Elements of Numerical Analysis},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1964}
+}
+
+@book{hildebrand1974,
+  author = {Hildebrand, F. B.},
+  title = {Introduction to Numerical Analysis},
+  edition = {2},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1974}
+}
+
+@book{hillier2005,
+  author = {Hillier, F. S. and Lieberman, G. J.},
+  title = {Introduction to Operations Research},
+  edition = {8},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {2005}
+}
+
+@book{hoffman1992,
+  author = {Hoffman, J.},
+  title = {Numerical Methods for Engineers and Scientists},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1992}
+}
+
+@book{holland1975,
+  author = {Holland, J. H.},
+  title = {Adaptation in Natural and Artificial Systems},
+  publisher = {University of Michigan Press},
+  address = {Ann Arbor, MI},
+  year = {1975}
+}
+
+@book{hornbeck1975,
+  author = {Hornbeck, R. W.},
+  title = {Numerical Methods},
+  publisher = {Quantum},
+  address = {New York},
+  year = {1975}
+}
+
+@book{householder1953,
+  author = {Householder, A. S.},
+  title = {Principles of Numerical Analysis},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1953}
+}
+
+@book{householder1964,
+  author = {Householder, A. S.},
+  title = {The Theory of Matrices in Numerical Analysis},
+  publisher = {Blaisdell},
+  address = {New York},
+  year = {1964}
+}
+
+@book{householder1970,
+  author = {Householder, A. S.},
+  title = {The Numerical Treatment of a Single Nonlinear Equation},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1970}
+}
+
+@book{huebner1982,
+  author = {Huebner, K. H. and Thornton, E. A.},
+  title = {The Finite Element Method for Engineers},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1982}
+}
+
+@article{hull1963,
+  author = {Hull, T. E. and Creemer, A. L.},
+  title = {The Efficiency of Predictor-Corrector Procedures},
+  journal = {J. Assoc. Comput. Mach.},
+  volume = {10},
+  pages = {291},
+  year = {1963}
+}
+
+@book{isaacson1966,
+  author = {Isaacson, E. and Keller, H. B.},
+  title = {Analysis of Numerical Methods},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1966}
+}
+
+@book{jacobs1977,
+  editor = {Jacobs, D.},
+  title = {The State of the Art in Numerical Analysis},
+  publisher = {Academic Press},
+  address = {London},
+  year = {1977}
+}
+
+@book{james1985,
+  author = {James, M. L. and Smith, G. M. and Wolford, J. C.},
+  title = {Applied Numerical Methods for Digital Computations with FORTRAN and CSMP},
+  edition = {3},
+  publisher = {Harper \& Row},
+  address = {New York},
+  year = {1985}
+}
+
+@book{keller1968,
+  author = {Keller, H. B.},
+  title = {Numerical Methods for Two-Point Boundary-Value Problems},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1968}
+}
+
+@book{lapidus1981,
+  author = {Lapidus, L. and Pinder, G. F.},
+  title = {Numerical Solution of Partial Differential Equations in Science and Engineering},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1981}
+}
+
+@book{lapidus1971,
+  author = {Lapidus, L. and Seinfeld, J. H.},
+  title = {Numerical Solution of Ordinary Differential Equations},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1971}
+}
+
+@book{lapin1983,
+  author = {Lapin, L. L.},
+  title = {Probability and Statistics for Modern Engineering},
+  publisher = {Brooks/Cole},
+  address = {Monterey, CA},
+  year = {1983}
+}
+
+@article{lasdon1992,
+  author = {Lasdon, L. S. and Smith, S.},
+  title = {Solving Large Nonlinear Programs Using GRG},
+  journal = {ORSA Journal on Computing},
+  volume = {4},
+  number = {1},
+  pages = {2--15},
+  year = {1992}
+}
+
+@article{lasdon1978,
+  author = {Lasdon, L. S. and Waren, A. and Jain, A. and Ratner, M.},
+  title = {Design and Testing of a Generalized Reduced Gradient Code for Nonlinear Programming},
+  journal = {ACM Transactions on Mathematical Software},
+  volume = {4},
+  number = {1},
+  pages = {34--50},
+  year = {1978}
+}
+
+@book{lawson1974,
+  author = {Lawson, C. L. and Hanson, R. J.},
+  title = {Solving Least Squares Problems},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1974}
+}
+
+@book{luenberger1984,
+  author = {Luenberger, D. G.},
+  title = {Introduction to Linear and Nonlinear Programming},
+  publisher = {Addison-Wesley},
+  address = {Reading, MA},
+  year = {1984}
+}
+
+@article{lyness1969,
+  author = {Lyness, J. M.},
+  title = {Notes on the Adaptive Simpson Quadrature Routine},
+  journal = {J. Assoc. Comput. Mach.},
+  volume = {16},
+  pages = {483},
+  year = {1969}
+}
+
+@article{malcolm1975,
+  author = {Malcolm, M. A. and Simpson, R. B.},
+  title = {Local Versus Global Strategies for Adaptive Quadrature},
+  journal = {ACM Trans. Math. Software},
+  volume = {1},
+  pages = {129},
+  year = {1975}
+}
+
+@book{maron1982,
+  author = {Maron, M. J.},
+  title = {Numerical Analysis, A Practical Approach},
+  publisher = {Macmillan},
+  address = {New York},
+  year = {1982}
+}
+
+@book{milton2002,
+  author = {Milton, J. S. and Arnold, J. C.},
+  title = {Introduction to Probability and Statistics: Principles and Applications for Engineering and the Computing Sciences},
+  edition = {4},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {2002}
+}
+
+@book{moler2004,
+  author = {Moler, C. B.},
+  title = {Numerical Computing with MATLAB},
+  publisher = {SIAM},
+  address = {Philadelphia},
+  year = {2004}
+}
+
+@article{muller1956,
+  author = {Muller, D. E.},
+  title = {A Method for Solving Algebraic Equations Using a Digital Computer},
+  journal = {Math. Tables Aids Comput.},
+  volume = {10},
+  pages = {205},
+  year = {1956}
+}
+
+@book{na1979,
+  author = {Na, T. Y.},
+  title = {Computational Methods in Engineering Boundary Value Problems},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1979}
+}
+
+@book{newman1999,
+  author = {Newman, M. E. J. and Barkema, G. T.},
+  title = {Monte Carlo Methods in Statistical Physics},
+  publisher = {Clarendon Press},
+  address = {Oxford, UK},
+  year = {1999}
+}
+
+@article{noyce1977,
+  author = {Noyce, R. N.},
+  title = {Microelectronics},
+  journal = {Sci. Am.},
+  volume = {237},
+  pages = {62},
+  year = {1977}
+}
+
+@book{oppenheim1975,
+  author = {Oppenheim, A. V. and Schafer, R.},
+  title = {Digital Signal Processing},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1975}
+}
+
+@book{ortega1970,
+  author = {Ortega, J. and Rheinboldt, W.},
+  title = {Iterative Solution of Nonlinear Equations in Several Variables},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1970}
+}
+
+@book{ortega1972,
+  author = {Ortega, J. M.},
+  title = {Numerical Analysis--A Second Course},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1972}
+}
+
+@book{prenter1975,
+  author = {Prenter, P. M.},
+  title = {Splines and Variational Methods},
+  publisher = {Wiley},
+  address = {New York},
+  year = {1975}
+}
+
+@book{press2007,
+  author = {Press, W. H. and Flannery, B. P. and Teukolsky, S. A. and Vetterling, W. T.},
+  title = {Numerical Recipes: The Art of Scientific Computing},
+  edition = {3},
+  publisher = {Cambridge University Press},
+  address = {Cambridge},
+  year = {2007}
+}
+
+@article{rabinowitz1968,
+  author = {Rabinowitz, P.},
+  title = {Applications of Linear Programming to Numerical Analysis},
+  journal = {SIAM Rev.},
+  volume = {10},
+  pages = {121--159},
+  year = {1968}
+}
+
+@article{ralston1962,
+  author = {Ralston, A.},
+  title = {Runge-Kutta Methods with Minimum Error Bounds},
+  journal = {Match. Comp.},
+  volume = {16},
+  pages = {431},
+  year = {1962}
+}
+
+@book{ralston1978,
+  author = {Ralston, A. and Rabinowitz, P.},
+  title = {A First Course in Numerical Analysis},
+  edition = {2},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1978}
+}
+
+@book{ramirez1985,
+  author = {Ramirez, R. W.},
+  title = {The FFT, Fundamentals and Concepts},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1985}
+}
+
+@book{rao1996,
+  author = {Rao, S. S.},
+  title = {Engineering Optimization: Theory and Practice},
+  edition = {3},
+  publisher = {Wiley-Interscience},
+  address = {New York},
+  year = {1996}
+}
+
+@book{revelle1997,
+  author = {Revelle, C. S. and Whitlach, E. E. and Wright, J. R.},
+  title = {Civil and Environmental Systems Engineering},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1997}
+}
+
+@book{rice1983,
+  author = {Rice, J. R.},
+  title = {Numerical Methods, Software and Analysis},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1983}
+}
+
+@book{robert2004,
+  author = {Robert, C. P. and Casella, G.},
+  title = {Monte Carlo Statistical Methods},
+  edition = {2},
+  publisher = {Springer},
+  address = {New York},
+  year = {2004}
+}
+
+@book{ruckdeschel1981,
+  author = {Ruckdeschel, F. R.},
+  title = {BASIC Scientific Subroutine, Vol. 2},
+  publisher = {Byte/McGraw-Hill},
+  address = {Peterborough, NH},
+  year = {1981}
+}
+
+@book{scarborough1966,
+  author = {Scarborough, J. B.},
+  title = {Numerical Mathematical Analysis},
+  edition = {6},
+  publisher = {Johns Hopkins Press},
+  address = {Baltimore, MD},
+  year = {1966}
+}
+
+@incollection{scott1976,
+  author = {Scott, M. R. and Watts, H. A.},
+  title = {A Systematized Collection of Codes for Solving Two-Point Boundary-Value Problems},
+  booktitle = {Numerical Methods for Differential Equations},
+  editor = {Lapidus, L. and Schiesser, W. E.},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1976}
+}
+
+@book{shampine1973,
+  author = {Shampine, L. F. and Allen, Jr., R. C.},
+  title = {Numerical Computing: An Introduction},
+  publisher = {Saunders},
+  address = {Philadelphia},
+  year = {1973}
+}
+
+@article{shampine1979,
+  author = {Shampine, L. F. and Gear, C. W.},
+  title = {A User's View of Solving Stiff Ordinary Differential Equations},
+  journal = {SIAM Review},
+  volume = {21},
+  pages = {1},
+  year = {1979}
+}
+
+@book{simmons1985,
+  author = {Simmons, E. F.},
+  title = {Calculus with Analytical Geometry},
+  publisher = {McGraw-Hill},
+  address = {New York},
+  year = {1985}
+}
+
+@book{stark1970,
+  author = {Stark, P. A.},
+  title = {Introduction to Numerical Methods},
+  publisher = {Macmillan},
+  address = {New York},
+  year = {1970}
+}
+
+@book{stasa1985,
+  author = {Stasa, F. L.},
+  title = {Applied Finite Element Analysis for Engineers},
+  publisher = {Holt, Rinehart {and} Winston},
+  address = {New York},
+  year = {1985}
+}
+
+@book{stewart1973,
+  author = {Stewart, G. W.},
+  title = {Introduction to Matrix Computations},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1973}
+}
+
+@book{swokowski1979,
+  author = {Swokowski, E. W.},
+  title = {Calculus with Analytical Geometry},
+  edition = {2},
+  publisher = {Prindle, Weber {and} Schmidt},
+  address = {Boston},
+  year = {1979}
+}
+
+@book{taylor1982,
+  author = {Taylor, J. R.},
+  title = {An Introduction to Error Analysis},
+  publisher = {University Science Books},
+  address = {Mill Valley, CA},
+  year = {1982}
+}
+
+@book{tewarson1973,
+  author = {Tewarson, R. P.},
+  title = {Sparse Matrices},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1973}
+}
+
+@book{thomas1979,
+  author = {Thomas, Jr., G. B. and Finney, R. L.},
+  title = {Calculus and Analytical Geometry},
+  edition = {5},
+  publisher = {Addison-Wesley},
+  address = {Reading, MA},
+  year = {1979}
+}
+
+@book{vanvalkenburg1974,
+  author = {Van Valkenburg, M. E.},
+  title = {Network Analysis},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1974}
+}
+
+@book{varga1962,
+  author = {Varga, R.},
+  title = {Matrix Iterative Analysis},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1962}
+}
+
+@book{vichnevetsky1981,
+  author = {Vichnevetsky, R.},
+  title = {Computer Methods for Partial Differential Equations, Vol. 1: Elliptical Equations and the Finite Element Method},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1981}
+}
+
+@book{vichnevetsky1982,
+  author = {Vichnevetsky, R.},
+  title = {Computer Methods for Partial Differential Equations, Vol. 2: Initial Value Problems},
+  publisher = {Prentice-Hall},
+  address = {Englewood Cliffs, NJ},
+  year = {1982}
+}
+
+@book{wilkinson1965,
+  author = {Wilkinson, J. H.},
+  title = {The Algebraic Eigenvalue Problem},
+  publisher = {Oxford University Press},
+  address = {Fair Lawn, NJ},
+  year = {1965}
+}
+
+@book{wilkinson1971,
+  author = {Wilkinson, J. H. and Reinsch, C.},
+  title = {Linear Algebra: Handbook for Automatic Computation, Vol. 11},
+  publisher = {Springer-Verlag},
+  address = {Berlin},
+  year = {1971}
+}
+
+@article{wold1974,
+  author = {Wold, S.},
+  title = {Spline Functions in Data Analysis},
+  journal = {Technometrics},
+  volume = {16},
+  number = {1},
+  pages = {1--11},
+  year = {1974}
+}
+
+@book{yakowitz1986,
+  author = {Yakowitz, S. and Szidarovsky, F.},
+  title = {An Introduction to Numerical Computation},
+  publisher = {Macmillan},
+  address = {New York},
+  year = {1986}
+}
+
+@book{young1971,
+  author = {Young, D. M.},
+  title = {Iterative Solution of Large Linear Systems},
+  publisher = {Academic Press},
+  address = {New York},
+  year = {1971}
+}
+
+@book{zienkiewicz1971,
+  author = {Zienkiewicz, O. C.},
+  title = {The Finite Element Method in Engineering Science},
+  publisher = {McGraw-Hill},
+  address = {London},
+  year = {1971}
+}
+
+@book{apha1992,
+  author = {{APHA (American Public Health Association)}},
+  title = {Standard Methods for the Examination of Water and Wastewater},
+  edition = {18},
+  address = {Washington, DC},
+  year = {1992}
+}

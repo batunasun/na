@@ -3,6 +3,8 @@ project:
 
 lang: mn
 
+bibliography: references.bib
+
 book:
   title: "Тоон аргууд"
   subtitle: "Инженерүүдэд зориулав"
@@ -55,6 +57,26 @@ book:
         - 23.qmd
         - 24.qmd
         - e6.qmd
+    - part: p7.qmd
+      chapters:
+        - 25.qmd
+        - 26.qmd
+        - 27.qmd
+        - 28.qmd
+        - e7.qmd
+    - part: p8.qmd
+      chapters:
+        - 29.qmd
+        - 30.qmd
+        - 31.qmd
+        - 32.qmd
+        - e8.qmd
+  appendices:
+    - app-a.qmd
+    - app-b.qmd
+    - app-c.qmd
+    - biblio.qmd
+    - subject-index.qmd
 
 format:
   html:
