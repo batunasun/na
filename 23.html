@@ -801,7 +801,7 @@ f'(x_i) = \frac{f(x_{i+1}) - f(x_i)}{h} + O(h)
 <p><span id="eq-23-4"><span class="math display">\[
 f''(x_i) = \frac{f(x_{i+2}) - 2f(x_{i+1}) + f(x_i)}{h^2} + O(h)
 \tag{23.4}\]</span></span></p>
-<p>үүнийг (<a href="#eq-23-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.2</span></a>)-т орлуулбал:</p>
+<p>үүнийг (<a href="#eq-23-2" class="quarto-xref"><span>23.2</span></a>)-т орлуулбал:</p>
 <p><span class="math display">\[
 f'(x_i) = \frac{f(x_{i+1}) - f(x_i)}{h} - \frac{f(x_{i+2}) - 2f(x_{i+1}) + f(x_i)}{2h^2}h + O(h^2)
 \]</span></p>
@@ -944,7 +944,7 @@ f'(0.5) = \frac{-0.2 + 8(0.6363281) - 8(1.1035156) + 1.2}{12(0.25)} = -0.9125 \q
 <section id="sec-23-2" class="level2" data-number="23.2">
 <h2 data-number="23.2" class="anchored" data-anchor-id="sec-23-2"><span class="header-section-number">23.2</span> Ричардсоны экстраполяц</h2>
 <p>Одоог хүртэл бид төгсгөлөг хуваасан ялгаврыг ашиглан уламжлалын тооцоог сайжруулах хоёр арга байгааг харлаа: (1) алхмын хэмжээг багасгах эсвэл (2) илүү олон цэг ашигладаг өндөр эрэмбийн томьёо хэрэглэх. Ричардсоны экстраполяц дээр суурилсан гурав дахь арга нь уламжлалын хоёр тооцоог ашиглан гурав дахь, илүү нарийвчлалтай ойролцоолол тооцоолдог.</p>
-<p>22.2.1-ээс Ричардсоны экстраполяц нь интегралын сайжруулсан тооцоо <span class="math inline">\(I\)</span>-г дараах томьёогоор гаргах боломж олгодгийг санана уу <a href="22.html#eq-22-4" class="quarto-xref">(&nbsp;<span>22.4</span></a>:</p>
+<p>22.2.1-ээс Ричардсоны экстраполяц нь интегралын сайжруулсан тооцоо <span class="math inline">\(I\)</span>-г дараах томьёогоор гаргах боломж олгодгийг санана уу (<a href="22.html#eq-22-4" class="quarto-xref"><span>22.4</span></a>):</p>
 <p><span id="eq-23-6"><span class="math display">\[
 I \cong I(h_2) + \frac{1}{(h_1/h_2)^2 - 1}\left[I(h_2) - I(h_1)\right]
 \tag{23.6}\]</span></span></p>
@@ -952,13 +952,13 @@ I \cong I(h_2) + \frac{1}{(h_1/h_2)^2 - 1}\left[I(h_2) - I(h_1)\right]
 <p><span id="eq-23-7"><span class="math display">\[
 I \cong \frac{4}{3}I(h_2) - \frac{1}{3}I(h_1)
 \tag{23.7}\]</span></span></p>
-<p>Үүнтэй адилаар (<a href="#eq-23-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.7</span></a>)-г уламжлалд зориулж бичиж болно:</p>
+<p>Үүнтэй адилаар (<a href="#eq-23-7" class="quarto-xref"><span>23.7</span></a>)-г уламжлалд зориулж бичиж болно:</p>
 <p><span id="eq-23-8"><span class="math display">\[
 D \cong \frac{4}{3}D(h_2) - \frac{1}{3}D(h_1)
 \tag{23.8}\]</span></span></p>
 <p><span class="math inline">\(O(h^2)\)</span> нарийвчлалтай төвийн ялгаврын ойролцооллын хувьд энэ томьёог хэрэглэснээр <span class="math inline">\(O(h^4)\)</span> алдаатай уламжлалын шинэ тооцоо гарна.</p>
 <div id="exm-23-2" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 23.2 (Ричардсоны экстраполяц)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 23.1-р жишээний ижил функцийг ашиглан <span class="math inline">\(x = 0.5\)</span> дахь нэгдүгээр уламжлалыг <span class="math inline">\(h_1 = 0.5\)</span> ба <span class="math inline">\(h_2 = 0.25\)</span> алхмаар тооцоол. Дараа нь (<a href="#eq-23-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.8</span></a>)-ыг ашиглан Ричардсоны экстраполяцаар сайжруулсан тооцоо гарга. Жинхэнэ утга <span class="math inline">\(-0.9125\)</span> гэдгийг санана уу.</p>
+<p><span class="theorem-title"><strong>Жишээ 23.2 (Ричардсоны экстраполяц)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 23.1-р жишээний ижил функцийг ашиглан <span class="math inline">\(x = 0.5\)</span> дахь нэгдүгээр уламжлалыг <span class="math inline">\(h_1 = 0.5\)</span> ба <span class="math inline">\(h_2 = 0.25\)</span> алхмаар тооцоол. Дараа нь (<a href="#eq-23-8" class="quarto-xref"><span>23.8</span></a>)-ыг ашиглан Ричардсоны экстраполяцаар сайжруулсан тооцоо гарга. Жинхэнэ утга <span class="math inline">\(-0.9125\)</span> гэдгийг санана уу.</p>
 <p><strong>Бодолт.</strong> Нэгдүгээр уламжлалын тооцоог төвийн ялгавараар дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
 D(0.5) = \frac{0.2 - 1.2}{1} = -1.0 \qquad \varepsilon_t = -9.6\%
@@ -967,7 +967,7 @@ D(0.5) = \frac{0.2 - 1.2}{1} = -1.0 \qquad \varepsilon_t = -9.6\%
 <p><span class="math display">\[
 D(0.25) = \frac{0.6363281 - 1.1035156}{0.5} = -0.934375 \qquad \varepsilon_t = -2.4\%
 \]</span></p>
-<p>Сайжруулсан тооцоог (<a href="#eq-23-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.8</span></a>)-ыг хэрэглэж тодорхойлбол:</p>
+<p>Сайжруулсан тооцоог (<a href="#eq-23-8" class="quarto-xref"><span>23.8</span></a>)-ыг хэрэглэж тодорхойлбол:</p>
 <p><span class="math display">\[
 D = \frac{4}{3}(-0.934375) - \frac{1}{3}(-1) = -0.9125
 \]</span></p>
@@ -979,14 +979,14 @@ D = \frac{4}{3}(-0.934375) - \frac{1}{3}(-1) = -0.9125
 <h2 data-number="23.3" class="anchored" data-anchor-id="sec-23-3"><span class="header-section-number">23.3</span> Тэнцүү биш зайтай өгөгдлийн уламжлал</h2>
 <p>Одоог хүртэл авч үзсэн аргууд нь голчлон өгөгдсөн функцийн уламжлалыг тодорхойлоход зориулагдсан. 23.1-д үзсэн төгсгөлөг хуваасан ялгаварын ойролцооллын хувьд өгөгдөл тэнцүү зайтай байх ёстой. 23.2-ын Ричардсоны экстраполяцын аргын хувьд өгөгдөл тэнцүү зайтай, мөн дараалан хоёр хуваасан завсруудын хувьд үүсгэгдсэн байх ёстой. Өгөгдлийн зайг ийм байдлаар хянах нь ихэвчлэн утгын хүснэгт үүсгэхэд функц ашиглаж болох тохиолдолд л боломжтой байдаг.</p>
 <p>Харин эмпирик аргаар гарган авсан мэдээлэл, өөрөөр хэлбэл туршилт буюу талбайн судалгааны өгөгдөл ихэвчлэн тэнцүү биш завсартай цуглуулагддаг. Ийм мэдээллийг одоог хүртэл хэлэлцсэн аргуудаар шинжилж болохгүй.</p>
-<p>Тэнцүү биш зайтай өгөгдлийг боловсруулах нэг арга бол зэргэлдээх гурван цэг бүрийн багцад хоёрдугаар эрэмбийн Лагранжийн интерполяцийн олон гишүүнтийг <a href="18.html#eq-18-23" class="quarto-xref">(&nbsp;<span>18.20</span></a> тохируулах явдал юм. Энэ олон гишүүнт нь цэгүүдийг тэнцүү зайтай байхыг шаарддаггүйг санаарай. Хоёрдугаар эрэмбийн олон гишүүнтийг аналитик аргаар дифференциалчилж болно:</p>
+<p>Тэнцүү биш зайтай өгөгдлийг боловсруулах нэг арга бол зэргэлдээх гурван цэг бүрийн багцад хоёрдугаар эрэмбийн Лагранжийн интерполяцийн олон гишүүнтийг (18.23)-ыг санана уу тохируулах явдал юм. Энэ олон гишүүнт нь цэгүүдийг тэнцүү зайтай байхыг шаарддаггүйг санаарай. Хоёрдугаар эрэмбийн олон гишүүнтийг аналитик аргаар дифференциалчилж болно:</p>
 <p><span id="eq-23-9"><span class="math display">\[
 \begin{aligned}
 f'(x) = {}&amp; f(x_{i-1})\frac{2x - x_i - x_{i+1}}{(x_{i-1} - x_i)(x_{i-1} - x_{i+1})} + f(x_i)\frac{2x - x_{i-1} - x_{i+1}}{(x_i - x_{i-1})(x_i - x_{i+1})} \\
 &amp;+ f(x_{i+1})\frac{2x - x_{i-1} - x_i}{(x_{i+1} - x_{i-1})(x_{i+1} - x_i)}
 \end{aligned}
 \tag{23.9}\]</span></span></p>
-<p>энд <span class="math inline">\(x\)</span> нь уламжлалыг тооцоолохыг хүсэж буй цэгийн утга. Энэ тэгшитгэл нь <a href="#fig-23-1" class="quarto-xref">Зураг&nbsp;<span>23.1</span></a><span></span>-ээс <a href="#fig-23-3" class="quarto-xref">Зураг&nbsp;<span>23.3</span></a> хүртэлх нэгдүгээр уламжлалын ойролцооллоос мэдээж илүү төвөгтэй боловч зарим чухал давуу талтай. Нэгдүгээрт, гурван цэгээр заагдсан мужийн дотор хаана ч уламжлалыг тооцоолоход ашиглаж болно. Хоёрдугаарт, цэгүүд өөрсдөө тэнцүү зайтай байх шаардлагагүй. Гуравдугаарт, уламжлалын тооцоо нь төвийн ялгавартай <a href="4.html#eq-4-22" class="quarto-xref">(&nbsp;<span>4.28</span></a> ижил нарийвчлалтай. Үнэндээ тэнцүү зайтай цэгийн хувьд <span class="math inline">\(x = x_i\)</span> дээр тооцсон (<a href="#eq-23-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.9</span></a>) нь (<a href="4.html#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a>) болж хураагддаг.</p>
+<p>энд <span class="math inline">\(x\)</span> нь уламжлалыг тооцоолохыг хүсэж буй цэгийн утга. Энэ тэгшитгэл нь <a href="#fig-23-1" class="quarto-xref">Зураг&nbsp;<span>23.1</span></a><span></span>-ээс <a href="#fig-23-3" class="quarto-xref">Зураг&nbsp;<span>23.3</span></a> хүртэлх нэгдүгээр уламжлалын ойролцооллоос мэдээж илүү төвөгтэй боловч зарим чухал давуу талтай. Нэгдүгээрт, гурван цэгээр заагдсан мужийн дотор хаана ч уламжлалыг тооцоолоход ашиглаж болно. Хоёрдугаарт, цэгүүд өөрсдөө тэнцүү зайтай байх шаардлагагүй. Гуравдугаарт, уламжлалын тооцоо нь төвийн ялгавартай (<a href="4.html#eq-4-22" class="quarto-xref"><span>4.22</span></a>) ижил нарийвчлалтай. Үнэндээ тэнцүү зайтай цэгийн хувьд <span class="math inline">\(x = x_i\)</span> дээр тооцсон (<a href="#eq-23-9" class="quarto-xref"><span>23.9</span></a>) нь (<a href="4.html#eq-4-22" class="quarto-xref"><span>4.22</span></a>) болж хураагддаг.</p>
 <div id="exm-23-3" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 23.3 (Тэнцүү биш зайтай өгөгдлийг дифференциалчлах)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-23-4" class="quarto-xref">Зураг&nbsp;<span>23.4</span></a> дээр үзүүлснээр хөрсөн дотор температурын градиентыг хэмжиж болно. Хөрс–агаарын зааг дахь дулааны урсгалыг Фурьегийн хуулиар тооцоолж болно:</p>
 <p><span class="math display">\[
@@ -1003,7 +1003,7 @@ q(z = 0) = -k\rho C\frac{dT}{dz}\bigg|_{z=0}
 </figcaption>
 </figure>
 </div>
-<p><strong>Бодолт.</strong> Уламжлалыг тооцоолоход (<a href="#eq-23-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.9</span></a>)-ийг ашиглаж болно:</p>
+<p><strong>Бодолт.</strong> Уламжлалыг тооцоолоход (<a href="#eq-23-9" class="quarto-xref"><span>23.9</span></a>)-ийг ашиглаж болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 f'(0) &amp;= 13.5\,\frac{2(0) - 1.25 - 3.75}{(0 - 1.25)(0 - 3.75)} + 12\,\frac{2(0) - 0 - 3.75}{(1.25 - 0)(1.25 - 3.75)} \\
@@ -1316,8 +1316,8 @@ y(t) = \frac{gm}{c}t - \frac{gm^2}{c^2}\left(1 - e^{-(c/m)t}\right)
 <p><strong>23.3</strong> Төвийн ялгаварын ойролцооллыг ашиглан <span class="math inline">\(y = e^x\)</span> функцийн <span class="math inline">\(x = 2\)</span> дээрх нэгдүгээр ба хоёрдугаар уламжлалыг <span class="math inline">\(h = 0.1\)</span>-ийн хувьд тооцоол. Тооцоондоо <span class="math inline">\(O(h^2)\)</span> ба <span class="math inline">\(O(h^4)\)</span> томьёог хоёуланг нь ашигла.</p>
 <p><strong>23.4</strong> Ричардсоны экстраполяцыг ашиглан <span class="math inline">\(y = \cos x\)</span> функцийн <span class="math inline">\(x = \pi/4\)</span> дахь нэгдүгээр уламжлалыг <span class="math inline">\(h_1 = \pi/3\)</span> ба <span class="math inline">\(h_2 = \pi/6\)</span> алхмаар тооцоол. Анхны тооцоонд <span class="math inline">\(O(h^2)\)</span> нарийвчлалтай төвийн ялгаврыг ашигла.</p>
 <p><strong>23.5</strong> 23.4-р бодлогыг <span class="math inline">\(\ln x\)</span> функцийн <span class="math inline">\(x = 5\)</span> дахь нэгдүгээр уламжлалын хувьд <span class="math inline">\(h_1 = 2\)</span> ба <span class="math inline">\(h_2 = 1\)</span>-ийг ашиглан давт.</p>
-<p><strong>23.6</strong> (<a href="#eq-23-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.9</span></a>)-ийг ашиглан <span class="math inline">\(y = 2x^4 - 6x^3 - 14x - 8\)</span> функцийн <span class="math inline">\(x = 0\)</span> дахь нэгдүгээр уламжлалыг <span class="math inline">\(x_0 = -0.5\)</span>, <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 2\)</span> дахь утгад үндэслэн тодорхойл. Энэ үр дүнг жинхэнэ утгатай, мөн <span class="math inline">\(h = 1\)</span>-д үндэслэсэн төвийн ялгаварын ойролцооллоор гарсан тооцоотой харьцуул.</p>
-<p><strong>23.7</strong> Тэнцүү зайтай өгөгдлийн цэгүүдийн хувьд <span class="math inline">\(x = x_i\)</span> дээр (<a href="#eq-23-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.9</span></a>) нь (<a href="4.html#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a>) болж хураагддагийг батал.</p>
+<p><strong>23.6</strong> (<a href="#eq-23-9" class="quarto-xref"><span>23.9</span></a>)-ийг ашиглан <span class="math inline">\(y = 2x^4 - 6x^3 - 14x - 8\)</span> функцийн <span class="math inline">\(x = 0\)</span> дахь нэгдүгээр уламжлалыг <span class="math inline">\(x_0 = -0.5\)</span>, <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 2\)</span> дахь утгад үндэслэн тодорхойл. Энэ үр дүнг жинхэнэ утгатай, мөн <span class="math inline">\(h = 1\)</span>-д үндэслэсэн төвийн ялгаварын ойролцооллоор гарсан тооцоотой харьцуул.</p>
+<p><strong>23.7</strong> Тэнцүү зайтай өгөгдлийн цэгүүдийн хувьд <span class="math inline">\(x = x_i\)</span> дээр (<a href="#eq-23-9" class="quarto-xref"><span>23.9</span></a>) нь (<a href="4.html#eq-4-22" class="quarto-xref"><span>4.22</span></a>) болж хураагддагийг батал.</p>
 <p><strong>23.8</strong> Дараах функц тус бүрийн заасан цэг дэх нэгдүгээр уламжлалын <span class="math inline">\(O(h^4)\)</span> нарийвчлалтай төвийн ялгаварын ойролцоолол тооцоол. Заасан алхмын хэмжээг ашигла:</p>
 <ul>
 <li><strong>(a)</strong> <span class="math inline">\(y = x^3 + 3x - 15\)</span>, <span class="math inline">\(x = 0\)</span> дээр, <span class="math inline">\(h = 0.25\)</span></li>
@@ -1640,7 +1640,7 @@ f(x) = e^{-2x} - x
 <p><span class="math display">\[
 \vec{v} = \dot{r}\,\vec{e}_r + r\dot{\theta}\,\vec{e}_\theta \quad\text{ба}\quad \vec{a} = \left(\ddot{r} - r\dot{\theta}^2\right)\vec{e}_r + \left(r\ddot{\theta} + 2\dot{r}\dot{\theta}\right)\vec{e}_\theta
 \]</span></p>
-<p><strong>23.23</strong> Excel VBA макро програм боловсруул: ажлын хуудаснаас зэргэлдээх <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> утгын баганыг уншиж, (<a href="#eq-23-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>23.9</span></a>)-ийг ашиглан цэг бүрд уламжлалыг тооцоолж, үр дүнг ажлын хуудсанд <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> утгын зэргэлдээ гурав дахь баганад харуул. Програмаа 23.21-р бодлогын цаг–байрлалын утгын хурдыг тооцоолоход хэрэглэж шалга.</p>
+<p><strong>23.23</strong> Excel VBA макро програм боловсруул: ажлын хуудаснаас зэргэлдээх <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> утгын баганыг уншиж, (<a href="#eq-23-9" class="quarto-xref"><span>23.9</span></a>)-ийг ашиглан цэг бүрд уламжлалыг тооцоолж, үр дүнг ажлын хуудсанд <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> утгын зэргэлдээ гурав дахь баганад харуул. Програмаа 23.21-р бодлогын цаг–байрлалын утгын хурдыг тооцоолоход хэрэглэж шалга.</p>
 <p><strong>23.24</strong> Регрессийг ашиглан дараах өгөгдлийн хувьд хоёрдугаар, гуравдугаар ба дөрөвдүгээр эрэмбийн олон гишүүнтээр цаг бүрд хурдатгалыг тооцоол. Үр дүнг зур.</p>
 <table class="caption-top table">
 <thead>

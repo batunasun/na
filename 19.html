@@ -830,7 +830,7 @@ window.Quarto = {
 <p><span id="eq-19-1"><span class="math display">\[
 f(t) = f(t + T)
 \tag{19.1}\]</span></span></p>
-<p>энд <span class="math inline">\(T\)</span> нь (<a href="#eq-19-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.1</span></a>) биелэх хамгийн бага утга болох <em>үе</em> (period) гэж нэрлэгддэг тогтмол юм. Түгээмэл жишээнд тэгш өнцөгт ба хөрөөн шүд долгион зэрэг долгионы хэлбэрүүд орно (<a href="#fig-19-2" class="quarto-xref">Зураг&nbsp;<span>19.2</span></a>). Хамгийн үндсэн үелэх функцүүд нь синусоид функцүүд юм.</p>
+<p>энд <span class="math inline">\(T\)</span> нь (<a href="#eq-19-1" class="quarto-xref"><span>19.1</span></a>) биелэх хамгийн бага утга болох <em>үе</em> (period) гэж нэрлэгддэг тогтмол юм. Түгээмэл жишээнд тэгш өнцөгт ба хөрөөн шүд долгион зэрэг долгионы хэлбэрүүд орно (<a href="#fig-19-2" class="quarto-xref">Зураг&nbsp;<span>19.2</span></a>). Хамгийн үндсэн үелэх функцүүд нь синусоид функцүүд юм.</p>
 <div id="fig-19-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-19-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -874,13 +874,11 @@ f(t) = A_0 + C_1\cos(\omega_0 t + \theta)
 <p><span id="eq-19-4"><span class="math display">\[
 f = \frac{1}{T}
 \tag{19.4}\]</span></span></p>
-<ol class="example" type="1">
-<li>тэгшитгэл нь синусоидын хангалттай математик шинж чанар боловч фазын шилжилт косинус функцийн аргумент дотор орсон тул муруй тохируулгын үүднээс ажиллахад тохиромжгүй. Энэ дутагдлыг тригонометрийн дараах адилтгалыг ашиглан даван туулж болно:</li>
-</ol>
+<p>(<a href="#eq-19-2" class="quarto-xref"><span>19.2</span></a>) тэгшитгэл нь синусоидын хангалттай математик шинж чанар боловч фазын шилжилт косинус функцийн аргумент дотор орсон тул муруй тохируулгын үүднээс ажиллахад тохиромжгүй. Энэ дутагдлыг тригонометрийн дараах адилтгалыг ашиглан даван туулж болно:</p>
 <p><span id="eq-19-5"><span class="math display">\[
 C_1\cos(\omega_0 t + \theta) = C_1\left[\cos(\omega_0 t)\cos(\theta) - \sin(\omega_0 t)\sin(\theta)\right]
 \tag{19.5}\]</span></span></p>
-<p>(<a href="#eq-19-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.5</span></a>)-ыг (1)-д орлуулж, гишүүдийг цуглуулбал (<a href="#fig-19-3" class="quarto-xref">Зураг&nbsp;<span>19.3</span></a> (b)):</p>
+<p>(<a href="#eq-19-5" class="quarto-xref"><span>19.5</span></a>)-ыг (<a href="#eq-19-2" class="quarto-xref"><span>19.2</span></a>)-д орлуулж, гишүүдийг цуглуулбал (<a href="#fig-19-3" class="quarto-xref">Зураг&nbsp;<span>19.3</span></a> (b)):</p>
 <p><span id="eq-19-6"><span class="math display">\[
 f(t) = A_0 + A_1\cos(\omega_0 t) + B_1\sin(\omega_0 t)
 \tag{19.6}\]</span></span></p>
@@ -888,16 +886,16 @@ f(t) = A_0 + A_1\cos(\omega_0 t) + B_1\sin(\omega_0 t)
 <p><span id="eq-19-7"><span class="math display">\[
 A_1 = C_1\cos(\theta) \qquad B_1 = -C_1\sin(\theta)
 \tag{19.7}\]</span></span></p>
-<p>(<a href="#eq-19-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.7</span></a>)-ын хоёр хэсгийг хуваавал:</p>
+<p>(<a href="#eq-19-7" class="quarto-xref"><span>19.7</span></a>)-ын хоёр хэсгийг хуваавал:</p>
 <p><span id="eq-19-8"><span class="math display">\[
 \theta = \arctan\left(\frac{-B_1}{A_1}\right)
 \tag{19.8}\]</span></span></p>
-<p><span class="math inline">\(A_1 &lt; 0\)</span> бол <span class="math inline">\(\theta\)</span> өнцөгт <span class="math inline">\(\pi\)</span> радиан нэмэх ёстойг анхаарна уу. (<a href="#eq-19-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.7</span></a>)-ыг квадратлаж нэмбэл:</p>
+<p><span class="math inline">\(A_1 &lt; 0\)</span> бол <span class="math inline">\(\theta\)</span> өнцөгт <span class="math inline">\(\pi\)</span> радиан нэмэх ёстойг анхаарна уу. (<a href="#eq-19-7" class="quarto-xref"><span>19.7</span></a>)-ыг квадратлаж нэмбэл:</p>
 <p><span id="eq-19-9"><span class="math display">\[
 C_1 = \sqrt{A_1^2 + B_1^2}
 \tag{19.9}\]</span></span></p>
-<p>Иймд (2) тэгшитгэл нь (1)-ын өөр томьёолол бөгөөд дөрвөн параметр шаардсаар байгаа ч ерөнхий шугаман загварын хэлбэртэй <a href="17.html#eq-17-23" class="quarto-xref">(&nbsp;<span>17.23</span></a>. Дараагийн хэсэгт хэлэлцэх ёсоор үүнийг хамгийн бага квадратын тохируулгын үндэс болгон энгийнээр хэрэглэж болно.</p>
-<p>Гэхдээ дараагийн хэсэг рүү шилжихээсээ өмнө бид (1)-ын үндсэн загвар болгон косинусын оронд синусыг ашиглаж болох байсныг онцлох ёстой. Жишээлбэл:</p>
+<p>Иймд (<a href="#eq-19-6" class="quarto-xref"><span>19.6</span></a>) тэгшитгэл нь (<a href="#eq-19-2" class="quarto-xref"><span>19.2</span></a>)-ын өөр томьёолол бөгөөд дөрвөн параметр шаардсаар байгаа ч ерөнхий шугаман загварын хэлбэртэй (<a href="17.html#eq-17-23" class="quarto-xref"><span>17.23</span></a>)-ыг санаарай. Дараагийн хэсэгт хэлэлцэх ёсоор үүнийг хамгийн бага квадратын тохируулгын үндэс болгон энгийнээр хэрэглэж болно.</p>
+<p>Гэхдээ дараагийн хэсэг рүү шилжихээсээ өмнө бид (<a href="#eq-19-2" class="quarto-xref"><span>19.2</span></a>)-ын үндсэн загвар болгон косинусын оронд синусыг ашиглаж болох байсныг онцлох ёстой. Жишээлбэл:</p>
 <p><span class="math display">\[
 f(t) = A_0 + C_1\sin(\omega_0 t + \theta)
 \]</span></p>
@@ -911,13 +909,11 @@ f(t) = A_0 + C_1\sin(\omega_0 t + \theta)
 <p>Өөрөөр хэлбэл <span class="math inline">\(\delta = \theta - \pi/2\)</span>. Цорын ганц чухал асуудал нь тухайн хоёр хэлбэрийн аль нэгийг тууштай хэрэглэх явдал юм. Иймд бид хэлэлцүүлгийн туршид косинус хувилбарыг ашиглана.</p>
 <section id="sec-19-1-1" class="level3" data-number="19.1.1">
 <h3 data-number="19.1.1" class="anchored" data-anchor-id="sec-19-1-1"><span class="header-section-number">19.1.1</span> Синусоидын хамгийн бага квадратын тохируулга</h3>
-<ol start="2" class="example" type="1">
-<li>тэгшитгэлийг шугаман хамгийн бага квадратын загвар гэж үзэж болно:</li>
-</ol>
+<p>(<a href="#eq-19-6" class="quarto-xref"><span>19.6</span></a>) тэгшитгэлийг шугаман хамгийн бага квадратын загвар гэж үзэж болно:</p>
 <p><span id="eq-19-11"><span class="math display">\[
 y = A_0 + A_1\cos(\omega_0 t) + B_1\sin(\omega_0 t) + e
 \tag{19.11}\]</span></span></p>
-<p>энэ нь ерөнхий загварын <a href="17.html#eq-17-23" class="quarto-xref">(&nbsp;<span>17.23</span></a> дахин нэг жишээ юм:</p>
+<p>энэ нь ерөнхий загварын (<a href="17.html#eq-17-23" class="quarto-xref"><span>17.23</span></a>)-ыг санаарай дахин нэг жишээ юм:</p>
 <p><span class="math display">\[
 y = a_0 z_0 + a_1 z_1 + a_2 z_2 + \cdots + a_m z_m + e
 \]</span></p>
@@ -925,7 +921,7 @@ y = a_0 z_0 + a_1 z_1 + a_2 z_2 + \cdots + a_m z_m + e
 <p><span class="math display">\[
 S_r = \sum_{i=1}^{N}\left\{y_i - \left[A_0 + A_1\cos(\omega_0 t_i) + B_1\sin(\omega_0 t_i)\right]\right\}^2
 \]</span></p>
-<p>Энэ багасгалтыг гүйцэтгэх нормаль тэгшитгэлүүдийг матрицан хэлбэрээр <a href="17.html#eq-17-25" class="quarto-xref">(&nbsp;<span>17.25</span></a> дараах байдлаар илэрхийлж болно:</p>
+<p>Энэ багасгалтыг гүйцэтгэх нормаль тэгшитгэлүүдийг матрицан хэлбэрээр (<a href="17.html#eq-17-25" class="quarto-xref"><span>17.25</span></a>)-ыг санаарай дараах байдлаар илэрхийлж болно:</p>
 <p><span id="eq-19-12"><span class="math display">\[
 \begin{bmatrix}
 N &amp; \sum\cos(\omega_0 t) &amp; \sum\sin(\omega_0 t) \\
@@ -969,7 +965,7 @@ A_1 = \frac{2}{N}\sum y\cos(\omega_0 t)
 B_1 = \frac{2}{N}\sum y\sin(\omega_0 t)
 \tag{19.16}\]</span></span></p>
 <div id="exm-19-1" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 19.1 (Синусоидын хамгийн бага квадратын тохируулга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-19-3" class="quarto-xref">Зураг&nbsp;<span>19.3</span></a> дахь муруй нь <span class="math inline">\(y = 1.7 + \cos(4.189t + 1.0472)\)</span>-аар дүрслэгдэнэ. Энэ муруйн <span class="math inline">\(t = 0\)</span>-ээс 1.35 хүртэлх мужид <span class="math inline">\(\Delta t = 0.15\)</span> алхамтай 10 салангид утгыг гарга. Энэ мэдээллийг ашиглан (<a href="#eq-19-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.11</span></a>)-ийн коэффициентүүдийг хамгийн бага квадратын тохируулгаар тодорхойл.</p>
+<p><span class="theorem-title"><strong>Жишээ 19.1 (Синусоидын хамгийн бага квадратын тохируулга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-19-3" class="quarto-xref">Зураг&nbsp;<span>19.3</span></a> дахь муруй нь <span class="math inline">\(y = 1.7 + \cos(4.189t + 1.0472)\)</span>-аар дүрслэгдэнэ. Энэ муруйн <span class="math inline">\(t = 0\)</span>-ээс 1.35 хүртэлх мужид <span class="math inline">\(\Delta t = 0.15\)</span> алхамтай 10 салангид утгыг гарга. Энэ мэдээллийг ашиглан (<a href="#eq-19-11" class="quarto-xref"><span>19.11</span></a>)-ийн коэффициентүүдийг хамгийн бага квадратын тохируулгаар тодорхойл.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(\omega_0 = 4.189\)</span> үед коэффициентүүдийг тодорхойлоход шаардлагатай өгөгдөл:</p>
 <table class="caption-top table">
 <thead>
@@ -1049,7 +1045,7 @@ B_1 = \frac{2}{N}\sum y\sin(\omega_0 t)
 </tr>
 </tbody>
 </table>
-<p>Эдгээр үр дүнг ашиглан <a href="#eq-19-14" class="quarto-xref">(&nbsp;<span>19.14</span></a> дараахыг тодорхойлж болно:</p>
+<p>Эдгээр үр дүнг ашиглан (<a href="#eq-19-14" class="quarto-xref"><span>19.14</span></a>)-аас (<a href="#eq-19-16" class="quarto-xref"><span>19.16</span></a> дараахыг тодорхойлж болно:</p>
 <p><span class="math display">\[
 A_0 = \frac{17.000}{10} = 1.7 \qquad A_1 = \frac{2}{10}\,2.502 = 0.500 \qquad B_1 = \frac{2}{10}(-4.330) = -0.866
 \]</span></p>
@@ -1057,11 +1053,11 @@ A_0 = \frac{17.000}{10} = 1.7 \qquad A_1 = \frac{2}{10}\,2.502 = 0.500 \qquad B_
 <p><span class="math display">\[
 y = 1.7 + 0.500\cos(\omega_0 t) - 0.866\sin(\omega_0 t)
 \]</span></p>
-<p>Загварыг (1)-ын хэлбэрээр мөн илэрхийлж болно. Үүний тулд <a href="#eq-19-8" class="quarto-xref">(&nbsp;<span>19.8</span></a>:</p>
+<p>Загварыг (<a href="#eq-19-2" class="quarto-xref"><span>19.2</span></a>)-ын хэлбэрээр мөн илэрхийлж болно. Үүний тулд (<a href="#eq-19-8" class="quarto-xref"><span>19.8</span></a>):</p>
 <p><span class="math display">\[
 \theta = \arctan\left(\frac{-(-0.866)}{0.500}\right) = 1.0472
 \]</span></p>
-<p>ба <a href="#eq-19-9" class="quarto-xref">(&nbsp;<span>19.9</span></a>:</p>
+<p>ба (<a href="#eq-19-9" class="quarto-xref"><span>19.9</span></a>):</p>
 <p><span class="math display">\[
 C_1 = \sqrt{(0.5)^2 + (-0.866)^2} = 1.00
 \]</span></p>
@@ -1069,7 +1065,7 @@ C_1 = \sqrt{(0.5)^2 + (-0.866)^2} = 1.00
 <p><span class="math display">\[
 y = 1.7 + \cos(\omega_0 t + 1.0472)
 \]</span></p>
-<p>эсвэл <a href="#eq-19-10" class="quarto-xref">(&nbsp;<span>19.10</span></a>-ыг ашиглан синус хэлбэрээр:</p>
+<p>эсвэл (<a href="#eq-19-10" class="quarto-xref"><span>19.10</span></a>)-ыг ашиглан синус хэлбэрээр:</p>
 <p><span class="math display">\[
 y = 1.7 + \sin(\omega_0 t + 2.618)
 \]</span></p>
@@ -1103,8 +1099,8 @@ f(t) = a_0 + a_1\cos(\omega_0 t) + b_1\sin(\omega_0 t) + a_2\cos(2\omega_0 t) + 
 <p><span id="eq-19-17"><span class="math display">\[
 f(t) = a_0 + \sum_{k=1}^{\infty}\left[a_k\cos(k\omega_0 t) + b_k\sin(k\omega_0 t)\right]
 \tag{19.17}\]</span></span></p>
-<p>энд <span class="math inline">\(\omega_0 = 2\pi/T\)</span>-ийг <em>үндсэн давтамж</em> (fundamental frequency), түүний тогтмол үржвэрүүд <span class="math inline">\(2\omega_0\)</span>, <span class="math inline">\(3\omega_0\)</span> гэх мэтийг <em>гармоник</em> (harmonics) гэнэ. Иймд (<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>) нь <span class="math inline">\(f(t)\)</span>-ийг <span class="math inline">\(1, \cos(\omega_0 t), \sin(\omega_0 t), \cos(2\omega_0 t), \sin(2\omega_0 t), \dots\)</span> суурь функцүүдийн шугаман хослол хэлбэрээр илэрхийлнэ.</p>
-<p>Хайрцаг 19.1-д тайлбарласнаар (<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>)-ийн коэффициентүүдийг дараах байдлаар тооцоолж болно:</p>
+<p>энд <span class="math inline">\(\omega_0 = 2\pi/T\)</span>-ийг <em>үндсэн давтамж</em> (fundamental frequency), түүний тогтмол үржвэрүүд <span class="math inline">\(2\omega_0\)</span>, <span class="math inline">\(3\omega_0\)</span> гэх мэтийг <em>гармоник</em> (harmonics) гэнэ. Иймд (<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>) нь <span class="math inline">\(f(t)\)</span>-ийг <span class="math inline">\(1, \cos(\omega_0 t), \sin(\omega_0 t), \cos(2\omega_0 t), \sin(2\omega_0 t), \dots\)</span> суурь функцүүдийн шугаман хослол хэлбэрээр илэрхийлнэ.</p>
+<p>Хайрцаг 19.1-д тайлбарласнаар (<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>)-ийн коэффициентүүдийг дараах байдлаар тооцоолж болно:</p>
 <p><span id="eq-19-18"><span class="math display">\[
 a_k = \frac{2}{T}\int_0^T f(t)\cos(k\omega_0 t)\,dt
 \tag{19.18}\]</span></span></p>
@@ -1140,7 +1136,7 @@ a_0 = \frac{1}{T}\int_0^T f(t)\,dt
 \int_0^T \sin^2(k\omega_0 t)\,dt = \int_0^T \cos^2(k\omega_0 t)\,dt = \frac{T}{2}
 \tag{B19.1.5}
 \]</span></p>
-<p>(B19.1.1)–(B19.1.4) нь <span class="math inline">\(k \ne g\)</span> үед биелнэ. Коэффициентүүдийг тодорхойлохын тулд (<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>)-ын хоёр талыг интегралчилж болно:</p>
+<p>(B19.1.1)–(B19.1.4) нь <span class="math inline">\(k \ne g\)</span> үед биелнэ. Коэффициентүүдийг тодорхойлохын тулд (<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>)-ын хоёр талыг интегралчилж болно:</p>
 <p><span class="math display">\[
 \int_0^T f(t)\,dt = \int_0^T a_0\,dt + \int_0^T \sum_{k=1}^{\infty}\left[a_k\cos(k\omega_0 t) + b_k\sin(k\omega_0 t)\right]dt
 \]</span></p>
@@ -1153,7 +1149,7 @@ a_0 = \frac{1}{T}\int_0^T f(t)\,dt
 a_0 = \frac{\int_0^T f(t)\,dt}{T}
 \]</span></p>
 <p>Иймд <span class="math inline">\(a_0\)</span> нь функцийн үе дэх дундаж утга юм.</p>
-<p>Косинусын коэффициентүүдийн нэг, жишээлбэл <span class="math inline">\(a_m\)</span>-ийг тооцоолохын тулд (<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>)-ыг <span class="math inline">\(\cos(m\omega_0 t)\)</span>-ээр үржүүлж интегралчилбал:</p>
+<p>Косинусын коэффициентүүдийн нэг, жишээлбэл <span class="math inline">\(a_m\)</span>-ийг тооцоолохын тулд (<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>)-ыг <span class="math inline">\(\cos(m\omega_0 t)\)</span>-ээр үржүүлж интегралчилбал:</p>
 <p><span class="math display">\[
 \begin{aligned}
 \int_0^T f(t)\cos(m\omega_0 t)\,dt = {} &amp; \int_0^T a_0\cos(m\omega_0 t)\,dt \\
@@ -1162,11 +1158,11 @@ a_0 = \frac{\int_0^T f(t)\,dt}{T}
 \end{aligned}
 \tag{B19.1.6}
 \]</span></p>
-<p>(B19.1.1), (B19.1.2) ба (B19.1.4) тэгшитгэлүүдээс <span class="math inline">\(k = m\)</span> байх тохиолдлоос бусад үед баруун талын гишүүн бүр тэг болохыг харж байна. Энэ сүүлийн тохиолдлыг (B19.1.5)-аар тооцоолж болох тул (B19.1.6)-ыг <span class="math inline">\(a_m\)</span>-ийн хувьд, эсвэл ерөнхийд нь <a href="#eq-19-18" class="quarto-xref">(&nbsp;<span>19.18</span></a> бодож болно:</p>
+<p>(B19.1.1), (B19.1.2) ба (B19.1.4) тэгшитгэлүүдээс <span class="math inline">\(k = m\)</span> байх тохиолдлоос бусад үед баруун талын гишүүн бүр тэг болохыг харж байна. Энэ сүүлийн тохиолдлыг (B19.1.5)-аар тооцоолж болох тул (B19.1.6)-ыг <span class="math inline">\(a_m\)</span>-ийн хувьд, эсвэл ерөнхийд нь (<a href="#eq-19-18" class="quarto-xref"><span>19.18</span></a>) бодож болно:</p>
 <p><span class="math display">\[
 a_k = \frac{2}{T}\int_0^T f(t)\cos(k\omega_0 t)\,dt
 \]</span></p>
-<p><span class="math inline">\(k = 1, 2, \dots\)</span> үед. Үүнтэй адил (<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>)-ыг <span class="math inline">\(\sin(m\omega_0 t)\)</span>-ээр үржүүлж, интегралчилж, хувиргавал (<a href="#eq-19-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.19</span></a>)-ийг гаргана.</p>
+<p><span class="math inline">\(k = 1, 2, \dots\)</span> үед. Үүнтэй адил (<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>)-ыг <span class="math inline">\(\sin(m\omega_0 t)\)</span>-ээр үржүүлж, интегралчилж, хувиргавал (<a href="#eq-19-19" class="quarto-xref"><span>19.19</span></a>)-ийг гаргана.</p>
 <div id="exm-19-2" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 19.2 (Тасралтгүй Фурьегийн цувааны ойролцоолол)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Тасралтгүй Фурьегийн цувааг ашиглан дараах тэгш өнцөгт долгионы функцийг (<a href="#fig-19-5" class="quarto-xref">Зураг&nbsp;<span>19.5</span></a>) ойролцоол:</p>
 <p><span class="math display">\[
@@ -1176,7 +1172,7 @@ f(t) = \begin{cases}
 -1 &amp; T/4 &lt; t &lt; T/2
 \end{cases}
 \]</span></p>
-<p><strong>Бодолт.</strong> Долгионы дундаж өндөр тэг тул <span class="math inline">\(a_0 = 0\)</span> гэж шууд гаргаж болно. Үлдсэн коэффициентүүдийг <a href="#eq-19-18" class="quarto-xref">(&nbsp;<span>19.18</span></a> дараах байдлаар тооцоолж болно:</p>
+<p><strong>Бодолт.</strong> Долгионы дундаж өндөр тэг тул <span class="math inline">\(a_0 = 0\)</span> гэж шууд гаргаж болно. Үлдсэн коэффициентүүдийг (<a href="#eq-19-18" class="quarto-xref"><span>19.18</span></a>) дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 a_k &amp;= \frac{2}{T}\int_{-T/2}^{T/2} f(t)\cos(k\omega_0 t)\,dt \\
@@ -1218,7 +1214,7 @@ f(t) = \frac{4}{\pi}\cos(\omega_0 t) - \frac{4}{3\pi}\cos(3\omega_0 t) + \frac{4
 </div>
 <p><a href="#fig-19-5" class="quarto-xref">Зураг&nbsp;<span>19.5</span></a> дахь тэгш өнцөгт долгионыг <span class="math inline">\(f(t) = f(-t)\)</span> тул <em>тэгш функц</em> (even function) гэж нэрлэдгийг дурдах хэрэгтэй. Тэгш функцийн өөр нэг жишээ нь <span class="math inline">\(\cos(t)\)</span> юм. Тэгш функцийн хувьд Фурьегийн цувааны <span class="math inline">\(b\)</span>-үүд үргэлж тэгтэй тэнцүү байхыг харуулж болно <span class="citation" data-cites="vanvalkenburg1974">(<a href="biblio.html#ref-vanvalkenburg1974" role="doc-biblioref">Van Valkenburg 1974</a>)</span>. Мөн <em>сондгой функц</em> нь <span class="math inline">\(f(t) = -f(-t)\)</span> байх функц болохыг анхаарна уу. <span class="math inline">\(\sin(t)\)</span> функц нь сондгой функц юм. Энэ тохиолдолд <span class="math inline">\(a\)</span>-ууд тэгтэй тэнцүү байна.</p>
 </div>
-<p>(<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>)-ын тригонометрийн хэлбэрээс гадна Фурьегийн цувааг экспоненциал функцүүдээр (Хайрцаг 19.2 ба А хавсралтыг үз) дараах байдлаар илэрхийлж болно:</p>
+<p>(<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>)-ын тригонометрийн хэлбэрээс гадна Фурьегийн цувааг экспоненциал функцүүдээр (Хайрцаг 19.2 ба А хавсралтыг үз) дараах байдлаар илэрхийлж болно:</p>
 <p><span id="eq-19-21"><span class="math display">\[
 f(t) = \sum_{k=-\infty}^{\infty} c_k e^{ik\omega_0 t}
 \tag{19.21}\]</span></span></p>
@@ -1276,7 +1272,7 @@ f(t) = \sum_{k=-\infty}^{\infty}c_k e^{ik\omega_0 t}
 \tag{B19.2.6}
 \]</span></p>
 <p>энд нийлбэр нь <span class="math inline">\(k = 0\)</span> гишүүнийг агуулна.</p>
-<p><span class="math inline">\(c_k\)</span>-үүдийг тооцоолохын тулд (<a href="#eq-19-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.18</span></a>) ба (<a href="#eq-19-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.19</span></a>)-ийг (B19.2.5)-д орлуулбал:</p>
+<p><span class="math inline">\(c_k\)</span>-үүдийг тооцоолохын тулд (<a href="#eq-19-18" class="quarto-xref"><span>19.18</span></a>) ба (<a href="#eq-19-19" class="quarto-xref"><span>19.19</span></a>)-ийг (B19.2.5)-д орлуулбал:</p>
 <p><span class="math display">\[
 c_k = \frac{1}{T}\left[\int_{-T/2}^{T/2}f(t)\cos(k\omega_0 t)\,dt - i\int_{-T/2}^{T/2}f(t)\sin(k\omega_0 t)\,dt\right]
 \]</span></p>
@@ -1285,7 +1281,7 @@ c_k = \frac{1}{T}\left[\int_{-T/2}^{T/2}f(t)\cos(k\omega_0 t)\,dt - i\int_{-T/2}
 c_k = \frac{1}{T}\int_{-T/2}^{T/2}f(t)e^{-ik\omega_0 t}\,dt
 \tag{B19.2.7}
 \]</span></p>
-<p>Иймд (B19.2.6) ба (B19.2.7) тэгшитгэлүүд нь (<a href="#eq-19-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.17</span></a>)-аас (<a href="#eq-19-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.20</span></a>) хүртэлх тэгшитгэлүүдийн комплекс хувилбарууд юм. А хавсралт нь энэ бүлэгт танилцуулсан Фурьегийн цувааны бүх хэлбэрийн хоорондын хамаарлын хураангуйг агуулдаг гэдгийг анхаарна уу.</p>
+<p>Иймд (B19.2.6) ба (B19.2.7) тэгшитгэлүүд нь (<a href="#eq-19-17" class="quarto-xref"><span>19.17</span></a>)-аас (<a href="#eq-19-20" class="quarto-xref"><span>19.20</span></a>) хүртэлх тэгшитгэлүүдийн комплекс хувилбарууд юм. А хавсралт нь энэ бүлэгт танилцуулсан Фурьегийн цувааны бүх хэлбэрийн хоорондын хамаарлын хураангуйг агуулдаг гэдгийг анхаарна уу.</p>
 </section>
 <section id="sec-19-3" class="level2" data-number="19.3">
 <h2 data-number="19.3" class="anchored" data-anchor-id="sec-19-3"><span class="header-section-number">19.3</span> Давтамж ба хугацааны муж</h2>
@@ -1349,7 +1345,7 @@ f(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty}F(i\omega)e^{i\omega t}\,d\omega
 <p><span id="eq-19-26"><span class="math display">\[
 F(i\omega) = \int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt
 \tag{19.26}\]</span></span></p>
-<p>(<a href="#eq-19-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.26</span></a>)-аар тодорхойлогдсон <span class="math inline">\(F(i\omega)\)</span> функцийг <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн интеграл</em> гэнэ. Нэмж хэлэхэд (<a href="#eq-19-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.25</span></a>) ба (<a href="#eq-19-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.26</span></a>) тэгшитгэлүүдийг хамтад нь <em>Фурьегийн хувиргалтын хос</em> (Fourier transform pair) гэнэ. Иймд Фурьегийн интеграл гэж нэрлэгдэхээс гадна <span class="math inline">\(F(i\omega)\)</span>-г <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн хувиргалт</em> гэж бас нэрлэдэг. Үүнтэй адил (<a href="#eq-19-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.25</span></a>)-аар тодорхойлогдсон <span class="math inline">\(f(t)\)</span>-ийг <span class="math inline">\(F(i\omega)\)</span>-ийн <em>урвуу Фурьегийн хувиргалт</em> гэнэ. Иймд энэ хос нь үелэх бус дохионы хувьд хугацааны муж ба давтамжийн мужийн хооронд хоёр чиглэлд шилжих боломж олгоно.</p>
+<p>(<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>)-аар тодорхойлогдсон <span class="math inline">\(F(i\omega)\)</span> функцийг <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн интеграл</em> гэнэ. Нэмж хэлэхэд (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>) ба (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>) тэгшитгэлүүдийг хамтад нь <em>Фурьегийн хувиргалтын хос</em> (Fourier transform pair) гэнэ. Иймд Фурьегийн интеграл гэж нэрлэгдэхээс гадна <span class="math inline">\(F(i\omega)\)</span>-г <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн хувиргалт</em> гэж бас нэрлэдэг. Үүнтэй адил (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>)-аар тодорхойлогдсон <span class="math inline">\(f(t)\)</span>-ийг <span class="math inline">\(F(i\omega)\)</span>-ийн <em>урвуу Фурьегийн хувиргалт</em> гэнэ. Иймд энэ хос нь үелэх бус дохионы хувьд хугацааны муж ба давтамжийн мужийн хооронд хоёр чиглэлд шилжих боломж олгоно.</p>
 <p>Фурьегийн цуваа ба хувиргалтын ялгаа одоо маш тодорхой болсон байх ёстой. Гол ялгаа нь тус бүр өөр ангийн функцэд хамаарах явдал, өөрөөр хэлбэл цуваа нь үелэх, хувиргалт нь үелэх бус долгионы хэлбэрт хамаарна. Энэ гол ялгаанаас гадна хоёр арга нь хугацааны муж ба давтамжийн мужийн хооронд шилжих замаараа ялгаатай. Фурьегийн цуваа нь тасралтгүй, үелэх хугацааны мужийн функцийг салангид давтамжууд дахь давтамжийн мужийн хэмжээ болгон хөрвүүлдэг. Харин Фурьегийн хувиргалт нь тасралтгүй хугацааны мужийн функцийг тасралтгүй давтамжийн мужийн функц болгон хөрвүүлнэ. Иймд Фурьегийн цувааны үүсгэсэн салангид давтамжийн спектр нь Фурьегийн хувиргалтын үүсгэсэн тасралтгүй давтамжийн спектртэй аналоги юм.</p>
 <p>Салангид спектрээс тасралтгүй спектр рүү шилжилтийг график байдлаар дүрсэлж болно. <a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (a) дээр импульсийн өргөн нь үеийн хагастай тэнцүү тэгш өнцөгт долгионы импульсийн цуваа ба түүнтэй холбоотой салангид спектрийг харж болно. Энэ нь босоогоор шилжсэнээс бусад тохиолдолд 19.2-р жишээнд судалсан функцтэй ижил юм.</p>
 <p><a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (b) дээр импульсийн цувааны үеийг хоёр дахин нэмэгдүүлэх нь спектрт хоёр нөлөө үзүүлнэ. Нэгдүгээрт, анхны бүрэлдэхүүн хэсгүүдийн хоёр талд давтамжийн хоёр нэмэлт шугам нэмэгдэнэ. Хоёрдугаарт, бүрэлдэхүүн хэсгүүдийн далайц буурна.</p>
@@ -1364,7 +1360,7 @@ F(i\omega) = \int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt
 </figure>
 </div>
 <p>Үеийг хязгааргүйд тэмүүлүүлэх тусам спектрийн шугамууд улам бүр нягт багцлагдаж, шугамуудын хоорондох зай тэг болтол эдгээр нөлөө үргэлжилнэ. Хязгаарт цуваа нь <a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (c) дээр дүрсэлсэн тасралтгүй Фурьегийн интеграл руу нийлнэ.</p>
-<p>Үелэх бус дохиог шинжлэх аргыг танилцуулсан тул бид хөгжүүлэлтийнхээ эцсийн алхамыг хийнэ. Дараагийн хэсэгт дохио нь (<a href="#eq-19-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.26</span></a>)-г хэрэгжүүлэхэд шаардлагатай төрлийн тасралтгүй функцээр ховор тодорхойлогддог гэдгийг хүлээн зөвшөөрнө. Харин эдгээр өгөгдөл үргэлж салангид хэлбэртэй байдаг. Иймд бид одоо ийм салангид хэмжилтүүдийн Фурьегийн хувиргалтыг хэрхэн тооцоолохыг үзүүлнэ.</p>
+<p>Үелэх бус дохиог шинжлэх аргыг танилцуулсан тул бид хөгжүүлэлтийнхээ эцсийн алхамыг хийнэ. Дараагийн хэсэгт дохио нь (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>)-г хэрэгжүүлэхэд шаардлагатай төрлийн тасралтгүй функцээр ховор тодорхойлогддог гэдгийг хүлээн зөвшөөрнө. Харин эдгээр өгөгдөл үргэлж салангид хэлбэртэй байдаг. Иймд бид одоо ийм салангид хэмжилтүүдийн Фурьегийн хувиргалтыг хэрхэн тооцоолохыг үзүүлнэ.</p>
 </section>
 <section id="sec-19-5" class="level2" data-number="19.5">
 <h2 data-number="19.5" class="anchored" data-anchor-id="sec-19-5"><span class="header-section-number">19.5</span> Салангид Фурьегийн хувиргалт (DFT)</h2>
@@ -1389,9 +1385,7 @@ F_k = \sum_{n=0}^{N-1}f_n e^{-ik\omega_0 n} \qquad k = 0 \text{-ээс } N - 1 \
 f_n = \frac{1}{N}\sum_{k=0}^{N-1}F_k e^{ik\omega_0 n} \qquad n = 0 \text{-ээс } N - 1 \text{ хүртэл}
 \tag{19.28}\]</span></span></p>
 <p>энд <span class="math inline">\(\omega_0 = 2\pi/N\)</span>.</p>
-<ol start="3" class="example" type="1">
-<li>ба (<a href="#eq-19-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.28</span></a>) тэгшитгэлүүд нь (<a href="#eq-19-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.26</span></a>) ба (<a href="#eq-19-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.25</span></a>)-ын салангид аналогууд юм. Иймд тэдгээрийг салангид өгөгдлийн шууд ба урвуу Фурьегийн хувиргалтыг тооцоолоход ашиглаж болно.</li>
-</ol>
+<p>(<a href="#eq-19-27" class="quarto-xref"><span>19.27</span></a>) ба (<a href="#eq-19-28" class="quarto-xref"><span>19.28</span></a>) тэгшитгэлүүд нь (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>) ба (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>)-ын салангид аналогууд юм. Иймд тэдгээрийг салангид өгөгдлийн шууд ба урвуу Фурьегийн хувиргалтыг тооцоолоход ашиглаж болно.</p>
 <p>Цааш үргэлжлүүлэхийн өмнө DFT-ийн бусад хэд хэдэн талыг дурдах нь зүйтэй. Дохиогоос хэмжиж болох хамгийн өндөр давтамжийг <em>Найквистын давтамж</em> (Nyquist frequency) гэх бөгөөд энэ нь дээж авах давтамжийн хагас юм. Хамгийн богино дээж авах завсараас илүү хурдан тохиолдох үелэх өөрчлөлтийг илрүүлэх боломжгүй. Илрүүлж болох хамгийн бага давтамж нь нийт дээжийн уртын урвуу юм.</p>
 <p>Жишээ болгон <span class="math inline">\(f_s = 1000\)</span> Гц (өөрөөр хэлбэл секундэд 1000 дээж) дээж авах давтамжтайгаар 100 дээж (<span class="math inline">\(n = 100\)</span> дээж) авсан гэж үзье. Энэ нь дээж авах завсар</p>
 <p><span class="math display">\[
@@ -1438,11 +1432,11 @@ f_{min} = \frac{1}{0.16\ \text{с}} = 6.25\ \text{Гц}
 \]</span></p>
 <p>Иймд шинжилгээ нь үе нь <span class="math inline">\(1/25 = 0.04\)</span> с-ээс <span class="math inline">\(1/6.25 = 0.16\)</span> с хүртэлх дохиог илрүүлж чадах бөгөөд 12.5 ба 18.75 Гц-ийн дохиог хоёуланг нь илрүүлэх боломжтой.</p>
 </div>
-<p><strong>DFT-ийн компьютер алгоритм.</strong> (<a href="#eq-19-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.28</span></a>) дахь <span class="math inline">\(1/N\)</span> үржигдэхүүн нь зөвхөн масштабын коэффициент бөгөөд түүнийг (3) эсвэл (<a href="#eq-19-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.28</span></a>)-ын аль нэгд оруулж болох боловч хоёуланд нь биш гэдгийг анхаарна уу. Бидний компьютер алгоритмд эхний коэффициент <span class="math inline">\(F_0\)</span> (тасралтгүй коэффициент <span class="math inline">\(a_0\)</span>-ийн аналог) нь дээжүүдийн арифметик дундажтай тэнцүү байхын тулд үүнийг (3)-д шилжүүлнэ. Мөн комплекс хувьсагчийг дэмждэггүй хэлүүдэд хэрэгжүүлж болох алгоритм боловсруулахын тулд Эйлерийн адилтгалыг</p>
+<p><strong>DFT-ийн компьютер алгоритм.</strong> (<a href="#eq-19-28" class="quarto-xref"><span>19.28</span></a>) дахь <span class="math inline">\(1/N\)</span> үржигдэхүүн нь зөвхөн масштабын коэффициент бөгөөд түүнийг (<a href="#eq-19-27" class="quarto-xref"><span>19.27</span></a>) эсвэл (<a href="#eq-19-28" class="quarto-xref"><span>19.28</span></a>)-ын аль нэгд оруулж болох боловч хоёуланд нь биш гэдгийг анхаарна уу. Бидний компьютер алгоритмд эхний коэффициент <span class="math inline">\(F_0\)</span> (тасралтгүй коэффициент <span class="math inline">\(a_0\)</span>-ийн аналог) нь дээжүүдийн арифметик дундажтай тэнцүү байхын тулд үүнийг (<a href="#eq-19-27" class="quarto-xref"><span>19.27</span></a>)-д шилжүүлнэ. Мөн комплекс хувьсагчийг дэмждэггүй хэлүүдэд хэрэгжүүлж болох алгоритм боловсруулахын тулд Эйлерийн адилтгалыг</p>
 <p><span class="math display">\[
 e^{\pm ia} = \cos a \pm i\sin a
 \]</span></p>
-<p>ашиглан (3) ба (<a href="#eq-19-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.28</span></a>)-ыг дахин илэрхийлж болно:</p>
+<p>ашиглан (<a href="#eq-19-27" class="quarto-xref"><span>19.27</span></a>) ба (<a href="#eq-19-28" class="quarto-xref"><span>19.28</span></a>)-ыг дахин илэрхийлж болно:</p>
 <p><span id="eq-19-29"><span class="math display">\[
 F_k = \frac{1}{N}\sum_{n=0}^{N-1}\left[f_n\cos(k\omega_0 n) - i f_n\sin(k\omega_0 n)\right]
 \tag{19.29}\]</span></span></p>
@@ -1450,7 +1444,7 @@ F_k = \frac{1}{N}\sum_{n=0}^{N-1}\left[f_n\cos(k\omega_0 n) - i f_n\sin(k\omega_
 <p><span id="eq-19-30"><span class="math display">\[
 f_n = \sum_{k=0}^{N-1}\left[F_k\cos(k\omega_0 n) + iF_k\sin(k\omega_0 n)\right]
 \tag{19.30}\]</span></span></p>
-<p>(<a href="#eq-19-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.29</span></a>)-ийг хэрэгжүүлэх псевдокодыг <a href="#fig-19-12" class="quarto-xref">Зураг&nbsp;<span>19.12</span></a> дээр жагсаав. Энэ алгоритмыг DFT-ийг тооцоолох компьютерын програм болгон хөгжүүлж болно. Косинус функцийн шинжилгээний ийм програмын гаралтыг <a href="#fig-19-13" class="quarto-xref">Зураг&nbsp;<span>19.13</span></a> дээр жагсаав.</p>
+<p>(<a href="#eq-19-29" class="quarto-xref"><span>19.29</span></a>)-ийг хэрэгжүүлэх псевдокодыг <a href="#fig-19-12" class="quarto-xref">Зураг&nbsp;<span>19.12</span></a> дээр жагсаав. Энэ алгоритмыг DFT-ийг тооцоолох компьютерын програм болгон хөгжүүлж болно. Косинус функцийн шинжилгээний ийм програмын гаралтыг <a href="#fig-19-13" class="quarto-xref">Зураг&nbsp;<span>19.13</span></a> дээр жагсаав.</p>
 <div id="fig-19-12" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-19-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1521,7 +1515,7 @@ N = 2^M
 <p><span id="eq-19-32"><span class="math display">\[
 F_k = \sum_{n=0}^{N-1}f_n e^{-i(2\pi/N)nk} \qquad k = 0 \text{-ээс } N - 1 \text{ хүртэл}
 \tag{19.32}\]</span></span></p>
-<p>энд <span class="math inline">\(2\pi/N = \omega_0\)</span>. (<a href="#eq-19-32" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.32</span></a>)-ыг дараах байдлаар бас илэрхийлж болно:</p>
+<p>энд <span class="math inline">\(2\pi/N = \omega_0\)</span>. (<a href="#eq-19-32" class="quarto-xref"><span>19.32</span></a>)-ыг дараах байдлаар бас илэрхийлж болно:</p>
 <p><span class="math display">\[
 F_k = \sum_{n=0}^{N-1}f_n W^{nk}
 \]</span></p>
@@ -1529,7 +1523,7 @@ F_k = \sum_{n=0}^{N-1}f_n W^{nk}
 <p><span id="eq-19-33"><span class="math display">\[
 W = e^{-i(2\pi/N)}
 \tag{19.33}\]</span></span></p>
-<p>Одоо дээжийг хагасаар нь хувааж (<a href="#eq-19-32" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.32</span></a>)-ыг эхний ба сүүлийн <span class="math inline">\(N/2\)</span> цэгээр илэрхийлье:</p>
+<p>Одоо дээжийг хагасаар нь хувааж (<a href="#eq-19-32" class="quarto-xref"><span>19.32</span></a>)-ыг эхний ба сүүлийн <span class="math inline">\(N/2\)</span> цэгээр илэрхийлье:</p>
 <p><span class="math display">\[
 F_k = \sum_{n=0}^{(N/2)-1}f_n e^{-i(2\pi/N)kn} + \sum_{n=N/2}^{N-1}f_n e^{-i(2\pi/N)kn}
 \]</span></p>
@@ -1541,7 +1535,7 @@ F_k = \sum_{n=0}^{(N/2)-1}f_n e^{-i(2\pi/N)kn} + \sum_{m=0}^{(N/2)-1}f_{m+N/2}e^
 <p><span id="eq-19-34"><span class="math display">\[
 F_k = \sum_{n=0}^{(N/2)-1}\left(f_n + e^{-i\pi k}f_{n+N/2}\right)e^{-i2\pi kn/N}
 \tag{19.34}\]</span></span></p>
-<p>Дараа нь <span class="math inline">\(e^{-i\pi k} = (-1)^k\)</span> гэдгийг анхаарна. Иймд тэгш <span class="math inline">\(k\)</span>-ийн хувьд энэ нь 1, сондгой <span class="math inline">\(k\)</span>-ийн хувьд <span class="math inline">\(-1\)</span> байна. Иймд аргын дараагийн алхам нь (<a href="#eq-19-34" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.34</span></a>)-ийг <span class="math inline">\(k\)</span>-ийн тэгш ба сондгой утгуудаар салгах явдал юм. Тэгш утгын хувьд:</p>
+<p>Дараа нь <span class="math inline">\(e^{-i\pi k} = (-1)^k\)</span> гэдгийг анхаарна. Иймд тэгш <span class="math inline">\(k\)</span>-ийн хувьд энэ нь 1, сондгой <span class="math inline">\(k\)</span>-ийн хувьд <span class="math inline">\(-1\)</span> байна. Иймд аргын дараагийн алхам нь (<a href="#eq-19-34" class="quarto-xref"><span>19.34</span></a>)-ийг <span class="math inline">\(k\)</span>-ийн тэгш ба сондгой утгуудаар салгах явдал юм. Тэгш утгын хувьд:</p>
 <p><span class="math display">\[
 F_{2k} = \sum_{n=0}^{(N/2)-1}\left(f_n + f_{n+N/2}\right)e^{-i2\pi(2k)n/N} = \sum_{n=0}^{(N/2)-1}\left(f_n + f_{n+N/2}\right)e^{-i2\pi kn/(N/2)}
 \]</span></p>
@@ -1553,7 +1547,7 @@ F_{2k+1} &amp;= \sum_{n=0}^{(N/2)-1}\left(f_n - f_{n+N/2}\right)e^{-i2\pi(2k+1)n
 \end{aligned}
 \]</span></p>
 <p>энд <span class="math inline">\(k = 0, 1, 2, \dots, (N/2) - 1\)</span>.</p>
-<p>Эдгээр тэгшитгэлийг (<a href="#eq-19-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.33</span></a>)-аар бас илэрхийлж болно. Тэгш утгын хувьд:</p>
+<p>Эдгээр тэгшитгэлийг (<a href="#eq-19-33" class="quarto-xref"><span>19.33</span></a>)-аар бас илэрхийлж болно. Тэгш утгын хувьд:</p>
 <p><span class="math display">\[
 F_{2k} = \sum_{n=0}^{(N/2)-1}\left(f_n + f_{n+N/2}\right)W^{2kn}
 \]</span></p>
@@ -1589,7 +1583,7 @@ F_{2k+1} &amp;= H_k
 </figcaption>
 </figure>
 </div>
-<p>Одоо энэхүү “хуваа ба эзэмш” арга нь хоёр дахь шатанд давтагдаж болох нь ойлгомжтой. Иймд (<a href="#eq-19-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.35</span></a>) ба (<a href="#eq-19-36" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.36</span></a>)-ийн эхний ба сүүлийн <span class="math inline">\(N/4\)</span> цэгээс бүрдэх дөрвөн <span class="math inline">\(N/4\)</span> дарааллын <span class="math inline">\((N/4)\)</span> цэгийн DFT-үүдийг тооцоолж болно.</p>
+<p>Одоо энэхүү “хуваа ба эзэмш” арга нь хоёр дахь шатанд давтагдаж болох нь ойлгомжтой. Иймд (<a href="#eq-19-35" class="quarto-xref"><span>19.35</span></a>) ба (<a href="#eq-19-36" class="quarto-xref"><span>19.36</span></a>)-ийн эхний ба сүүлийн <span class="math inline">\(N/4\)</span> цэгээс бүрдэх дөрвөн <span class="math inline">\(N/4\)</span> дарааллын <span class="math inline">\((N/4)\)</span> цэгийн DFT-үүдийг тооцоолж болно.</p>
 <p>Стратегийг зайлшгүй төгсгөл хүртэл, өөрөөр хэлбэл <span class="math inline">\(N/2\)</span> хоёр цэгийн DFT тооцоолох хүртэл үргэлжлүүлнэ (<a href="#fig-19-16" class="quarto-xref">Зураг&nbsp;<span>19.16</span></a>). Бүх тооцооллын нийт үйлдлийн тоо <span class="math inline">\(N\log_2 N\)</span> эрэмбийн байна. Энэ хэмжээний хөдөлмөр ба стандарт DFT-ийн (<a href="#fig-19-14" class="quarto-xref">Зураг&nbsp;<span>19.14</span></a>) хөдөлмөрийн ялгаа нь FFT яагаад ийм чухал болохыг харуулна.</p>
 <div id="fig-19-16" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1623,7 +1617,7 @@ imaginary(0) = temporary</code></pre>
 </figcaption>
 </figure>
 </div>
-<p>FFT-ийн псевдокодыг <a href="#fig-19-18" class="quarto-xref">Зураг&nbsp;<span>19.18</span></a> дээр жагсаав. Эхний хэсэг нь үндсэндээ <a href="#fig-19-16" class="quarto-xref">Зураг&nbsp;<span>19.16</span></a><span></span>-д илэрхийлсэн тооцоололыг хэрэгжүүлэх гурван үүрлэсэн давталтаас бүрдэнэ. Бодит утгатай өгөгдлийг эхэндээ <code>x</code> массивт хадгалдаг гэдгийг анхаарна уу. Мөн гадна давталт нь урсгалын графикийн <span class="math inline">\(M\)</span> шатаар <a href="#eq-19-31" class="quarto-xref">(&nbsp;<span>19.31</span></a> явдаг гэдгийг анхаарна уу.</p>
+<p>FFT-ийн псевдокодыг <a href="#fig-19-18" class="quarto-xref">Зураг&nbsp;<span>19.18</span></a> дээр жагсаав. Эхний хэсэг нь үндсэндээ <a href="#fig-19-16" class="quarto-xref">Зураг&nbsp;<span>19.16</span></a><span></span>-д илэрхийлсэн тооцоололыг хэрэгжүүлэх гурван үүрлэсэн давталтаас бүрдэнэ. Бодит утгатай өгөгдлийг эхэндээ <code>x</code> массивт хадгалдаг гэдгийг анхаарна уу. Мөн гадна давталт нь урсгалын графикийн <span class="math inline">\(M\)</span> шатаар (<a href="#eq-19-31" class="quarto-xref"><span>19.31</span></a>)-ийг санана уу явдаг гэдгийг анхаарна уу.</p>
 <p>Энэ эхний хэсгийг гүйцэтгэсний дараа DFT тооцоологдсон байх боловч эмх замбараагүй дарааллаар (<a href="#fig-19-16" class="quarto-xref">Зураг&nbsp;<span>19.16</span></a><span></span>-ийн баруун талыг үз). Эдгээр Фурьегийн коэффициентүүдийг <em>битийн урвуулалт</em> (bit reversal) гэдэг процедураар эмх цэгцэнд оруулж болно. Хэрэв 0-ээс 7 хүртэлх дэд тэмдэглэгээг хоёртын системээр илэрхийлбэл эдгээр битүүдийг урвуулснаар зөв дарааллыг гаргаж болно (<a href="#fig-19-19" class="quarto-xref">Зураг&nbsp;<span>19.19</span></a>). Алгоритмын хоёр дахь хэсэг энэ процедурыг хэрэгжүүлнэ.</p>
 <div id="fig-19-18" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1941,7 +1935,7 @@ y = a_0 z_0 + a_1 z_1 + a_2 z_2 + \cdots + a_m z_m + e
 U = \alpha S^{\beta} R^{\gamma}
 \]</span></p>
 <p>энд <span class="math inline">\(\alpha\)</span>, <span class="math inline">\(\beta\)</span>, <span class="math inline">\(\gamma\)</span> нь эмпирик аргаар гаргасан коэффициентүүд. Мөн <span class="math inline">\(\beta\)</span> ба <span class="math inline">\(\gamma\)</span> нь ойролцоогоор 0.5 ба 0.667 утгатай байх ёстой гэж үзэх онолын үндэслэл бий. Эдгээр өгөгдлийг Excel-ээр тохируулж, регрессийн тооцоолол загварын коэффициентүүдийн хүлээгдэж буй утгатай зөрчилдөж байгаа эсэхийг үнэл.</p>
-<p><strong>Бодолт.</strong> Чадлын загварын логарифмыг эхлээд (<a href="17.html#eq-17-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.23</span></a>)-ын шугаман хэлбэрт шилжүүлэхэд ашиглана:</p>
+<p><strong>Бодолт.</strong> Чадлын загварын логарифмыг эхлээд (<a href="17.html#eq-17-23" class="quarto-xref"><span>17.23</span></a>)-ын шугаман хэлбэрт шилжүүлэхэд ашиглана:</p>
 <p><span class="math display">\[
 \log U = \log\alpha + \beta\log S + \gamma\log R
 \]</span></p>
@@ -2095,7 +2089,7 @@ U = 33.3\,S^{0.433}R^{0.733}
 <p><span class="math display">\[
 \bar{f}(x) = \frac{\int_0^x f(x)\,dx}{x}
 \]</span></p>
-<p>Энэ хамаарлыг ашиглан (<a href="#eq-19-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.13</span></a>)-ийн үр дүнг баталгаажуул.</p>
+<p>Энэ хамаарлыг ашиглан (<a href="#eq-19-13" class="quarto-xref"><span>19.13</span></a>)-ийн үр дүнг баталгаажуул.</p>
 <p><strong>19.2</strong> Аризона мужийн Тусон хотын нарны цацрагийг дараах байдлаар хүснэгтэд оруулсан:</p>
 <table class="caption-top table">
 <colgroup>
@@ -2149,7 +2143,7 @@ U = 33.3\,S^{0.433}R^{0.733}
 </tbody>
 </table>
 <p>Сар бүрийг 30 хоногтой гэж үзээд эдгээр өгөгдөлд синусоид тохируул. Гарсан тэгшитгэлээр 8-р сарын дунд үеийн цацрагийг таамагла.</p>
-<p><strong>19.3</strong> Реактор дахь pH нь өдрийн турш синусоид хэлбэрээр өөрчлөгддөг. Хамгийн бага квадратын регрессийг ашиглан (<a href="#eq-19-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>19.11</span></a>)-ийг дараах өгөгдөлд тохируул. Тохируулгаа ашиглан pH-ийн дундаж, далайц ба хамгийн их pH-ийн цагийг тодорхойл. Үе нь 24 цаг гэдгийг анхаарна уу.</p>
+<p><strong>19.3</strong> Реактор дахь pH нь өдрийн турш синусоид хэлбэрээр өөрчлөгддөг. Хамгийн бага квадратын регрессийг ашиглан (<a href="#eq-19-11" class="quarto-xref"><span>19.11</span></a>)-ийг дараах өгөгдөлд тохируул. Тохируулгаа ашиглан pH-ийн дундаж, далайц ба хамгийн их pH-ийн цагийг тодорхойл. Үе нь 24 цаг гэдгийг анхаарна уу.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">

@@ -924,9 +924,10 @@ v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
 ax^2 + bx + c = 0
 \]</span></p>
 <p>язгууруудыг квадрат тэгшитгэлийн томьёогоор тодорхойлж болно:</p>
-<p><span id="eq-e2-1-1"><span class="math display">\[
+<p><span class="math display">\[
 \begin{matrix} x_1 \\ x_2 \end{matrix} = \frac{-b \pm \sqrt{|b^2 - 4ac|}}{2a}
-\tag{2.1}\]</span></span></p>
+\tag{E2.1.1}
+\]</span></p>
 <p>Дараах үйлдлүүдийг гүйцэтгэх алгоритм зохио:</p>
 <ol type="1">
 <li>Хэрэглэгчээс <span class="math inline">\(a, b\)</span>, ба <span class="math inline">\(c\)</span> коэффициентүүдийг оруулахыг хүснэ.</li>
@@ -948,7 +949,7 @@ ENDDO</code></pre>
 <p>Нөхцөл худал байх хугацаанд квадрат тэгшитгэлийн томьёог давтан хэрэгжүүлэхийн тулд <code>DOEXIT</code> бүтцийг ашигласан. Нөхцөл нь <code>response</code> хэмээх тэмдэгт хувьсагчийн утгаас хамаарна. Хэрэв <code>response</code> нь <code>'yes'</code>-тэй тэнцүү бол тооцоолол хийгдэнэ. Хэрэв үгүй буюу <code>response = 'no'</code> бол давталт дуусна. Ийнхүү хэрэглэгч <code>response</code>-д утга оруулах замаар давталтыг дуусгах эсэхийг удирдана.</p>
 <p>Хэдийгээр дээрх алгоритм зарим тохиолдолд ажиллах боловч бүрэн найдвартай биш юм. Коэффициентүүдийн утгаас хамааран алгоритм ажиллахгүй байж болно. Дараах тохиолдлууд үүсэж болно:</p>
 <ul>
-<li>Хэрэв <span class="math inline">\(a = 0\)</span> бол тэгд хуваах учраас шууд алдаа гарна. Үнэндээ <a href="#eq-e2-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>2.1</span></a> тэгшитгэлийг нягтлан харвал хоёр өөр тохиолдол үүснэ:
+<li>Хэрэв <span class="math inline">\(a = 0\)</span> бол тэгд хуваах учраас шууд алдаа гарна. Үнэндээ (E2.1.1) тэгшитгэлийг нягтлан харвал хоёр өөр тохиолдол үүснэ:
 <ul>
 <li>Хэрэв <span class="math inline">\(b \ne 0\)</span> бол тэгшитгэл нь <span class="math inline">\(-c/b\)</span> гэсэн нэг бодит язгууртай шугаман тэгшитгэл болно.</li>
 <li>Хэрэв <span class="math inline">\(b = 0\)</span> бол шийд байхгүй. Өөрөөр хэлбэл, бодлого тривиал байна.</li>
@@ -990,9 +991,9 @@ ENDDO</code></pre>
 <p>Өмнөх жишээний хандлагыг шүхэрчний бодлогын алгоритм зохиоход ашиглаж болно. Хугацаа болон хурдны анхны нөхцөл өгөгдсөн үед энэ бодлого нь дараах томьёог давтан бодохтой холбоотой байсныг санаарай:</p>
 <p><span id="eq-2-1"><span class="math display">\[
 v_{i+1} = v_i + \frac{dv_i}{dt}\Delta t
-\tag{2.2}\]</span></span></p>
+\tag{2.1}\]</span></span></p>
 <p>Мөн хэрэв бид сайн нарийвчлал гарган авахыг хүсвэл жижиг алхмууд ашиглах шаардлагатайг санаарай. Тиймээс бид томьёог эхний хугацаанаас эцсийн хугацаа хүртэл давтан хэрэглэхийг хүснэ. Иймд бодлогыг бодох алгоритм нь давталт дээр суурилах болно.</p>
-<p>Жишээлбэл, бид тооцооллыг <span class="math inline">\(t = 0\)</span>-ээс эхлүүлж, <span class="math inline">\(\Delta t = 0.5\ \text{с}\)</span> хугацааны алхам ашиглан <span class="math inline">\(t = 4\ \text{с}\)</span> үеийн хурдыг таамаглахыг хүссэн гэж үзье. Тиймээс бид <a href="#eq-2-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>2.2</span></a> тэгшитгэлийг найман удаа хэрэглэх шаардлагатай болно, өөрөөр хэлбэл:</p>
+<p>Жишээлбэл, бид тооцооллыг <span class="math inline">\(t = 0\)</span>-ээс эхлүүлж, <span class="math inline">\(\Delta t = 0.5\ \text{с}\)</span> хугацааны алхам ашиглан <span class="math inline">\(t = 4\ \text{с}\)</span> үеийн хурдыг таамаглахыг хүссэн гэж үзье. Тиймээс бид (<a href="#eq-2-1" class="quarto-xref"><span>2.1</span></a>) тэгшитгэлийг найман удаа хэрэглэх шаардлагатай болно, өөрөөр хэлбэл:</p>
 <p><span class="math display">\[
 n = \frac{4}{0.5} = 8
 \]</span></p>
@@ -1067,7 +1068,7 @@ DISPLAY v</code></pre>
 </figure>
 </div>
 <p>Тоон утгыг тооцоолох макро программ бичихээсээ өмнө бид параметрийн утгуудад нэр оноож өгснөөр дараагийн ажлаа хөнгөвчилж чадна. Үүнийг хийхийн тулд <code>A3:B5</code> нүднүүдийг сонгоно (үүнийг хийх хамгийн хялбар арга бол хулганаа A3 дээр аваачаад зүүн товчийг дарсан чигээрээ B5 хүртэл чирэх юм). Дараа нь <strong>Formulas</strong> таб руу орж, <strong>Defined Names</strong> бүлгээс <strong>Create from Selection</strong> дээр дарна. Ингэхэд <strong>Create Names from Selection</strong> харилцах цонх нээгдэх ба <strong>Left column</strong> хайрцаг автоматаар сонгогдсон байх ёстой. Дараа нь <strong>OK</strong> дарж нэрнүүдийг үүсгэнэ. Энэ нь зөв ажилласан эсэхийг шалгахын тулд B3 нүдийг сонгоод нэрийн хайрцагт (цэсний мөрийн яг доор хуудасны зүүн талд байрлах) “m” гэсэн нэршил гарч байгаа эсэхийг шалгаарай.</p>
-<p>C8 нүд рүү шилжиж, аналитик шийдийг (<a href="1.html#eq-1-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.9</span></a>) оруулна:</p>
+<p>C8 нүд рүү шилжиж, аналитик шийдийг (<a href="1.html#eq-1-9" class="quarto-xref"><span>1.9</span></a>) оруулна:</p>
 <pre class="excel"><code>=9.81*m/cd*(1-exp(-cd/m*A8))</code></pre>
 <p>Энэ томьёог оруулахад C8 нүдэнд <code>0</code> гэсэн утга гарч ирэх ёстой. Дараа нь томьёог C9 нүд рүү доош хуулбал <code>16.405</code> м/с гэсэн утга гарна.</p>
 <p>Дээрх бүхэн нь Excel-ийн стандарт хэрэглээний жишээ юм. Жишээлбэл, энэ үед та параметрийн утгуудыг өөрчилж, аналитик шийд хэрхэн өөрчлөгдөхийг харж болно.</p>
@@ -1211,36 +1212,63 @@ velocity (m/s):
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="va">yy</span> <span class="op">=</span> <span class="va">euler</span>(<span class="va">dt</span><span class="op">,</span><span class="va">ti</span><span class="op">,</span><span class="va">tf</span><span class="op">,</span><span class="va">yi</span><span class="op">,</span><span class="va">m</span><span class="op">,</span><span class="va">cd</span>)</span>
 <span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a><span class="va">t</span> <span class="op">=</span> <span class="va">ti</span><span class="op">;</span></span>
 <span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a><span class="va">y</span> <span class="op">=</span> <span class="va">yi</span><span class="op">;</span></span>
-<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="va">h</span> <span class="op">=</span> <span class="va">dt</span><span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<!-- АНХААР: 2.5 хэсгийн төгсгөл (euler функцийн үргэлжлэл) болон 2.6 Mathcad хэсгийн эхлэл бүхий 1 хуудас алгасагдсан байна -->
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="va">h</span> <span class="op">=</span> <span class="va">dt</span><span class="op">;</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a><span class="kw">while</span> (<span class="fl">1</span>)</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>  <span class="kw">if</span> <span class="va">t</span> <span class="op">+</span> <span class="va">dt</span> <span class="op">&gt;</span> <span class="va">tf</span></span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>    <span class="va">h</span> <span class="op">=</span> <span class="va">tf</span> <span class="op">-</span> <span class="va">t</span><span class="op">;</span></span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>  <span class="kw">end</span></span>
+<span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>  <span class="va">dydt</span> <span class="op">=</span> <span class="va">dy</span>(<span class="va">t</span><span class="op">,</span> <span class="va">y</span><span class="op">,</span> <span class="va">m</span><span class="op">,</span> <span class="va">cd</span>)<span class="op">;</span></span>
+<span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a>  <span class="va">y</span> <span class="op">=</span> <span class="va">y</span> <span class="op">+</span> <span class="va">dydt</span> <span class="op">*</span> <span class="va">h</span><span class="op">;</span></span>
+<span id="cb24-11"><a href="#cb24-11" aria-hidden="true" tabindex="-1"></a>  <span class="va">t</span> <span class="op">=</span> <span class="va">t</span> <span class="op">+</span> <span class="va">h</span><span class="op">;</span></span>
+<span id="cb24-12"><a href="#cb24-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">if</span> <span class="va">t</span> <span class="op">&gt;=</span> <span class="va">tf</span><span class="op">,</span> <span class="kw">break</span><span class="op">,</span> <span class="kw">end</span></span>
+<span id="cb24-13"><a href="#cb24-13" aria-hidden="true" tabindex="-1"></a><span class="kw">end</span></span>
+<span id="cb24-14"><a href="#cb24-14" aria-hidden="true" tabindex="-1"></a><span class="va">yy</span> <span class="op">=</span> <span class="va">y</span><span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Энэ файлыг <code>euler.m</code> нэрээр хадгалаад, дараа нь уламжлалыг тооцоолох өөр M-файл үүсгэнэ:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="va">dydt</span> <span class="op">=</span> <span class="va">dy</span>(<span class="va">t</span><span class="op">,</span> <span class="va">v</span><span class="op">,</span> <span class="va">m</span><span class="op">,</span> <span class="va">cd</span>)</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="va">g</span> <span class="op">=</span> <span class="fl">9.81</span><span class="op">;</span></span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="va">dydt</span> <span class="op">=</span> <span class="va">g</span> <span class="op">-</span> (<span class="va">cd</span> <span class="op">/</span> <span class="va">m</span>) <span class="op">*</span> <span class="va">v</span><span class="op">;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Энэ файлыг <code>dy.m</code> нэрээр хадгалаад командын горим руу буцна. Функцийг дуудаж үр дүнг харахын тулд дараах командуудыг бичнэ:</p>
+<pre class="text"><code>&gt;&gt; m=68.1;
+&gt;&gt; cd=12.5;
+&gt;&gt; ti=0;
+&gt;&gt; tf=2.;
+&gt;&gt; vi=0;
+&gt;&gt; dt=0.1;
+&gt;&gt; euler(dt,ti,tf,vi,m,cd)</code></pre>
+<p>Сүүлийн командыг оруулахад хариу дараах байдлаар харагдана:</p>
+<pre class="text"><code>ans =
+16.5478</code></pre>
+<p>MATLAB-ийн орчин ба M-файл программчлалын хэлний хослол нь инженерийн бодлого бодоход үнэхээр шинэ боломжийн ертөнцийг нээж өгдөг. Дараагийн бүлгүүдэд үүнийг хэрхэн хэрэгжүүлэхийг харуулна.</p>
 </section>
 <section id="sec-2-6" class="level2" data-number="2.6">
 <h2 data-number="2.6" class="anchored" data-anchor-id="sec-2-6"><span class="header-section-number">2.6</span> Mathcad</h2>
+<p>Mathcad нь Excel зэрэг электрон хүснэгт ба тэмдэглэлийн дэвтэр хоёрын завсрыг холбохыг зорьсон программ юм. Үүнийг MIT-ийн Allen Razdow боловсруулсан бөгөөд тэрээр Mathsoft, Inc.-ийг хамтран үүсгэн байгуулсан. Mathsoft анхны арилжааны хувилбарыг 1986 онд гаргасан. Одоо Mathsoft нь Parametric Technology Corporation (PTC)-ийн нэг хэсэг бөгөөд Mathcad-ийн хамгийн сүүлийн хувилбар нь 15 юм.</p>
+<p>Mathcad нь инженер, эрдэмтдэд математик, өгөгдөл боловсруулалт, график зэрэг түгээмэл даалгавруудыг гүйцэтгэх боломжийг олгодог интерактив тэмдэглэлийн дэвтэр юм. Мэдээлэл ба тэгшитгэлийг цаасан хуудастай адил “цагаан самбар” хэлбэрийн орчинд оруулна. Программчлалын хэрэгсэл эсвэл электрон хүснэгтээс ялгаатай нь Mathcad-ийн интерфэйс нь гарны товчлуур эсвэл цэсийн палитрын товшилтоор математикийн ердийн тэмдэглэгээг хүлээн авч харуулдаг тул программчлал огт шаардлагагүй. Ажлын хуудсын тооцоолол нь шууд ажилладаг тул оролт эсвэл тэгшитгэлийг өөрчлөх ганц товчлуурын дарилтаар шинэчлэгдсэн үр дүн нэн даруй гарна.</p>
 <p>Mathcad нь тоон эсвэл симбол горимын аль алинд нь даалгавар гүйцэтгэж чаддаг. Тоон горимд Mathcad-ийн функц, операторууд нь тоон хариу өгдөг бол симбол горимд үр дүн нь ерөнхий илэрхийлэл эсвэл тэгшитгэл хэлбэрээр гардаг. Иж бүрэн симбол математикийн багц болох Maple V нь симбол горимын үндэс болдог бөгөөд 1993 онд Mathcad-д нэгтгэгдсэн.</p>
 <p>Mathcad нь энэ номд авч үзэх олон тоон аргыг хялбархан хэрэгжүүлэх боломжийг олгодог олон төрлийн функц, операторуудтай. Эдгээрийг дараагийн бүлгүүдэд дэлгэрэнгүй тайлбарлана. Хэрэв та Mathcad-ийг сайн мэдэхгүй бол Хавсралт C-д энэхүү хүчирхэг программ хангамжийг ашиглах анхан шатны гарын авлага бий.</p>
 </section>
 <section id="sec-2-7" class="level2" data-number="2.7">
 <h2 data-number="2.7" class="anchored" data-anchor-id="sec-2-7"><span class="header-section-number">2.7</span> Бусад хэлнүүд ба сангууд</h2>
 <p><a href="#sec-2-4" class="quarto-xref"><span>Хэсэг 2.4</span></a> болон <a href="#sec-2-5" class="quarto-xref"><span>Хэсэг 2.5</span></a> хэсэгт бид псевдокод хэлбэрээр илэрхийлсэн алгоритмаас Эйлерийн аргын Excel болон MATLAB функцийн процедуруудыг хэрхэн хөгжүүлж болохыг харуулсан. Үүнтэй төстэй функцүүдийг Fortran 90 болон C++ зэрэг дээд түвшний хэл дээр бичиж болно гэдгийг та ойлгох хэрэгтэй. Жишээлбэл, Эйлерийн аргын Fortran 90 функц нь:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="sourceCode fortran code-with-copy"><code class="sourceCode fortranfixed"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="kw">Function</span> Euler(dt, ti, tf, yi, m, cd)</span>
-<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="dt">REAL</span> dt, ti, tf, yi, m, cd</span>
-<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Real</span> h, t, y, dydt</span>
-<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a>t <span class="kw">=</span> ti</span>
-<span id="cb25-7"><a href="#cb25-7" aria-hidden="true" tabindex="-1"></a>y <span class="kw">=</span> yi</span>
-<span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>h <span class="kw">=</span> dt</span>
-<span id="cb25-9"><a href="#cb25-9" aria-hidden="true" tabindex="-1"></a><span class="kw">Do</span></span>
-<span id="cb25-10"><a href="#cb25-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">If</span> (t <span class="kw">+</span> dt <span class="op">&gt;</span> tf) <span class="kw">Then</span></span>
-<span id="cb25-11"><a href="#cb25-11" aria-hidden="true" tabindex="-1"></a>    h <span class="kw">=</span> tf <span class="kw">-</span> t</span>
-<span id="cb25-12"><a href="#cb25-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">End If</span></span>
-<span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a>  dydt <span class="kw">=</span> dy(t, y, m, cd)</span>
-<span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a>  y <span class="kw">=</span> y <span class="kw">+</span> dydt <span class="kw">*</span> h</span>
-<span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a>  t <span class="kw">=</span> t <span class="kw">+</span> h</span>
-<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a>  <span class="kw">If</span> (t <span class="op">&gt;=</span> tf) <span class="kw">Exit</span></span>
-<span id="cb25-17"><a href="#cb25-17" aria-hidden="true" tabindex="-1"></a><span class="kw">End Do</span></span>
-<span id="cb25-18"><a href="#cb25-18" aria-hidden="true" tabindex="-1"></a>Euler <span class="kw">=</span> y</span>
-<span id="cb25-19"><a href="#cb25-19" aria-hidden="true" tabindex="-1"></a><span class="kw">End Function</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="sourceCode fortran code-with-copy"><code class="sourceCode fortranfixed"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="kw">Function</span> Euler(dt, ti, tf, yi, m, cd)</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a><span class="dt">REAL</span> dt, ti, tf, yi, m, cd</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a><span class="dt">Real</span> h, t, y, dydt</span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>t <span class="kw">=</span> ti</span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>y <span class="kw">=</span> yi</span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>h <span class="kw">=</span> dt</span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a><span class="kw">Do</span></span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>  <span class="kw">If</span> (t <span class="kw">+</span> dt <span class="op">&gt;</span> tf) <span class="kw">Then</span></span>
+<span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a>    h <span class="kw">=</span> tf <span class="kw">-</span> t</span>
+<span id="cb28-12"><a href="#cb28-12" aria-hidden="true" tabindex="-1"></a>  <span class="kw">End If</span></span>
+<span id="cb28-13"><a href="#cb28-13" aria-hidden="true" tabindex="-1"></a>  dydt <span class="kw">=</span> dy(t, y, m, cd)</span>
+<span id="cb28-14"><a href="#cb28-14" aria-hidden="true" tabindex="-1"></a>  y <span class="kw">=</span> y <span class="kw">+</span> dydt <span class="kw">*</span> h</span>
+<span id="cb28-15"><a href="#cb28-15" aria-hidden="true" tabindex="-1"></a>  t <span class="kw">=</span> t <span class="kw">+</span> h</span>
+<span id="cb28-16"><a href="#cb28-16" aria-hidden="true" tabindex="-1"></a>  <span class="kw">If</span> (t <span class="op">&gt;=</span> tf) <span class="kw">Exit</span></span>
+<span id="cb28-17"><a href="#cb28-17" aria-hidden="true" tabindex="-1"></a><span class="kw">End Do</span></span>
+<span id="cb28-18"><a href="#cb28-18" aria-hidden="true" tabindex="-1"></a>Euler <span class="kw">=</span> y</span>
+<span id="cb28-19"><a href="#cb28-19" aria-hidden="true" tabindex="-1"></a><span class="kw">End Function</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>C хэлний хувьд үр дүн нь MATLAB функцтэй тун төстэй харагдах болно. Гол санаа нь сайн бүтэцлэгдсэн алгоритмыг нэгэнт псевдокод хэлбэрээр боловсруулсан бол түүнийг төрөл бүрийн программчлалын орчинд хялбархан хэрэгжүүлж болно гэдэгт оршино.</p>
 <p>Энэ номд бидний баримтлах хандлага бол танд псевдокод хэлбэрээр бичсэн сайн бүтэцлэгдсэн процедуруудыг өгөх явдал юм. Энэхүү алгоритмуудын цуглуулга нь олон төрлийн программ хангамжийн хэрэгсэл, программчлалын хэл дээр тодорхой тоон даалгавруудыг гүйцэтгэхэд ашиглаж болох тоон санг бүрдүүлнэ.</p>
 <p>Өөрийн бичсэн программуудаас гадна арилжааны программчлалын сангууд олон ашигтай тоон процедур агуулдаг гэдгийг мэдэж байх хэрэгтэй. Жишээлбэл, <em>Numerical Recipe</em> сан нь Fortran болон C хэл дээр бичигдсэн өргөн хүрээний алгоритмуудыг багтаадаг.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Эдгээр процедурыг ном <span class="citation" data-cites="press2007">(жишээлбэл, <a href="biblio.html#ref-press2007" role="doc-biblioref">Press et al. 2007</a>)</span> болон цахим хэлбэрийн аль алинаар нь тайлбарласан байдаг.</p>
@@ -1536,7 +1564,7 @@ v(t) = \begin{cases}
 <p><span class="math inline">\(t\)</span>-ийн функцээр <span class="math inline">\(v\)</span>-г тооцоолох сайн бүтэцлэгдсэн функц боловсруул. Дараа нь энэ функцийг ашиглан <span class="math inline">\(t = -5\)</span>-аас <span class="math inline">\(50\)</span> хүртэл <span class="math inline">\(0.5\)</span> алхамтайгаар <span class="math inline">\(v\)</span>-ийн <span class="math inline">\(t\)</span>-ээс хамаарах хүснэгтийг үүсгэ.</p>
 <p><strong>2.19</strong> Жилд өнгөрсөн хоногийн тоог тодорхойлох сайн бүтэцлэгдсэн функц боловсруул. Функцэд гурван утга дамжуулна: <code>mo</code> = сар (1–12), <code>da</code> = өдөр (1–31), болон <code>leap</code> = (энгийн жил бол 0, өндөр жил бол 1). Үүнийг 1999 оны 1-р сарын 1; 2000 оны 2-р сарын 29; 2001 оны 3-р сарын 1; 2002 оны 6-р сарын 21; болон 2004 оны 12-р сарын 31-ний өдрүүдээр шалга. <em>Зөвлөмж:</em> Үүнийг хийх сайхан арга бол <code>for</code> болон <code>switch</code> бүтцүүдийг хослуулах юм.</p>
 <p><strong>2.20</strong> Жилд өнгөрсөн хоногийн тоог тодорхойлох сайн бүтэцлэгдсэн функц боловсруул. Функцийн эхний мөр дараах байдлаар бичигдэнэ:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="va">nd</span> <span class="op">=</span> <span class="va">days</span>(<span class="va">mo</span><span class="op">,</span> <span class="va">da</span><span class="op">,</span> <span class="va">year</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="va">nd</span> <span class="op">=</span> <span class="va">days</span>(<span class="va">mo</span><span class="op">,</span> <span class="va">da</span><span class="op">,</span> <span class="va">year</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>үүнд <code>mo</code> = сар (1–12), <code>da</code> = өдөр (1–31), болон <code>year</code> = жил. Үүнийг 1999 оны 1-р сарын 1; 2000 оны 2-р сарын 29; 2001 оны 3-р сарын 1; 2002 оны 6-р сарын 21; болон 2004 оны 12-р сарын 31-ний өдрүүдээр шалга.</p>
 <p><strong>2.21</strong> Тэгш өнцөгт задгай суваг дахь усны хурдыг тооцоолоход Маннингийн тэгшитгэлийг ашиглаж болно:</p>
 <p><span class="math display">\[

@@ -787,12 +787,12 @@ V\frac{\partial c}{\partial t} = Qc(x) - Q\left[c(x) + \frac{\partial c}{\partia
 <p><span id="eq-32-2"><span class="math display">\[
 \text{Урсгал} = -D\frac{\partial c}{\partial x}
 \tag{32.2}\]</span></span></p>
-<p>Энэ нь Фурьегийн дулаан дамжуулалтын хуультай <a href="29.html#eq-29-4" class="quarto-xref">(&nbsp;<span>29.4</span></a> шууд аналоги юм. Үүнд турбулент холилт нь массыг өндөр концентрацитай мужаас бага концентрацитай муж руу шилжүүлэх хандлагатай гэж заасан байна. Иймд <span class="math inline">\(D\)</span> параметр нь турбулент холилтын хэмжээг тусгана.</p>
-<p><span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span>-ийг тэг рүү тэмүүлбэл (<a href="#eq-32-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.1</span></a>) нь:</p>
+<p>Энэ нь Фурьегийн дулаан дамжуулалтын хуультай (<a href="29.html#eq-29-4" class="quarto-xref"><span>29.4</span></a>)-ийг санана уу шууд аналоги юм. Үүнд турбулент холилт нь массыг өндөр концентрацитай мужаас бага концентрацитай муж руу шилжүүлэх хандлагатай гэж заасан байна. Иймд <span class="math inline">\(D\)</span> параметр нь турбулент холилтын хэмжээг тусгана.</p>
+<p><span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span>-ийг тэг рүү тэмүүлбэл (<a href="#eq-32-1" class="quarto-xref"><span>32.1</span></a>) нь:</p>
 <p><span id="eq-32-3"><span class="math display">\[
 \frac{\partial c}{\partial t} = D\frac{\partial^2 c}{\partial x^2} - U\frac{\partial c}{\partial x} - kc
 \tag{32.3}\]</span></span></p>
-<p>болно, энд <span class="math inline">\(U = Q/A_c\)</span> нь савгаар урсаж буй усны хурд. Иймд <a href="#fig-32-1" class="quarto-xref">Зураг&nbsp;<span>32.1</span></a><span></span>-ийн массын балансыг одоо параболик тухайн уламжлалт дифференциал тэгшитгэл хэлбэрээр илэрхийлэв. (<a href="#eq-32-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.3</span></a>)-ыг заримдаа нэгдүгээр эрэмбийн урвалтай <em>конвекц–диффузын тэгшитгэл</em> гэж нэрлэдэг. Тогтвортой төлөвд энэ нь хоёрдугаар эрэмбийн ЖДТ болж хялбарчлагдана:</p>
+<p>болно, энд <span class="math inline">\(U = Q/A_c\)</span> нь савгаар урсаж буй усны хурд. Иймд <a href="#fig-32-1" class="quarto-xref">Зураг&nbsp;<span>32.1</span></a><span></span>-ийн массын балансыг одоо параболик тухайн уламжлалт дифференциал тэгшитгэл хэлбэрээр илэрхийлэв. (<a href="#eq-32-3" class="quarto-xref"><span>32.3</span></a>)-ыг заримдаа нэгдүгээр эрэмбийн урвалтай <em>конвекц–диффузын тэгшитгэл</em> гэж нэрлэдэг. Тогтвортой төлөвд энэ нь хоёрдугаар эрэмбийн ЖДТ болж хялбарчлагдана:</p>
 <p><span id="eq-32-4"><span class="math display">\[
 0 = D\frac{d^2 c}{dx^2} - U\frac{dc}{dx} - kc
 \tag{32.4}\]</span></span></p>
@@ -804,8 +804,8 @@ Qc_{in} = Qc_0 - DA_c\frac{\partial c_0}{\partial x}
 <p><span class="math display">\[
 \frac{\partial c(L, t)}{\partial x} = 0
 \]</span></p>
-<p>Хоёр дахь нөхцөл нь химийн бодис реакторыг зөвхөн гаралтын хоолойгоор урсах замаар орхино гэсэн үг. Өөрөөр хэлбэл, реактор доторх дисперс нь гарах хурдад нөлөөлөхгүй гэж үзнэ. Эдгээр нөхцөлд (<a href="#eq-32-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.4</span></a>)-ийг тоон аргаар бодож реактор дахь тогтвортой төлөвийн түвшинг ол. Энэ нь ЖДТ-ийн хилийн утгын бодлого гэдгийг анхаар. Дараа нь (<a href="#eq-32-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.3</span></a>)-ыг бодож шилжилтийн хариуг, өөрөөр хэлбэл систем тогтвортой төлөвт ойртох үед түвшин цаг хугацаанд хэрхэн өөрчлөгдөхийг тодорхойл. Энэ хэрэглээ нь ХДТ-тэй холбоотой.</p>
-<p><strong>Шийдэл.</strong> Тогтвортой төлөвийн шийдийг (<a href="#eq-32-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.4</span></a>)-ийн нэгдүгээр ба хоёрдугаар эрэмбийн уламжлалыг төвлөрсөн төгсгөлөг ялгаврээр орлуулж гаргаж болно:</p>
+<p>Хоёр дахь нөхцөл нь химийн бодис реакторыг зөвхөн гаралтын хоолойгоор урсах замаар орхино гэсэн үг. Өөрөөр хэлбэл, реактор доторх дисперс нь гарах хурдад нөлөөлөхгүй гэж үзнэ. Эдгээр нөхцөлд (<a href="#eq-32-4" class="quarto-xref"><span>32.4</span></a>)-ийг тоон аргаар бодож реактор дахь тогтвортой төлөвийн түвшинг ол. Энэ нь ЖДТ-ийн хилийн утгын бодлого гэдгийг анхаар. Дараа нь (<a href="#eq-32-3" class="quarto-xref"><span>32.3</span></a>)-ыг бодож шилжилтийн хариуг, өөрөөр хэлбэл систем тогтвортой төлөвт ойртох үед түвшин цаг хугацаанд хэрхэн өөрчлөгдөхийг тодорхойл. Энэ хэрэглээ нь ХДТ-тэй холбоотой.</p>
+<p><strong>Шийдэл.</strong> Тогтвортой төлөвийн шийдийг (<a href="#eq-32-4" class="quarto-xref"><span>32.4</span></a>)-ийн нэгдүгээр ба хоёрдугаар эрэмбийн уламжлалыг төвлөрсөн төгсгөлөг ялгаврээр орлуулж гаргаж болно:</p>
 <p><span class="math display">\[
 0 = D\frac{c_{i+1} - 2c_i + c_{i-1}}{\Delta x^2} - U\frac{c_{i+1} - c_{i-1}}{2\Delta x} - kc_i
 \]</span></p>
@@ -829,7 +829,7 @@ Qc_{in} = Qc_0 - DA_c\frac{c_1 - c_{-1}}{2\Delta x}
 <p><span class="math display">\[
 c_{-1} = c_1 + \frac{2\Delta xU}{D}c_{in} - \frac{2\Delta xU}{D}c_0
 \]</span></p>
-<p>Үүнийг (<a href="#eq-32-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.6</span></a>)-д орлуулбал:</p>
+<p>Үүнийг (<a href="#eq-32-6" class="quarto-xref"><span>32.6</span></a>)-д орлуулбал:</p>
 <p><span id="eq-32-7"><span class="math display">\[
 \left(\frac{2D}{\Delta x} + k\Delta x + 2U + \frac{U^2\Delta x}{D}\right)c_0 - \frac{2D}{\Delta x}c_1 = \left(2U + \frac{U^2\Delta x}{D}\right)c_{in}
 \tag{32.7}\]</span></span></p>
@@ -845,11 +845,11 @@ Qc_n - DA_c\frac{dc_n}{dx} = Qc_n
 <p><span id="eq-32-9"><span class="math display">\[
 Qc_n - DA_c\frac{c_{n+1} - c_{n-1}}{2\Delta x} = Qc_n
 \tag{32.9}\]</span></span></p>
-<p>Энэ тэгшитгэлийг шалгаж үзвэл <span class="math inline">\(c_{n+1} = c_{n-1}\)</span> гэсэн дүгнэлтэд хүрнэ. Өөрөөр хэлбэл (<a href="#eq-32-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.9</span></a>) биелэхийн тулд гаралт дахь налуу тэг байх ёстой. Энэ үр дүнг (<a href="#eq-32-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.8</span></a>)-д орлуулж хялбарчилбал:</p>
+<p>Энэ тэгшитгэлийг шалгаж үзвэл <span class="math inline">\(c_{n+1} = c_{n-1}\)</span> гэсэн дүгнэлтэд хүрнэ. Өөрөөр хэлбэл (<a href="#eq-32-9" class="quarto-xref"><span>32.9</span></a>) биелэхийн тулд гаралт дахь налуу тэг байх ёстой. Энэ үр дүнг (<a href="#eq-32-8" class="quarto-xref"><span>32.8</span></a>)-д орлуулж хялбарчилбал:</p>
 <p><span id="eq-32-10"><span class="math display">\[
 -\frac{2D}{\Delta x}c_{n-1} + \left(\frac{2D}{\Delta x} + k\Delta x\right)c_n = 0
 \tag{32.10}\]</span></span></p>
-<p>(<a href="#eq-32-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.5</span></a>), (<a href="#eq-32-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.7</span></a>), (<a href="#eq-32-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.10</span></a>) тэгшитгэлүүд одоо <span class="math inline">\(n\)</span> үл мэдэгдэхтэй <span class="math inline">\(n\)</span> гурван диагональт тэгшитгэлийн систем болж байна. Жишээлбэл, <span class="math inline">\(D = 2\)</span>, <span class="math inline">\(U = 1\)</span>, <span class="math inline">\(\Delta x = 2.5\)</span>, <span class="math inline">\(k = 0.2\)</span>, <span class="math inline">\(c_{in} = 100\)</span> бол систем нь:</p>
+<p>(<a href="#eq-32-5" class="quarto-xref"><span>32.5</span></a>), (<a href="#eq-32-7" class="quarto-xref"><span>32.7</span></a>), (<a href="#eq-32-10" class="quarto-xref"><span>32.10</span></a>) тэгшитгэлүүд одоо <span class="math inline">\(n\)</span> үл мэдэгдэхтэй <span class="math inline">\(n\)</span> гурван диагональт тэгшитгэлийн систем болж байна. Жишээлбэл, <span class="math inline">\(D = 2\)</span>, <span class="math inline">\(U = 1\)</span>, <span class="math inline">\(\Delta x = 2.5\)</span>, <span class="math inline">\(k = 0.2\)</span>, <span class="math inline">\(c_{in} = 100\)</span> бол систем нь:</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 5.35 &amp; -1.6 &amp; &amp; &amp; \\
@@ -892,7 +892,7 @@ c_0 = 76.44 \qquad c_1 = 52.47 \qquad c_2 = 36.06 \qquad c_3 = 25.05 \qquad c_4 
 </figcaption>
 </figure>
 </div>
-<p>Тогтвортой төлөвийн тооцооноос гадна (<a href="#eq-32-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.3</span></a>)-ын цаг хугацаанд хувьсах шийдийг тоон аргаар гаргаж болно. <a href="#fig-32-3" class="quarto-xref">Зураг&nbsp;<span>32.3</span></a><span></span>-д <span class="math inline">\(D = 2\)</span>, <span class="math inline">\(U = 1\)</span>, <span class="math inline">\(\Delta x = 2.5\)</span>, <span class="math inline">\(k = 0.2\)</span>, <span class="math inline">\(c_{in} = 100\)</span> ба цаг тэг үед савны концентраци 0 байх тохиолдлын үр дүнг үзүүлэв. Хүлээгдсэнээр нөлөө нь эхлээд орцын орчимд мэдрэгдэнэ. Цаг хугацаа өнгөрөхөд шийд эцэстээ тогтвортой төлөвийн түвшинд ойртоно.</p>
+<p>Тогтвортой төлөвийн тооцооноос гадна (<a href="#eq-32-3" class="quarto-xref"><span>32.3</span></a>)-ын цаг хугацаанд хувьсах шийдийг тоон аргаар гаргаж болно. <a href="#fig-32-3" class="quarto-xref">Зураг&nbsp;<span>32.3</span></a><span></span>-д <span class="math inline">\(D = 2\)</span>, <span class="math inline">\(U = 1\)</span>, <span class="math inline">\(\Delta x = 2.5\)</span>, <span class="math inline">\(k = 0.2\)</span>, <span class="math inline">\(c_{in} = 100\)</span> ба цаг тэг үед савны концентраци 0 байх тохиолдлын үр дүнг үзүүлэв. Хүлээгдсэнээр нөлөө нь эхлээд орцын орчимд мэдрэгдэнэ. Цаг хугацаа өнгөрөхөд шийд эцэстээ тогтвортой төлөвийн түвшинд ойртоно.</p>
 <p>Ийм динамик тооцоонд цаг хугацааны алхам нь дараах тогтвортой байдлын шалгуураар хязгаарлагддагийг тэмдэглэе <span class="citation" data-cites="chapra1997">(<a href="biblio.html#ref-chapra1997" role="doc-biblioref">Chapra 1997</a>)</span>:</p>
 <p><span class="math display">\[
 \Delta t \le \frac{(\Delta x)^2}{2D + k(\Delta x)^2}
@@ -924,21 +924,21 @@ D = \frac{Ez^3}{12(1 - \nu^2)}
 <p><span class="math display">\[
 u = \frac{\partial^2 z}{\partial x^2} + \frac{\partial^2 z}{\partial y^2}
 \]</span></p>
-<p>гэж тодорхойлбол (<a href="#eq-32-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.11</span></a>)-ийг дараах хэлбэрээр дахин илэрхийлж болно:</p>
+<p>гэж тодорхойлбол (<a href="#eq-32-11" class="quarto-xref"><span>32.11</span></a>)-ийг дараах хэлбэрээр дахин илэрхийлж болно:</p>
 <p><span id="eq-32-13"><span class="math display">\[
 \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = \frac{q}{D}
 \tag{32.13}\]</span></span></p>
-<p>Иймд бодлого нь хоёр Пуассоны тэгшитгэлийг дараалан бодох болж хураагдана. Эхлээд (<a href="#eq-32-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.13</span></a>)-ыг ирмэгүүд дээр <span class="math inline">\(u = 0\)</span> гэсэн хилийн нөхцөлтэй бодож <span class="math inline">\(u\)</span>-г олно. Дараа нь үр дүнг:</p>
+<p>Иймд бодлого нь хоёр Пуассоны тэгшитгэлийг дараалан бодох болж хураагдана. Эхлээд (<a href="#eq-32-13" class="quarto-xref"><span>32.13</span></a>)-ыг ирмэгүүд дээр <span class="math inline">\(u = 0\)</span> гэсэн хилийн нөхцөлтэй бодож <span class="math inline">\(u\)</span>-г олно. Дараа нь үр дүнг:</p>
 <p><span id="eq-32-14"><span class="math display">\[
 \frac{\partial^2 z}{\partial x^2} + \frac{\partial^2 z}{\partial y^2} = u
 \tag{32.14}\]</span></span></p>
 <p>тэгшитгэлтэй хамт ашиглан ирмэгүүд дээр <span class="math inline">\(z = 0\)</span> гэсэн нөхцөлтэйгээр <span class="math inline">\(z\)</span>-ийг бодно.</p>
 <p>Тогтмол талбайн ачаанд өртсөн дөрвөлжин хавтангийн хазайлтыг тодорхойлох компьютерийн программ боловсруул. Программыг 2 м урттай ирмэгтэй, <span class="math inline">\(q = 33.6\)</span> кН/м², <span class="math inline">\(\nu = 0.3\)</span>, <span class="math inline">\(z = 10^{-2}\)</span> м, <span class="math inline">\(E = 2 \times 10^{11}\)</span> Па хавтан дээр турш. Туршилтын гүйцэтгэлд <span class="math inline">\(\Delta x = \Delta y = 0.5\)</span> м хэрэглэ.</p>
-<p><strong>Шийдэл.</strong> (<a href="#eq-32-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.13</span></a>)-д төгсгөлөг хуваасан ялгавруудыг орлуулбал:</p>
+<p><strong>Шийдэл.</strong> (<a href="#eq-32-13" class="quarto-xref"><span>32.13</span></a>)-д төгсгөлөг хуваасан ялгавруудыг орлуулбал:</p>
 <p><span id="eq-32-15"><span class="math display">\[
 \frac{u_{i+1,j} - 2u_{i,j} + u_{i-1,j}}{\Delta x^2} + \frac{u_{i,j+1} - 2u_{i,j} + u_{i,j-1}}{\Delta y^2} = \frac{q}{D}
 \tag{32.15}\]</span></span></p>
-<p>(<a href="#eq-32-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.12</span></a>)-оор <span class="math inline">\(D = 1.832 \times 10^4\)</span> Н/м-ийг тооцоолж болно. Энэ үр дүнг системийн бусад параметрийн хамт (<a href="#eq-32-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.15</span></a>)-д орлуулбал:</p>
+<p>(<a href="#eq-32-12" class="quarto-xref"><span>32.12</span></a>)-оор <span class="math inline">\(D = 1.832 \times 10^4\)</span> Н/м-ийг тооцоолж болно. Энэ үр дүнг системийн бусад параметрийн хамт (<a href="#eq-32-15" class="quarto-xref"><span>32.15</span></a>)-д орлуулбал:</p>
 <p><span class="math display">\[
 u_{i+1,j} + u_{i-1,j} + u_{i,j+1} + u_{i,j-1} - 4u_{i,j} = 0.458
 \]</span></p>
@@ -967,7 +967,7 @@ u_{2,1} &amp;= -0.401 &amp; u_{2,2} &amp;= -0.515 &amp; u_{2,3} &amp;= -0.401\\
 u_{3,1} &amp;= -0.315 &amp; u_{3,2} &amp;= -0.401 &amp; u_{3,3} &amp;= -0.315
 \end{aligned}
 \]</span></p>
-<p>Эдгээр үр дүнг эргээд (<a href="#eq-32-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.14</span></a>)-д орлуулж, түүнийг төгсгөлөг ялгаврын хэлбэрээр бичиж бодвол:</p>
+<p>Эдгээр үр дүнг эргээд (<a href="#eq-32-14" class="quarto-xref"><span>32.14</span></a>)-д орлуулж, түүнийг төгсгөлөг ялгаврын хэлбэрээр бичиж бодвол:</p>
 <p><span class="math display">\[
 \begin{aligned}
 z_{1,1} &amp;= 0.063 &amp; z_{1,2} &amp;= 0.086 &amp; z_{1,3} &amp;= 0.063\\
@@ -989,7 +989,7 @@ D = -\varepsilon\frac{dV}{dx}
 \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = -\frac{\rho_v}{\varepsilon}
 \tag{32.16}\]</span></span></p>
 <p>энд <span class="math inline">\(\rho_v\)</span> — эзэлхүүний цэнэгийн нягт.</p>
-<p>Эцэст нь чөлөөт цэнэггүй (<span class="math inline">\(\rho_v = 0\)</span>) мужид (<a href="#eq-32-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.16</span></a>) нь Лапласын тэгшитгэл болон хялбарчлагдана:</p>
+<p>Эцэст нь чөлөөт цэнэггүй (<span class="math inline">\(\rho_v = 0\)</span>) мужид (<a href="#eq-32-16" class="quarto-xref"><span>32.16</span></a>) нь Лапласын тэгшитгэл болон хялбарчлагдана:</p>
 <p><span id="eq-32-17"><span class="math display">\[
 \frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} = 0
 \tag{32.17}\]</span></span></p>
@@ -1003,8 +1003,8 @@ D = -\varepsilon\frac{dV}{dx}
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-32-5" class="quarto-xref">Зураг&nbsp;<span>32.5</span></a><span></span>-д дүрсэлсэн нөхцөлд (<a href="#eq-32-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.17</span></a>)-ыг тоон аргаар бод. <span class="math inline">\(\varepsilon = 2\)</span> үед <span class="math inline">\(V\)</span> ба <span class="math inline">\(D\)</span>-ийн утгыг хоёуланг нь тооцоол.</p>
-<p><strong>Шийдэл.</strong> 29.3.2-т тоймлосон аргыг хэрэглэж (<a href="29.html#eq-29-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>29.24</span></a>)-ийг <span class="math inline">\((1, 1)\)</span> зангилаанд бичвэл:</p>
+<p><a href="#fig-32-5" class="quarto-xref">Зураг&nbsp;<span>32.5</span></a><span></span>-д дүрсэлсэн нөхцөлд (<a href="#eq-32-17" class="quarto-xref"><span>32.17</span></a>)-ыг тоон аргаар бод. <span class="math inline">\(\varepsilon = 2\)</span> үед <span class="math inline">\(V\)</span> ба <span class="math inline">\(D\)</span>-ийн утгыг хоёуланг нь тооцоол.</p>
+<p><strong>Шийдэл.</strong> 29.3.2-т тоймлосон аргыг хэрэглэж (<a href="29.html#eq-29-24" class="quarto-xref"><span>29.24</span></a>)-ийг <span class="math inline">\((1, 1)\)</span> зангилаанд бичвэл:</p>
 <p><span class="math display">\[
 \frac{2}{\Delta x^2}\left[\frac{V_{1,1} - V_{0,1}}{\beta_1(\beta_1 + \beta_2)} + \frac{V_{1,1} - V_{2,1}}{\beta_2(\beta_1 + \beta_2)}\right] + \frac{2}{\Delta y^2}\left[\frac{V_{1,1} - V_{1,0}}{\alpha_1(\alpha_1 + \alpha_2)} + \frac{V_{1,1} - V_{1,2}}{\alpha_2(\alpha_1 + \alpha_2)}\right] = 0
 \]</span></p>
@@ -1048,7 +1048,7 @@ V_{1,2} &amp;= 855.47 &amp; V_{2,2} &amp;= 755.40 &amp; V_{3,2} &amp;= 855.47
 </figcaption>
 </figure>
 </div>
-<p>Урсгалыг тооцоолохын тулд (29.2.3-ыг санана уу) (<a href="29.html#eq-29-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>29.14</span></a>) ба (<a href="29.html#eq-29-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>29.15</span></a>)-ыг жигд бус хилийг тооцохоор өөрчлөх ёстой. Одоогийн жишээнд өөрчлөлтийн үр дүнд:</p>
+<p>Урсгалыг тооцоолохын тулд (29.2.3-ыг санана уу) (<a href="29.html#eq-29-14" class="quarto-xref"><span>29.14</span></a>) ба (<a href="29.html#eq-29-15" class="quarto-xref"><span>29.15</span></a>)-ыг жигд бус хилийг тооцохоор өөрчлөх ёстой. Одоогийн жишээнд өөрчлөлтийн үр дүнд:</p>
 <p><span class="math display">\[
 D_x = -\varepsilon\frac{V_{i+1,j} - V_{i-1,j}}{(\beta_1 + \beta_2)\Delta x}
 \]</span></p>
@@ -1174,14 +1174,14 @@ F_2 = -kx_1 + kx_2
 <p><span id="eq-32-18"><span class="math display">\[
 [k]\{x\} = \{F\}
 \tag{32.18}\]</span></span></p>
-<p>энд <span class="math inline">\([k]\)</span> матриц нь элементийн шинж чанарын матриц. Энэ тохиолдолд үүнийг мөн элементийн хөшүүнгийн матриц гэж нэрлэнэ. (<a href="#eq-32-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>32.18</span></a>) нь (<a href="31.html#eq-31-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.9</span></a>)-ийн хэлбэрт бичигдсэнийг анхаар. Иймд бид системийн ердийн элементийн зан төлөвийг тодорхойлох матрицан тэгшитгэлийг амжилттай гаргав.</p>
+<p>энд <span class="math inline">\([k]\)</span> матриц нь элементийн шинж чанарын матриц. Энэ тохиолдолд үүнийг мөн элементийн хөшүүнгийн матриц гэж нэрлэнэ. (<a href="#eq-32-18" class="quarto-xref"><span>32.18</span></a>) нь (<a href="31.html#eq-31-9" class="quarto-xref"><span>31.9</span></a>)-ийн хэлбэрт бичигдсэнийг анхаар. Иймд бид системийн ердийн элементийн зан төлөвийг тодорхойлох матрицан тэгшитгэлийг амжилттай гаргав.</p>
 <p>Нийт шийдийг угсрах дараагийн алхамд шилжихийн өмнө зарим тэмдэглэгээг танилцуулъя. <span class="math inline">\([k]\)</span> ба <span class="math inline">\(\{F\}\)</span>-ийн элементүүдийг ердийн байдлаар дээд ба доод индекстэйгээр бичдэг:</p>
 <p><span class="math display">\[
 \begin{bmatrix} k_{11}^{(e)} &amp; -k_{12}^{(e)}\\ -k_{21}^{(e)} &amp; k_{22}^{(e)} \end{bmatrix}\begin{Bmatrix} x_1\\ x_2 \end{Bmatrix} = \begin{Bmatrix} F_1^{(e)}\\ F_2^{(e)} \end{Bmatrix}
 \]</span></p>
 <p>энд дээд индекс <span class="math inline">\((e)\)</span> нь эдгээр нь элементийн тэгшитгэл гэдгийг заана. <span class="math inline">\(k\)</span>-нууд мөн матрицын <span class="math inline">\(i\)</span>-р мөр, <span class="math inline">\(j\)</span>-р баганад байрлахыг заахын тулд <span class="math inline">\(k_{ij}\)</span> гэж индекслэгдэнэ. Одоогийн тохиолдолд тэдгээрийг <span class="math inline">\(j\)</span> зангилаанд нэгж шилжилт үүсгэхийн тулд <span class="math inline">\(i\)</span> зангилаанд шаардагдах хүч гэж физик утгаар тайлбарлаж болно.</p>
 <p><em>Угсралт.</em> Элементийн тэгшитгэлийг угсрахаас өмнө бүх элемент ба зангилааг дугаарлах ёстой. Энэ глобал дугаарлалтын схем нь системийн тохиргоо буюу топологийг тодорхойлно (одоогийн тохиолдол <a href="31.html#tbl-31-1" class="quarto-xref">Хүснэгт&nbsp;<span>31.1</span></a><span></span>-тэй адил схем хэрэглэж байгааг анхаар). Өөрөөр хэлбэл аль зангилаа аль элементэд хамаарахыг баримтжуулна. Топологийг тодорхойлсны дараа элемент бүрийн тэгшитгэлийг глобал координатад бичиж болно.</p>
-<p>Дараа нь элементийн тэгшитгэлүүдийг нэг нэгээр нэмж нийт системийг угсарч болно. Эцсийн үр дүнг матриц хэлбэрээр <a href="31.html#eq-31-10" class="quarto-xref">(&nbsp;<span>31.10</span></a> дараах байдлаар илэрхийлж болно:</p>
+<p>Дараа нь элементийн тэгшитгэлүүдийг нэг нэгээр нэмж нийт системийг угсарч болно. Эцсийн үр дүнг матриц хэлбэрээр (<a href="31.html#eq-31-10" class="quarto-xref"><span>31.10</span></a>)-ыг санана уу дараах байдлаар илэрхийлж болно:</p>
 <p><span class="math display">\[
 [k]\{x\} = \{F\}
 \]</span></p>
@@ -1200,7 +1200,7 @@ k_{11}^{(1)} &amp; -k_{12}^{(1)} &amp; &amp; &amp; \\
 \{F\} = \begin{Bmatrix} F_1^{(1)}\\ 0\\ 0\\ 0\\ F_2^{(4)} \end{Bmatrix}
 \]</span></p>
 <p>энд <span class="math inline">\(\{x\}\)</span> ба <span class="math inline">\(\{F\}\)</span> нь өргөтгөсөн шилжилт ба хүчний векторууд. Тэгшитгэлүүдийг угсрах явцад дотоод хүчнүүд харилцан арилсныг анхаар. Иймд <span class="math inline">\(\{F\}\)</span>-ийн эцсийн үр дүнд эхний ба сүүлийн зангилаанаас бусад бүх зангилаанд тэг байна.</p>
-<p>Дараагийн алхамд шилжихийн өмнө угсарсан шинж чанарын матрицын бүтцийн талаар тайлбар хийх шаардлагатай <a href="#eq-32-19" class="quarto-xref">(&nbsp;<span>32.19</span></a>. Матриц нь гурван диагональт болохыг анхаар. Энэ нь угсралтаас өмнө сонгосон глобал дугаарлалтын схемийн (<a href="31.html#tbl-31-1" class="quarto-xref">Хүснэгт&nbsp;<span>31.1</span></a>) шууд үр дагавар юм. Одоогийн хүрээнд тийм чухал биш ч гэсэн ийм туузан, сийрэг систем гарган авах нь илүү төвөгтэй бодлогод тодорхой давуу тал болж болно. Учир нь ийм системийг бодох үр дүнтэй схемүүд бий.</p>
+<p>Дараагийн алхамд шилжихийн өмнө угсарсан шинж чанарын матрицын бүтцийн талаар тайлбар хийх шаардлагатай (<a href="#eq-32-19" class="quarto-xref"><span>32.19</span></a>). Матриц нь гурван диагональт болохыг анхаар. Энэ нь угсралтаас өмнө сонгосон глобал дугаарлалтын схемийн (<a href="31.html#tbl-31-1" class="quarto-xref">Хүснэгт&nbsp;<span>31.1</span></a>) шууд үр дагавар юм. Одоогийн хүрээнд тийм чухал биш ч гэсэн ийм туузан, сийрэг систем гарган авах нь илүү төвөгтэй бодлогод тодорхой давуу тал болж болно. Учир нь ийм системийг бодох үр дүнтэй схемүүд бий.</p>
 <p><em>Хилийн нөхцөл.</em> Одоогийн систем нэг хилийн нөхцөлтэй: <span class="math inline">\(x_1 = 0\)</span>. Энэ нөхцөлийг оруулж глобал дахин дугаарлалтын схемийг хэрэглэвэл систем (<span class="math inline">\(k\)</span> бүр 1 гэвэл) дараах хэлбэрт хураагдана:</p>
 <p><span class="math display">\[
 \begin{bmatrix}
@@ -1213,7 +1213,7 @@ k_{11}^{(1)} &amp; -k_{12}^{(1)} &amp; &amp; &amp; \\
 =
 \begin{Bmatrix} 0\\ 0\\ 0\\ F \end{Bmatrix}
 \]</span></p>
-<p>Систем одоо (<a href="31.html#eq-31-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.11</span></a>)-ийн хэлбэртэй болж, бодоход бэлэн боллоо.</p>
+<p>Систем одоо (<a href="31.html#eq-31-11" class="quarto-xref"><span>31.11</span></a>)-ийн хэлбэртэй болж, бодоход бэлэн боллоо.</p>
 <p>Тэгшитгэлийг багасгах нь хилийн нөхцөлийг оруулах үнэхээр хүчинтэй арга ч компьютерээр бодохдоо тэгшитгэлийн тоог хэвээр үлдээх нь ихэвчлэн илүү тохиромжтой. Ямар ч аргаар хийсэн хилийн нөхцөлийг оруулсны дараа дараагийн алхам буюу шийдэд шилжиж болно.</p>
 <p><em>Шийд гаргах.</em> III хэсгийн аргуудын нэг, жишээлбэл 11-р бүлэгт тайлбарласан үр дүнтэй гурван диагональт бодох аргаар системийг (<span class="math inline">\(k\)</span> бүр 1, <span class="math inline">\(F = 1\)</span> үед) бодож болно:</p>
 <p><span class="math display">\[

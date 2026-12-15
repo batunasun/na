@@ -773,7 +773,7 @@ window.Quarto = {
 <p>29-р бүлэгт тогтвортой төлөвийн ХДТ-ийг авч үзсэн. Одоо бид цаг хугацаанаас хамаарах бодлогыг тодорхойлоход хэрэглэдэг параболик тэгшитгэл рүү шилжинэ. Энэ бүлгийн сүүлийн хэсэгт халсан хавтангийн хувьд үүнийг орон зайн хоёр хэмжээст тохиолдолд хэрхэн хийхийг харуулна. Үүнээс өмнө эхлээд илүү энгийн нэг хэмжээст тохиолдолд хэрхэн хандахыг үзүүлнэ.</p>
 <section id="sec-30-1" class="level2" data-number="30.1">
 <h2 data-number="30.1" class="anchored" data-anchor-id="sec-30-1"><span class="header-section-number">30.1</span> Дулаан дамжуулалтын тэгшитгэл</h2>
-<p>Лапласын тэгшитгэл <a href="29.html#eq-29-6" class="quarto-xref">(&nbsp;<span>29.6</span></a>-ийн гарган авалттай төстэй байдлаар дулааны хадгалалтыг ашиглан <a href="#fig-30-1" class="quarto-xref">Зураг&nbsp;<span>30.1</span></a><span></span>-д үзүүлсэн урт, нимгэн тусгаарлагдсан савааны дифференциал элементийн дулааны балансыг гаргаж болно. Гэвч тогтвортой төлөвийг авч үзэхийн оронд одоогийн баланс нь нэгж хугацаа <span class="math inline">\(\Delta t\)</span>-ийн дотор элемент дотор хуримтлагдах дулааны хэмжээг мөн тооцно. Иймд баланс нь <em>орц − гарц = хуримтлал</em> хэлбэртэй байна, өөрөөр хэлбэл:</p>
+<p>Лапласын тэгшитгэл (<a href="29.html#eq-29-6" class="quarto-xref"><span>29.6</span></a>)-ийн гарган авалттай төстэй байдлаар дулааны хадгалалтыг ашиглан <a href="#fig-30-1" class="quarto-xref">Зураг&nbsp;<span>30.1</span></a><span></span>-д үзүүлсэн урт, нимгэн тусгаарлагдсан савааны дифференциал элементийн дулааны балансыг гаргаж болно. Гэвч тогтвортой төлөвийг авч үзэхийн оронд одоогийн баланс нь нэгж хугацаа <span class="math inline">\(\Delta t\)</span>-ийн дотор элемент дотор хуримтлагдах дулааны хэмжээг мөн тооцно. Иймд баланс нь <em>орц − гарц = хуримтлал</em> хэлбэртэй байна, өөрөөр хэлбэл:</p>
 <p><span class="math display">\[
 q(x)\Delta y\,\Delta z\,\Delta t - q(x + \Delta x)\Delta y\,\Delta z\,\Delta t = \Delta x\,\Delta y\,\Delta z\,\rho C\,\Delta T
 \]</span></p>
@@ -795,7 +795,7 @@ q(x)\Delta y\,\Delta z\,\Delta t - q(x + \Delta x)\Delta y\,\Delta z\,\Delta t =
 </figcaption>
 </figure>
 </div>
-<p>Фурьегийн дулаан дамжуулалтын хуулийг <a href="29.html#eq-29-4" class="quarto-xref">(&nbsp;<span>29.4</span></a> орлуулбал:</p>
+<p>Фурьегийн дулаан дамжуулалтын хуулийг (<a href="29.html#eq-29-4" class="quarto-xref"><span>29.4</span></a>) орлуулбал:</p>
 <p><span id="eq-30-1"><span class="math display">\[
 k\frac{\partial^2 T}{\partial x^2} = \frac{\partial T}{\partial t}
 \tag{30.1}\]</span></span></p>
@@ -824,9 +824,7 @@ k\frac{\partial^2 T}{\partial x^2} = \frac{\partial T}{\partial t}
 \frac{\partial T}{\partial t} = \frac{T_i^{l+1} - T_i^l}{\Delta t}
 \tag{30.3}\]</span></span></p>
 <p>энэ нь <span class="math inline">\(O(\Delta t)\)</span> алдаатай (23.1-р зургийг санана уу).</p>
-<ol class="example" type="1">
-<li>ба (<a href="#eq-30-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.3</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-д орлуулбал:</li>
-</ol>
+<p>(<a href="#eq-30-2" class="quarto-xref"><span>30.2</span></a>) ба (<a href="#eq-30-3" class="quarto-xref"><span>30.3</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref"><span>30.1</span></a>)-д орлуулбал:</p>
 <p><span id="eq-30-4"><span class="math display">\[
 k\frac{T_{i+1}^l - 2T_i^l + T_{i-1}^l}{(\Delta x)^2} = \frac{T_i^{l+1} - T_i^l}{\Delta t}
 \tag{30.4}\]</span></span></p>
@@ -835,7 +833,7 @@ k\frac{T_{i+1}^l - 2T_i^l + T_{i-1}^l}{(\Delta x)^2} = \frac{T_i^{l+1} - T_i^l}{
 T_i^{l+1} = T_i^l + \lambda\left(T_{i+1}^l - 2T_i^l + T_{i-1}^l\right)
 \tag{30.5}\]</span></span></p>
 <p>энд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span>.</p>
-<p>Энэ тэгшитгэлийг савааны бүх дотоод зангилаанд бичиж болно. Тэгшитгэл нь зангилаа болон түүний хөршүүдийн одоогийн утгад үндэслэн ирээдүйн хугацааны зангилаа бүрийн утгыг тооцоолох ил арга өгдөг. Энэ арга нь үнэндээ ЖДТ-ийн системийг бодох Эйлерийн аргын илрэл гэдгийг анхаар. Өөрөөр хэлбэл анхны хугацаанд температурын байрлалаас хамаарах тархалтыг мэдэж байвал (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>)-ын үндсэн дээр ирээдүйн хугацааны тархалтыг тооцоолж болно.</p>
+<p>Энэ тэгшитгэлийг савааны бүх дотоод зангилаанд бичиж болно. Тэгшитгэл нь зангилаа болон түүний хөршүүдийн одоогийн утгад үндэслэн ирээдүйн хугацааны зангилаа бүрийн утгыг тооцоолох ил арга өгдөг. Энэ арга нь үнэндээ ЖДТ-ийн системийг бодох Эйлерийн аргын илрэл гэдгийг анхаар. Өөрөөр хэлбэл анхны хугацаанд температурын байрлалаас хамаарах тархалтыг мэдэж байвал (<a href="#eq-30-5" class="quarto-xref"><span>30.5</span></a>)-ын үндсэн дээр ирээдүйн хугацааны тархалтыг тооцоолж болно.</p>
 <p><a href="#fig-30-3" class="quarto-xref">Зураг&nbsp;<span>30.3</span></a><span></span>-д ил аргын тооцооллын молекулыг үзүүлэв. Энэ нь орон зайн болон хугацааны ойролцоололд оролцох зангилаануудыг харуулна. Энэ молекулыг энэ бүлгийн бусадтай харьцуулж аргуудын ялгааг тодруулж болно.</p>
 <div id="fig-30-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -849,7 +847,7 @@ T_i^{l+1} = T_i^l + \lambda\left(T_{i+1}^l - 2T_i^l + T_{i-1}^l\right)
 </div>
 <div id="exm-30-1" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 30.1 (Нэг хэмжээст дулаан дамжуулалтын тэгшитгэлийн ил шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 10 см урт, урт нимгэн савааны температурын тархалтыг ил аргаар тодорхойл. Утгууд: <span class="math inline">\(k' = 0.49\)</span> кал/(с·см·°C), <span class="math inline">\(\Delta x = 2\)</span> см, <span class="math inline">\(\Delta t = 0.1\)</span> с. <span class="math inline">\(t = 0\)</span> үед савааны температур тэг бөгөөд хилийн нөхцөл бүх хугацаанд <span class="math inline">\(T(0) = 100\)</span> °C ба <span class="math inline">\(T(10) = 50\)</span> °C-д тогтмол. Саваа нь хөнгөн цагаан бөгөөд <span class="math inline">\(C = 0.2174\)</span> кал/(г·°C), <span class="math inline">\(\rho = 2.7\)</span> г/см³ гэдгийг анхаар. Иймд <span class="math inline">\(k = 0.49/(2.7 \times 0.2174) = 0.835\)</span> см²/с, <span class="math inline">\(\lambda = 0.835(0.1)/(2)^2 = 0.020875\)</span>.</p>
-<p><strong>Бодолт.</strong> (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>)-ыг хэрэглэвэл <span class="math inline">\(x = 2\)</span> см дахь зангилааны <span class="math inline">\(t = 0.1\)</span> с үеийн утга:</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-30-5" class="quarto-xref"><span>30.5</span></a>)-ыг хэрэглэвэл <span class="math inline">\(x = 2\)</span> см дахь зангилааны <span class="math inline">\(t = 0.1\)</span> с үеийн утга:</p>
 <p><span class="math display">\[
 T_1^1 = 0 + 0.020875\left[0 - 2(0) + 100\right] = 2.0875
 \]</span></p>
@@ -895,7 +893,7 @@ T_4^2 = 1.0438 + 0.020875\left[50 - 2(1.0438) + 0\right] = 2.0439
 \Delta t \le \frac{1}{2}\frac{\Delta x^2}{k}
 \tag{30.6}\]</span></span></p>
 <p>үед нийлдэг ба тогтвортой болохыг батлаж болно <span class="citation" data-cites="carnahan1969">(<a href="biblio.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>. Нэмж хэлэхэд <span class="math inline">\(\lambda \le 1/2\)</span> гэж тогтоосон ч алдаа өсөхгүй боловч хэлбэлзэж болох шийд гарч болохыг анхаар. <span class="math inline">\(\lambda \le 1/4\)</span> гэж тогтоовол шийд хэлбэлзэхгүй байх нь баталгаатай. Мөн <span class="math inline">\(\lambda = 1/6\)</span> үед таслалтын алдаа хамгийн бага болох хандлагатай нь мэдэгдэж байна <span class="citation" data-cites="carnahan1969">(<a href="biblio.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>.</p>
-<p><a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span> нь (<a href="#eq-30-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.6</span></a>)-ийг зөрчсөнөөс үүссэн тогтворгүй байдлын жишээ юм. Энэ график Жишээ 30.1-тэй ижил тохиолдлын хувьд, харин <span class="math inline">\(\lambda = 0.735\)</span> үеийн бөгөөд энэ нь 0.5-аас нэлээд их. <a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span>-д харуулснаар шийд улам өсөх хэлбэлзэлтэй болно. Тооцоо үргэлжлэх тусам энэ байдал улам дордоно.</p>
+<p><a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span> нь (<a href="#eq-30-6" class="quarto-xref"><span>30.6</span></a>)-ийг зөрчсөнөөс үүссэн тогтворгүй байдлын жишээ юм. Энэ график Жишээ 30.1-тэй ижил тохиолдлын хувьд, харин <span class="math inline">\(\lambda = 0.735\)</span> үеийн бөгөөд энэ нь 0.5-аас нэлээд их. <a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span>-д харуулснаар шийд улам өсөх хэлбэлзэлтэй болно. Тооцоо үргэлжлэх тусам энэ байдал улам дордоно.</p>
 <div id="fig-30-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-30-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -906,7 +904,7 @@ T_4^2 = 1.0438 + 0.020875\left[50 - 2(1.0438) + 0\right] = 2.0439
 </figcaption>
 </figure>
 </div>
-<p>(<a href="#eq-30-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.6</span></a>)-ыг хангах нь <a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span>-д илэрсэн төрлийн тогтворгүй байдлыг арилгах боловч ил аргад хүчтэй хязгаарлалт тавьдаг. Жишээлбэл, орон зайн хоёрдугаар эрэмбийн уламжлалын ойролцоллыг сайжруулахын тулд <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгасан гэж үзье. (<a href="#eq-30-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.6</span></a>)-ийн дагуу нийлэлт ба тогтвортой байдлыг хадгалахын тулд хугацааны алхмыг дөрөв дахин багасгах ёстой. Иймд харьцуулж болохуйц тооцоо хийхийн тулд хугацааны алхмын тоог 4 дахин нэмэгдүүлэх хэрэгтэй. Үүнээс гадна <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгах нь тэгшитгэл бичих ёстой зангилааны нийт тоог хоёр дахин нэмэгдүүлдэг тул хугацааны алхам бүрийн тооцоо хоёр дахин удаан болно. Иймд нэг хэмжээст тохиолдолд <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгах нь тооцооллын тоог найм дахин нэмэгдүүлнэ. Иймд хүлээн зөвшөөрөгдөх нарийвчлалд хүрэхэд тооцооллын ачаалал их болж болно. Удахгүй тайлбарлах ёсоор ийм хатуу хязгаарлалтгүй бусад аргууд байдаг.</p>
+<p>(<a href="#eq-30-6" class="quarto-xref"><span>30.6</span></a>)-ыг хангах нь <a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span>-д илэрсэн төрлийн тогтворгүй байдлыг арилгах боловч ил аргад хүчтэй хязгаарлалт тавьдаг. Жишээлбэл, орон зайн хоёрдугаар эрэмбийн уламжлалын ойролцоллыг сайжруулахын тулд <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгасан гэж үзье. (<a href="#eq-30-6" class="quarto-xref"><span>30.6</span></a>)-ийн дагуу нийлэлт ба тогтвортой байдлыг хадгалахын тулд хугацааны алхмыг дөрөв дахин багасгах ёстой. Иймд харьцуулж болохуйц тооцоо хийхийн тулд хугацааны алхмын тоог 4 дахин нэмэгдүүлэх хэрэгтэй. Үүнээс гадна <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгах нь тэгшитгэл бичих ёстой зангилааны нийт тоог хоёр дахин нэмэгдүүлдэг тул хугацааны алхам бүрийн тооцоо хоёр дахин удаан болно. Иймд нэг хэмжээст тохиолдолд <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгах нь тооцооллын тоог найм дахин нэмэгдүүлнэ. Иймд хүлээн зөвшөөрөгдөх нарийвчлалд хүрэхэд тооцооллын ачаалал их болж болно. Удахгүй тайлбарлах ёсоор ийм хатуу хязгаарлалтгүй бусад аргууд байдаг.</p>
 </section>
 <section id="sec-30-2-2" class="level3" data-number="30.2.2">
 <h3 data-number="30.2.2" class="anchored" data-anchor-id="sec-30-2-2"><span class="header-section-number">30.2.2</span> Уламжлалт хилийн нөхцөл</h3>
@@ -934,7 +932,7 @@ T_0^{l+1} = T_0^l + \lambda\left(T_1^l - 2T_0^l + T_{-1}^l\right)
 </figcaption>
 </figure>
 </div>
-<p>Ил ба далд ойролцоололын үндсэн ялгааг <a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a><span></span>-д үзүүлэв. Ил аргад бид орон зайн уламжлалыг <span class="math inline">\(l\)</span> хугацааны түвшинд ойролцоолно (<a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a> (a)). Энэ ойролцоллыг ХДТ-д орлуулахад бид нэг үл мэдэгдэх <span class="math inline">\(T_i^{l+1}\)</span>-тэй ялгаврын тэгшитгэл (30.4)-ийг гаргасныг санаарай. Иймд (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>)-д хийсэн шиг энэ үл мэдэгдэхийг “ил” бодож болно.</p>
+<p>Ил ба далд ойролцоололын үндсэн ялгааг <a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a><span></span>-д үзүүлэв. Ил аргад бид орон зайн уламжлалыг <span class="math inline">\(l\)</span> хугацааны түвшинд ойролцоолно (<a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a> (a)). Энэ ойролцоллыг ХДТ-д орлуулахад бид нэг үл мэдэгдэх <span class="math inline">\(T_i^{l+1}\)</span>-тэй ялгаврын тэгшитгэл (30.4)-ийг гаргасныг санаарай. Иймд (<a href="#eq-30-5" class="quarto-xref"><span>30.5</span></a>)-д хийсэн шиг энэ үл мэдэгдэхийг “ил” бодож болно.</p>
 <div id="fig-30-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-30-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -949,8 +947,8 @@ T_0^{l+1} = T_0^l + \lambda\left(T_1^l - 2T_0^l + T_{-1}^l\right)
 <p><span id="eq-30-7"><span class="math display">\[
 \frac{\partial^2 T}{\partial x^2} \cong \frac{T_{i+1}^{l+1} - 2T_i^{l+1} + T_{i-1}^{l+1}}{(\Delta x)^2}
 \tag{30.7}\]</span></span></p>
-<p>энэ нь хоёрдугаар эрэмбийн нарийвчлалтай. Энэ хамаарлыг анхны ХДТ-д орлуулахад гарсан ялгаврын тэгшитгэл хэд хэдэн үл мэдэгдэх агуулна. Иймд (<a href="#eq-30-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.4</span></a>)-өөс (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>) рүү шилжихэд хийсэн шиг энгийн алгебрийн зохион байгуулалтаар ил бодох боломжгүй. Үүний оронд тэгшитгэлийн бүх системийг нэгэн зэрэг бодох ёстой. Хилийн нөхцөлтэй хамт далд томьёолол нь ижил тооны үл мэдэгдэхтэй шугаман алгебрийн тэгшитгэлийн систем үүсгэдэг тул энэ нь боломжтой. Иймд арга нь хугацааны цэг бүр дээр зэрэгцээ тэгшитгэлийн системийг бодоход хүрнэ.</p>
-<p>Үүнийг хэрхэн хийхийг харуулахын тулд (<a href="#eq-30-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.3</span></a>) ба (<a href="#eq-30-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.7</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-д орлуулбал:</p>
+<p>энэ нь хоёрдугаар эрэмбийн нарийвчлалтай. Энэ хамаарлыг анхны ХДТ-д орлуулахад гарсан ялгаврын тэгшитгэл хэд хэдэн үл мэдэгдэх агуулна. Иймд (<a href="#eq-30-4" class="quarto-xref"><span>30.4</span></a>)-өөс (<a href="#eq-30-5" class="quarto-xref"><span>30.5</span></a>) рүү шилжихэд хийсэн шиг энгийн алгебрийн зохион байгуулалтаар ил бодох боломжгүй. Үүний оронд тэгшитгэлийн бүх системийг нэгэн зэрэг бодох ёстой. Хилийн нөхцөлтэй хамт далд томьёолол нь ижил тооны үл мэдэгдэхтэй шугаман алгебрийн тэгшитгэлийн систем үүсгэдэг тул энэ нь боломжтой. Иймд арга нь хугацааны цэг бүр дээр зэрэгцээ тэгшитгэлийн системийг бодоход хүрнэ.</p>
+<p>Үүнийг хэрхэн хийхийг харуулахын тулд (<a href="#eq-30-3" class="quarto-xref"><span>30.3</span></a>) ба (<a href="#eq-30-7" class="quarto-xref"><span>30.7</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref"><span>30.1</span></a>)-д орлуулбал:</p>
 <p><span class="math display">\[
 k\frac{T_{i+1}^{l+1} - 2T_i^{l+1} + T_{i-1}^{l+1}}{(\Delta x)^2} = \frac{T_i^{l+1} - T_i^l}{\Delta t}
 \]</span></p>
@@ -962,7 +960,7 @@ k\frac{T_{i+1}^{l+1} - 2T_i^{l+1} + T_{i-1}^{l+1}}{(\Delta x)^2} = \frac{T_i^{l+
 <p><span id="eq-30-9"><span class="math display">\[
 T_0^{l+1} = f_0\left(t^{l+1}\right)
 \tag{30.9}\]</span></span></p>
-<p>энд <span class="math inline">\(f_0(t^{l+1})\)</span> нь хилийн температур хугацаанд хэрхэн өөрчлөгдөхийг дүрсэлсэн функц. (<a href="#eq-30-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.9</span></a>)-ыг (<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>)-д орлуулбал эхний дотоод зангилаа (<span class="math inline">\(i = 1\)</span>)-ийн ялгаврын тэгшитгэл гарна:</p>
+<p>энд <span class="math inline">\(f_0(t^{l+1})\)</span> нь хилийн температур хугацаанд хэрхэн өөрчлөгдөхийг дүрсэлсэн функц. (<a href="#eq-30-9" class="quarto-xref"><span>30.9</span></a>)-ыг (<a href="#eq-30-8" class="quarto-xref"><span>30.8</span></a>)-д орлуулбал эхний дотоод зангилаа (<span class="math inline">\(i = 1\)</span>)-ийн ялгаврын тэгшитгэл гарна:</p>
 <p><span id="eq-30-10"><span class="math display">\[
 (1 + 2\lambda)T_1^{l+1} - \lambda T_2^{l+1} = T_1^l + \lambda f_0\left(t^{l+1}\right)
 \tag{30.10}\]</span></span></p>
@@ -971,10 +969,10 @@ T_0^{l+1} = f_0\left(t^{l+1}\right)
 -\lambda T_{m-1}^{l+1} + (1 + 2\lambda)T_m^{l+1} = T_m^l + \lambda f_{m+1}\left(t^{l+1}\right)
 \tag{30.11}\]</span></span></p>
 <p>энд <span class="math inline">\(f_{m+1}(t^{l+1})\)</span> нь савааны баруун үзүүр (<span class="math inline">\(i = m + 1\)</span>)-ийн температурын өөрчлөлтийг тодорхойлно.</p>
-<p>(<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>), (<a href="#eq-30-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.10</span></a>) ба (<a href="#eq-30-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.11</span></a>)-ыг бүх дотоод зангилаанд бичихэд <span class="math inline">\(m\)</span> үл мэдэгдэхтэй <span class="math inline">\(m\)</span> шугаман алгебрийн тэгшитгэлийн систем гарна. Нэмж хэлэхэд аргын нэмэлт давуу тал нь систем гурван диагональ байдаг явдал юм. Иймд гурван диагональ системд зориулсан маш үр дүнтэй бодох алгоритмуудыг (11.1.1-ийг санана уу) хэрэглэж болно.</p>
+<p>(<a href="#eq-30-8" class="quarto-xref"><span>30.8</span></a>), (<a href="#eq-30-10" class="quarto-xref"><span>30.10</span></a>) ба (<a href="#eq-30-11" class="quarto-xref"><span>30.11</span></a>)-ыг бүх дотоод зангилаанд бичихэд <span class="math inline">\(m\)</span> үл мэдэгдэхтэй <span class="math inline">\(m\)</span> шугаман алгебрийн тэгшитгэлийн систем гарна. Нэмж хэлэхэд аргын нэмэлт давуу тал нь систем гурван диагональ байдаг явдал юм. Иймд гурван диагональ системд зориулсан маш үр дүнтэй бодох алгоритмуудыг (11.1.1-ийг санана уу) хэрэглэж болно.</p>
 <div id="exm-30-2" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 30.2 (Дулаан дамжуулалтын тэгшитгэлийн энгийн далд шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Жишээ 30.1-тэй ижил бодлогыг энгийн далд төгсгөлөг ялгаврын ойролцоллоор бод.</p>
-<p><strong>Бодолт.</strong> Жишээ 30.1-ийн саваанд <span class="math inline">\(\lambda = 0.020875\)</span>. Иймд <span class="math inline">\(t = 0\)</span> үед (<a href="#eq-30-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.10</span></a>)-ыг эхний дотоод зангилаанд бичвэл:</p>
+<p><strong>Бодолт.</strong> Жишээ 30.1-ийн саваанд <span class="math inline">\(\lambda = 0.020875\)</span>. Иймд <span class="math inline">\(t = 0\)</span> үед (<a href="#eq-30-10" class="quarto-xref"><span>30.10</span></a>)-ыг эхний дотоод зангилаанд бичвэл:</p>
 <p><span class="math display">\[
 1.04175T_1^1 - 0.020875T_2^1 = 0 + 0.020875(100)
 \]</span></p>
@@ -982,7 +980,7 @@ T_0^{l+1} = f_0\left(t^{l+1}\right)
 <p><span class="math display">\[
 1.04175T_1^1 - 0.020875T_2^1 = 2.0875
 \]</span></p>
-<p>Үүнтэй адил (<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>) ба (<a href="#eq-30-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.11</span></a>)-ыг бусад дотоод зангилаанд хэрэглэнэ. Үр дүнд нь дараах зэрэгцээ тэгшитгэлийн систем гарна:</p>
+<p>Үүнтэй адил (<a href="#eq-30-8" class="quarto-xref"><span>30.8</span></a>) ба (<a href="#eq-30-11" class="quarto-xref"><span>30.11</span></a>)-ыг бусад дотоод зангилаанд хэрэглэнэ. Үр дүнд нь дараах зэрэгцээ тэгшитгэлийн систем гарна:</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 1.04175 &amp; -0.020875 &amp; &amp; \\
@@ -1042,13 +1040,11 @@ T_1^2 = 3.9305 \qquad T_2^2 = 0.1190 \qquad T_3^2 = 0.0618 \qquad T_4^2 = 1.9653
 </figcaption>
 </figure>
 </div>
-<ol start="2" class="example" type="1">
-<li>ба (<a href="#eq-30-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.13</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-д орлуулж гишүүдийг бүлэглэвэл:</li>
-</ol>
+<p>(<a href="#eq-30-12" class="quarto-xref"><span>30.12</span></a>) ба (<a href="#eq-30-13" class="quarto-xref"><span>30.13</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref"><span>30.1</span></a>)-д орлуулж гишүүдийг бүлэглэвэл:</p>
 <p><span id="eq-30-14"><span class="math display">\[
 -\lambda T_{i-1}^{l+1} + 2(1 + \lambda)T_i^{l+1} - \lambda T_{i+1}^{l+1} = \lambda T_{i-1}^l + 2(1 - \lambda)T_i^l + \lambda T_{i+1}^l
 \tag{30.14}\]</span></span></p>
-<p>гарна, энд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span>. Энгийн далд аргын нэгэн адил <span class="math inline">\(T_0^{l+1} = f_0(t^{l+1})\)</span> ба <span class="math inline">\(T_{m+1}^{l+1} = f_{m+1}(t^{l+1})\)</span> хилийн нөхцөлийг өгч, эхний ба сүүлийн дотоод зангилааны (<a href="#eq-30-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.14</span></a>)-ийн хувилбаруудыг гаргаж болно. Эхний дотоод зангилааны хувьд:</p>
+<p>гарна, энд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span>. Энгийн далд аргын нэгэн адил <span class="math inline">\(T_0^{l+1} = f_0(t^{l+1})\)</span> ба <span class="math inline">\(T_{m+1}^{l+1} = f_{m+1}(t^{l+1})\)</span> хилийн нөхцөлийг өгч, эхний ба сүүлийн дотоод зангилааны (<a href="#eq-30-14" class="quarto-xref"><span>30.14</span></a>)-ийн хувилбаруудыг гаргаж болно. Эхний дотоод зангилааны хувьд:</p>
 <p><span id="eq-30-15"><span class="math display">\[
 2(1 + \lambda)T_1^{l+1} - \lambda T_2^{l+1} = \lambda f_0\left(t^l\right) + 2(1 - \lambda)T_1^l + \lambda T_2^l + \lambda f_0\left(t^{l+1}\right)
 \tag{30.15}\]</span></span></p>
@@ -1056,10 +1052,10 @@ T_1^2 = 3.9305 \qquad T_2^2 = 0.1190 \qquad T_3^2 = 0.0618 \qquad T_4^2 = 1.9653
 <p><span id="eq-30-16"><span class="math display">\[
 -\lambda T_{m-1}^{l+1} + 2(1 + \lambda)T_m^{l+1} = \lambda f_{m+1}\left(t^l\right) + 2(1 - \lambda)T_m^l + \lambda T_{m-1}^l + \lambda f_{m+1}\left(t^{l+1}\right)
 \tag{30.16}\]</span></span></p>
-<p>(<a href="#eq-30-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.14</span></a>)-өөс (<a href="#eq-30-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.16</span></a>) хүртэлх тэгшитгэлүүд (<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>), (<a href="#eq-30-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.10</span></a>), (<a href="#eq-30-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.11</span></a>)-ээс арай төвөгтэй боловч мөн гурван диагональ тул бодоход үр ашигтай.</p>
+<p>(<a href="#eq-30-14" class="quarto-xref"><span>30.14</span></a>)-өөс (<a href="#eq-30-16" class="quarto-xref"><span>30.16</span></a>) хүртэлх тэгшитгэлүүд (<a href="#eq-30-8" class="quarto-xref"><span>30.8</span></a>), (<a href="#eq-30-10" class="quarto-xref"><span>30.10</span></a>), (<a href="#eq-30-11" class="quarto-xref"><span>30.11</span></a>)-ээс арай төвөгтэй боловч мөн гурван диагональ тул бодоход үр ашигтай.</p>
 <div id="exm-30-3" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 30.3 (Дулаан дамжуулалтын тэгшитгэлийн Кранк–Николсоны шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Жишээ 30.1 ба 30.2-той ижил бодлогыг Кранк–Николсоны аргаар бод.</p>
-<p><strong>Бодолт.</strong> (<a href="#eq-30-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.14</span></a>)-өөс (<a href="#eq-30-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.16</span></a>) хүртэлх тэгшитгэлийг ашиглан дараах гурван диагональ тэгшитгэлийн системийг гаргаж болно:</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-30-14" class="quarto-xref"><span>30.14</span></a>)-өөс (<a href="#eq-30-16" class="quarto-xref"><span>30.16</span></a>) хүртэлх тэгшитгэлийг ашиглан дараах гурван диагональ тэгшитгэлийн системийг гаргаж болно:</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 2.04175 &amp; -0.020875 &amp; &amp; \\
@@ -1086,14 +1082,14 @@ T_1^2 = 4.0073 \qquad T_2^2 = 0.0826 \qquad T_3^2 = 0.0422 \qquad T_4^2 = 2.0036
 </div>
 <section id="sec-30-4-1" class="level3" data-number="30.4.1">
 <h3 data-number="30.4.1" class="anchored" data-anchor-id="sec-30-4-1"><span class="header-section-number">30.4.1</span> Нэг хэмжээст аргуудын харьцуулалт</h3>
-<p>(<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-ийг аналитик аргаар бодож болно. Жишээлбэл, савааны температур эхэндээ тэг байх тохиолдолд шийд олддог. <span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(x = L\)</span> дахь хилийн нөхцөлийг агшин зуур <span class="math inline">\(\bar{T}\)</span> тогтмол түвшинд хүртэл нэмэгдүүлж, <span class="math inline">\(T(0)\)</span>-ийг тэгтэй тэнцүү байлгана. Энэ тохиолдолд температурыг дараах байдлаар тооцоолж болно:</p>
+<p>(<a href="#eq-30-1" class="quarto-xref"><span>30.1</span></a>)-ийг аналитик аргаар бодож болно. Жишээлбэл, савааны температур эхэндээ тэг байх тохиолдолд шийд олддог. <span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(x = L\)</span> дахь хилийн нөхцөлийг агшин зуур <span class="math inline">\(\bar{T}\)</span> тогтмол түвшинд хүртэл нэмэгдүүлж, <span class="math inline">\(T(0)\)</span>-ийг тэгтэй тэнцүү байлгана. Энэ тохиолдолд температурыг дараах байдлаар тооцоолж болно:</p>
 <p><span id="eq-30-17"><span class="math display">\[
 T = \bar{T}\left[\frac{x}{L} + \frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^n}{n}\sin\left(\frac{n\pi x}{L}\right)\exp\left(-\frac{n^2\pi^2 kt}{L^2}\right)\right]
 \tag{30.17}\]</span></span></p>
 <p>энд <span class="math inline">\(L\)</span> — савааны нийт урт. Энэ тэгшитгэлийг хилийн нөхцөл бүрийн хувьд температурын тархалтын хувьсал тооцоолоход хэрэглэж болно. Дараа нь суперпозиц ашиглан нийт шийдийг тодорхойлж болно.</p>
 <div id="exm-30-4" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 30.4 (Аналитик ба тоон шийдийн харьцуулалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-30-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.17</span></a>)-ийн аналитик шийдийг ил арга, энгийн далд арга ба Кранк–Николсоны аргаар гаргасан тоон үр дүнтэй харьцуул. Харьцуулалтыг Жишээ 30.1, 30.2, 30.3-т хэрэглэсэн саваанд гүйцэтгэ.</p>
-<p><strong>Бодолт.</strong> Өмнөх жишээнүүдээс <span class="math inline">\(k = 0.835\)</span> см²/с, <span class="math inline">\(L = 10\)</span> см, <span class="math inline">\(\Delta x = 2\)</span> см гэдгийг санаарай. Энэ тохиолдолд (<a href="#eq-30-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.17</span></a>)-ыг ашиглан <span class="math inline">\(x = 2\)</span> см, <span class="math inline">\(t = 10\)</span> с дахь температур 64.8018 болохыг тооцоолж болно. <a href="#tbl-30-1" class="quarto-xref">Хүснэгт&nbsp;<span>30.1</span></a><span></span>-д <span class="math inline">\(T(2, 10)\)</span>-ийн тоон таамаглалыг үзүүлэв. Хугацааны алхмын хүрээ ашигласныг анхаар. Эдгээр үр дүн тоон аргуудын хэд хэдэн шинж чанарыг харуулж байна. Нэгдүгээрт, ил арга <span class="math inline">\(\lambda\)</span>-ийн өндөр утгад тогтворгүй байгааг харж болно. Энэ тогтворгүй байдал далд аргуудын аль алинд нь илрэхгүй. Хоёрдугаарт, Кранк–Николсоны арга <span class="math inline">\(\lambda\)</span> багасах тусам илүү хурдан нийлж, <span class="math inline">\(\lambda\)</span> харьцангуй өндөр байсан ч дунд зэргийн нарийвчлалтай үр дүн өгдөг. Эдгээр үр дүн нь хүлээгдэж байсан, учир нь Кранк–Николсон нь хоёр бие даасан хувьсагчийн алинд нь ч хоёрдугаар эрэмбийн нарийвчлалтай. Эцэст нь <span class="math inline">\(\lambda\)</span> багасах тусам аргууд аналитик үр дүн 64.80-аас ялгаатай 64.73 утганд нийлж байгаа мэт харагдаж байгааг анхаар. Энэ нь гайхмаар зүйл биш, учир нь <span class="math inline">\(x\)</span> хэмжээсийг тодорхойлоход <span class="math inline">\(\Delta x = 2\)</span> тогтмол утгыг хэрэглэсэн. Хэрэв <span class="math inline">\(\lambda\)</span>-г багасгахдаа <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span> хоёуланг багасгавал (өөрөөр хэлбэл илүү олон орон зайн сегмент хэрэглэвэл) тоон шийд аналитик үр дүнд илүү ойртох байсан.</p>
+<p><span class="theorem-title"><strong>Жишээ 30.4 (Аналитик ба тоон шийдийн харьцуулалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-30-17" class="quarto-xref"><span>30.17</span></a>)-ийн аналитик шийдийг ил арга, энгийн далд арга ба Кранк–Николсоны аргаар гаргасан тоон үр дүнтэй харьцуул. Харьцуулалтыг Жишээ 30.1, 30.2, 30.3-т хэрэглэсэн саваанд гүйцэтгэ.</p>
+<p><strong>Бодолт.</strong> Өмнөх жишээнүүдээс <span class="math inline">\(k = 0.835\)</span> см²/с, <span class="math inline">\(L = 10\)</span> см, <span class="math inline">\(\Delta x = 2\)</span> см гэдгийг санаарай. Энэ тохиолдолд (<a href="#eq-30-17" class="quarto-xref"><span>30.17</span></a>)-ыг ашиглан <span class="math inline">\(x = 2\)</span> см, <span class="math inline">\(t = 10\)</span> с дахь температур 64.8018 болохыг тооцоолж болно. <a href="#tbl-30-1" class="quarto-xref">Хүснэгт&nbsp;<span>30.1</span></a><span></span>-д <span class="math inline">\(T(2, 10)\)</span>-ийн тоон таамаглалыг үзүүлэв. Хугацааны алхмын хүрээ ашигласныг анхаар. Эдгээр үр дүн тоон аргуудын хэд хэдэн шинж чанарыг харуулж байна. Нэгдүгээрт, ил арга <span class="math inline">\(\lambda\)</span>-ийн өндөр утгад тогтворгүй байгааг харж болно. Энэ тогтворгүй байдал далд аргуудын аль алинд нь илрэхгүй. Хоёрдугаарт, Кранк–Николсоны арга <span class="math inline">\(\lambda\)</span> багасах тусам илүү хурдан нийлж, <span class="math inline">\(\lambda\)</span> харьцангуй өндөр байсан ч дунд зэргийн нарийвчлалтай үр дүн өгдөг. Эдгээр үр дүн нь хүлээгдэж байсан, учир нь Кранк–Николсон нь хоёр бие даасан хувьсагчийн алинд нь ч хоёрдугаар эрэмбийн нарийвчлалтай. Эцэст нь <span class="math inline">\(\lambda\)</span> багасах тусам аргууд аналитик үр дүн 64.80-аас ялгаатай 64.73 утганд нийлж байгаа мэт харагдаж байгааг анхаар. Энэ нь гайхмаар зүйл биш, учир нь <span class="math inline">\(x\)</span> хэмжээсийг тодорхойлоход <span class="math inline">\(\Delta x = 2\)</span> тогтмол утгыг хэрэглэсэн. Хэрэв <span class="math inline">\(\lambda\)</span>-г багасгахдаа <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span> хоёуланг багасгавал (өөрөөр хэлбэл илүү олон орон зайн сегмент хэрэглэвэл) тоон шийд аналитик үр дүнд илүү ойртох байсан.</p>
 <div id="tbl-30-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-30-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1168,12 +1164,10 @@ T = \bar{T}\left[\frac{x}{L} + \frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^n}{n}\
 <p><span id="eq-30-18"><span class="math display">\[
 \frac{\partial T}{\partial t} = k\left(\frac{\partial^2 T}{\partial x^2} + \frac{\partial^2 T}{\partial y^2}\right)
 \tag{30.18}\]</span></span></p>
-<p>Энэ тэгшитгэлийн нэг хэрэглээ нь халсан хавтангийн нүүрэн дээрх температурын тархалтыг загварчлах явдал юм. Гэвч 29-р бүлэгт хийснээр тогтвортой төлөвийн тархалтыг тодорхойлохын оронд (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>) нь хавтангийн температурын тархалт хугацааны явцад хэрхэн өөрчлөгдөхийг тооцоолох боломж олгоно.</p>
+<p>Энэ тэгшитгэлийн нэг хэрэглээ нь халсан хавтангийн нүүрэн дээрх температурын тархалтыг загварчлах явдал юм. Гэвч 29-р бүлэгт хийснээр тогтвортой төлөвийн тархалтыг тодорхойлохын оронд (<a href="#eq-30-18" class="quarto-xref"><span>30.18</span></a>) нь хавтангийн температурын тархалт хугацааны явцад хэрхэн өөрчлөгдөхийг тооцоолох боломж олгоно.</p>
 <section id="sec-30-5-1" class="level3" data-number="30.5.1">
 <h3 data-number="30.5.1" class="anchored" data-anchor-id="sec-30-5-1"><span class="header-section-number">30.5.1</span> Стандарт ил ба далд схемүүд</h3>
-<ol class="example" type="1">
-<li>ба (<a href="#eq-30-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.3</span></a>)-ын хэлбэрийн төгсгөлөг ялгаврын ойролцоллыг (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>)-д орлуулж ил шийдийг гаргаж болно. Гэвч нэг хэмжээст тохиолдлын адил энэ арга нь хатуу тогтвортой байдлын шалгуураар хязгаарлагддаг. Хоёр хэмжээст тохиолдолд шалгуур нь:</li>
-</ol>
+<p>(<a href="#eq-30-2" class="quarto-xref"><span>30.2</span></a>) ба (<a href="#eq-30-3" class="quarto-xref"><span>30.3</span></a>)-ын хэлбэрийн төгсгөлөг ялгаврын ойролцоллыг (<a href="#eq-30-18" class="quarto-xref"><span>30.18</span></a>)-д орлуулж ил шийдийг гаргаж болно. Гэвч нэг хэмжээст тохиолдлын адил энэ арга нь хатуу тогтвортой байдлын шалгуураар хязгаарлагддаг. Хоёр хэмжээст тохиолдолд шалгуур нь:</p>
 <p><span class="math display">\[
 \Delta t \le \frac{1}{8}\frac{(\Delta x)^2 + (\Delta y)^2}{k}
 \]</span></p>
@@ -1182,7 +1176,7 @@ T = \bar{T}\left[\frac{x}{L} + \frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^n}{n}\
 </section>
 <section id="sec-30-5-2" class="level3" data-number="30.5.2">
 <h3 data-number="30.5.2" class="anchored" data-anchor-id="sec-30-5-2"><span class="header-section-number">30.5.2</span> ADI схем</h3>
-<p>Сольж чиглэх далд (alternating-direction implicit, ADI) схем нь гурван диагональ матриц ашиглан орон зайн хоёр хэмжээст параболик тэгшитгэлийг бодох арга замыг өгдөг. Үүний тулд хугацааны өсөлт бүрийг хоёр алхамд гүйцэтгэнэ (<a href="#fig-30-10" class="quarto-xref">Зураг&nbsp;<span>30.10</span></a>). Эхний алхамд (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>)-ыг дараах байдлаар ойролцоолно:</p>
+<p>Сольж чиглэх далд (alternating-direction implicit, ADI) схем нь гурван диагональ матриц ашиглан орон зайн хоёр хэмжээст параболик тэгшитгэлийг бодох арга замыг өгдөг. Үүний тулд хугацааны өсөлт бүрийг хоёр алхамд гүйцэтгэнэ (<a href="#fig-30-10" class="quarto-xref">Зураг&nbsp;<span>30.10</span></a>). Эхний алхамд (<a href="#eq-30-18" class="quarto-xref"><span>30.18</span></a>)-ыг дараах байдлаар ойролцоолно:</p>
 <p><span id="eq-30-19"><span class="math display">\[
 \frac{T_{i,j}^{l+1/2} - T_{i,j}^l}{\Delta t/2} = k\left[\frac{T_{i+1,j}^l - 2T_{i,j}^l + T_{i-1,j}^l}{(\Delta x)^2} + \frac{T_{i,j+1}^{l+1/2} - 2T_{i,j}^{l+1/2} + T_{i,j-1}^{l+1/2}}{(\Delta y)^2}\right]
 \tag{30.19}\]</span></span></p>
@@ -1201,11 +1195,11 @@ T = \bar{T}\left[\frac{x}{L} + \frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^n}{n}\
 </figcaption>
 </figure>
 </div>
-<p><span class="math inline">\(t^{l+1/2}\)</span>-аас <span class="math inline">\(t^{l+1}\)</span> хүртэлх хоёр дахь алхамд (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>)-ыг дараах байдлаар ойролцоолно:</p>
+<p><span class="math inline">\(t^{l+1/2}\)</span>-аас <span class="math inline">\(t^{l+1}\)</span> хүртэлх хоёр дахь алхамд (<a href="#eq-30-18" class="quarto-xref"><span>30.18</span></a>)-ыг дараах байдлаар ойролцоолно:</p>
 <p><span id="eq-30-21"><span class="math display">\[
 \frac{T_{i,j}^{l+1} - T_{i,j}^{l+1/2}}{\Delta t/2} = k\left[\frac{T_{i+1,j}^{l+1} - 2T_{i,j}^{l+1} + T_{i-1,j}^{l+1}}{(\Delta x)^2} + \frac{T_{i,j+1}^{l+1/2} - 2T_{i,j}^{l+1/2} + T_{i,j-1}^{l+1/2}}{(\Delta y)^2}\right]
 \tag{30.21}\]</span></span></p>
-<p>(<a href="#eq-30-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.19</span></a>)-өөс ялгаатай нь одоо <span class="math inline">\(\partial^2 T/\partial x^2\)</span>-ын ойролцоолол далд байна. Иймд (<a href="#eq-30-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.19</span></a>)-өөс үүссэн хазайлт хэсэгчлэн засагдана. Дөрвөлжин торны хувьд (<a href="#eq-30-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.21</span></a>)-ийг дараах байдлаар бичиж болно:</p>
+<p>(<a href="#eq-30-19" class="quarto-xref"><span>30.19</span></a>)-өөс ялгаатай нь одоо <span class="math inline">\(\partial^2 T/\partial x^2\)</span>-ын ойролцоолол далд байна. Иймд (<a href="#eq-30-19" class="quarto-xref"><span>30.19</span></a>)-өөс үүссэн хазайлт хэсэгчлэн засагдана. Дөрвөлжин торны хувьд (<a href="#eq-30-21" class="quarto-xref"><span>30.21</span></a>)-ийг дараах байдлаар бичиж болно:</p>
 <p><span id="eq-30-22"><span class="math display">\[
 -\lambda T_{i-1,j}^{l+1} + 2(1 + \lambda)T_{i,j}^{l+1} - \lambda T_{i+1,j}^{l+1} = \lambda T_{i,j-1}^{l+1/2} + 2(1 - \lambda)T_{i,j}^{l+1/2} + \lambda T_{i,j+1}^{l+1/2}
 \tag{30.22}\]</span></span></p>
@@ -1222,7 +1216,7 @@ T = \bar{T}\left[\frac{x}{L} + \frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^n}{n}\
 </div>
 <div id="exm-30-5" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 30.5 (ADI арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Жишээ 29.1 ба 29.2-ын хавтангийн температурыг ADI аргаар ол. <span class="math inline">\(t = 0\)</span> үед хавтангийн температур тэг гэж үзэж, хилийн температурууд <a href="29.html#fig-29-4" class="quarto-xref">Зураг&nbsp;<span>29.4</span></a><span></span>-д үзүүлсэн түвшинд агшин зуур хүрсэн гэж ав. Хугацааны алхам 10 с авна. Жишээ 30.1-ээс хөнгөн цагааны дулаан дамжуулалтын (температур дамжуулалтын) коэффициент <span class="math inline">\(k = 0.835\)</span> см²/с гэдгийг санаарай.</p>
-<p><strong>Бодолт.</strong> Жишээ 29.1 ба 29.2-ын 40 × 40 см хавтанг тодорхойлоход <span class="math inline">\(\Delta x = 10\)</span> см хэрэглэсэн. Иймд <span class="math inline">\(\lambda = 0.835(10)/(10)^2 = 0.0835\)</span>. <span class="math inline">\(t = 5\)</span> хүртэлх эхний алхамд (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a> (a)) (<a href="#eq-30-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.20</span></a>)-ыг (1, 1), (1, 2), (1, 3) зангилаанд хэрэглэвэл дараах гурван диагональ тэгшитгэлүүд гарна:</p>
+<p><strong>Бодолт.</strong> Жишээ 29.1 ба 29.2-ын 40 × 40 см хавтанг тодорхойлоход <span class="math inline">\(\Delta x = 10\)</span> см хэрэглэсэн. Иймд <span class="math inline">\(\lambda = 0.835(10)/(10)^2 = 0.0835\)</span>. <span class="math inline">\(t = 5\)</span> хүртэлх эхний алхамд (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a> (a)) (<a href="#eq-30-20" class="quarto-xref"><span>30.20</span></a>)-ыг (1, 1), (1, 2), (1, 3) зангилаанд хэрэглэвэл дараах гурван диагональ тэгшитгэлүүд гарна:</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 2.167 &amp; -0.0835 &amp; 0\\
@@ -1245,7 +1239,7 @@ T_{2,1} = 0.1274 \qquad T_{2,2} = 0.2900 \qquad T_{2,3} = 4.1291
 <p><span class="math display">\[
 T_{3,1} = 2.0181 \qquad T_{3,2} = 2.2477 \qquad T_{3,3} = 6.0256
 \]</span></p>
-<p><span class="math inline">\(t = 10\)</span> хүртэлх хоёр дахь алхамд (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a> (b)) (<a href="#eq-30-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.22</span></a>)-ыг (1, 1), (2, 1), (3, 1) зангилаанд хэрэглэвэл:</p>
+<p><span class="math inline">\(t = 10\)</span> хүртэлх хоёр дахь алхамд (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a> (b)) (<a href="#eq-30-22" class="quarto-xref"><span>30.22</span></a>)-ыг (1, 1), (2, 1), (3, 1) зангилаанд хэрэглэвэл:</p>
 <p><span class="math display">\[
 \begin{bmatrix}
 2.167 &amp; -0.0835 &amp; 0\\
@@ -1301,7 +1295,7 @@ T_{1,3} = 13.1120 \qquad T_{2,3} = 8.3207 \qquad T_{3,3} = 11.3606
 <p><strong>30.10</strong> 30.3-ын энгийн далд схемийг хэрэгжүүлэх хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.2-ыг давтан гаргаж программаа турш.</p>
 <p><strong>30.11</strong> 30.4-ийн Кранк–Николсоны аргыг хэрэгжүүлэх хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.3-ыг давтан гаргаж программаа турш.</p>
 <p><strong>30.12</strong> 30.5-д тайлбарласан ADI аргад зориулсан хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.5-ыг давтан гаргаж программаа турш.</p>
-<p><strong>30.13</strong> Тусгаарлагдсан савааны түр зуурын дулаан дамжуулалтын (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>) тэгшитгэлийн хэмжээсгүй хэлбэрийг дараах байдлаар бичиж болно:</p>
+<p><strong>30.13</strong> Тусгаарлагдсан савааны түр зуурын дулаан дамжуулалтын (<a href="#eq-30-1" class="quarto-xref"><span>30.1</span></a>) тэгшитгэлийн хэмжээсгүй хэлбэрийг дараах байдлаар бичиж болно:</p>
 <p><span class="math display">\[
 \frac{\partial^2 u}{\partial \bar{x}^2} = \frac{\partial u}{\partial \bar{t}}
 \]</span></p>
@@ -1339,7 +1333,7 @@ T_{1,3} = 13.1120 \qquad T_{2,3} = 8.3207 \qquad T_{3,3} = 11.3606
 \text{Анхны нөхцөл:}\quad u(x, 0) = 0 \qquad 0 \le x \le 1
 \]</span></p>
 <p>Уламжлалуудад хоёрдугаар эрэмбийн нарийвчлалтай төгсгөлөг ялгаврын аналогийг, хугацаанд интегралчлахад Кранк–Николсоны томьёолол хэрэглэ. Шийдийг гаргах компьютерийн программ бич. Тогтвортой төлөвийн шийдийг түргэн гаргахын тулд хугацааны алхам бүрд <span class="math inline">\(\Delta t\)</span>-ийн утгыг 10%-иар нэмэгдүүл, мөн сайн нарийвчлалын тулд <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span>-ийн утгыг сонго. <span class="math inline">\(u\)</span>-г <span class="math inline">\(x\)</span>-ийн эсрэг <span class="math inline">\(t\)</span>-ийн янз бүрийн утгад зур. <span class="math inline">\(b\)</span>-ийн дараах утгуудад бод: 4, 2, 0, <span class="math inline">\(-2\)</span>, <span class="math inline">\(-4\)</span>.</p>
-<p><strong>30.16</strong> Дулаан дамжуулалтын тэгшитгэл (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-ээр дүрслэгдэх 1 м урт хэвтээ савааны дагуух температурыг тодорхойл. Баруун хил тусгаарлагдсан, зүүн хил (<span class="math inline">\(x = 0\)</span>) дараах байдлаар илэрхийлэгдэнэ гэж үз:</p>
+<p><strong>30.16</strong> Дулаан дамжуулалтын тэгшитгэл (<a href="#eq-30-1" class="quarto-xref"><span>30.1</span></a>)-ээр дүрслэгдэх 1 м урт хэвтээ савааны дагуух температурыг тодорхойл. Баруун хил тусгаарлагдсан, зүүн хил (<span class="math inline">\(x = 0\)</span>) дараах байдлаар илэрхийлэгдэнэ гэж үз:</p>
 <p><span class="math display">\[
 -k'\frac{\partial T}{\partial x}\bigg|_{x=0} = h\left(T_a - T_0\right)
 \]</span></p>

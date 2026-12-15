@@ -792,7 +792,7 @@ window.Quarto = {
 </header>
 
 
-<p><em>Таслалтын алдаа</em> (truncation errors) нь математикийн яг процедурын оронд ойролцоолол ашигласнаас үүдэн гардаг алдаа юм. Жишээлбэл, <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> бүлэгт бид унаж буй шүхэрчний хурдны уламжлалыг дараах хэлбэрийн төгсгөлөг хуваагдсан ялгаврын тэгшитгэлээр ойролцоолсон <a href="1.html#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a>:</p>
+<p><em>Таслалтын алдаа</em> (truncation errors) нь математикийн яг процедурын оронд ойролцоолол ашигласнаас үүдэн гардаг алдаа юм. Жишээлбэл, <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> бүлэгт бид унаж буй шүхэрчний хурдны уламжлалыг дараах хэлбэрийн төгсгөлөг хуваагдсан ялгаврын тэгшитгэлээр ойролцоолсон (<a href="1.html#eq-1-11" class="quarto-xref"><span>1.11</span></a>):</p>
 <p><span id="eq-4-1"><span class="math display">\[
 \frac{dv}{dt} \cong \frac{\Delta v}{\Delta t} = \frac{v(t_{i+1}) - v(t_i)}{t_{i+1} - t_i}
 \tag{4.1}\]</span></span></p>
@@ -805,7 +805,7 @@ window.Quarto = {
 f(x_{i+1}) \cong f(x_i)
 \tag{4.2}\]</span></span></p>
 <p><em>Тэгдүгээр эрэмбийн ойролцоолол</em> (zero-order approximation) гэж нэрлэгддэг энэхүү хамаарал нь шинэ цэг дээрх <span class="math inline">\(f\)</span>-ийн утга нь хуучин цэг дээрх утгатайгаа ижил болохыг заана. Хэрэв <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span> хоорондоо ойрхон бол шинэ утга нь хуучин утгатайгаа төстэй байх магадлалтай тул энэ үр дүн нь зөн совингийн хувьд ойлгомжтой юм.</p>
-<p>Хэрэв ойролцоолж буй функц нь үнэхээр тогтмол бол <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a> тэгшитгэл нь төгс үнэлгээг өгнө. Гэвч хэрэв функц завсар дээр бага ч болов өөрчлөгддөг бол илүү сайн үнэлгээ гарган авахын тулд Тейлорын цувааны нэмэлт гишүүд шаардлагатай.</p>
+<p>Хэрэв ойролцоолж буй функц нь үнэхээр тогтмол бол (<a href="#eq-4-2" class="quarto-xref"><span>4.2</span></a>) тэгшитгэл нь төгс үнэлгээг өгнө. Гэвч хэрэв функц завсар дээр бага ч болов өөрчлөгддөг бол илүү сайн үнэлгээ гарган авахын тулд Тейлорын цувааны нэмэлт гишүүд шаардлагатай.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -818,29 +818,33 @@ f(x_{i+1}) \cong f(x_i)
 <div class="callout-body-container callout-body">
 <p><strong>Тейлорын теорем</strong></p>
 <p>Хэрэв <span class="math inline">\(f\)</span> функц болон түүний эхний <span class="math inline">\(n + 1\)</span> уламжлалууд нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийг агуулсан завсар дээр тасралтгүй бол <span class="math inline">\(x\)</span> цэг дээрх функцийн утга дараах байдлаар өгөгдөнө:</p>
-<p><span id="eq-b4-1-1"><span class="math display">\[
+<p><span class="math display">\[
 f(x) = f(a) + f'(a)(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \frac{f^{(3)}(a)}{3!}(x - a)^3 + \cdots + \frac{f^{(n)}(a)}{n!}(x - a)^n + R_n
-\tag{4.3}\]</span></span></p>
+\tag{B4.1.1}
+\]</span></p>
 <p>үүнд үлдэгдэл <span class="math inline">\(R_n\)</span> нь дараах байдлаар тодорхойлогдоно:</p>
-<p><span id="eq-b4-1-2"><span class="math display">\[
+<p><span class="math display">\[
 R_n = \int_a^x \frac{(x - t)^n}{n!} f^{(n+1)}(t)\, dt
-\tag{4.4}\]</span></span></p>
-<p>үүнд <span class="math inline">\(t\)</span> нь завсрын (dummy) хувьсагч юм. <a href="#eq-b4-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.3</span></a> тэгшитгэлийг <em>Тейлорын цуваа</em> буюу <em>Тейлорын томьёо</em> гэж нэрлэдэг. Хэрэв үлдэгдлийг орхигдуулбал <a href="#eq-b4-1-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.3</span></a> тэгшитгэлийн баруун тал нь <span class="math inline">\(f(x)\)</span>-ийн Тейлорын олон гишүүнтийн ойролцоолол болно. Үндсэндээ теорем нь аливаа гөлгөр функцийг олон гишүүнтээр ойролцоолж болохыг өгүүлдэг.</p>
-<p><a href="#eq-b4-1-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.4</span></a> тэгшитгэл нь үлдэгдлийг илэрхийлэх <em>интеграл хэлбэр</em> хэмээх нэг арга юм. Интегралын дундаж утгын теорем дээр үндэслэн өөр нэг томьёоллыг гарган авч болно.</p>
+\tag{B4.1.2}
+\]</span></p>
+<p>үүнд <span class="math inline">\(t\)</span> нь завсрын (dummy) хувьсагч юм. (B4.1.1) тэгшитгэлийг <em>Тейлорын цуваа</em> буюу <em>Тейлорын томьёо</em> гэж нэрлэдэг. Хэрэв үлдэгдлийг орхигдуулбал (B4.1.1) тэгшитгэлийн баруун тал нь <span class="math inline">\(f(x)\)</span>-ийн Тейлорын олон гишүүнтийн ойролцоолол болно. Үндсэндээ теорем нь аливаа гөлгөр функцийг олон гишүүнтээр ойролцоолж болохыг өгүүлдэг.</p>
+<p>(B4.1.2) тэгшитгэл нь үлдэгдлийг илэрхийлэх <em>интеграл хэлбэр</em> хэмээх нэг арга юм. Интегралын дундаж утгын теорем дээр үндэслэн өөр нэг томьёоллыг гарган авч болно.</p>
 <p><strong>Интегралын дундаж утгын нэгдүгээр теорем</strong></p>
 <p>Хэрэв <span class="math inline">\(g\)</span> функц нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийг агуулсан завсар дээр тасралтгүй бөгөөд интегралчлагддаг бол <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийн хооронд дараах нөхцөлийг хангах <span class="math inline">\(\xi\)</span> цэг оршин байна:</p>
-<p><span id="eq-b4-1-3"><span class="math display">\[
+<p><span class="math display">\[
 \int_a^x g(t)\, dt = g(\xi)(x - a)
-\tag{4.5}\]</span></span></p>
+\tag{B4.1.3}
+\]</span></p>
 <p>Өөрөөр хэлбэл, энэ теорем нь интегралыг <span class="math inline">\(g(\xi)\)</span> функцийн дундаж утгыг завсрын урт <span class="math inline">\(x - a\)</span>-аар үржүүлснээр илэрхийлж болохыг өгүүлдэг. Дундаж утга нь тухайн завсрын хамгийн бага болон хамгийн их утгын хооронд орших ёстой тул функц уг дундаж утгыг авах <span class="math inline">\(x = \xi\)</span> цэг оршин байна.</p>
 <p>Нэгдүгээр теорем нь үнэн хэрэгтээ интегралын дундаж утгын хоёрдугаар теоремын тусгай тохиолдол юм.</p>
 <p><strong>Интегралын дундаж утгын хоёрдугаар теорем</strong></p>
 <p>Хэрэв <span class="math inline">\(g\)</span> ба <span class="math inline">\(h\)</span> функцүүд нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийг агуулсан завсар дээр тасралтгүй бөгөөд интегралчлагддаг ба <span class="math inline">\(h\)</span> нь уг завсарт тэмдгээ өөрчлөхгүй бол <span class="math inline">\(a\)</span> ба <span class="math inline">\(x\)</span>-ийн хооронд дараах нөхцөлийг хангах <span class="math inline">\(\xi\)</span> цэг оршин байна:</p>
-<p><span id="eq-b4-1-4"><span class="math display">\[
+<p><span class="math display">\[
 \int_a^x g(t)h(t)\, dt = g(\xi)\int_a^x h(t)\, dt
-\tag{4.6}\]</span></span></p>
-<p>Ийнхүү <a href="#eq-b4-1-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.5</span></a> тэгшитгэл нь <span class="math inline">\(h(t) = 1\)</span> үед <a href="#eq-b4-1-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.6</span></a> тэгшитгэлтэй эквивалент байна.</p>
-<p>Хоёрдугаар теоремыг <a href="#eq-b4-1-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.4</span></a> тэгшитгэлд</p>
+\tag{B4.1.4}
+\]</span></p>
+<p>Ийнхүү (B4.1.3) тэгшитгэл нь <span class="math inline">\(h(t) = 1\)</span> үед (B4.1.4) тэгшитгэлтэй эквивалент байна.</p>
+<p>Хоёрдугаар теоремыг (B4.1.2) тэгшитгэлд</p>
 <p><span class="math display">\[
 g(t) = f^{(n+1)}(t) \qquad h(t) = \frac{(x - t)^n}{n!}
 \]</span></p>
@@ -854,29 +858,29 @@ R_n = \frac{f^{(n+1)}(\xi)}{(n + 1)!}(x - a)^{n+1}
 <p>Жишээлбэл, дараагийн гишүүнийг нэмснээр <em>нэгдүгээр эрэмбийн ойролцоолол</em> (first-order approximation) гарган авна:</p>
 <p><span id="eq-4-3"><span class="math display">\[
 f(x_{i+1}) \cong f(x_i) + f'(x_i)(x_{i+1} - x_i)
-\tag{4.7}\]</span></span></p>
+\tag{4.3}\]</span></span></p>
 <p>Нэмэлт нэгдүгээр эрэмбийн гишүүн нь <span class="math inline">\(f'(x_i)\)</span> налалтыг <span class="math inline">\(x_{i+1}\)</span> ба <span class="math inline">\(x_i\)</span>-ийн ялгавраар үржүүлснээс бүрдэнэ. Ийнхүү илэрхийлэл нь одоо шулуун шугамын хэлбэрт орсон бөгөөд <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд функцийн өсөлт эсвэл бууралтыг урьдчилан таамаглах чадвартай боллоо.</p>
-<p><a href="#eq-4-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.7</span></a> тэгшитгэл нь өөрчлөлтийг таамаглаж чадах боловч зөвхөн шулуун шугамын буюу <em>шугаман</em> (linear) чиг хандлагын хувьд л яг байна. Тиймээс функцэд байж болох муруйлтын зарим хэсгийг тусгахын тулд цуваанд <em>хоёрдугаар эрэмбийн</em> гишүүн нэмнэ:</p>
+<p>(<a href="#eq-4-3" class="quarto-xref"><span>4.3</span></a>) тэгшитгэл нь өөрчлөлтийг таамаглаж чадах боловч зөвхөн шулуун шугамын буюу <em>шугаман</em> (linear) чиг хандлагын хувьд л яг байна. Тиймээс функцэд байж болох муруйлтын зарим хэсгийг тусгахын тулд цуваанд <em>хоёрдугаар эрэмбийн</em> гишүүн нэмнэ:</p>
 <p><span id="eq-4-4"><span class="math display">\[
 f(x_{i+1}) \cong f(x_i) + f'(x_i)(x_{i+1} - x_i) + \frac{f''(x_i)}{2!}(x_{i+1} - x_i)^2
-\tag{4.8}\]</span></span></p>
+\tag{4.4}\]</span></span></p>
 <p>Үүнтэй ижил аргаар нэмэлт гишүүдийг оруулснаар Тейлорын цувааны бүрэн задаргааг гарган авч болно:</p>
 <p><span class="math display">\[
 f(x_{i+1}) = f(x_i) + f'(x_i)(x_{i+1} - x_i) + \frac{f''(x_i)}{2!}(x_{i+1} - x_i)^2 + \frac{f^{(3)}(x_i)}{3!}(x_{i+1} - x_i)^3 + \cdots\]</span> <span id="eq-4-5"><span class="math display">\[+ \frac{f^{(n)}(x_i)}{n!}(x_{i+1} - x_i)^n + R_n
-\tag{4.9}\]</span></span></p>
-<p><a href="#eq-4-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.9</span></a> тэгшитгэл нь төгсгөлгүй цуваа тул <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a>–<a href="#eq-4-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.8</span></a> тэгшитгэлд ашигласан ойролцоо тэнцэтгэлийн тэмдгийн оронд тэнцүүгийн тэмдэг орсон болохыг анхаарна уу. <span class="math inline">\(n + 1\)</span>-ээс хязгааргүй хүртэлх бүх гишүүнийг тооцохын тулд үлдэгдэл гишүүнийг оруулсан:</p>
+\tag{4.5}\]</span></span></p>
+<p>(<a href="#eq-4-5" class="quarto-xref"><span>4.5</span></a>) тэгшитгэл нь төгсгөлгүй цуваа тул (<a href="#eq-4-2" class="quarto-xref"><span>4.2</span></a>)–(<a href="#eq-4-4" class="quarto-xref"><span>4.4</span></a>) тэгшитгэлд ашигласан ойролцоо тэнцэтгэлийн тэмдгийн оронд тэнцүүгийн тэмдэг орсон болохыг анхаарна уу. <span class="math inline">\(n + 1\)</span>-ээс хязгааргүй хүртэлх бүх гишүүнийг тооцохын тулд үлдэгдэл гишүүнийг оруулсан:</p>
 <p><span id="eq-4-6"><span class="math display">\[
 R_n = \frac{f^{(n+1)}(\xi)}{(n + 1)!}(x_{i+1} - x_i)^{n+1}
-\tag{4.10}\]</span></span></p>
+\tag{4.6}\]</span></span></p>
 <p>үүнд <span class="math inline">\(n\)</span> индекс нь энэ бол <span class="math inline">\(n\)</span>-р эрэмбийн ойролцооллын үлдэгдэл болохыг илтгэх ба <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд хаа нэгтээ орших <span class="math inline">\(x\)</span>-ийн утга юм. <span class="math inline">\(\xi\)</span>-г оруулж ирсэн нь маш чухал тул бид түүний гаргалгаанд бүтэн дэд бүлэг (<a href="#sec-4-1-1" class="quarto-xref"><span>Хэсэг 4.1.1</span></a> хэсэг) зориулах болно. Одоохондоо алдааг яг тодорхойлох боломжийг олгодог ийм утга оршин байдаг гэдгийг мэдэж байхад хангалттай.</p>
-<p>Алхмын хэмжээг <span class="math inline">\(h = x_{i+1} - x_i\)</span> гэж тодорхойлоод <a href="#eq-4-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.9</span></a> тэгшитгэлийг дараах байдлаар бичиж Тейлорын цувааг хялбарчлах нь ихэвчлэн тохиромжтой байдаг:</p>
+<p>Алхмын хэмжээг <span class="math inline">\(h = x_{i+1} - x_i\)</span> гэж тодорхойлоод (<a href="#eq-4-5" class="quarto-xref"><span>4.5</span></a>) тэгшитгэлийг дараах байдлаар бичиж Тейлорын цувааг хялбарчлах нь ихэвчлэн тохиромжтой байдаг:</p>
 <p><span class="math display">\[
 f(x_{i+1}) = f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \cdots\]</span> <span id="eq-4-7"><span class="math display">\[+ \frac{f^{(n)}(x_i)}{n!}h^n + R_n
-\tag{4.11}\]</span></span></p>
+\tag{4.7}\]</span></span></p>
 <p>үүнд үлдэгдэл гишүүн нь одоо:</p>
 <p><span id="eq-4-8"><span class="math display">\[
 R_n = \frac{f^{(n+1)}(\xi)}{(n + 1)!}h^{n+1}
-\tag{4.12}\]</span></span></p>
+\tag{4.8}\]</span></span></p>
 <p>болно.</p>
 <div id="exm-4-1" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.1 (Олон гишүүнтийн Тейлорын цувааны ойролцоолол)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Тэгдүгээрээс дөрөвдүгээр эрэмбэ хүртэлх Тейлорын цувааны задаргааг ашиглан</p>
@@ -885,7 +889,7 @@ f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2
 \]</span></p>
 <p>функцийг <span class="math inline">\(x_i = 0\)</span> цэгээс <span class="math inline">\(h = 1\)</span> алхмаар ойролцоол. Өөрөөр хэлбэл, <span class="math inline">\(x_{i+1} = 1\)</span> цэг дээрх функцийн утгыг урьдчилан таамагла.</p>
 <p><strong>Бодолт.</strong> Бид мэдэгдэж буй функцтэй ажиллаж байгаа тул <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(1\)</span>-ийн хооронд <span class="math inline">\(f(x)\)</span>-ийн утгуудыг тооцоолж чадна. Үр дүнгээс (<a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a>) харахад функц <span class="math inline">\(f(0) = 1.2\)</span>-оос эхэлж, доош муруйсаар <span class="math inline">\(f(1) = 0.2\)</span> хүрдэг. Иймд бидний таамаглахыг оролдож буй үнэн утга нь <span class="math inline">\(0.2\)</span> юм.</p>
-<p><span class="math inline">\(n = 0\)</span> үеийн Тейлорын цувааны ойролцоолол нь <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a>:</p>
+<p><span class="math inline">\(n = 0\)</span> үеийн Тейлорын цувааны ойролцоолол нь (<a href="#eq-4-2" class="quarto-xref"><span>4.2</span></a>):</p>
 <p><span class="math display">\[
 f(x_{i+1}) \cong 1.2
 \]</span></p>
@@ -899,7 +903,7 @@ f(x_{i+1}) \cong 1.2
 </figcaption>
 </figure>
 </div>
-<p>Ийнхүү <a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a> зурагт үзүүлсэнчлэн тэгдүгээр эрэмбийн ойролцоолол нь тогтмол байна. Энэ томьёоллыг ашиглахад <span class="math inline">\(x = 1\)</span> цэг дээр дараах таслалтын алдаа гарна <a href="3.html#eq-3-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>3.2</span></a>:</p>
+<p>Ийнхүү <a href="#fig-4-1" class="quarto-xref">Зураг&nbsp;<span>4.1</span></a> зурагт үзүүлсэнчлэн тэгдүгээр эрэмбийн ойролцоолол нь тогтмол байна. Энэ томьёоллыг ашиглахад <span class="math inline">\(x = 1\)</span> цэг дээр дараах таслалтын алдаа гарна (<a href="3.html#eq-3-2" class="quarto-xref"><span>3.2</span></a>) тэгшитгэлийг санаарай:</p>
 <p><span class="math display">\[
 E_t = 0.2 - 1.2 = -1.0
 \]</span></p>
@@ -907,7 +911,7 @@ E_t = 0.2 - 1.2 = -1.0
 <p><span class="math display">\[
 f'(0) = -0.4(0.0)^3 - 0.45(0.0)^2 - 1.0(0.0) - 0.25 = -0.25
 \]</span></p>
-<p>Тиймээс нэгдүгээр эрэмбийн ойролцоолол нь <a href="#eq-4-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.7</span></a>:</p>
+<p>Тиймээс нэгдүгээр эрэмбийн ойролцоолол нь (<a href="#eq-4-3" class="quarto-xref"><span>4.3</span></a>):</p>
 <p><span class="math display">\[
 f(x_{i+1}) \cong 1.2 - 0.25h
 \]</span></p>
@@ -919,7 +923,7 @@ E_t = 0.2 - 0.95 = -0.75
 <p><span class="math display">\[
 f''(0) = -1.2(0.0)^2 - 0.9(0.0) - 1.0 = -1.0
 \]</span></p>
-<p>Тиймээс <a href="#eq-4-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.8</span></a> тэгшитгэлийн дагуу:</p>
+<p>Тиймээс (<a href="#eq-4-4" class="quarto-xref"><span>4.4</span></a>) тэгшитгэлийн дагуу:</p>
 <p><span class="math display">\[
 f(x_{i+1}) \cong 1.2 - 0.25h - 0.5h^2
 \]</span></p>
@@ -938,8 +942,8 @@ f(1) = 1.2 - 0.25(1) - 0.5(1)^2 - 0.15(1)^3 - 0.1(1)^4 = 0.2
 \]</span></p>
 </div>
 <p>Ерөнхийдөө <span class="math inline">\(n\)</span>-р эрэмбийн Тейлорын цувааны задаргаа нь <span class="math inline">\(n\)</span>-р эрэмбийн олон гишүүнтийн хувьд яг байна. Экспоненциал болон синусоид зэрэг бусад дифференциалчлагддаг, тасралтгүй функцүүдийн хувьд төгсгөлөг тооны гишүүн нь яг үнэлгээг өгөхгүй. Нэмэгдэх гишүүн бүр хэчнээн бага байсан ч ойролцооллыг тодорхой хэмжээгээр сайжруулахад хувь нэмэр оруулна. Энэ шинж чанарыг <a href="#exm-4-2" class="quarto-xref">Жишээ&nbsp;<span>4.2</span></a> жишээн дээр харуулна. Зөвхөн төгсгөлгүй олон гишүүн нэмсэн үед л цуваа яг үр дүнг өгнө.</p>
-<p>Хэдийгээр дээрх нь үнэн боловч Тейлорын цувааны задаргааны практик ач холбогдол нь ихэнх тохиолдолд цөөн хэдэн гишүүн оруулахад л практик зорилгод хангалттай үнэн утгад ойрхон ойролцоолол гардагт оршино. “Хангалттай ойрхон” болохын тулд хэдэн гишүүн шаардлагатайг үнэлэх нь задаргааны үлдэгдэл гишүүн дээр үндэслэнэ. Үлдэгдэл гишүүн нь <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийн ерөнхий хэлбэртэй болохыг санаарай. Энэ хамаарал нь хоёр том сул талтай. Нэгдүгээрт, <span class="math inline">\(\xi\)</span> нь яг мэдэгддэггүй бөгөөд зөвхөн <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд хаа нэгтээ оршдог. Хоёрдугаарт, <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийг тооцоолохын тулд бид <span class="math inline">\(f(x)\)</span>-ийн <span class="math inline">\((n + 1)\)</span>-р уламжлалыг тодорхойлох шаардлагатай. Үүнийг хийхийн тулд бид <span class="math inline">\(f(x)\)</span>-ийг мэдэх ёстой. Гэвч хэрэв бид <span class="math inline">\(f(x)\)</span>-ийг мэддэг байсан бол энэ нөхцөлд Тейлорын цувааны задаргаа хийх ямар ч шаардлагагүй байхсан!</p>
-<p>Энэ бэрхшээлийг үл харгалзан <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэл нь таслалтын алдааны талаар ойлголт авахад тустай хэвээр байна. Учир нь бид тэгшитгэл дэх <span class="math inline">\(h\)</span> гишүүнийг удирдаж <em>чадна</em>. Өөрөөр хэлбэл, бид <span class="math inline">\(x\)</span>-ээс хэр хол зайд <span class="math inline">\(f(x)\)</span>-ийг тооцоолохоо сонгож чадах бөгөөд задаргаанд хэдэн гишүүн оруулахаа хянаж чадна. Иймээс <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийг ихэвчлэн дараах байдлаар илэрхийлдэг:</p>
+<p>Хэдийгээр дээрх нь үнэн боловч Тейлорын цувааны задаргааны практик ач холбогдол нь ихэнх тохиолдолд цөөн хэдэн гишүүн оруулахад л практик зорилгод хангалттай үнэн утгад ойрхон ойролцоолол гардагт оршино. “Хангалттай ойрхон” болохын тулд хэдэн гишүүн шаардлагатайг үнэлэх нь задаргааны үлдэгдэл гишүүн дээр үндэслэнэ. Үлдэгдэл гишүүн нь (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэлийн ерөнхий хэлбэртэй болохыг санаарай. Энэ хамаарал нь хоёр том сул талтай. Нэгдүгээрт, <span class="math inline">\(\xi\)</span> нь яг мэдэгддэггүй бөгөөд зөвхөн <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд хаа нэгтээ оршдог. Хоёрдугаарт, (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэлийг тооцоолохын тулд бид <span class="math inline">\(f(x)\)</span>-ийн <span class="math inline">\((n + 1)\)</span>-р уламжлалыг тодорхойлох шаардлагатай. Үүнийг хийхийн тулд бид <span class="math inline">\(f(x)\)</span>-ийг мэдэх ёстой. Гэвч хэрэв бид <span class="math inline">\(f(x)\)</span>-ийг мэддэг байсан бол энэ нөхцөлд Тейлорын цувааны задаргаа хийх ямар ч шаардлагагүй байхсан!</p>
+<p>Энэ бэрхшээлийг үл харгалзан (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэл нь таслалтын алдааны талаар ойлголт авахад тустай хэвээр байна. Учир нь бид тэгшитгэл дэх <span class="math inline">\(h\)</span> гишүүнийг удирдаж <em>чадна</em>. Өөрөөр хэлбэл, бид <span class="math inline">\(x\)</span>-ээс хэр хол зайд <span class="math inline">\(f(x)\)</span>-ийг тооцоолохоо сонгож чадах бөгөөд задаргаанд хэдэн гишүүн оруулахаа хянаж чадна. Иймээс (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэлийг ихэвчлэн дараах байдлаар илэрхийлдэг:</p>
 <p><span class="math display">\[
 R_n = O(h^{n+1})
 \]</span></p>
@@ -948,7 +952,7 @@ R_n = O(h^{n+1})
 <div id="exm-4-2" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.2 (Төгсгөлгүй тооны уламжлалтай функцийг ойролцоолоход Тейлорын цувааны задаргаа ашиглах нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_i = \pi/4\)</span> цэг дээрх <span class="math inline">\(f(x)\)</span>-ийн утга болон түүний уламжлалууд дээр үндэслэн <span class="math inline">\(n = 0\)</span>-ээс <span class="math inline">\(6\)</span> хүртэлх Тейлорын цувааны задаргааг ашиглаж <span class="math inline">\(f(x) = \cos x\)</span> функцийг <span class="math inline">\(x_{i+1} = \pi/3\)</span> цэг дээр ойролцоол. Энэ нь <span class="math inline">\(h = \pi/3 - \pi/4 = \pi/12\)</span> гэсэн үг болохыг анхаарна уу.</p>
 <p><strong>Бодолт.</strong> <a href="#exm-4-1" class="quarto-xref">Жишээ&nbsp;<span>4.1</span></a> жишээний адилаар бид үнэн функцийг мэдэж байгаа тул зөв утга болох <span class="math inline">\(f(\pi/3) = 0.5\)</span>-ийг тодорхойлж чадна.</p>
-<p>Тэгдүгээр эрэмбийн ойролцоолол нь <a href="#eq-4-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.2</span></a>:</p>
+<p>Тэгдүгээр эрэмбийн ойролцоолол нь (<a href="#eq-4-2" class="quarto-xref"><span>4.2</span></a>):</p>
 <p><span class="math display">\[
 f\left(\frac{\pi}{3}\right) \cong \cos\left(\frac{\pi}{4}\right) = 0.707106781
 \]</span></p>
@@ -1033,8 +1037,8 @@ f\left(\frac{\pi}{3}\right) \cong \cos\left(\frac{\pi}{4}\right) - \sin\left(\fr
 </div>
 <section id="sec-4-1-1" class="level3" data-number="4.1.1">
 <h3 data-number="4.1.1" class="anchored" data-anchor-id="sec-4-1-1"><span class="header-section-number">4.1.1</span> Тейлорын цувааны задаргааны үлдэгдэл</h3>
-<p>Тоон алдааг үнэлэхэд Тейлорын цувааг бодитоор хэрхэн ашигладгийг харуулахаасаа өмнө бид <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлд яагаад <span class="math inline">\(\xi\)</span> аргументыг оруулснаа тайлбарлах ёстой. Математик гаргалгааг Хайрцаг 4.1-д үзүүлсэн. Одоо бид арай илүү харааны тайлбар дээр үндэслэсэн өөр нэг тайлбарыг боловсруулъя. Дараа нь энэ тусгай тохиолдлыг илүү ерөнхий томьёолол руу өргөтгөж болно.</p>
-<p>Бид Тейлорын цувааны задаргааг <a href="#eq-4-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.11</span></a> тэгдүгээр эрэмбийн гишүүний дараа тасалж дараах илэрхийллийг гарган авсан гэж үзье:</p>
+<p>Тоон алдааг үнэлэхэд Тейлорын цувааг бодитоор хэрхэн ашигладгийг харуулахаасаа өмнө бид (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэлд яагаад <span class="math inline">\(\xi\)</span> аргументыг оруулснаа тайлбарлах ёстой. Математик гаргалгааг Хайрцаг 4.1-д үзүүлсэн. Одоо бид арай илүү харааны тайлбар дээр үндэслэсэн өөр нэг тайлбарыг боловсруулъя. Дараа нь энэ тусгай тохиолдлыг илүү ерөнхий томьёолол руу өргөтгөж болно.</p>
+<p>Бид Тейлорын цувааны задаргааг (<a href="#eq-4-7" class="quarto-xref"><span>4.7</span></a>) тэгдүгээр эрэмбийн гишүүний дараа тасалж дараах илэрхийллийг гарган авсан гэж үзье:</p>
 <p><span class="math display">\[
 f(x_{i+1}) \cong f(x_i)
 \]</span></p>
@@ -1045,7 +1049,7 @@ R_0 = f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \cdots
 <p>Үлдэгдэлтэй энэ төгсгөлгүй цувааны хэлбэрээр ажиллах нь тохиромжгүй болох нь ойлгомжтой. Нэг хялбарчлал бол үлдэгдлийг өөрийг нь таслах явдал юм:</p>
 <p><span id="eq-4-9"><span class="math display">\[
 R_0 \cong f'(x_i)h
-\tag{4.13}\]</span></span></p>
+\tag{4.9}\]</span></span></p>
 <div id="fig-4-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1056,7 +1060,7 @@ R_0 \cong f'(x_i)h
 </figcaption>
 </figure>
 </div>
-<p>Өмнөх хэсэгт дурдсанчлан бага эрэмбийн уламжлалууд нь ихэвчлэн өндөр эрэмбийн гишүүдээс илүү их хувийг үлдэгдэлд эзэлдэг боловч орхигдуулсан хоёрдугаар болон түүнээс дээш эрэмбийн гишүүдийн улмаас энэ үр дүн яг биш хэвээр байна. Энэхүү “яг бус” байдлыг <a href="#eq-4-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.13</span></a> тэгшитгэлд ашигласан ойролцоо тэнцэтгэлийн тэмдэг (<span class="math inline">\(\cong\)</span>) илэрхийлж байна.</p>
+<p>Өмнөх хэсэгт дурдсанчлан бага эрэмбийн уламжлалууд нь ихэвчлэн өндөр эрэмбийн гишүүдээс илүү их хувийг үлдэгдэлд эзэлдэг боловч орхигдуулсан хоёрдугаар болон түүнээс дээш эрэмбийн гишүүдийн улмаас энэ үр дүн яг биш хэвээр байна. Энэхүү “яг бус” байдлыг (<a href="#eq-4-9" class="quarto-xref"><span>4.9</span></a>) тэгшитгэлд ашигласан ойролцоо тэнцэтгэлийн тэмдэг (<span class="math inline">\(\cong\)</span>) илэрхийлж байна.</p>
 <p>Ойролцооллыг яг тэнцэтгэл болгон хувиргах өөр нэг хялбарчлал нь график ойлголт дээр үндэслэнэ. <a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a> зурагт үзүүлсэнчлэн <em>уламжлалын дундаж утгын теорем</em> (derivative mean-value theorem) нь хэрэв <span class="math inline">\(f(x)\)</span> функц болон түүний нэгдүгээр уламжлал нь <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> хүртэлх завсар дээр тасралтгүй бол <span class="math inline">\(f(x_i)\)</span> болон <span class="math inline">\(f(x_{i+1})\)</span> цэгүүдийг холбосон шулуунтай параллель налалттай (<span class="math inline">\(f'(\xi)\)</span>-ээр тэмдэглэсэн) дор хаяж нэг цэг функц дээр оршин байна гэж өгүүлдэг. <span class="math inline">\(\xi\)</span> параметр нь энэ налалт үүсэх <span class="math inline">\(x\)</span>-ийн утгыг тэмдэглэнэ (<a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a>). Энэ теоремын физик жишээ бол хэрэв та хоёр цэгийн хооронд ямар нэг дундаж хурдтайгаар аялсан бол аяллын явцад яг тэр дундаж хурдаар хөдөлж байсан дор хаяж нэг агшин байх ёстой.</p>
 <p>Энэ теоремыг ашигласнаар <a href="#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a> зурагт харуулсанчлан <span class="math inline">\(f'(\xi)\)</span> налалт нь өндөрлөг <span class="math inline">\(R_0\)</span>-ийг суурь <span class="math inline">\(h\)</span>-д хуваасантай тэнцүү болохыг хялбархан харж болно:</p>
 <p><span class="math display">\[
@@ -1065,11 +1069,11 @@ f'(\xi) = \frac{R_0}{h}
 <p>үүнийг хувирган бичвэл:</p>
 <p><span id="eq-4-10"><span class="math display">\[
 R_0 = f'(\xi)h
-\tag{4.14}\]</span></span></p>
-<p>Ийнхүү бид <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлийн тэгдүгээр эрэмбийн хувилбарыг гарган авлаа. Илүү өндөр эрэмбийн хувилбарууд нь зүгээр л <a href="#eq-4-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.14</span></a> тэгшитгэлийг гарган авахад ашигласан үндэслэлийн логик өргөтгөл юм. Нэгдүгээр эрэмбийн хувилбар нь:</p>
+\tag{4.10}\]</span></span></p>
+<p>Ийнхүү бид (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэлийн тэгдүгээр эрэмбийн хувилбарыг гарган авлаа. Илүү өндөр эрэмбийн хувилбарууд нь зүгээр л (<a href="#eq-4-10" class="quarto-xref"><span>4.10</span></a>) тэгшитгэлийг гарган авахад ашигласан үндэслэлийн логик өргөтгөл юм. Нэгдүгээр эрэмбийн хувилбар нь:</p>
 <p><span id="eq-4-11"><span class="math display">\[
 R_1 = \frac{f''(\xi)}{2!}h^2
-\tag{4.15}\]</span></span></p>
+\tag{4.11}\]</span></span></p>
 <div id="fig-4-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1080,36 +1084,37 @@ R_1 = \frac{f''(\xi)}{2!}h^2
 </figcaption>
 </figure>
 </div>
-<p>Энэ тохиолдолд <span class="math inline">\(\xi\)</span>-ийн утга нь <a href="#eq-4-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.15</span></a> тэгшитгэлийг яг болгодог хоёрдугаар уламжлалд харгалзах <span class="math inline">\(x\)</span>-ийн утгатай таарна. Үүнтэй төстэй илүү өндөр эрэмбийн хувилбаруудыг <a href="#eq-4-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.12</span></a> тэгшитгэлээс гарган авч болно.</p>
+<p>Энэ тохиолдолд <span class="math inline">\(\xi\)</span>-ийн утга нь (<a href="#eq-4-11" class="quarto-xref"><span>4.11</span></a>) тэгшитгэлийг яг болгодог хоёрдугаар уламжлалд харгалзах <span class="math inline">\(x\)</span>-ийн утгатай таарна. Үүнтэй төстэй илүү өндөр эрэмбийн хувилбаруудыг (<a href="#eq-4-8" class="quarto-xref"><span>4.8</span></a>) тэгшитгэлээс гарган авч болно.</p>
 </section>
 <section id="sec-4-1-2" class="level3" data-number="4.1.2">
 <h3 data-number="4.1.2" class="anchored" data-anchor-id="sec-4-1-2"><span class="header-section-number">4.1.2</span> Таслалтын алдааг үнэлэхэд Тейлорын цувааг ашиглах нь</h3>
-<p>Хэдийгээр Тейлорын цуваа нь энэ номын туршид таслалтын алдааг үнэлэхэд туйлын ашигтай байх боловч энэ задаргааг тоон аргуудад бодитоор хэрхэн хэрэглэдэг нь танд хараахан тодорхой биш байж магадгүй. Үнэн хэрэгтээ бид үүнийг унаж буй шүхэрчний жишээн дээрээ аль хэдийн хийчихсэн. <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a> болон <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнүүдийн зорилго нь хурдыг хугацааны функцээр урьдчилан таамаглах явдал байсныг санаарай. Өөрөөр хэлбэл, бид <span class="math inline">\(v(t)\)</span>-г тодорхойлохыг сонирхож байсан. <a href="#eq-4-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.9</span></a> тэгшитгэлийн дагуу <span class="math inline">\(v(t)\)</span>-г Тейлорын цуваагаар задалж болно:</p>
+<p>Хэдийгээр Тейлорын цуваа нь энэ номын туршид таслалтын алдааг үнэлэхэд туйлын ашигтай байх боловч энэ задаргааг тоон аргуудад бодитоор хэрхэн хэрэглэдэг нь танд хараахан тодорхой биш байж магадгүй. Үнэн хэрэгтээ бид үүнийг унаж буй шүхэрчний жишээн дээрээ аль хэдийн хийчихсэн. <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a> болон <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнүүдийн зорилго нь хурдыг хугацааны функцээр урьдчилан таамаглах явдал байсныг санаарай. Өөрөөр хэлбэл, бид <span class="math inline">\(v(t)\)</span>-г тодорхойлохыг сонирхож байсан. (<a href="#eq-4-5" class="quarto-xref"><span>4.5</span></a>) тэгшитгэлийн дагуу <span class="math inline">\(v(t)\)</span>-г Тейлорын цуваагаар задалж болно:</p>
 <p><span id="eq-4-12"><span class="math display">\[
 v(t_{i+1}) = v(t_i) + v'(t_i)(t_{i+1} - t_i) + \frac{v''(t_i)}{2!}(t_{i+1} - t_i)^2 + \cdots + R_n
-\tag{4.16}\]</span></span></p>
+\tag{4.12}\]</span></span></p>
 <p>Одоо цувааг нэгдүгээр уламжлалын гишүүний дараа тасалъя:</p>
 <p><span id="eq-4-13"><span class="math display">\[
 v(t_{i+1}) = v(t_i) + v'(t_i)(t_{i+1} - t_i) + R_1
-\tag{4.17}\]</span></span></p>
-<p><a href="#eq-4-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.17</span></a> тэгшитгэлийг <span class="math inline">\(v'(t_i)\)</span>-ийн хувьд бодвол:</p>
+\tag{4.13}\]</span></span></p>
+<p>(<a href="#eq-4-13" class="quarto-xref"><span>4.13</span></a>) тэгшитгэлийг <span class="math inline">\(v'(t_i)\)</span>-ийн хувьд бодвол:</p>
 <p><span id="eq-4-14"><span class="math display">\[
 v'(t_i) = \underbrace{\frac{v(t_{i+1}) - v(t_i)}{t_{i+1} - t_i}}_{\substack{\text{Нэгдүгээр эрэмбийн} \\ \text{ойролцоолол}}} - \underbrace{\frac{R_1}{t_{i+1} - t_i}}_{\substack{\text{Таслалтын} \\ \text{алдаа}}}
-\tag{4.18}\]</span></span></p>
-<p><a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлийн эхний хэсэг нь <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнд уламжлалыг ойролцоолоход ашигласан яг ижил хамаарал юм <a href="1.html#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a>. Гэвч Тейлорын цувааны хандлагын ачаар бид одоо уламжлалын энэхүү ойролцоололтой холбоотой таслалтын алдааны үнэлгээг гарган авлаа. <a href="#eq-4-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.10</span></a> болон <a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлүүдийг ашиглавал:</p>
+\tag{4.14}\]</span></span></p>
+<p>(<a href="#eq-4-14" class="quarto-xref"><span>4.14</span></a>) тэгшитгэлийн эхний хэсэг нь <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнд уламжлалыг ойролцоолоход ашигласан яг ижил хамаарал юм (<a href="1.html#eq-1-11" class="quarto-xref"><span>1.11</span></a>). Гэвч Тейлорын цувааны хандлагын ачаар бид одоо уламжлалын энэхүү ойролцоололтой холбоотой таслалтын алдааны үнэлгээг гарган авлаа. (<a href="#eq-4-6" class="quarto-xref"><span>4.6</span></a>) болон (<a href="#eq-4-14" class="quarto-xref"><span>4.14</span></a>) тэгшитгэлүүдийг ашиглавал:</p>
 <p><span id="eq-4-15"><span class="math display">\[
 \frac{R_1}{t_{i+1} - t_i} = \frac{v''(\xi)}{2!}(t_{i+1} - t_i)
-\tag{4.19}\]</span></span></p>
+\tag{4.15}\]</span></span></p>
 <p>буюу</p>
 <p><span id="eq-4-16"><span class="math display">\[
 \frac{R_1}{t_{i+1} - t_i} = O(t_{i+1} - t_i)
-\tag{4.20}\]</span></span></p>
-<p>гарна. Ийнхүү уламжлалын үнэлгээ <a href="1.html#eq-1-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.11</span></a> нь <span class="math inline">\(t_{i+1} - t_i\)</span> эрэмбийн таслалтын алдаатай байна. Өөрөөр хэлбэл, бидний уламжлалын ойролцооллын алдаа нь алхмын хэмжээтэй пропорциональ байх ёстой. Иймээс хэрэв бид алхмын хэмжээг хоёр дахин багасгавал уламжлалын алдаа хоёр дахин багасна гэж хүлээж болно.</p>
+\tag{4.16}\]</span></span></p>
+<p>гарна. Ийнхүү уламжлалын үнэлгээ (<a href="1.html#eq-1-11" class="quarto-xref"><span>1.11</span></a>) эсвэл (<a href="#eq-4-14" class="quarto-xref"><span>4.14</span></a>) тэгшитгэлийн эхний хэсэг нь <span class="math inline">\(t_{i+1} - t_i\)</span> эрэмбийн таслалтын алдаатай байна. Өөрөөр хэлбэл, бидний уламжлалын ойролцооллын алдаа нь алхмын хэмжээтэй пропорциональ байх ёстой. Иймээс хэрэв бид алхмын хэмжээг хоёр дахин багасгавал уламжлалын алдаа хоёр дахин багасна гэж хүлээж болно.</p>
 <div id="exm-4-3" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.3 (Тейлорын цувааны ойролцоололд шугаман бус байдал болон алхмын хэмжээний үзүүлэх нөлөө)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-4-4" class="quarto-xref">Зураг&nbsp;<span>4.4</span></a> зурагт <span class="math inline">\(x = 1\)</span>-ээс <span class="math inline">\(2\)</span> хүртэлх мужид <span class="math inline">\(m = 1, 2, 3\)</span>, ба <span class="math inline">\(4\)</span> утгуудын хувьд</p>
-<p><span id="eq-e4-3-1"><span class="math display">\[
+<p><span class="math display">\[
 f(x) = x^m
-\tag{4.21}\]</span></span></p>
+\tag{E4.3.1}
+\]</span></p>
 <p>функцийн графикийг харуулав. <span class="math inline">\(m = 1\)</span> үед функц шугаман байгаа бөгөөд <span class="math inline">\(m\)</span> ихсэх тусам функцэд илүү их муруйлт буюу шугаман бус байдал (nonlinearity) орж ирж байгааг анхаарна уу.</p>
 <div id="fig-4-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1122,10 +1127,11 @@ f(x) = x^m
 </figure>
 </div>
 <p>Зэрэг <span class="math inline">\(m\)</span> болон алхмын хэмжээ <span class="math inline">\(h\)</span>-ийн янз бүрийн утгуудын хувьд энэ функцийг ойролцоолоход нэгдүгээр эрэмбийн Тейлорын цувааг ашигла.</p>
-<p><strong>Бодолт.</strong> <a href="#eq-e4-3-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.21</span></a> тэгшитгэлийг нэгдүгээр эрэмбийн Тейлорын цувааны задаргаагаар дараах байдлаар ойролцоолж болно:</p>
-<p><span id="eq-e4-3-2"><span class="math display">\[
+<p><strong>Бодолт.</strong> (E4.3.1) тэгшитгэлийг нэгдүгээр эрэмбийн Тейлорын цувааны задаргаагаар дараах байдлаар ойролцоолж болно:</p>
+<p><span class="math display">\[
 f(x_{i+1}) = f(x_i) + m x_i^{m-1} h
-\tag{4.22}\]</span></span></p>
+\tag{E4.3.2}
+\]</span></p>
 <p>үүний үлдэгдэл нь:</p>
 <p><span class="math display">\[
 R_1 = \frac{f''(x_i)}{2!}h^2 + \frac{f^{(3)}(x_i)}{3!}h^3 + \frac{f^{(4)}(x_i)}{4!}h^4 + \cdots
@@ -1165,8 +1171,8 @@ f(2) = 1 + 4(1)^3(1) = 5
 <p><span class="math display">\[
 R_1 = \frac{12}{2}(1)^2 + \frac{24}{6}(1)^3 + \frac{24}{24}(1)^4 + 0 + 0 + \cdots = 11
 \]</span></p>
-<p>Эдгээр дөрвөн тохиолдол дээр үндэслэн функц илүү шугаман бус болох тусам <span class="math inline">\(R_1\)</span> ихсэж байгааг бид ажиглаж байна. Цаашлаад <span class="math inline">\(R_1\)</span> нь зөрүүг яг таг тайлбарлаж байна. Энэ нь <a href="#eq-e4-3-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.21</span></a> тэгшитгэл төгсгөлөг тооны уламжлалтай энгийн нэг гишүүнт байгаатай холбоотой. Энэ нь Тейлорын цувааны үлдэгдлийг бүрэн тодорхойлох боломжийг олгодог.</p>
-<p>Дараа нь бид <span class="math inline">\(m = 4\)</span> тохиолдолд <a href="#eq-e4-3-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.22</span></a> тэгшитгэлийг авч үзэж, алхмын хэмжээ <span class="math inline">\(h\)</span> өөрчлөгдөхөд <span class="math inline">\(R_1\)</span> хэрхэн өөрчлөгдөхийг ажиглая. <span class="math inline">\(m = 4\)</span> үед <a href="#eq-e4-3-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.22</span></a> тэгшитгэл нь:</p>
+<p>Эдгээр дөрвөн тохиолдол дээр үндэслэн функц илүү шугаман бус болох тусам <span class="math inline">\(R_1\)</span> ихсэж байгааг бид ажиглаж байна. Цаашлаад <span class="math inline">\(R_1\)</span> нь зөрүүг яг таг тайлбарлаж байна. Энэ нь (E4.3.1) тэгшитгэл төгсгөлөг тооны уламжлалтай энгийн нэг гишүүнт байгаатай холбоотой. Энэ нь Тейлорын цувааны үлдэгдлийг бүрэн тодорхойлох боломжийг олгодог.</p>
+<p>Дараа нь бид <span class="math inline">\(m = 4\)</span> тохиолдолд (E4.3.2) тэгшитгэлийг авч үзэж, алхмын хэмжээ <span class="math inline">\(h\)</span> өөрчлөгдөхөд <span class="math inline">\(R_1\)</span> хэрхэн өөрчлөгдөхийг ажиглая. <span class="math inline">\(m = 4\)</span> үед (E4.3.2) тэгшитгэл нь:</p>
 <p><span class="math display">\[
 f(x + h) = f(x) + 4x_i^3 h
 \]</span></p>
@@ -1257,24 +1263,24 @@ R_1 = 6h^2 + 4h^3 + h^4
 </section>
 <section id="sec-4-1-3" class="level3" data-number="4.1.3">
 <h3 data-number="4.1.3" class="anchored" data-anchor-id="sec-4-1-3"><span class="header-section-number">4.1.3</span> Тоон дифференциалчлал</h3>
-<p><a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлд тоон аргуудад албан ёсны нэр өгсөн байдаг — үүнийг <em>төгсгөлөг хуваагдсан ялгавар</em> (finite divided difference) гэж нэрлэдэг. Үүнийг ерөнхийд нь дараах байдлаар илэрхийлж болно:</p>
+<p>(<a href="#eq-4-14" class="quarto-xref"><span>4.14</span></a>) тэгшитгэлд тоон аргуудад албан ёсны нэр өгсөн байдаг — үүнийг <em>төгсгөлөг хуваагдсан ялгавар</em> (finite divided difference) гэж нэрлэдэг. Үүнийг ерөнхийд нь дараах байдлаар илэрхийлж болно:</p>
 <p><span id="eq-4-17"><span class="math display">\[
 f'(x_i) = \frac{f(x_{i+1}) - f(x_i)}{x_{i+1} - x_i} + O(x_{i+1} - x_i)
-\tag{4.23}\]</span></span></p>
+\tag{4.17}\]</span></span></p>
 <p>эсвэл</p>
 <p><span id="eq-4-18"><span class="math display">\[
 f'(x_i) = \frac{\Delta f_i}{h} + O(h)
-\tag{4.24}\]</span></span></p>
+\tag{4.18}\]</span></span></p>
 <p>үүнд <span class="math inline">\(\Delta f_i\)</span>-ийг <em>нэгдүгээр урагш ялгавар</em> (first forward difference) гэж нэрлэх ба <span class="math inline">\(h\)</span>-ийг алхмын хэмжээ буюу ойролцоолол хийж буй завсрын урт гэнэ. Энэ нь уламжлалыг үнэлэхийн тулд <span class="math inline">\(i\)</span> болон <span class="math inline">\(i + 1\)</span> цэгийн өгөгдлийг ашигладаг тул “урагш” (forward) ялгавар гэж нэрлэгдэнэ (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) a). Бүхэлдээ <span class="math inline">\(\Delta f / h\)</span> гишүүнийг <em>нэгдүгээр төгсгөлөг хуваагдсан ялгавар</em> (first finite divided difference) гэж нэрлэдэг.</p>
-<p>Энэхүү урагш хуваагдсан ялгавар нь уламжлалыг тоон аргаар ойролцоолохын тулд Тейлорын цуваанаас гарган авч болох олон аргын зөвхөн нэг нь юм. Жишээлбэл, <a href="#eq-4-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.18</span></a> тэгшитгэлийн гаргалгаатай төстэй аргаар нэгдүгээр уламжлалын хойш (backward) болон төвийн (centered) ялгаврын ойролцооллуудыг гарган авч болно. Эхнийх нь <span class="math inline">\(x_{i-1}\)</span> болон <span class="math inline">\(x_i\)</span> цэгүүдийн утгыг ашигладаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) b) бол хоёр дахь нь уламжлалыг үнэлж буй цэгийн хоёр талд ижил зайд орших утгуудыг ашигладаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) c). Тейлорын цувааны илүү өндөр эрэмбийн гишүүдийг оруулснаар нэгдүгээр уламжлалын илүү нарийвчлалтай ойролцооллуудыг гарган авч болно. Эцэст нь дээрх бүх хувилбарыг хоёрдугаар, гуравдугаар болон түүнээс дээш эрэмбийн уламжлалуудын хувьд ч боловсруулж болно. Дараагийн хэсгүүдэд эдгээр тохиолдлын заримыг хэрхэн гарган авдгийг товч харуулъя.</p>
+<p>Энэхүү урагш хуваагдсан ялгавар нь уламжлалыг тоон аргаар ойролцоолохын тулд Тейлорын цуваанаас гарган авч болох олон аргын зөвхөн нэг нь юм. Жишээлбэл, (<a href="#eq-4-14" class="quarto-xref"><span>4.14</span></a>) тэгшитгэлийн гаргалгаатай төстэй аргаар нэгдүгээр уламжлалын хойш (backward) болон төвийн (centered) ялгаврын ойролцооллуудыг гарган авч болно. Эхнийх нь <span class="math inline">\(x_{i-1}\)</span> болон <span class="math inline">\(x_i\)</span> цэгүүдийн утгыг ашигладаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) b) бол хоёр дахь нь уламжлалыг үнэлж буй цэгийн хоёр талд ижил зайд орших утгуудыг ашигладаг (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) c). Тейлорын цувааны илүү өндөр эрэмбийн гишүүдийг оруулснаар нэгдүгээр уламжлалын илүү нарийвчлалтай ойролцооллуудыг гарган авч болно. Эцэст нь дээрх бүх хувилбарыг хоёрдугаар, гуравдугаар болон түүнээс дээш эрэмбийн уламжлалуудын хувьд ч боловсруулж болно. Дараагийн хэсгүүдэд эдгээр тохиолдлын заримыг хэрхэн гарган авдгийг товч харуулъя.</p>
 <p><strong>Нэгдүгээр уламжлалын хойш ялгаврын ойролцоолол (Backward Difference Approximation of the First Derivative).</strong> Одоогийн утга дээр үндэслэн өмнөх утгыг тооцоолохын тулд Тейлорын цувааг хойш нь задалж болно:</p>
 <p><span id="eq-4-19"><span class="math display">\[
 f(x_{i-1}) = f(x_i) - f'(x_i)h + \frac{f''(x_i)}{2!}h^2 - \cdots
-\tag{4.25}\]</span></span></p>
+\tag{4.19}\]</span></span></p>
 <p>Энэ тэгшитгэлийг нэгдүгээр уламжлалын дараа тасалж хувирган бичвэл:</p>
 <p><span id="eq-4-20"><span class="math display">\[
 f'(x_i) \cong \frac{f(x_i) - f(x_{i-1})}{h} = \frac{\nabla f_i}{h}
-\tag{4.26}\]</span></span></p>
+\tag{4.20}\]</span></span></p>
 <p>үүнд алдаа нь <span class="math inline">\(O(h)\)</span> бөгөөд <span class="math inline">\(\nabla f_i\)</span>-ийг <em>нэгдүгээр хойш ялгавар</em> (first backward difference) гэж нэрлэнэ. График дүрслэлийг <a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a> b) зургаас үзнэ үү.</p>
 <div id="fig-4-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1286,10 +1292,10 @@ f'(x_i) \cong \frac{f(x_i) - f(x_{i-1})}{h} = \frac{\nabla f_i}{h}
 </figcaption>
 </figure>
 </div>
-<p><strong>Нэгдүгээр уламжлалын төвийн ялгаврын ойролцоолол (Centered Difference Approximation of the First Derivative).</strong> Нэгдүгээр уламжлалыг ойролцоолох гурав дахь арга бол урагш Тейлорын цувааны задаргаанаас <a href="#eq-4-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.25</span></a> тэгшитгэлийг хасах явдал юм:</p>
+<p><strong>Нэгдүгээр уламжлалын төвийн ялгаврын ойролцоолол (Centered Difference Approximation of the First Derivative).</strong> Нэгдүгээр уламжлалыг ойролцоолох гурав дахь арга бол урагш Тейлорын цувааны задаргаанаас (<a href="#eq-4-19" class="quarto-xref"><span>4.19</span></a>) тэгшитгэлийг хасах явдал юм:</p>
 <p><span id="eq-4-21"><span class="math display">\[
 f(x_{i+1}) = f(x_i) + f'(x_i)h + \frac{f''(x_i)}{2!}h^2 + \cdots
-\tag{4.27}\]</span></span></p>
+\tag{4.21}\]</span></span></p>
 <p>үүнээс:</p>
 <p><span class="math display">\[
 f(x_{i+1}) = f(x_{i-1}) + 2f'(x_i)h + \frac{2f^{(3)}(x_i)}{3!}h^3 + \cdots
@@ -1301,8 +1307,8 @@ f'(x_i) = \frac{f(x_{i+1}) - f(x_{i-1})}{2h} - \frac{f^{(3)}(x_i)}{6}h^2 - \cdot
 <p>буюу</p>
 <p><span id="eq-4-22"><span class="math display">\[
 f'(x_i) = \frac{f(x_{i+1}) - f(x_{i-1})}{2h} - O(h^2)
-\tag{4.28}\]</span></span></p>
-<p><a href="#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a> тэгшитгэл нь нэгдүгээр уламжлалын <em>төвийн ялгаврын</em> (centered difference) дүрслэл юм. <span class="math inline">\(h\)</span> эрэмбийн алдаатай байсан урагш болон хойш ойролцооллуудаас ялгаатай нь таслалтын алдаа <span class="math inline">\(h^2\)</span> эрэмбийнх байгааг анхаарна уу. Иймээс Тейлорын цувааны шинжилгээ нь төвийн ялгавар бол уламжлалын илүү нарийвчлалтай дүрслэл гэдэг практик мэдээллийг өгч байна (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) c). Жишээлбэл, урагш эсвэл хойш ялгавар ашиглах үед алхмын хэмжээг хоёр дахин багасгахад таслалтын алдаа ойролцоогоор хоёр дахин багасдаг бол төвийн ялгаврын хувьд алдаа дөрөв дахин багасна.</p>
+\tag{4.22}\]</span></span></p>
+<p>(<a href="#eq-4-22" class="quarto-xref"><span>4.22</span></a>) тэгшитгэл нь нэгдүгээр уламжлалын <em>төвийн ялгаврын</em> (centered difference) дүрслэл юм. <span class="math inline">\(h\)</span> эрэмбийн алдаатай байсан урагш болон хойш ойролцооллуудаас ялгаатай нь таслалтын алдаа <span class="math inline">\(h^2\)</span> эрэмбийнх байгааг анхаарна уу. Иймээс Тейлорын цувааны шинжилгээ нь төвийн ялгавар бол уламжлалын илүү нарийвчлалтай дүрслэл гэдэг практик мэдээллийг өгч байна (<a href="#fig-4-6" class="quarto-xref">Зураг&nbsp;<span>4.6</span></a>) c). Жишээлбэл, урагш эсвэл хойш ялгавар ашиглах үед алхмын хэмжээг хоёр дахин багасгахад таслалтын алдаа ойролцоогоор хоёр дахин багасдаг бол төвийн ялгаврын хувьд алдаа дөрөв дахин багасна.</p>
 <div id="exm-4-4" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.4 (Уламжлалын төгсгөлөг хуваагдсан ялгаврын ойролцооллууд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(O(h)\)</span> эрэмбийн урагш болон хойш ялгаврын ойролцооллууд, мөн <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгаврын ойролцооллыг ашиглан</p>
 <p><span class="math display">\[
@@ -1321,15 +1327,15 @@ x_i &amp;= 0.5 &amp;&amp; f(x_i) = 0.925 \\
 x_{i+1} &amp;= 1.0 &amp;&amp; f(x_{i+1}) = 0.2
 \end{aligned}
 \]</span></p>
-<p>Эдгээр утгыг ашиглан урагш хуваагдсан ялгаврыг <a href="#eq-4-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.23</span></a> тооцоолбол:</p>
+<p>Эдгээр утгыг ашиглан урагш хуваагдсан ялгаврыг (<a href="#eq-4-17" class="quarto-xref"><span>4.17</span></a>) тооцоолбол:</p>
 <p><span class="math display">\[
 f'(0.5) \cong \frac{0.2 - 0.925}{0.5} = -1.45 \qquad |\varepsilon_t| = 58.9\%
 \]</span></p>
-<p>хойш хуваагдсан ялгавар <a href="#eq-4-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.26</span></a>:</p>
+<p>хойш хуваагдсан ялгавар (<a href="#eq-4-20" class="quarto-xref"><span>4.20</span></a>):</p>
 <p><span class="math display">\[
 f'(0.5) \cong \frac{0.925 - 1.2}{0.5} = -0.55 \qquad |\varepsilon_t| = 39.7\%
 \]</span></p>
-<p>мөн төвийн хуваагдсан ялгавар <a href="#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a>:</p>
+<p>мөн төвийн хуваагдсан ялгавар (<a href="#eq-4-22" class="quarto-xref"><span>4.22</span></a>):</p>
 <p><span class="math display">\[
 f'(0.5) \cong \frac{0.2 - 1.2}{1.0} = -1.0 \qquad |\varepsilon_t| = 9.6\%
 \]</span></p>
@@ -1358,15 +1364,15 @@ f'(0.5) \cong \frac{0.63632813 - 1.10351563}{0.5} = -0.934 \qquad |\varepsilon_t
 <p><strong>Өндөр эрэмбийн уламжлалуудын төгсгөлөг ялгаврын ойролцооллууд (Finite Difference Approximations of Higher Derivatives).</strong> Нэгдүгээр уламжлалаас гадна Тейлорын цувааны задаргааг өндөр эрэмбийн уламжлалуудын тоон үнэлгээг гарган авахад ашиглаж болно. Үүний тулд <span class="math inline">\(f(x_{i+2})\)</span>-ийг <span class="math inline">\(f(x_i)\)</span>-ээр илэрхийлсэн урагш Тейлорын цувааны задаргааг бичье:</p>
 <p><span id="eq-4-23"><span class="math display">\[
 f(x_{i+2}) = f(x_i) + f'(x_i)(2h) + \frac{f''(x_i)}{2!}(2h)^2 + \cdots
-\tag{4.29}\]</span></span></p>
-<p><a href="#eq-4-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.27</span></a> тэгшитгэлийг <span class="math inline">\(2\)</span>-оор үржүүлээд <a href="#eq-4-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.29</span></a> тэгшитгэлээс хасвал:</p>
+\tag{4.23}\]</span></span></p>
+<p>(<a href="#eq-4-21" class="quarto-xref"><span>4.21</span></a>) тэгшитгэлийг <span class="math inline">\(2\)</span>-оор үржүүлээд (<a href="#eq-4-23" class="quarto-xref"><span>4.23</span></a>) тэгшитгэлээс хасвал:</p>
 <p><span class="math display">\[
 f(x_{i+2}) - 2f(x_{i+1}) = -f(x_i) + f''(x_i)h^2 + \cdots
 \]</span></p>
 <p>үүнийг <span class="math inline">\(f''(x_i)\)</span>-ийн хувьд бодвол:</p>
 <p><span id="eq-4-24"><span class="math display">\[
 f''(x_i) = \frac{f(x_{i+2}) - 2f(x_{i+1}) + f(x_i)}{h^2} + O(h)
-\tag{4.30}\]</span></span></p>
+\tag{4.24}\]</span></span></p>
 <p>Энэ хамаарлыг <em>хоёрдугаар урагш төгсгөлөг хуваагдсан ялгавар</em> (second forward finite divided difference) гэж нэрлэнэ. Үүнтэй төстэй хувиргалтуудыг ашиглан хойш хувилбарыг:</p>
 <p><span class="math display">\[
 f''(x_i) = \frac{f(x_i) - 2f(x_{i-1}) + f(x_{i-2})}{h^2} + O(h)
@@ -1403,8 +1409,8 @@ f(x) - f(\tilde{x}) \cong f'(\tilde{x})(x - \tilde{x})
 <p>буюу</p>
 <p><span id="eq-4-25"><span class="math display">\[
 \Delta f(\tilde{x}) = |f'(\tilde{x})|\Delta \tilde{x}
-\tag{4.31}\]</span></span></p>
-<p>үүнд <span class="math inline">\(\Delta f(\tilde{x}) = |f(x) - f(\tilde{x})|\)</span> нь функцийн алдааны үнэлгээ, харин <span class="math inline">\(\Delta \tilde{x} = |x - \tilde{x}|\)</span> нь <span class="math inline">\(x\)</span>-ийн алдааны үнэлгээг илэрхийлнэ. <a href="#eq-4-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.31</span></a> тэгшитгэл нь функцийн уламжлал болон үл хамаарах хувьсагчийн алдааны үнэлгээ өгөгдсөн үед <span class="math inline">\(f(x)\)</span>-ийн алдааг ойролцоолох боломжийг олгодог. <a href="#fig-4-7" class="quarto-xref">Зураг&nbsp;<span>4.7</span></a> зурагт энэ үйлдлийн график дүрслэлийг харуулав.</p>
+\tag{4.25}\]</span></span></p>
+<p>үүнд <span class="math inline">\(\Delta f(\tilde{x}) = |f(x) - f(\tilde{x})|\)</span> нь функцийн алдааны үнэлгээ, харин <span class="math inline">\(\Delta \tilde{x} = |x - \tilde{x}|\)</span> нь <span class="math inline">\(x\)</span>-ийн алдааны үнэлгээг илэрхийлнэ. (<a href="#eq-4-25" class="quarto-xref"><span>4.25</span></a>) тэгшитгэл нь функцийн уламжлал болон үл хамаарах хувьсагчийн алдааны үнэлгээ өгөгдсөн үед <span class="math inline">\(f(x)\)</span>-ийн алдааг ойролцоолох боломжийг олгодог. <a href="#fig-4-7" class="quarto-xref">Зураг&nbsp;<span>4.7</span></a> зурагт энэ үйлдлийн график дүрслэлийг харуулав.</p>
 <div id="fig-4-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-4-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1417,7 +1423,7 @@ f(x) - f(\tilde{x}) \cong f'(\tilde{x})(x - \tilde{x})
 </div>
 <div id="exm-4-5" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.5 (Нэг хувьсагчийн функц дэх алдааны тархалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(\tilde{x} = 2.5\)</span> утга <span class="math inline">\(\Delta \tilde{x} = 0.01\)</span> алдаатай өгөгдсөн бол <span class="math inline">\(f(x) = x^3\)</span> функцэд гарах алдааг үнэл.</p>
-<p><strong>Бодолт.</strong> <a href="#eq-4-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.31</span></a> тэгшитгэлийг ашиглавал:</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-4-25" class="quarto-xref"><span>4.25</span></a>) тэгшитгэлийг ашиглавал:</p>
 <p><span class="math display">\[
 \Delta f(\tilde{x}) \cong 3(2.5)^2(0.01) = 0.1875
 \]</span></p>
@@ -1436,8 +1442,8 @@ f(2.5) = 15.625 \pm 0.1875
 f(u_{i+1}, v_{i+1}) &amp;= f(u_i, v_i) + \frac{\partial f}{\partial u}(u_{i+1} - u_i) + \frac{\partial f}{\partial v}(v_{i+1} - v_i) \\
 &amp;\quad + \frac{1}{2!}\left[\frac{\partial^2 f}{\partial u^2}(u_{i+1} - u_i)^2 + 2\frac{\partial^2 f}{\partial u \partial v}(u_{i+1} - u_i)(v_{i+1} - v_i) + \frac{\partial^2 f}{\partial v^2}(v_{i+1} - v_i)^2\right] + \cdots
 \end{aligned}
-\tag{4.32}\]</span></span></p>
-<p>үүнд бүх тухайн уламжлалыг <span class="math inline">\(i\)</span> суурь цэг дээр тооцоолно. Хоёрдугаар болон түүнээс дээш эрэмбийн бүх гишүүнийг орхигдуулбал <a href="#eq-4-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.32</span></a> тэгшитгэлийг дараах байдлаар бодож болно:</p>
+\tag{4.26}\]</span></span></p>
+<p>үүнд бүх тухайн уламжлалыг <span class="math inline">\(i\)</span> суурь цэг дээр тооцоолно. Хоёрдугаар болон түүнээс дээш эрэмбийн бүх гишүүнийг орхигдуулбал (<a href="#eq-4-26" class="quarto-xref"><span>4.26</span></a>) тэгшитгэлийг дараах байдлаар бодож болно:</p>
 <p><span class="math display">\[
 \Delta f(\tilde{u}, \tilde{v}) = \left|\frac{\partial f}{\partial u}\right|\Delta \tilde{u} + \left|\frac{\partial f}{\partial v}\right|\Delta \tilde{v}
 \]</span></p>
@@ -1445,7 +1451,7 @@ f(u_{i+1}, v_{i+1}) &amp;= f(u_i, v_i) + \frac{\partial f}{\partial u}(u_{i+1} -
 <p><span class="math inline">\(\Delta \tilde{x}_1, \Delta \tilde{x}_2, \dots, \Delta \tilde{x}_n\)</span> алдаатай <span class="math inline">\(n\)</span> ширхэг үл хамаарах хувьсагч <span class="math inline">\(\tilde{x}_1, \tilde{x}_2, \dots, \tilde{x}_n\)</span>-ийн хувьд дараах ерөнхий хамаарал биелнэ:</p>
 <p><span id="eq-4-27"><span class="math display">\[
 \Delta f(\tilde{x}_1, \tilde{x}_2, \dots, \tilde{x}_n) \cong \left|\frac{\partial f}{\partial x_1}\right|\Delta \tilde{x}_1 + \left|\frac{\partial f}{\partial x_2}\right|\Delta \tilde{x}_2 + \cdots + \left|\frac{\partial f}{\partial x_n}\right|\Delta \tilde{x}_n
-\tag{4.33}\]</span></span></p>
+\tag{4.27}\]</span></span></p>
 <div id="exm-4-6" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.6 (Олон хувьсагчийн функц дэх алдааны тархалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дарвуулт завины шурагны оройн хазайлт <span class="math inline">\(y\)</span> нь</p>
 <p><span class="math display">\[
@@ -1460,7 +1466,7 @@ y = \frac{FL^4}{8EI}
 \tilde{I} &amp;= 0.0005\ \text{м}^4 &amp; \Delta \tilde{I} &amp;= 0.000005\ \text{м}^4
 \end{aligned}
 \]</span></p>
-<p><strong>Бодолт.</strong> <a href="#eq-4-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.33</span></a> тэгшитгэлийг ашиглавал:</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-4-27" class="quarto-xref"><span>4.27</span></a>) тэгшитгэлийг ашиглавал:</p>
 <p><span class="math display">\[
 \Delta y(\tilde{F}, \tilde{L}, \tilde{E}, \tilde{I}) = \left|\frac{\partial y}{\partial F}\right|\Delta \tilde{F} + \left|\frac{\partial y}{\partial L}\right|\Delta \tilde{L} + \left|\frac{\partial y}{\partial E}\right|\Delta \tilde{E} + \left|\frac{\partial y}{\partial I}\right|\Delta \tilde{I}
 \]</span></p>
@@ -1482,7 +1488,7 @@ y_{\max} = \frac{780(9.03)^4}{8(7.45 \times 10^9)0.000495} = 0.175790
 \]</span></p>
 <p>гарган авснаар эдгээр үнэлгээний үнэн зөвийг шалгаж болно. Ийнхүү нэгдүгээр эрэмбийн үнэлгээнүүд нь яг утгуудад нэлээд ойр байна.</p>
 </div>
-<p><a href="#eq-4-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.33</span></a> тэгшитгэлийг түгээмэл математик үйлдлүүдийн алдааны тархалтын хамаарлыг тодорхойлоход ашиглаж болно. Үр дүнг <a href="#tbl-4-3" class="quarto-xref">Хүснэгт&nbsp;<span>4.3</span></a> хүснэгтэд нэгтгэн харуулав. Эдгээр томьёоны гаргалгааг бид гэрийн даалгаврын бодлого болгон үлдээе.</p>
+<p>(<a href="#eq-4-27" class="quarto-xref"><span>4.27</span></a>) тэгшитгэлийг түгээмэл математик үйлдлүүдийн алдааны тархалтын хамаарлыг тодорхойлоход ашиглаж болно. Үр дүнг <a href="#tbl-4-3" class="quarto-xref">Хүснэгт&nbsp;<span>4.3</span></a> хүснэгтэд нэгтгэн харуулав. Эдгээр томьёоны гаргалгааг бид гэрийн даалгаврын бодлого болгон үлдээе.</p>
 <div id="tbl-4-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-4-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1548,8 +1554,8 @@ f(x) = f(\tilde{x}) + f'(\tilde{x})(x - \tilde{x})
 <p><em>Нөхцөлийн тоог</em> (condition number) эдгээр харьцангуй алдааны харьцаагаар тодорхойлж болно:</p>
 <p><span id="eq-4-28"><span class="math display">\[
 \text{Нөхцөлийн тоо} = \frac{\tilde{x} f'(\tilde{x})}{f(\tilde{x})}
-\tag{4.34}\]</span></span></p>
-<p>Нөхцөлийн тоо нь <span class="math inline">\(x\)</span> дэх тодорхойгүй байдал <span class="math inline">\(f(x)\)</span>-ээр хэр зэрэг өсгөгдөж байгааг хэмжих үзүүлэлт юм. <span class="math inline">\(1\)</span> гэсэн утга нь функцийн харьцангуй алдаа нь <span class="math inline">\(x\)</span>-ийн харьцангуй алдаатай ижил болохыг илтгэнэ. <span class="math inline">\(1\)</span>-ээс их утга нь харьцангуй алдаа өсгөгдөж байгааг, харин <span class="math inline">\(1\)</span>-ээс бага утга нь буурч байгааг харуулна. Маш их утгатай функцүүдийг <em>муу нөхцөлтэй</em> (ill-conditioned) гэж нэрлэдэг. <a href="#eq-4-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.34</span></a> тэгшитгэлийн нөхцөлийн тооны утгыг ихэсгэдэг хүчин зүйлсийн аливаа хослол нь <span class="math inline">\(f(x)\)</span>-ийг тооцоолоход гарах тодорхойгүй байдлыг өсгөх хандлагатай байна.</p>
+\tag{4.28}\]</span></span></p>
+<p>Нөхцөлийн тоо нь <span class="math inline">\(x\)</span> дэх тодорхойгүй байдал <span class="math inline">\(f(x)\)</span>-ээр хэр зэрэг өсгөгдөж байгааг хэмжих үзүүлэлт юм. <span class="math inline">\(1\)</span> гэсэн утга нь функцийн харьцангуй алдаа нь <span class="math inline">\(x\)</span>-ийн харьцангуй алдаатай ижил болохыг илтгэнэ. <span class="math inline">\(1\)</span>-ээс их утга нь харьцангуй алдаа өсгөгдөж байгааг, харин <span class="math inline">\(1\)</span>-ээс бага утга нь буурч байгааг харуулна. Маш их утгатай функцүүдийг <em>муу нөхцөлтэй</em> (ill-conditioned) гэж нэрлэдэг. (<a href="#eq-4-28" class="quarto-xref"><span>4.28</span></a>) тэгшитгэлийн нөхцөлийн тооны утгыг ихэсгэдэг хүчин зүйлсийн аливаа хослол нь <span class="math inline">\(f(x)\)</span>-ийг тооцоолоход гарах тодорхойгүй байдлыг өсгөх хандлагатай байна.</p>
 <div id="exm-4-7" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.7 (Нөхцөлийн тоо)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах тохиолдлуудын хувьд нөхцөлийн тоог тооцоолж, тайлбарла:</p>
 <p><span class="math display">\[
@@ -1590,10 +1596,10 @@ f(x) &amp;= \tan x \qquad \tilde{x} = \frac{\pi}{2} + 0.01\left(\frac{\pi}{2}\ri
 </div>
 <section id="sec-4-3-1" class="level3" data-number="4.3.1">
 <h3 data-number="4.3.1" class="anchored" data-anchor-id="sec-4-3-1"><span class="header-section-number">4.3.1</span> Тоон дифференциалчлалын алдааны шинжилгээ</h3>
-<p><a href="#sec-4-1-3" class="quarto-xref"><span>Хэсэг 4.1.3</span></a> хэсэгт тайлбарласанчлан нэгдүгээр уламжлалын төвийн ялгаврын ойролцооллыг дараах байдлаар бичиж болно <a href="#eq-4-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.28</span></a>:</p>
+<p><a href="#sec-4-1-3" class="quarto-xref"><span>Хэсэг 4.1.3</span></a> хэсэгт тайлбарласанчлан нэгдүгээр уламжлалын төвийн ялгаврын ойролцооллыг дараах байдлаар бичиж болно (<a href="#eq-4-22" class="quarto-xref"><span>4.22</span></a>):</p>
 <p><span id="eq-4-29"><span class="math display">\[
 f'(x_i) = \underbrace{\frac{f(x_{i+1}) - f(x_{i-1})}{2h}}_{\substack{\text{Төгсгөлөг ялгаврын} \\ \text{ойролцоолол}}} - \underbrace{\frac{f^{(3)}(\xi)}{6}h^2}_{\substack{\text{Таслалтын} \\ \text{алдаа}}}
-\tag{4.35}\]</span></span></p>
+\tag{4.29}\]</span></span></p>
 <p>Ийнхүү төгсгөлөг ялгаврын ойролцооллын хүртвэр дэх хоёр функцийн утга тоймлолтын алдаагүй бол цорын ганц алдаа нь таслалтаас үүдэлтэй байна.</p>
 <p>Гэвч бид дижитал компьютер ашиглаж байгаа тул функцийн утгууд дараах байдлаар тоймлолтын алдаа агуулдаг:</p>
 <p><span class="math display">\[
@@ -1602,7 +1608,7 @@ f(x_{i-1}) &amp;= \tilde{f}(x_{i-1}) + e_{i-1} \\
 f(x_{i+1}) &amp;= \tilde{f}(x_{i+1}) + e_{i+1}
 \end{aligned}
 \]</span></p>
-<p>үүнд <span class="math inline">\(\tilde{f}\)</span>-үүд нь тоймлогдсон функцийн утгууд, <span class="math inline">\(e\)</span>-үүд нь холбогдох тоймлолтын алдаанууд юм. Эдгээр утгыг <a href="#eq-4-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.35</span></a> тэгшитгэлд орлуулбал:</p>
+<p>үүнд <span class="math inline">\(\tilde{f}\)</span>-үүд нь тоймлогдсон функцийн утгууд, <span class="math inline">\(e\)</span>-үүд нь холбогдох тоймлолтын алдаанууд юм. Эдгээр утгыг (<a href="#eq-4-29" class="quarto-xref"><span>4.29</span></a>) тэгшитгэлд орлуулбал:</p>
 <p><span class="math display">\[
 f'(x_i) = \underbrace{\frac{\tilde{f}(x_{i+1}) - \tilde{f}(x_{i-1})}{2h}}_{\substack{\text{Төгсгөлөг ялгаврын} \\ \text{ойролцоолол}}} + \underbrace{\frac{e_{i+1} - e_{i-1}}{2h}}_{\substack{\text{Тоймлолтын} \\ \text{алдаа}}} - \underbrace{\frac{f^{(3)}(\xi)}{6}h^2}_{\substack{\text{Таслалтын} \\ \text{алдаа}}}
 \]</span></p>
@@ -1610,17 +1616,17 @@ f'(x_i) = \underbrace{\frac{\tilde{f}(x_{i+1}) - \tilde{f}(x_{i-1})}{2h}}_{\subs
 <p>Тоймлолтын алдааны бүрэлдэхүүн бүрийн абсолют утга <span class="math inline">\(\varepsilon\)</span> дээд хязгаартай гэж үзвэл <span class="math inline">\(e_{i+1} - e_{i-1}\)</span> ялгаврын хамгийн их боломжит утга нь <span class="math inline">\(2\varepsilon\)</span> байна. Цаашлаад гуравдугаар уламжлалын хамгийн их абсолют утга нь <span class="math inline">\(M\)</span> гэж үзье. Тэгвэл нийт алдааны абсолют утгын дээд хязгаарыг дараах байдлаар илэрхийлж болно:</p>
 <p><span id="eq-4-30"><span class="math display">\[
 \text{Нийт алдаа} = \left|f'(x_i) - \frac{\tilde{f}(x_{i+1}) - \tilde{f}(x_{i-1})}{2h}\right| \le \frac{\varepsilon}{h} + \frac{h^2 M}{6}
-\tag{4.36}\]</span></span></p>
-<p><a href="#eq-4-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.36</span></a> тэгшитгэлээс уламжлал авч, тэгтэй тэнцүүлэн бодсоноор оновчтой алхмын хэмжээг тодорхойлж болно:</p>
+\tag{4.30}\]</span></span></p>
+<p>(<a href="#eq-4-30" class="quarto-xref"><span>4.30</span></a>) тэгшитгэлээс уламжлал авч, тэгтэй тэнцүүлэн бодсоноор оновчтой алхмын хэмжээг тодорхойлж болно:</p>
 <p><span id="eq-4-31"><span class="math display">\[
 h_{\text{opt}} = \sqrt[3]{\frac{3\varepsilon}{M}}
-\tag{4.37}\]</span></span></p>
+\tag{4.31}\]</span></span></p>
 <div id="exm-4-8" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.8 (Тоон дифференциалчлал дахь тоймлолтын болон таслалтын алдаа)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-4-4" class="quarto-xref">Жишээ&nbsp;<span>4.4</span></a> жишээн дээр бид <span class="math inline">\(x = 0.5\)</span> цэг дээр дараах функцийн нэгдүгээр уламжлалыг үнэлэхийн тулд <span class="math inline">\(O(h^2)\)</span> эрэмбийн төвийн ялгаврын ойролцооллыг ашигласан:</p>
 <p><span class="math display">\[
 f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2
 \]</span></p>
-<p><span class="math inline">\(h = 1\)</span>-ээс эхлэн ижил тооцооллыг гүйцэтгэ. Дараа нь алхмын хэмжээ багасах тусам тоймлолтын алдаа хэрхэн давамгайлж эхэлдгийг харуулахын тулд алхмын хэмжээг дараалан <span class="math inline">\(10\)</span> дахин хуваа. Үр дүнгээ <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлтэй холбон тайлбарла. Уламжлалын үнэн утга <span class="math inline">\(-0.9125\)</span> болохыг санаарай.</p>
+<p><span class="math inline">\(h = 1\)</span>-ээс эхлэн ижил тооцооллыг гүйцэтгэ. Дараа нь алхмын хэмжээ багасах тусам тоймлолтын алдаа хэрхэн давамгайлж эхэлдгийг харуулахын тулд алхмын хэмжээг дараалан <span class="math inline">\(10\)</span> дахин хуваа. Үр дүнгээ (<a href="#eq-4-31" class="quarto-xref"><span>4.31</span></a>) тэгшитгэлтэй холбон тайлбарла. Уламжлалын үнэн утга <span class="math inline">\(-0.9125\)</span> болохыг санаарай.</p>
 <p><strong>Бодолт.</strong> Бид тооцооллыг хийж, үр дүнг графикаар зурах программ боловсруулж болно. Энэ жишээний хувьд бид үүнийг MATLAB программ хангамжийн M-файлаар хийсэн. Бид функц болон түүний аналитик уламжлалыг хоёуланг нь аргумент болгон дамжуулж байгааг анхаарна уу. Нэмж дурдахад функц нь үр дүнгийн графикийг үүсгэнэ.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="va">diffex</span>(<span class="va">func</span><span class="op">,</span><span class="va">dfunc</span><span class="op">,</span><span class="va">x</span><span class="op">,</span><span class="va">n</span>)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">format</span> <span class="va">long</span></span>
@@ -1668,12 +1674,12 @@ f(x) = -0.1x^4 - 0.15x^3 - 0.5x^2 - 0.25x + 1.2
 </figcaption>
 </figure>
 </div>
-<p>Үр дүн нь хүлээгдэж байсан шиг гарлаа. Эхэндээ тоймлолтын алдаа маш бага байгаа бөгөөд үнэлгээнд таслалтын алдаа давамгайлж байна. Иймээс <a href="#eq-4-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.36</span></a> тэгшитгэлийн дагуу бид алхмыг <span class="math inline">\(10\)</span>-д хуваах бүрд нийт алдаа <span class="math inline">\(100\)</span> дахин буурч байна. Гэвч <span class="math inline">\(h = 0.0001\)</span>-ээс эхлэн тоймлолтын алдаа орж ирэн алдаа буурах хурдыг сааруулж байгааг бид харж байна. Хамгийн бага алдаанд <span class="math inline">\(h = 10^{-6}\)</span> үед хүрч байна. Энэ цэгээс цааш тоймлолтын алдаа давамгайлж эхэлснээр алдаа өсөж байна.</p>
-<p>Бид хялбархан дифференциалчлагддаг функцтэй ажиллаж байгаа тул эдгээр үр дүн <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлтэй нийцэж байгаа эсэхийг мөн шалгаж болно. Эхлээд бид функцийн гуравдугаар уламжлалыг тооцоолж <span class="math inline">\(M\)</span>-ийг үнэлнэ:</p>
+<p>Үр дүн нь хүлээгдэж байсан шиг гарлаа. Эхэндээ тоймлолтын алдаа маш бага байгаа бөгөөд үнэлгээнд таслалтын алдаа давамгайлж байна. Иймээс (<a href="#eq-4-30" class="quarto-xref"><span>4.30</span></a>) тэгшитгэлийн дагуу бид алхмыг <span class="math inline">\(10\)</span>-д хуваах бүрд нийт алдаа <span class="math inline">\(100\)</span> дахин буурч байна. Гэвч <span class="math inline">\(h = 0.0001\)</span>-ээс эхлэн тоймлолтын алдаа орж ирэн алдаа буурах хурдыг сааруулж байгааг бид харж байна. Хамгийн бага алдаанд <span class="math inline">\(h = 10^{-6}\)</span> үед хүрч байна. Энэ цэгээс цааш тоймлолтын алдаа давамгайлж эхэлснээр алдаа өсөж байна.</p>
+<p>Бид хялбархан дифференциалчлагддаг функцтэй ажиллаж байгаа тул эдгээр үр дүн (<a href="#eq-4-31" class="quarto-xref"><span>4.31</span></a>) тэгшитгэлтэй нийцэж байгаа эсэхийг мөн шалгаж болно. Эхлээд бид функцийн гуравдугаар уламжлалыг тооцоолж <span class="math inline">\(M\)</span>-ийг үнэлнэ:</p>
 <p><span class="math display">\[
 M = |f^{(3)}(0.5)| = |-2.4(0.5) - 0.9| = 2.1
 \]</span></p>
-<p>MATLAB нь 10-тын суурьтай ойролцоогоор 15-аас 16 цифрийн нягтралтай тул тоймлолтын алдааны дээд хязгаарын бүдүүвч үнэлгээ нь ойролцоогоор <span class="math inline">\(\varepsilon = 0.5 \times 10^{-16}\)</span> байна. Эдгээр утгыг <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлд орлуулбал:</p>
+<p>MATLAB нь 10-тын суурьтай ойролцоогоор 15-аас 16 цифрийн нягтралтай тул тоймлолтын алдааны дээд хязгаарын бүдүүвч үнэлгээ нь ойролцоогоор <span class="math inline">\(\varepsilon = 0.5 \times 10^{-16}\)</span> байна. Эдгээр утгыг (<a href="#eq-4-31" class="quarto-xref"><span>4.31</span></a>) тэгшитгэлд орлуулбал:</p>
 <p><span class="math display">\[
 h_{\text{opt}} = \sqrt[3]{\frac{3(0.5 \times 10^{-16})}{2.1}} = 4.3 \times 10^{-6}
 \]</span></p>
@@ -1704,7 +1710,7 @@ h_{\text{opt}} = \sqrt[3]{\frac{3(0.5 \times 10^{-16})}{2.1}} = 4.3 \times 10^{-
 <section id="sec-4-4-2" class="level3" data-number="4.4.2">
 <h3 data-number="4.4.2" class="anchored" data-anchor-id="sec-4-4-2"><span class="header-section-number">4.4.2</span> Томьёоллын алдаа</h3>
 <p><em>Томьёоллын</em> буюу <em>загварын алдаа</em> (formulation буюу model errors) нь бүрэн бус математик загвартай холбоотой хазайлтыг хэлнэ. Үл тоомсорлож болох томьёоллын алдааны жишээ бол Ньютоны хоёрдугаар хууль харьцангуйн онолын нөлөөллийг тооцдоггүй явдал юм. Унаж буй шүхэрчний бодлоготой холбоотой хугацаа болон орон зайн хэмжээс дээр эдгээр алдаа маш бага тул энэ нь <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a> жишээний шийдийн хангалттай байдлыг бууруулдаггүй.</p>
-<p>Гэвч агаарын эсэргүүцэл нь <a href="1.html#eq-1-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.7</span></a> тэгшитгэл шиг уналтын хурдтай шууд пропорциональ биш, харин хурдны квадратын функц байсан гэж үзье. Хэрэв ийм байсан бол <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> бүлэгт гарган авсан аналитик болон тоон шийдүүд хоёулаа томьёоллын алдаанаас болж буруу болох байсан. Томьёоллын алдааны талаарх цаашдын авч үзэлт нь номын үлдсэн хэсгийн инженерийн зарим хэрэглээнүүдэд багтсан болно. Та эдгээр асуудлыг сайтар ойлгож, хэрэв муу боловсруулсан загвартай ажиллаж байгаа бол ямар ч тоон арга хангалттай үр дүн өгөхгүй гэдгийг ухамсарлах хэрэгтэй.</p>
+<p>Гэвч агаарын эсэргүүцэл нь (<a href="1.html#eq-1-7" class="quarto-xref"><span>1.7</span></a>) тэгшитгэл шиг уналтын хурдтай шууд пропорциональ биш, харин хурдны квадратын функц байсан гэж үзье. Хэрэв ийм байсан бол <a href="1.html" class="quarto-xref"><span>Chapter 1</span></a> бүлэгт гарган авсан аналитик болон тоон шийдүүд хоёулаа томьёоллын алдаанаас болж буруу болох байсан. Томьёоллын алдааны талаарх цаашдын авч үзэлт нь номын үлдсэн хэсгийн инженерийн зарим хэрэглээнүүдэд багтсан болно. Та эдгээр асуудлыг сайтар ойлгож, хэрэв муу боловсруулсан загвартай ажиллаж байгаа бол ямар ч тоон арга хангалттай үр дүн өгөхгүй гэдгийг ухамсарлах хэрэгтэй.</p>
 </section>
 <section id="sec-4-4-3" class="level3" data-number="4.4.3">
 <h3 data-number="4.4.3" class="anchored" data-anchor-id="sec-4-4-3"><span class="header-section-number">4.4.3</span> Өгөгдлийн тодорхойгүй байдал</h3>
@@ -1720,7 +1726,7 @@ h_{\text{opt}} = \sqrt[3]{\frac{3(0.5 \times 10^{-16})}{2.1}} = 4.3 \times 10^{-
 e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{3!} + \cdots + \frac{x^n}{n!}
 \]</span></p>
 <ul>
-<li><strong>(a)</strong> Энэхүү Маклорены цувааны задаргаа нь <span class="math inline">\(x_i = 0\)</span> ба <span class="math inline">\(h = x\)</span> үед Тейлорын цувааны задаргааны <a href="#eq-4-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.11</span></a> тусгай тохиолдол болохыг батал.</li>
+<li><strong>(a)</strong> Энэхүү Маклорены цувааны задаргаа нь <span class="math inline">\(x_i = 0\)</span> ба <span class="math inline">\(h = x\)</span> үед Тейлорын цувааны задаргааны (<a href="#eq-4-7" class="quarto-xref"><span>4.7</span></a>) тусгай тохиолдол болохыг батал.</li>
 <li><strong>(b)</strong> <span class="math inline">\(x_i = 0.2\)</span> үед <span class="math inline">\(x_{i+1} = 1\)</span> цэг дээр <span class="math inline">\(f(x) = e^{-x}\)</span> функцийг үнэлэхийн тулд Тейлорын цувааг ашигла. Тэгдүгээр, нэгдүгээр, хоёрдугаар, болон гуравдугаар эрэмбийн хувилбаруудыг ашиглаж, тохиолдол бүрийн хувьд <span class="math inline">\(|\varepsilon_t|\)</span>-ийг тооцоол.</li>
 </ul>
 <p><strong>4.2</strong> <span class="math inline">\(\cos x\)</span>-ийн Маклорены цувааны задаргаа нь:</p>
@@ -1754,7 +1760,7 @@ H = A e \sigma T^4
 \]</span></p>
 <p>үүнд <span class="math inline">\(H\)</span> нь ваттаар, <span class="math inline">\(A\)</span> нь гадаргуугийн талбай (<span class="math inline">\(\text{м}^2\)</span>), <span class="math inline">\(e\)</span> нь гадаргуугийн цацруулах шинж чанарыг илэрхийлэх цацрагийн чадвар (нэгжгүй), <span class="math inline">\(\sigma\)</span> нь Стефан-Больцманы тогтмол (<span class="math inline">\(= 5.67 \times 10^{-8}\ \text{Вт}\cdot\text{м}^{-2}\cdot\text{К}^{-4}\)</span>), <span class="math inline">\(T\)</span> нь абсолют температур (<span class="math inline">\(\text{К}\)</span>). <span class="math inline">\(A = 0.15\ \text{м}^2\)</span>, <span class="math inline">\(e = 0.90\)</span>, ба <span class="math inline">\(T = 650 \pm 25\)</span> байх ган хавтангийн хувьд <span class="math inline">\(H\)</span>-ийн алдааг тодорхойл. Үр дүнгээ яг алдаатай харьцуул. Тооцооллыг <span class="math inline">\(T = 650 \pm 45\)</span> үед давтан хий. Үр дүнгээ тайлбарла.</p>
 <p><strong>4.10</strong> Бодлого 4.9-ийг давтан бод, гэхдээ радиус <span class="math inline">\(= 0.15 \pm 0.02\ \text{м}\)</span>, <span class="math inline">\(e = 0.90 \pm 0.04\)</span>, ба <span class="math inline">\(T = 550 \pm 17.5\)</span> байх зэс бөмбөрцгийн хувьд бод.</p>
-<p><strong>4.11</strong> Унаж буй шүхэрчний хурдыг <a href="1.html#eq-1-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>1.10</span></a> тэгшитгэлээр тооцоолж болдгийг санаарай:</p>
+<p><strong>4.11</strong> Унаж буй шүхэрчний хурдыг (<a href="1.html#eq-1-10" class="quarto-xref"><span>1.10</span></a>) тэгшитгэлээр тооцоолж болдгийг санаарай:</p>
 <p><span class="math display">\[
 v(t) = \frac{gm}{c}\left(1 - e^{-(c/m)t}\right)
 \]</span></p>
@@ -1769,7 +1775,7 @@ v(t) = \frac{gm}{c}\left(1 - e^{-(c/m)t}\right)
 <li><strong>(e)</strong> <span class="math inline">\(f(x) = \dfrac{\sin x}{1 + \cos x} \qquad x = 1.0001\pi\)</span> үед</li>
 </ul>
 <p><strong>4.14</strong> <a href="#sec-4-2" class="quarto-xref"><span>Хэсэг 4.2</span></a> хэсгийн санаануудыг ашиглан <a href="#tbl-4-3" class="quarto-xref">Хүснэгт&nbsp;<span>4.3</span></a> хүснэгтийн хамаарлуудыг гарган ав.</p>
-<p><strong>4.15</strong> Хэрэв <span class="math inline">\(f(x) = ax^2 + bx + c\)</span> бол <a href="#eq-4-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.8</span></a> тэгшитгэл нь <span class="math inline">\(x\)</span>-ийн бүх утгын хувьд яг биелэхийг батал.</p>
+<p><strong>4.15</strong> Хэрэв <span class="math inline">\(f(x) = ax^2 + bx + c\)</span> бол (<a href="#eq-4-4" class="quarto-xref"><span>4.4</span></a>) тэгшитгэл нь <span class="math inline">\(x\)</span>-ийн бүх утгын хувьд яг биелэхийг батал.</p>
 <p><strong>4.16</strong> Тэгш өнцөгт сувгийн Маннингийн томьёог дараах байдлаар бичиж болно:</p>
 <p><span class="math display">\[
 Q = \frac{1}{n}\frac{(BH)^{5/3}}{(B + 2H)^{2/3}}\sqrt{S}
@@ -1795,9 +1801,9 @@ f(x) = x - 1 - 0.5\sin x
 \]</span></p>
 <p><span class="math inline">\([0, \pi]\)</span> завсар дээр суурь цэгийг <span class="math inline">\(a = x_i = \pi/2\)</span> гэж ав. Заасан завсар дээр хамгийн ихдээ <span class="math inline">\(0.015\)</span> алдаа өгөх хамгийн өндөр эрэмбийн Тейлорын цувааны задаргааг тодорхойл. Алдаа нь өгөгдсөн функц болон тухайн Тейлорын цувааны задаргааны ялгаврын абсолют утгатай тэнцүү. (<em>Зөвлөмж:</em> Графикаар бод.)</p>
 <p><strong>4.20</strong> <span class="math inline">\([-2, 2]\)</span> завсар дээр <span class="math inline">\(h = 0.25\)</span> үед <span class="math inline">\(f(x) = x^3 - 2x + 4\)</span> функцийг авч үз. Аль ойролцоолол хамгийн нарийвчлалтай болохыг графикаар харуулахын тулд нэгдүгээр болон хоёрдугаар уламжлалын урагш, хойш, болон төвийн төгсгөлөг ялгаврын ойролцооллуудыг ашигла. Нэгдүгээр уламжлалын бүх гурван төгсгөлөг ялгаврын ойролцооллыг онолын уламжлалын хамт нэг график дээр зурж, хоёрдугаар уламжлалын хувьд мөн адил хий.</p>
-<p><strong>4.21</strong> <a href="#eq-4-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.37</span></a> тэгшитгэлийг гарган ав.</p>
+<p><strong>4.21</strong> (<a href="#eq-4-31" class="quarto-xref"><span>4.31</span></a>) тэгшитгэлийг гарган ав.</p>
 <p><strong>4.22</strong> <a href="#exm-4-8" class="quarto-xref">Жишээ&nbsp;<span>4.8</span></a> жишээг давтан бод, гэхдээ <span class="math inline">\(x = \pi/6\)</span> цэг дээр <span class="math inline">\(f(x) = \cos(x)\)</span> функцийн хувьд бод.</p>
-<p><strong>4.23</strong> <a href="#exm-4-8" class="quarto-xref">Жишээ&nbsp;<span>4.8</span></a> жишээг давтан бод, гэхдээ урагш хуваагдсан ялгаврын <a href="#eq-4-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>4.23</span></a> хувьд бод.</p>
+<p><strong>4.23</strong> <a href="#exm-4-8" class="quarto-xref">Жишээ&nbsp;<span>4.8</span></a> жишээг давтан бод, гэхдээ урагш хуваагдсан ялгаврын (<a href="#eq-4-17" class="quarto-xref"><span>4.17</span></a>) хувьд бод.</p>
 <p><strong>4.24</strong> Бодлого 4.3-т тайлбарласанчлан синус функцийн Маклорены цувааны задаргааг тооцоолох сайн бүтэцлэгдсэн программ боловсруул. Функц нь дараах шинж чанаруудтай байх ёстой:</p>
 <ul>
 <li>Харьцангуй алдаа нь зогсоох шалгуур (<code>es</code>)-аас бага болох эсвэл хамгийн их итерацийн тоо (<code>maxit</code>)-ноос хэтрэх хүртэл давтана. Хэрэглэгчид эдгээр параметрийн утгыг зааж өгөх боломж олгоно.</li>

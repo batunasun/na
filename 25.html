@@ -820,7 +820,7 @@ y_{i+1} = y_i + \phi h
 <p><span class="math display">\[
 \phi = f(x_i, y_i)
 \]</span></p>
-<p>энд <span class="math inline">\(f(x_i, y_i)\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(y_i\)</span>-д тооцсон дифференциал тэгшитгэл. Энэ тооцоог (<a href="#eq-25-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.1</span></a>)-д орлуулж болно:</p>
+<p>энд <span class="math inline">\(f(x_i, y_i)\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(y_i\)</span>-д тооцсон дифференциал тэгшитгэл. Энэ тооцоог (<a href="#eq-25-1" class="quarto-xref"><span>25.1</span></a>)-д орлуулж болно:</p>
 <p><span id="eq-25-2"><span class="math display">\[
 y_{i+1} = y_i + f(x_i, y_i)h
 \tag{25.2}\]</span></span></p>
@@ -844,7 +844,7 @@ y_{i+1} = y_i + f(x_i, y_i)h
 <p><span class="math display">\[
 y = -0.5x^4 + 4x^3 - 10x^2 + 8.5x + 1
 \]</span></p>
-<p><strong>Бодолт.</strong> Эйлерийн аргыг хэрэгжүүлэхэд (1)-ыг ашиглаж болно:</p>
+<p><strong>Бодолт.</strong> Эйлерийн аргыг хэрэгжүүлэхэд (<a href="#eq-25-2" class="quarto-xref"><span>25.2</span></a>)-ыг ашиглаж болно:</p>
 <p><span class="math display">\[
 y(0.5) = y(0) + f(0, 1)\,0.5
 \]</span></p>
@@ -999,18 +999,16 @@ y_{i+1} = y_i + y_i'h + \frac{y_i''}{2!}h^2 + \cdots + \frac{y_i^{(n)}}{n!}h^n +
 <p><span id="eq-25-5"><span class="math display">\[
 R_n = \frac{y^{(n+1)}(\xi)}{(n + 1)!}h^{n+1}
 \tag{25.5}\]</span></span></p>
-<p>энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> хүртэлх завсарт оршино. (<a href="#eq-25-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.3</span></a>)-ыг (<a href="#eq-25-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.4</span></a>) ба (<a href="#eq-25-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.5</span></a>)-д орлуулж өөр хэлбэр гаргаж болно:</p>
+<p>энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span> хүртэлх завсарт оршино. (<a href="#eq-25-3" class="quarto-xref"><span>25.3</span></a>)-ыг (<a href="#eq-25-4" class="quarto-xref"><span>25.4</span></a>) ба (<a href="#eq-25-5" class="quarto-xref"><span>25.5</span></a>)-д орлуулж өөр хэлбэр гаргаж болно:</p>
 <p><span id="eq-25-6"><span class="math display">\[
 y_{i+1} = y_i + f(x_i, y_i)h + \frac{f'(x_i, y_i)}{2!}h^2 + \cdots + \frac{f^{(n-1)}(x_i, y_i)}{n!}h^n + O(h^{n+1})
 \tag{25.6}\]</span></span></p>
 <p>энд <span class="math inline">\(O(h^{n+1})\)</span> нь локал таслалтын алдаа алхмын хэмжээний <span class="math inline">\((n + 1)\)</span> зэрэгтэй пропорциональ гэдгийг заана.</p>
-<ol class="example" type="1">
-<li>ба (<a href="#eq-25-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.6</span></a>)-г харьцуулбал Эйлерийн арга нь Тейлорын цувааны <span class="math inline">\(f(x_i, y_i)h\)</span> гишүүн хүртэл нь оролцуулсантай харгалзаж байгааг харж болно. Үүнээс гадна харьцуулалт нь жинхэнэ шийдийг Тейлорын цувааны төгсгөлөг тооны гишүүнээр ойролцоолж байгаа учраас таслалтын алдаа гардгийг заана. Иймд бид жинхэнэ шийдийн нэг хэсгийг таслан, орхиж байна. Жишээлбэл, Эйлерийн аргын таслалтын алдаа нь (1)-д оруулаагүй Тейлорын цувааны үлдсэн гишүүдээс үүдэлтэй. (<a href="#eq-25-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.6</span></a>)-аас (1)-ыг хасвал:</li>
-</ol>
+<p>(<a href="#eq-25-2" class="quarto-xref"><span>25.2</span></a>) ба (<a href="#eq-25-6" class="quarto-xref"><span>25.6</span></a>)-г харьцуулбал Эйлерийн арга нь Тейлорын цувааны <span class="math inline">\(f(x_i, y_i)h\)</span> гишүүн хүртэл нь оролцуулсантай харгалзаж байгааг харж болно. Үүнээс гадна харьцуулалт нь жинхэнэ шийдийг Тейлорын цувааны төгсгөлөг тооны гишүүнээр ойролцоолж байгаа учраас таслалтын алдаа гардгийг заана. Иймд бид жинхэнэ шийдийн нэг хэсгийг таслан, орхиж байна. Жишээлбэл, Эйлерийн аргын таслалтын алдаа нь (<a href="#eq-25-2" class="quarto-xref"><span>25.2</span></a>)-д оруулаагүй Тейлорын цувааны үлдсэн гишүүдээс үүдэлтэй. (<a href="#eq-25-6" class="quarto-xref"><span>25.6</span></a>)-аас (<a href="#eq-25-2" class="quarto-xref"><span>25.2</span></a>)-ыг хасвал:</p>
 <p><span id="eq-25-7"><span class="math display">\[
 E_t = \frac{f'(x_i, y_i)}{2!}h^2 + \cdots + O(h^{n+1})
 \tag{25.7}\]</span></span></p>
-<p>энд <span class="math inline">\(E_t\)</span> — локал таслалтын жинхэнэ алдаа. <span class="math inline">\(h\)</span> хангалттай бага үед (<a href="#eq-25-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.7</span></a>) дэх гишүүдийн алдаа эрэмбэ нэмэгдэхэд ихэвчлэн буурдаг (4.2-р жишээ ба түүнд дагалдах хэлэлцүүлгийг санана уу). Үр дүнг ихэвчлэн дараах байдлаар илэрхийлдэг:</p>
+<p>энд <span class="math inline">\(E_t\)</span> — локал таслалтын жинхэнэ алдаа. <span class="math inline">\(h\)</span> хангалттай бага үед (<a href="#eq-25-7" class="quarto-xref"><span>25.7</span></a>) дэх гишүүдийн алдаа эрэмбэ нэмэгдэхэд ихэвчлэн буурдаг (4.2-р жишээ ба түүнд дагалдах хэлэлцүүлгийг санана уу). Үр дүнг ихэвчлэн дараах байдлаар илэрхийлдэг:</p>
 <p><span id="eq-25-8"><span class="math display">\[
 E_a = \frac{f'(x_i, y_i)}{2!}h^2
 \tag{25.8}\]</span></span></p>
@@ -1020,8 +1018,8 @@ E_a = O(h^2)
 \tag{25.9}\]</span></span></p>
 <p>энд <span class="math inline">\(E_a\)</span> — локал таслалтын ойролцоо алдаа.</p>
 <div id="exm-25-2" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 25.2 (Эйлерийн аргын алдааны Тейлорын цувааны тооцоо)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-25-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.7</span></a>)-г ашиглан 25.1-р жишээний эхний алхамын алдааг тооцоол. Мөн Тейлорын цувааны задралын өндөр эрэмбийн гишүүн бүрээс үүссэн алдааг тодорхойл.</p>
-<p><strong>Бодолт.</strong> Бид олон гишүүнттэй ажиллаж байгаа тул Тейлорын цувааг Эйлерийн аргын алдааны яг тооцоог гаргахад ашиглаж болно. (<a href="#eq-25-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.7</span></a>)-г дараах байдлаар бичиж болно:</p>
+<p><span class="theorem-title"><strong>Жишээ 25.2 (Эйлерийн аргын алдааны Тейлорын цувааны тооцоо)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-25-7" class="quarto-xref"><span>25.7</span></a>)-г ашиглан 25.1-р жишээний эхний алхамын алдааг тооцоол. Мөн Тейлорын цувааны задралын өндөр эрэмбийн гишүүн бүрээс үүссэн алдааг тодорхойл.</p>
+<p><strong>Бодолт.</strong> Бид олон гишүүнттэй ажиллаж байгаа тул Тейлорын цувааг Эйлерийн аргын алдааны яг тооцоог гаргахад ашиглаж болно. (<a href="#eq-25-7" class="quarto-xref"><span>25.7</span></a>)-г дараах байдлаар бичиж болно:</p>
 <p><span class="math display">\[
 E_t = \frac{f'(x_i, y_i)}{2!}h^2 + \frac{f''(x_i, y_i)}{3!}h^3 + \frac{f^{(3)}(x_i, y_i)}{4!}h^4
 \tag{E25.2.1}
@@ -1059,14 +1057,14 @@ E_{t,4} = \frac{-12}{24}(0.5)^4 = -0.03125
 <p><span class="math display">\[
 E_t = E_{t,2} + E_{t,3} + E_{t,4} = -2.5 + 0.5 - 0.03125 = -2.03125
 \]</span></p>
-<p>энэ нь 25.1-р жишээний эхний алхамд гарсан алдаатай яг тэнцүү. <span class="math inline">\(E_{t,2} &gt; E_{t,3} &gt; E_{t,4}\)</span> гэдгийг анхаарна уу. Энэ нь (<a href="#eq-25-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.8</span></a>)-аар илэрхийлэгдсэн ойролцооллыг баталж байна.</p>
+<p>энэ нь 25.1-р жишээний эхний алхамд гарсан алдаатай яг тэнцүү. <span class="math inline">\(E_{t,2} &gt; E_{t,3} &gt; E_{t,4}\)</span> гэдгийг анхаарна уу. Энэ нь (<a href="#eq-25-8" class="quarto-xref"><span>25.8</span></a>)-аар илэрхийлэгдсэн ойролцооллыг баталж байна.</p>
 </div>
 <p>25.2-р жишээнд харуулснаар Тейлорын цуваа нь Эйлерийн аргын алдааг тоогоор илэрхийлэх боломж олгодог. Гэсэн хэдий ч үүнийг энэ зорилгод хэрэглэхэд хязгаарлалтууд бий:</p>
 <ol type="1">
-<li><p>Тейлорын цуваа нь зөвхөн локал таслалтын алдааны тооцоог, өөрөөр хэлбэл аргын нэг алхамд үүссэн алдааг өгнө. Энэ нь тархсан, улмаар глобал таслалтын алдааны хэмжүүрийг өгдөггүй. <a href="#tbl-25-1" class="quarto-xref">Хүснэгт&nbsp;<span>25.1</span></a><span></span>-д бид 25.1-р жишээний локал ба глобал таслалтын алдааг оруулсан. Локал алдааг алхам бүрд (1)-оор, гэхдээ Эйлерийн аргад шиг ойролцоо утгыг (гурав дахь багана) биш жинхэнэ утга <span class="math inline">\(y_i\)</span>-ийг (хүснэгтийн хоёр дахь багана) ашиглан <span class="math inline">\(y_{i+1}\)</span> бүрийг тооцоолж тодорхойлсон. Хүлээж байсны дагуу локал таслалтын алдааны абсолют дундаж (25%) нь глобал алдааны дундажаас (90%) бага. Бид эдгээр яг алдааны тооцоог хийж чадаж байгаа цорын ганц шалтгаан нь жинхэнэ утгыг урьдчилан мэддэг явдал юм. Бодит бодлогод ийм байдал байхгүй. Иймд доор хэлэлцэх ёсоор Эйлерийн арга зэрэг аргыг алхмын хэд хэдэн өөр хэмжээгээр хэрэглэж, алдааны шууд бус тооцоог гаргах ёстой.</p></li>
+<li><p>Тейлорын цуваа нь зөвхөн локал таслалтын алдааны тооцоог, өөрөөр хэлбэл аргын нэг алхамд үүссэн алдааг өгнө. Энэ нь тархсан, улмаар глобал таслалтын алдааны хэмжүүрийг өгдөггүй. <a href="#tbl-25-1" class="quarto-xref">Хүснэгт&nbsp;<span>25.1</span></a><span></span>-д бид 25.1-р жишээний локал ба глобал таслалтын алдааг оруулсан. Локал алдааг алхам бүрд (<a href="#eq-25-2" class="quarto-xref"><span>25.2</span></a>)-оор, гэхдээ Эйлерийн аргад шиг ойролцоо утгыг (гурав дахь багана) биш жинхэнэ утга <span class="math inline">\(y_i\)</span>-ийг (хүснэгтийн хоёр дахь багана) ашиглан <span class="math inline">\(y_{i+1}\)</span> бүрийг тооцоолж тодорхойлсон. Хүлээж байсны дагуу локал таслалтын алдааны абсолют дундаж (25%) нь глобал алдааны дундажаас (90%) бага. Бид эдгээр яг алдааны тооцоог хийж чадаж байгаа цорын ганц шалтгаан нь жинхэнэ утгыг урьдчилан мэддэг явдал юм. Бодит бодлогод ийм байдал байхгүй. Иймд доор хэлэлцэх ёсоор Эйлерийн арга зэрэг аргыг алхмын хэд хэдэн өөр хэмжээгээр хэрэглэж, алдааны шууд бус тооцоог гаргах ёстой.</p></li>
 <li><p>Дээр дурдсанаар бодит бодлогод бид ихэвчлэн энгийн олон гишүүнтээс илүү төвөгтэй функцтэй ажилладаг. Иймд Тейлорын цувааны задралыг тооцоолоход хэрэгтэй уламжлалуудыг хэзээд хялбархан гаргаж чадахгүй.</p></li>
 </ol>
-<p>Эдгээр хязгаарлалт нь практик бодлогын ихэнхэд яг алдааны шинжилгээ хийхэд саад болдог ч Тейлорын цуваа нь Эйлерийн аргын авирын талаар үнэ цэнэтэй ойлголт өгсөөр байна. (<a href="#eq-25-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.9</span></a>)-ийн дагуу локал алдаа нь алхмын хэмжээний квадрат ба дифференциал тэгшитгэлийн эхний уламжлалтай пропорциональ болохыг бид харна. Глобал таслалтын алдаа нь <span class="math inline">\(O(h)\)</span>, өөрөөр хэлбэл алхмын хэмжээтэй пропорциональ болохыг мөн харуулж болно <span class="citation" data-cites="carnahan1969">(<a href="biblio.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>. Эдгээр ажиглалтаас хэд хэдэн хэрэгтэй дүгнэлт гарна:</p>
+<p>Эдгээр хязгаарлалт нь практик бодлогын ихэнхэд яг алдааны шинжилгээ хийхэд саад болдог ч Тейлорын цуваа нь Эйлерийн аргын авирын талаар үнэ цэнэтэй ойлголт өгсөөр байна. (<a href="#eq-25-9" class="quarto-xref"><span>25.9</span></a>)-ийн дагуу локал алдаа нь алхмын хэмжээний квадрат ба дифференциал тэгшитгэлийн эхний уламжлалтай пропорциональ болохыг бид харна. Глобал таслалтын алдаа нь <span class="math inline">\(O(h)\)</span>, өөрөөр хэлбэл алхмын хэмжээтэй пропорциональ болохыг мөн харуулж болно <span class="citation" data-cites="carnahan1969">(<a href="biblio.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>. Эдгээр ажиглалтаас хэд хэдэн хэрэгтэй дүгнэлт гарна:</p>
 <ol type="1">
 <li>Алхмын хэмжээг багасгаснаар алдааг бууруулж болно.</li>
 <li>Шулуун шугамын хоёрдугаар уламжлал тэг тул үндсэн функц (өөрөөр хэлбэл дифференциал тэгшитгэлийн шийд) шугаман бол арга нь алдаагүй таамаглал гаргана.</li>
@@ -1230,7 +1228,7 @@ END SUB</code></pre>
 </section>
 <section id="sec-25-1-3" class="level3" data-number="25.1.3">
 <h3 data-number="25.1.3" class="anchored" data-anchor-id="sec-25-1-3"><span class="header-section-number">25.1.3</span> Өндөр эрэмбийн Тейлорын цувааны аргууд</h3>
-<p>Эйлерийн аргын алдааг бууруулах нэг арга нь шийдэд Тейлорын цувааны задралын өндөр эрэмбийн гишүүдийг оруулах явдал байж болно. Жишээлбэл, (<a href="#eq-25-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.6</span></a>)-аас хоёрдугаар эрэмбийн гишүүнийг оруулбал:</p>
+<p>Эйлерийн аргын алдааг бууруулах нэг арга нь шийдэд Тейлорын цувааны задралын өндөр эрэмбийн гишүүдийг оруулах явдал байж болно. Жишээлбэл, (<a href="#eq-25-6" class="quarto-xref"><span>25.6</span></a>)-аас хоёрдугаар эрэмбийн гишүүнийг оруулбал:</p>
 <p><span id="eq-25-11"><span class="math display">\[
 y_{i+1} = y_i + f(x_i, y_i)h + \frac{f'(x_i, y_i)}{2!}h^2
 \tag{25.11}\]</span></span></p>
@@ -1264,11 +1262,11 @@ y_i' = f(x_i, y_i)
 <p><span id="eq-25-13"><span class="math display">\[
 y_{i+1}^0 = y_i + f(x_i, y_i)h
 \tag{25.13}\]</span></span></p>
-<p>Стандарт Эйлерийн аргад бид энд зогсоно. Харин Хойн аргад (<a href="#eq-25-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.13</span></a>)-аар тооцсон <span class="math inline">\(y_{i+1}^0\)</span> нь эцсийн хариу биш, завсрын таамаглал юм. Үүнийг дээд индексээр ялгасан шалтгаан энэ. (<a href="#eq-25-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.13</span></a>) тэгшитгэлийг <em>таамаглагч тэгшитгэл</em> гэнэ. Энэ нь завсрын төгсгөл дэх налууны тооцоог хийх боломжийг олгох <span class="math inline">\(y_{i+1}\)</span>-ийн тооцоог өгнө:</p>
+<p>Стандарт Эйлерийн аргад бид энд зогсоно. Харин Хойн аргад (<a href="#eq-25-13" class="quarto-xref"><span>25.13</span></a>)-аар тооцсон <span class="math inline">\(y_{i+1}^0\)</span> нь эцсийн хариу биш, завсрын таамаглал юм. Үүнийг дээд индексээр ялгасан шалтгаан энэ. (<a href="#eq-25-13" class="quarto-xref"><span>25.13</span></a>) тэгшитгэлийг <em>таамаглагч тэгшитгэл</em> гэнэ. Энэ нь завсрын төгсгөл дэх налууны тооцоог хийх боломжийг олгох <span class="math inline">\(y_{i+1}\)</span>-ийн тооцоог өгнө:</p>
 <p><span id="eq-25-14"><span class="math display">\[
 y_{i+1}' = f(x_{i+1}, y_{i+1}^0)
 \tag{25.14}\]</span></span></p>
-<p>Иймд хоёр налууг <a href="#eq-25-12" class="quarto-xref">(&nbsp;<span>25.12</span></a> нэгтгэж, завсрын дундаж налууг гаргаж болно:</p>
+<p>Иймд хоёр налууг (<a href="#eq-25-12" class="quarto-xref"><span>25.12</span></a>) ба (<a href="#eq-25-14" class="quarto-xref"><span>25.14</span></a> нэгтгэж, завсрын дундаж налууг гаргаж болно:</p>
 <p><span class="math display">\[
 \bar{y}' = \frac{y_i' + y_{i+1}'}{2} = \frac{f(x_i, y_i) + f(x_{i+1}, y_{i+1}^0)}{2}
 \]</span></p>
@@ -1296,7 +1294,7 @@ y_{i+1}^0 = y_i + f(x_i, y_i)h
 <p><span id="eq-25-16"><span class="math display">\[
 y_{i+1} = y_i + \frac{f(x_i, y_i) + f(x_{i+1}, y_{i+1}^0)}{2}h
 \tag{25.16}\]</span></span></p>
-<p>(<a href="#eq-25-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.16</span></a>)-ын тэнцэтгэлийн хоёр талд <span class="math inline">\(y_{i+1}\)</span> байгаа тул үүнийг давтамж хэлбэрээр хэрэглэж болохыг анхаарна уу. Өөрөөр хэлбэл хуучин тооцоог дахин дахин ашиглан сайжруулсан тооцоо гаргаж болно. Энэ процессыг <a href="#fig-25-10" class="quarto-xref">Зураг&nbsp;<span>25.10</span></a><span></span>-д дүрсэлсэн. Энэ давтамж процесс нь жинхэнэ хариуд заавал нийлэхгүй, харин дараах жишээнд харуулсанчлан төгсгөлөг таслалтын алдаатай тооцоонд нийлнэ гэдгийг ойлгох хэрэгтэй.</p>
+<p>(<a href="#eq-25-16" class="quarto-xref"><span>25.16</span></a>)-ын тэнцэтгэлийн хоёр талд <span class="math inline">\(y_{i+1}\)</span> байгаа тул үүнийг давтамж хэлбэрээр хэрэглэж болохыг анхаарна уу. Өөрөөр хэлбэл хуучин тооцоог дахин дахин ашиглан сайжруулсан тооцоо гаргаж болно. Энэ процессыг <a href="#fig-25-10" class="quarto-xref">Зураг&nbsp;<span>25.10</span></a><span></span>-д дүрсэлсэн. Энэ давтамж процесс нь жинхэнэ хариуд заавал нийлэхгүй, харин дараах жишээнд харуулсанчлан төгсгөлөг таслалтын алдаатай тооцоонд нийлнэ гэдгийг ойлгох хэрэгтэй.</p>
 <div id="fig-25-10" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-25-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1325,7 +1323,7 @@ y = \frac{4}{1.3}\left(e^{0.8x} - e^{-0.5x}\right) + 2e^{-0.5x}
 y_0' = 4e^0 - 0.5(2) = 3
 \]</span></p>
 <p>Энэ үр дүн (PT6.4)-өөр дифференциал тэгшитгэлээс тооцсон 0-ээс 1.0 хүртэлх завсрын бодит дундаж налуу 4.1946-аас нэлээд ялгаатай.</p>
-<p>Тоон шийдийг таамаглагчаар <a href="#eq-25-15" class="quarto-xref">(&nbsp;<span>25.15</span></a> <span class="math inline">\(x = 1.0\)</span> дахь <span class="math inline">\(y\)</span>-ийн тооцоог гарган олно:</p>
+<p>Тоон шийдийг таамаглагчаар (<a href="#eq-25-15" class="quarto-xref"><span>25.15</span></a>) <span class="math inline">\(x = 1.0\)</span> дахь <span class="math inline">\(y\)</span>-ийн тооцоог гарган олно:</p>
 <p><span class="math display">\[
 y_1^0 = 2 + 3(1) = 5
 \]</span></p>
@@ -1338,12 +1336,12 @@ y_1' = f(x_1, y_1^0) = 4e^{0.8(1)} - 0.5(5) = 6.402164
 <p><span class="math display">\[
 \bar{y}' = \frac{3 + 6.402164}{2} = 4.701082
 \]</span></p>
-<p>Энэ нь жинхэнэ дундаж налуу 4.1946-д илүү ойр. Дараа нь үүнийг залруулагч <a href="#eq-25-16" class="quarto-xref">(&nbsp;<span>25.16</span></a>-д орлуулж, <span class="math inline">\(x = 1\)</span> дэх таамаглалыг гаргана:</p>
+<p>Энэ нь жинхэнэ дундаж налуу 4.1946-д илүү ойр. Дараа нь үүнийг залруулагч (<a href="#eq-25-16" class="quarto-xref"><span>25.16</span></a>)-д орлуулж, <span class="math inline">\(x = 1\)</span> дэх таамаглалыг гаргана:</p>
 <p><span class="math display">\[
 y_1 = 2 + 4.701082(1) = 6.701082
 \]</span></p>
 <p>Энэ нь <span class="math inline">\(-8.18\)</span> хувийн харьцангуй алдаатай. Иймд залруулагчийг давтаагүй Хойн арга нь Эйлерийн аргатай харьцуулахад алдааны абсолют утгыг 2.4 дахин бууруулсан.</p>
-<p>Одоо энэ тооцоог (<a href="#eq-25-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.16</span></a>)-ын баруун талд шинэ үр дүнг буцаан орлуулж, <span class="math inline">\(y_1\)</span>-ийн таамаглалыг нарийвчлан залруулж болно:</p>
+<p>Одоо энэ тооцоог (<a href="#eq-25-16" class="quarto-xref"><span>25.16</span></a>)-ын баруун талд шинэ үр дүнг буцаан орлуулж, <span class="math inline">\(y_1\)</span>-ийн таамаглалыг нарийвчлан залруулж болно:</p>
 <p><span class="math display">\[
 y_1 = 2 + \frac{\left[3 + 4e^{0.8(1)} - 0.5(6.701082)\right]}{2}\,1 = 6.275811
 \]</span></p>
@@ -1440,11 +1438,11 @@ y_1 = 2 + \frac{\left[3 + 4e^{0.8(1)} - 0.5(6.275811)\right]}{2}\,1 = 6.382129
 </figure>
 </div>
 </div>
-<p>Өмнөх жишээнд уламжлал нь хамаарагч хувьсагч <span class="math inline">\(y\)</span> ба бие даасан хувьсагч <span class="math inline">\(x\)</span> хоёуланд нь хамаарсан. Олон гишүүнт зэрэг ЖДТ нь зөвхөн бие даасан хувьсагчийн функц байх тохиолдолд таамаглагчийн алхам <a href="#eq-25-15" class="quarto-xref">(&nbsp;<span>25.15</span></a> шаардлагагүй бөгөөд залруулагчийг давталт бүрт ганц удаа хэрэглэнэ. Ийм тохиолдолд аргыг товчоор дараах байдлаар илэрхийлнэ:</p>
+<p>Өмнөх жишээнд уламжлал нь хамаарагч хувьсагч <span class="math inline">\(y\)</span> ба бие даасан хувьсагч <span class="math inline">\(x\)</span> хоёуланд нь хамаарсан. Олон гишүүнт зэрэг ЖДТ нь зөвхөн бие даасан хувьсагчийн функц байх тохиолдолд таамаглагчийн алхам (<a href="#eq-25-15" class="quarto-xref"><span>25.15</span></a>) шаардлагагүй бөгөөд залруулагчийг давталт бүрт ганц удаа хэрэглэнэ. Ийм тохиолдолд аргыг товчоор дараах байдлаар илэрхийлнэ:</p>
 <p><span id="eq-25-18"><span class="math display">\[
 y_{i+1} = y_i + \frac{f(x_i) + f(x_{i+1})}{2}h
 \tag{25.18}\]</span></span></p>
-<p>(<a href="#eq-25-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.18</span></a>)-ын баруун тал ба трапецийн дүрэм [(21.3)]-ийн ижил төстэй байдлыг анхаарна уу. Хоёр аргын хоорондын холбоог</p>
+<p>(<a href="#eq-25-18" class="quarto-xref"><span>25.18</span></a>)-ын баруун тал ба трапецийн дүрэм [(21.3)]-ийн ижил төстэй байдлыг анхаарна уу. Хоёр аргын хоорондын холбоог</p>
 <p><span class="math display">\[
 \frac{dy}{dx} = f(x)
 \]</span></p>
@@ -1464,14 +1462,12 @@ y_{i+1} = y_i + \int_{x_i}^{x_{i+1}} f(x)\,dx
 <p><span id="eq-25-22"><span class="math display">\[
 \int_{x_i}^{x_{i+1}} f(x)\,dx \approx \frac{f(x_i) + f(x_{i+1})}{2}h
 \tag{25.22}\]</span></span></p>
-<p>энд <span class="math inline">\(h = x_{i+1} - x_i\)</span>. (<a href="#eq-25-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.22</span></a>)-ыг (<a href="#eq-25-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.21</span></a>)-д орлуулбал:</p>
+<p>энд <span class="math inline">\(h = x_{i+1} - x_i\)</span>. (<a href="#eq-25-22" class="quarto-xref"><span>25.22</span></a>)-ыг (<a href="#eq-25-21" class="quarto-xref"><span>25.21</span></a>)-д орлуулбал:</p>
 <p><span id="eq-25-23"><span class="math display">\[
 y_{i+1} = y_i + \frac{f(x_i) + f(x_{i+1})}{2}h
 \tag{25.23}\]</span></span></p>
-<p>болох ба энэ нь (<a href="#eq-25-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.18</span></a>)-тай тэнцүү.</p>
-<ol start="2" class="example" type="1">
-<li>нь трапецийн дүрмийн шууд илэрхийлэл тул локал таслалтын алдаа нь [(21.6)-г санана уу]</li>
-</ol>
+<p>болох ба энэ нь (<a href="#eq-25-18" class="quarto-xref"><span>25.18</span></a>)-тай тэнцүү.</p>
+<p>(<a href="#eq-25-23" class="quarto-xref"><span>25.23</span></a>) нь трапецийн дүрмийн шууд илэрхийлэл тул локал таслалтын алдаа нь [(21.6)-г санана уу]</p>
 <p><span id="eq-25-24"><span class="math display">\[
 E_t = -\frac{f''(\xi)}{12}h^3
 \tag{25.24}\]</span></span></p>
@@ -1501,14 +1497,14 @@ y_{i+1/2}' = f(x_{i+1/2}, y_{i+1/2})
 <p><span id="eq-25-27"><span class="math display">\[
 y_{i+1} = y_i + f(x_{i+1/2}, y_{i+1/2})h
 \tag{25.27}\]</span></span></p>
-<p><span class="math inline">\(y_{i+1}\)</span> нь тэнцэтгэлийн хоёр талд байхгүй тул залруулагч <a href="#eq-25-27" class="quarto-xref">(&nbsp;<span>25.27</span></a>-ыг давтан хэрэглэж шийдийг сайжруулах боломжгүй гэдгийг анхаарна уу.</p>
+<p><span class="math inline">\(y_{i+1}\)</span> нь тэнцэтгэлийн хоёр талд байхгүй тул залруулагч (<a href="#eq-25-27" class="quarto-xref"><span>25.27</span></a>)-ыг давтан хэрэглэж шийдийг сайжруулах боломжгүй гэдгийг анхаарна уу.</p>
 <div id="fig-25-12" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-25-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-25-12.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-25-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;25.12: Дунд цэгийн аргын график дүрслэл. (a) (<a href="#eq-25-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.25</span></a>), (b) (<a href="#eq-25-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.27</span></a>). (Хоёр графикт дунд цэг <span class="math inline">\(x_{i+1/2}\)</span>-д налуу <span class="math inline">\(= f(x_{i+1/2}, y_{i+1/2})\)</span>.)
+Зураг&nbsp;25.12: Дунд цэгийн аргын график дүрслэл. (a) (<a href="#eq-25-25" class="quarto-xref"><span>25.25</span></a>), (b) (<a href="#eq-25-27" class="quarto-xref"><span>25.27</span></a>). (Хоёр графикт дунд цэг <span class="math inline">\(x_{i+1/2}\)</span>-д налуу <span class="math inline">\(= f(x_{i+1/2}, y_{i+1/2})\)</span>.)
 </figcaption>
 </figure>
 </div>
@@ -1520,8 +1516,8 @@ y_{i+1} = y_i + f(x_{i+1/2}, y_{i+1/2})h
 <p><span class="math display">\[
 \int_{x_i}^{x_{i+1}} f(x)\,dx \approx hf(x_{i+1/2})
 \]</span></p>
-<p>Энэ томьёог (<a href="#eq-25-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.21</span></a>)-д орлуулбал (<a href="#eq-25-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.27</span></a>) гарна. Иймд Хойн аргыг трапецийн дүрэм гэж нэрлэж болох шиг дунд цэгийн арга нь өөрийн үндсэн дээрх интегралчлалын томьёогоосоо нэрээ авсан.</p>
-<p>Дунд цэгийн арга нь таамаглах завсрын дунд цэг дэх налууны тооцоог ашигладаг учраас Эйлерийн аргаас дээр. 4.1.3-т тоон дифференциалчлалын талаар хэлэлцсэнээс төвлөрсөн төгсгөлөг ялгаврууд нь урагш эсвэл хойш чиглэсэн хувилбараас уламжлалыг илүү сайн ойролцоолдгийг санана уу. Үүнтэй адил (<a href="#eq-25-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.26</span></a>) зэрэг төвлөрсөн ойролцоолол нь локал таслалтын алдаа <span class="math inline">\(O(h^2)\)</span> байх бөгөөд Эйлерийн аргын урагш ойролцоололын алдаа <span class="math inline">\(O(h)\)</span>-тэй харьцуулахад илүү сайн. Иймд дунд цэгийн аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span> ба <span class="math inline">\(O(h^2)\)</span> байна.</p>
+<p>Энэ томьёог (<a href="#eq-25-21" class="quarto-xref"><span>25.21</span></a>)-д орлуулбал (<a href="#eq-25-27" class="quarto-xref"><span>25.27</span></a>) гарна. Иймд Хойн аргыг трапецийн дүрэм гэж нэрлэж болох шиг дунд цэгийн арга нь өөрийн үндсэн дээрх интегралчлалын томьёогоосоо нэрээ авсан.</p>
+<p>Дунд цэгийн арга нь таамаглах завсрын дунд цэг дэх налууны тооцоог ашигладаг учраас Эйлерийн аргаас дээр. 4.1.3-т тоон дифференциалчлалын талаар хэлэлцсэнээс төвлөрсөн төгсгөлөг ялгаврууд нь урагш эсвэл хойш чиглэсэн хувилбараас уламжлалыг илүү сайн ойролцоолдгийг санана уу. Үүнтэй адил (<a href="#eq-25-26" class="quarto-xref"><span>25.26</span></a>) зэрэг төвлөрсөн ойролцоолол нь локал таслалтын алдаа <span class="math inline">\(O(h^2)\)</span> байх бөгөөд Эйлерийн аргын урагш ойролцоололын алдаа <span class="math inline">\(O(h)\)</span>-тэй харьцуулахад илүү сайн. Иймд дунд цэгийн аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^3)\)</span> ба <span class="math inline">\(O(h^2)\)</span> байна.</p>
 </section>
 <section id="sec-25-2-3" class="level3" data-number="25.2.3">
 <h3 data-number="25.2.3" class="anchored" data-anchor-id="sec-25-2-3"><span class="header-section-number">25.2.3</span> Хойн ба дунд цэгийн аргын компьютерийн алгоритм</h3>
@@ -1586,7 +1582,7 @@ END SUB</code></pre>
 </section>
 <section id="sec-25-3" class="level2" data-number="25.3">
 <h2 data-number="25.3" class="anchored" data-anchor-id="sec-25-3"><span class="header-section-number">25.3</span> Рунге–Куттагийн аргууд</h2>
-<p>Рунге–Куттагийн (РК) аргууд нь өндөр эрэмбийн уламжлал тооцоолохгүйгээр Тейлорын цувааны аргын нарийвчлалд хүрдэг. Олон хувилбар байдаг ч бүгдийг (<a href="#eq-25-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.1</span></a>)-ийн ерөнхий хэлбэрээр илэрхийлж болно:</p>
+<p>Рунге–Куттагийн (РК) аргууд нь өндөр эрэмбийн уламжлал тооцоолохгүйгээр Тейлорын цувааны аргын нарийвчлалд хүрдэг. Олон хувилбар байдаг ч бүгдийг (<a href="#eq-25-1" class="quarto-xref"><span>25.1</span></a>)-ийн ерөнхий хэлбэрээр илэрхийлж болно:</p>
 <p><span id="eq-25-28"><span class="math display">\[
 y_{i+1} = y_i + \phi(x_i, y_i, h)h
 \tag{25.28}\]</span></span></p>
@@ -1605,10 +1601,10 @@ k_n &amp;= f(x_i + p_{n-1}h,\ y_i + q_{n-1,1}k_1h + q_{n-1,2}k_2h + \cdots + q_{
 \end{aligned}
 \]</span></p>
 <p>энд <span class="math inline">\(p\)</span> ба <span class="math inline">\(q\)</span> нь тогтмолууд. <span class="math inline">\(k\)</span>-ууд нь рекуррент хамаарлын цуваа гэдгийг анхаарна уу. Өөрөөр хэлбэл <span class="math inline">\(k_1\)</span> нь <span class="math inline">\(k_2\)</span>-ийн тэгшитгэлд, <span class="math inline">\(k_2\)</span> нь <span class="math inline">\(k_3\)</span>-ийн тэгшитгэлд гэх мэтээр орно. <span class="math inline">\(k\)</span> бүр нэг функцийн утга тооцоолол тул энэ рекуррент байдал нь РК аргуудыг компьютерийн тооцоонд үр ашигтай болгодог.</p>
-<p><span class="math inline">\(n\)</span>-ээр заасан өсөлтийн функцийн гишүүдийн тоог өөрчилж РК аргын янз бүрийн төрлийг зохиож болно. <span class="math inline">\(n = 1\)</span> үеийн нэгдүгээр эрэмбийн РК арга нь үнэндээ Эйлерийн арга гэдгийг анхаарна уу. <span class="math inline">\(n\)</span>-г сонгосны дараа <span class="math inline">\(a\)</span>, <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>-ийн утгыг (<a href="#eq-25-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.28</span></a>)-ыг Тейлорын цувааны задралын гишүүдтэй тэнцүүлж тодорхойлно (Хайрцаг 25.1). Иймд наад зах нь доод эрэмбийн хувилбаруудад гишүүдийн тоо <span class="math inline">\(n\)</span> нь ихэвчлэн аргын эрэмбийг заана. Жишээлбэл, дараагийн хэсгийн хоёрдугаар эрэмбийн РК аргууд хоёр гишүүнтэй (<span class="math inline">\(n = 2\)</span>) өсөлтийн функц ашигладаг. Хэрэв ЖДТ-ийн шийд квадрат функц бол эдгээр хоёрдугаар эрэмбийн аргууд яг үр дүн өгнө. Түүнчлэн гарган авалтад <span class="math inline">\(h^3\)</span> ба түүнээс дээш эрэмбийн гишүүдийг хаядаг учраас локал таслалтын алдаа <span class="math inline">\(O(h^3)\)</span>, глобал алдаа <span class="math inline">\(O(h^2)\)</span> байна. Дараагийн хэсгүүдэд гуравдугаар ба дөрөвдүгээр эрэмбийн РК аргууд (<span class="math inline">\(n = 3\)</span> ба <span class="math inline">\(4\)</span>) боловсруулагдана. Эдгээр тохиолдолд глобал таслалтын алдаа харгалзан <span class="math inline">\(O(h^3)\)</span> ба <span class="math inline">\(O(h^4)\)</span> байна.</p>
+<p><span class="math inline">\(n\)</span>-ээр заасан өсөлтийн функцийн гишүүдийн тоог өөрчилж РК аргын янз бүрийн төрлийг зохиож болно. <span class="math inline">\(n = 1\)</span> үеийн нэгдүгээр эрэмбийн РК арга нь үнэндээ Эйлерийн арга гэдгийг анхаарна уу. <span class="math inline">\(n\)</span>-г сонгосны дараа <span class="math inline">\(a\)</span>, <span class="math inline">\(p\)</span>, <span class="math inline">\(q\)</span>-ийн утгыг (<a href="#eq-25-28" class="quarto-xref"><span>25.28</span></a>)-ыг Тейлорын цувааны задралын гишүүдтэй тэнцүүлж тодорхойлно (Хайрцаг 25.1). Иймд наад зах нь доод эрэмбийн хувилбаруудад гишүүдийн тоо <span class="math inline">\(n\)</span> нь ихэвчлэн аргын эрэмбийг заана. Жишээлбэл, дараагийн хэсгийн хоёрдугаар эрэмбийн РК аргууд хоёр гишүүнтэй (<span class="math inline">\(n = 2\)</span>) өсөлтийн функц ашигладаг. Хэрэв ЖДТ-ийн шийд квадрат функц бол эдгээр хоёрдугаар эрэмбийн аргууд яг үр дүн өгнө. Түүнчлэн гарган авалтад <span class="math inline">\(h^3\)</span> ба түүнээс дээш эрэмбийн гишүүдийг хаядаг учраас локал таслалтын алдаа <span class="math inline">\(O(h^3)\)</span>, глобал алдаа <span class="math inline">\(O(h^2)\)</span> байна. Дараагийн хэсгүүдэд гуравдугаар ба дөрөвдүгээр эрэмбийн РК аргууд (<span class="math inline">\(n = 3\)</span> ба <span class="math inline">\(4\)</span>) боловсруулагдана. Эдгээр тохиолдолд глобал таслалтын алдаа харгалзан <span class="math inline">\(O(h^3)\)</span> ба <span class="math inline">\(O(h^4)\)</span> байна.</p>
 <section id="sec-25-3-1" class="level3" data-number="25.3.1">
 <h3 data-number="25.3.1" class="anchored" data-anchor-id="sec-25-3-1"><span class="header-section-number">25.3.1</span> Хоёрдугаар эрэмбийн Рунге–Куттагийн аргууд</h3>
-<p>(<a href="#eq-25-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.28</span></a>)-ын хоёрдугаар эрэмбийн хувилбар нь:</p>
+<p>(<a href="#eq-25-28" class="quarto-xref"><span>25.28</span></a>)-ын хоёрдугаар эрэмбийн хувилбар нь:</p>
 <p><span id="eq-25-30"><span class="math display">\[
 y_{i+1} = y_i + (a_1k_1 + a_2k_2)h
 \tag{25.30}\]</span></span></p>
@@ -1619,7 +1615,7 @@ k_1 &amp;= f(x_i, y_i) &amp;&amp; \text{(25.30a)}\\
 k_2 &amp;= f(x_i + p_1h,\ y_i + q_{11}k_1h) &amp;&amp; \text{(25.30b)}
 \end{aligned}
 \]</span></p>
-<p>Хайрцаг 25.1-д тайлбарласнаар <span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(q_{11}\)</span>-ийн утгыг (<a href="#eq-25-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.30</span></a>)-ыг Тейлорын цувааны задралтай хоёрдугаар эрэмбийн гишүүн хүртэл тэнцүүлж тодорхойлно. Ингэснээр дөрвөн үл мэдэгдэх тогтмолыг олох гурван тэгшитгэл гарна. Гурван тэгшитгэл нь:</p>
+<p>Хайрцаг 25.1-д тайлбарласнаар <span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(q_{11}\)</span>-ийн утгыг (<a href="#eq-25-30" class="quarto-xref"><span>25.30</span></a>)-ыг Тейлорын цувааны задралтай хоёрдугаар эрэмбийн гишүүн хүртэл тэнцүүлж тодорхойлно. Ингэснээр дөрвөн үл мэдэгдэх тогтмолыг олох гурван тэгшитгэл гарна. Гурван тэгшитгэл нь:</p>
 <p><span id="eq-25-31"><span class="math display">\[
 a_1 + a_2 = 1
 \tag{25.31}\]</span></span></p>
@@ -1633,7 +1629,7 @@ a_2q_{11} = \frac{1}{2}
 </section>
 <section id="хайрцаг-25.1.-хоёрдугаар-эрэмбийн-рунгекуттагийн-аргуудын-гарган-авалт" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хайрцаг-25.1.-хоёрдугаар-эрэмбийн-рунгекуттагийн-аргуудын-гарган-авалт">Хайрцаг 25.1. Хоёрдугаар эрэмбийн Рунге–Куттагийн аргуудын гарган авалт</h2>
-<p>(<a href="#eq-25-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.28</span></a>)-ын хоёрдугаар эрэмбийн хувилбар нь:</p>
+<p>(<a href="#eq-25-28" class="quarto-xref"><span>25.28</span></a>)-ын хоёрдугаар эрэмбийн хувилбар нь:</p>
 <p><span class="math display">\[
 y_{i+1} = y_i + (a_1k_1 + a_2k_2)h
 \tag{B25.1.1}
@@ -1648,7 +1644,7 @@ k_1 = f(x_i, y_i)
 k_2 = f(x_i + p_1h,\ y_i + q_{11}k_1h)
 \tag{B25.1.3}
 \]</span></p>
-<p>(B25.1.1)-ийг хэрэглэхийн тулд <span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(q_{11}\)</span> тогтмолуудын утгыг тодорхойлох хэрэгтэй. Үүний тулд <span class="math inline">\(y_i\)</span> ба <span class="math inline">\(f(x_i, y_i)\)</span>-ээр илэрхийлсэн <span class="math inline">\(y_{i+1}\)</span>-ийн хоёрдугаар эрэмбийн Тейлорын цувааг санана уу <a href="#eq-25-11" class="quarto-xref">(&nbsp;<span>25.11</span></a>:</p>
+<p>(B25.1.1)-ийг хэрэглэхийн тулд <span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span>, <span class="math inline">\(p_1\)</span>, <span class="math inline">\(q_{11}\)</span> тогтмолуудын утгыг тодорхойлох хэрэгтэй. Үүний тулд <span class="math inline">\(y_i\)</span> ба <span class="math inline">\(f(x_i, y_i)\)</span>-ээр илэрхийлсэн <span class="math inline">\(y_{i+1}\)</span>-ийн хоёрдугаар эрэмбийн Тейлорын цувааг санана уу (<a href="#eq-25-11" class="quarto-xref"><span>25.11</span></a>):</p>
 <p><span class="math display">\[
 y_{i+1} = y_i + f(x_i, y_i)h + f'(x_i, y_i)\frac{h^2}{2!}
 \tag{B25.1.4}
@@ -1697,7 +1693,7 @@ a_2q_{11} &amp;= \tfrac{1}{2}
 \]</span></p>
 <p>Эдгээр гурван зэрэгцээ тэгшитгэл дөрвөн үл мэдэгдэх тогтмол агуулна. Үл мэдэгдэх нь тэгшитгэлийн тооноос нэгээр олон учраас тэгшитгэлүүдийг хангах цорын ганц олонлог тогтмол байхгүй. Гэхдээ нэг тогтмолын утгыг өгснөөр бусад гурвыг тодорхойлж болно. Иймд нэг хувилбар биш, хоёрдугаар эрэмбийн аргуудын <em>гэр бүл</em> бий болно.</p>
 <hr>
-<p>Бидэнд дөрвөн үл мэдэгдэх бүхий гурван тэгшитгэл байгаа тул гурвыг тодорхойлохын тулд үл мэдэгдэхийн нэгийн утгыг өгөх ёстой. <span class="math inline">\(a_2\)</span>-ийн утгыг тодорхойлсон гэж үзье. Тэгвэл (<a href="#eq-25-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.31</span></a>)-ээс (<a href="#eq-25-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.33</span></a>) хүртэлх тэгшитгэлийг зэрэг бодож дараахыг гарган авна:</p>
+<p>Бидэнд дөрвөн үл мэдэгдэх бүхий гурван тэгшитгэл байгаа тул гурвыг тодорхойлохын тулд үл мэдэгдэхийн нэгийн утгыг өгөх ёстой. <span class="math inline">\(a_2\)</span>-ийн утгыг тодорхойлсон гэж үзье. Тэгвэл (<a href="#eq-25-31" class="quarto-xref"><span>25.31</span></a>)-ээс (<a href="#eq-25-33" class="quarto-xref"><span>25.33</span></a>) хүртэлх тэгшитгэлийг зэрэг бодож дараахыг гарган авна:</p>
 <p><span id="eq-25-34"><span class="math display">\[
 a_1 = 1 - a_2
 \tag{25.34}\]</span></span></p>
@@ -1705,7 +1701,7 @@ a_1 = 1 - a_2
 p_1 = q_{11} = \frac{1}{2a_2}
 \tag{25.35}\]</span></span></p>
 <p><span class="math inline">\(a_2\)</span>-д хязгааргүй олон утга өгч болох учраас хоёрдугаар эрэмбийн РК аргууд хязгааргүй олон бий. Хэрэв ЖДТ-ийн шийд квадрат, шугаман эсвэл тогтмол байвал хувилбар бүр яг ижил үр дүн өгнө. Харин (ихэнх тохиолдолд ингэдэг шиг) шийд илүү төвөгтэй үед өөр өөр үр дүн өгнө. Хамгийн түгээмэл, давуу гэсэн гурван хувилбарыг танилцуулъя:</p>
-<p><strong>Нэг залруулагчтай Хойн арга (<span class="math inline">\(a_2 = 1/2\)</span>).</strong> Хэрэв <span class="math inline">\(a_2 = 1/2\)</span> гэж үзвэл (<a href="#eq-25-34" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.34</span></a>) ба (<a href="#eq-25-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.35</span></a>)-аас <span class="math inline">\(a_1 = 1/2\)</span>, <span class="math inline">\(p_1 = q_{11} = 1\)</span> гарна. Эдгээр параметрийг (<a href="#eq-25-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.30</span></a>)-д орлуулбал:</p>
+<p><strong>Нэг залруулагчтай Хойн арга (<span class="math inline">\(a_2 = 1/2\)</span>).</strong> Хэрэв <span class="math inline">\(a_2 = 1/2\)</span> гэж үзвэл (<a href="#eq-25-34" class="quarto-xref"><span>25.34</span></a>) ба (<a href="#eq-25-35" class="quarto-xref"><span>25.35</span></a>)-аас <span class="math inline">\(a_1 = 1/2\)</span>, <span class="math inline">\(p_1 = q_{11} = 1\)</span> гарна. Эдгээр параметрийг (<a href="#eq-25-30" class="quarto-xref"><span>25.30</span></a>)-д орлуулбал:</p>
 <p><span id="eq-25-36"><span class="math display">\[
 y_{i+1} = y_i + \left(\tfrac{1}{2}k_1 + \tfrac{1}{2}k_2\right)h
 \tag{25.36}\]</span></span></p>
@@ -1717,7 +1713,7 @@ k_2 &amp;= f(x_i + h,\ y_i + k_1h) &amp;&amp; \text{(25.36b)}
 \end{aligned}
 \]</span></p>
 <p><span class="math inline">\(k_1\)</span> нь завсрын эхэн дэх налуу, <span class="math inline">\(k_2\)</span> нь завсрын төгсгөл дэх налуу гэдгийг анхаарна уу. Иймд энэ хоёрдугаар эрэмбийн Рунге–Куттагийн арга нь үнэндээ залруулагчийн давталтгүй Хойн арга юм.</p>
-<p><strong>Дунд цэгийн арга (<span class="math inline">\(a_2 = 1\)</span>).</strong> Хэрэв <span class="math inline">\(a_2 = 1\)</span> гэж үзвэл <span class="math inline">\(a_1 = 0\)</span>, <span class="math inline">\(p_1 = q_{11} = 1/2\)</span> болж (<a href="#eq-25-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.30</span></a>) нь:</p>
+<p><strong>Дунд цэгийн арга (<span class="math inline">\(a_2 = 1\)</span>).</strong> Хэрэв <span class="math inline">\(a_2 = 1\)</span> гэж үзвэл <span class="math inline">\(a_1 = 0\)</span>, <span class="math inline">\(p_1 = q_{11} = 1/2\)</span> болж (<a href="#eq-25-30" class="quarto-xref"><span>25.30</span></a>) нь:</p>
 <p><span id="eq-25-37"><span class="math display">\[
 y_{i+1} = y_i + k_2h
 \tag{25.37}\]</span></span></p>
@@ -1741,7 +1737,7 @@ k_2 &amp;= f\!\left(x_i + \tfrac{3}{4}h,\ y_i + \tfrac{3}{4}k_1h\right) &amp;&am
 \end{aligned}
 \]</span></p>
 <div id="exm-25-6" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 25.6 (Хоёрдугаар эрэмбийн янз бүрийн РК схемүүдийн харьцуулалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дунд цэгийн арга <a href="#eq-25-37" class="quarto-xref">(&nbsp;<span>25.37</span></a> ба Ралстоны арга <a href="#eq-25-38" class="quarto-xref">(&nbsp;<span>25.38</span></a>-ыг ашиглан (PT7.13)</p>
+<p><span class="theorem-title"><strong>Жишээ 25.6 (Хоёрдугаар эрэмбийн янз бүрийн РК схемүүдийн харьцуулалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дунд цэгийн арга (<a href="#eq-25-37" class="quarto-xref"><span>25.37</span></a>) ба Ралстоны арга (<a href="#eq-25-38" class="quarto-xref"><span>25.38</span></a>)-ыг ашиглан (PT7.13)</p>
 <p><span class="math display">\[
 f(x, y) = -2x^3 + 12x^2 - 20x + 8.5
 \]</span></p>
@@ -1754,7 +1750,7 @@ k_1 = -2(0)^3 + 12(0)^2 - 20(0) + 8.5 = 8.5
 <p><span class="math display">\[
 k_2 = -2(0.25)^3 + 12(0.25)^2 - 20(0.25) + 8.5 = 4.21875
 \]</span></p>
-<p>Налууны энэ тооцоо нь Эйлерийн аргад ашиглах байсан завсрын эхэн дэх налуу 8.5-аас хамаагүй илүү завсрын дундаж утга (4.4375)-д ойр байгааг анхаарна уу. Дунд цэг дэх налууг (<a href="#eq-25-37" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.37</span></a>)-д орлуулж таамаглал гаргана:</p>
+<p>Налууны энэ тооцоо нь Эйлерийн аргад ашиглах байсан завсрын эхэн дэх налуу 8.5-аас хамаагүй илүү завсрын дундаж утга (4.4375)-д ойр байгааг анхаарна уу. Дунд цэг дэх налууг (<a href="#eq-25-37" class="quarto-xref"><span>25.37</span></a>)-д орлуулж таамаглал гаргана:</p>
 <p><span class="math display">\[
 y(0.5) = 1 + 4.21875(0.5) = 3.109375 \qquad \varepsilon_t = 3.4\%
 \]</span></p>
@@ -1932,7 +1928,7 @@ k_2 &amp;= f\!\left(x_i + \tfrac{1}{2}h,\ y_i + \tfrac{1}{2}k_1h\right) &amp;&am
 k_3 &amp;= f(x_i + h,\ y_i - k_1h + 2k_2h) &amp;&amp; \text{(25.39c)}
 \end{aligned}
 \]</span></p>
-<p>Хэрэв уламжлал зөвхөн <span class="math inline">\(x\)</span>-ийн функц бол энэ гуравдугаар эрэмбийн арга Симпсоны 1/3 дүрэм болж хувирдгийг анхаарна уу. Ralston <span class="citation" data-cites="ralston1962">(<a href="biblio.html#ref-ralston1962" role="doc-biblioref">1962</a>)</span> болон Ralston ба Rabinowitz <span class="citation" data-cites="ralston1978">(<a href="biblio.html#ref-ralston1978" role="doc-biblioref">1978</a>)</span> таслалтын алдааны доод хязгаарыг өгдөг өөр хувилбарыг боловсруулсан. Ямар ч тохиолдолд гуравдугаар эрэмбийн РК аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^4)\)</span> ба <span class="math inline">\(O(h^3)\)</span> байх бөгөөд шийд куб функц үед яг үр дүн өгнө. Олон гишүүнтийн хувьд дифференциал тэгшитгэл куб, шийд нь дөрөвдүгээр зэргийн байвал (<a href="#eq-25-39" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.39</span></a>) бас яг үр дүн өгнө. Шалтгаан нь Симпсоны 1/3 дүрэм кубын интегралыг яг тооцдог (Хайрцаг 21.3-ыг санана уу).</p>
+<p>Хэрэв уламжлал зөвхөн <span class="math inline">\(x\)</span>-ийн функц бол энэ гуравдугаар эрэмбийн арга Симпсоны 1/3 дүрэм болж хувирдгийг анхаарна уу. Ralston <span class="citation" data-cites="ralston1962">(<a href="biblio.html#ref-ralston1962" role="doc-biblioref">1962</a>)</span> болон Ralston ба Rabinowitz <span class="citation" data-cites="ralston1978">(<a href="biblio.html#ref-ralston1978" role="doc-biblioref">1978</a>)</span> таслалтын алдааны доод хязгаарыг өгдөг өөр хувилбарыг боловсруулсан. Ямар ч тохиолдолд гуравдугаар эрэмбийн РК аргын локал ба глобал алдаа харгалзан <span class="math inline">\(O(h^4)\)</span> ба <span class="math inline">\(O(h^3)\)</span> байх бөгөөд шийд куб функц үед яг үр дүн өгнө. Олон гишүүнтийн хувьд дифференциал тэгшитгэл куб, шийд нь дөрөвдүгээр зэргийн байвал (<a href="#eq-25-39" class="quarto-xref"><span>25.39</span></a>) бас яг үр дүн өгнө. Шалтгаан нь Симпсоны 1/3 дүрэм кубын интегралыг яг тооцдог (Хайрцаг 21.3-ыг санана уу).</p>
 </section>
 <section id="sec-25-3-3" class="level3" data-number="25.3.3">
 <h3 data-number="25.3.3" class="anchored" data-anchor-id="sec-25-3-3"><span class="header-section-number">25.3.3</span> Дөрөвдүгээр эрэмбийн Рунге–Куттагийн аргууд</h3>
@@ -1959,11 +1955,11 @@ k_4 &amp;= f(x_i + h,\ y_i + k_3h) &amp;&amp; \text{(25.40d)}
 </figcaption>
 </figure>
 </div>
-<p>ЖДТ зөвхөн <span class="math inline">\(x\)</span>-ийн функц үед сонгодог дөрөвдүгээр эрэмбийн РК арга нь Симпсоны 1/3 дүрэмтэй төстэй гэдгийг анхаарна уу. Түүнчлэн дөрөвдүгээр эрэмбийн РК арга нь завсрын сайжруулсан дундаж налууг гаргахын тулд олон налууны тооцоо боловсруулдаг учраас Хойн аргатай төстэй. <a href="#fig-25-15" class="quarto-xref">Зураг&nbsp;<span>25.15</span></a><span></span>-д үзүүлснээр <span class="math inline">\(k\)</span> бүр налууг илэрхийлнэ. (<a href="#eq-25-40" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.40</span></a>) нь сайжруулсан налууг гаргахын тулд эдгээрийн жигнэсэн дундаж юм.</p>
+<p>ЖДТ зөвхөн <span class="math inline">\(x\)</span>-ийн функц үед сонгодог дөрөвдүгээр эрэмбийн РК арга нь Симпсоны 1/3 дүрэмтэй төстэй гэдгийг анхаарна уу. Түүнчлэн дөрөвдүгээр эрэмбийн РК арга нь завсрын сайжруулсан дундаж налууг гаргахын тулд олон налууны тооцоо боловсруулдаг учраас Хойн аргатай төстэй. <a href="#fig-25-15" class="quarto-xref">Зураг&nbsp;<span>25.15</span></a><span></span>-д үзүүлснээр <span class="math inline">\(k\)</span> бүр налууг илэрхийлнэ. (<a href="#eq-25-40" class="quarto-xref"><span>25.40</span></a>) нь сайжруулсан налууг гаргахын тулд эдгээрийн жигнэсэн дундаж юм.</p>
 <div id="exm-25-7" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 25.7 (Сонгодог дөрөвдүгээр эрэмбийн РК арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong></p>
 <ol type="a">
-<li>Сонгодог дөрөвдүгээр эрэмбийн РК аргыг <a href="#eq-25-40" class="quarto-xref">(&nbsp;<span>25.40</span></a> ашиглан</li>
+<li>Сонгодог дөрөвдүгээр эрэмбийн РК аргыг (<a href="#eq-25-40" class="quarto-xref"><span>25.40</span></a>) ашиглан</li>
 </ol>
 <p><span class="math display">\[
 f(x, y) = -2x^3 + 12x^2 - 20x + 8.5
@@ -1978,7 +1974,7 @@ f(x, y) = 4e^{0.8x} - 0.5y
 <p>-ыг <span class="math inline">\(y(0) = 2\)</span> нөхцөлтэй, <span class="math inline">\(h = 0.5\)</span> алхмаар <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(0.5\)</span> хүртэл интегралч.</p>
 <p><strong>Бодолт.</strong></p>
 <ol type="a">
-<li>(25.40a)-аас (25.40d) хүртэлх тэгшитгэлээр <span class="math inline">\(k_1 = 8.5\)</span>, <span class="math inline">\(k_2 = 4.21875\)</span>, <span class="math inline">\(k_3 = 4.21875\)</span>, <span class="math inline">\(k_4 = 1.25\)</span> гэж тооцоолж, (<a href="#eq-25-40" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.40</span></a>)-д орлуулбал:</li>
+<li>(25.40a)-аас (25.40d) хүртэлх тэгшитгэлээр <span class="math inline">\(k_1 = 8.5\)</span>, <span class="math inline">\(k_2 = 4.21875\)</span>, <span class="math inline">\(k_3 = 4.21875\)</span>, <span class="math inline">\(k_4 = 1.25\)</span> гэж тооцоолж, (<a href="#eq-25-40" class="quarto-xref"><span>25.40</span></a>)-д орлуулбал:</li>
 </ol>
 <p><span class="math display">\[
 y(0.5) = 1 + \left\{\frac{1}{6}\left[8.5 + 2(4.21875) + 2(4.21875) + 1.25\right]\right\}0.5 = 3.21875
@@ -2045,7 +2041,7 @@ k_6 &amp;= f\!\left(x_i + h,\ y_i - \tfrac{3}{7}k_1h + \tfrac{2}{7}k_2h + \tfrac
 f(x, y) = 4e^{0.8x} - 0.5y
 \]</span></p>
 <p>-ыг <span class="math inline">\(y(0) = 2\)</span> нөхцөлтэй <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(x = 4\)</span> хүртэл янз бүрийн алхмын хэмжээгээр бод. <span class="math inline">\(y(4) = 75.33896\)</span> гэсэн яг хариунд үндэслэн <span class="math inline">\(x = 4\)</span> дахь үр дүнгийн нарийвчлалыг янз бүрийн аргаар харьцуул.</p>
-<p><strong>Бодолт.</strong> Тооцоог Эйлер, давталтгүй Хойн, гуравдугаар эрэмбийн РК <a href="#eq-25-39" class="quarto-xref">(&nbsp;<span>25.39</span></a>, сонгодог дөрөвдүгээр эрэмбийн РК, Butcher-ын тавдугаар эрэмбийн РК аргуудаар гүйцэтгэнэ. Үр дүнг <a href="#fig-25-16" class="quarto-xref">Зураг&nbsp;<span>25.16</span></a><span></span>-д харуулав. Энд харьцангуй алдааны абсолют утгыг тооцооллын хүчин чармайлтын функцээр зурсан. Сүүлийн хэмжигдэхүүн нь үр дүнд хүрэхэд шаардагдах функцийн утга тооцооны тоотой тэнцүү:</p>
+<p><strong>Бодолт.</strong> Тооцоог Эйлер, давталтгүй Хойн, гуравдугаар эрэмбийн РК (<a href="#eq-25-39" class="quarto-xref"><span>25.39</span></a>), сонгодог дөрөвдүгээр эрэмбийн РК, Butcher-ын тавдугаар эрэмбийн РК аргуудаар гүйцэтгэнэ. Үр дүнг <a href="#fig-25-16" class="quarto-xref">Зураг&nbsp;<span>25.16</span></a><span></span>-д харуулав. Энд харьцангуй алдааны абсолют утгыг тооцооллын хүчин чармайлтын функцээр зурсан. Сүүлийн хэмжигдэхүүн нь үр дүнд хүрэхэд шаардагдах функцийн утга тооцооны тоотой тэнцүү:</p>
 <p><span class="math display">\[
 \text{Хүчин чармайлт} = n_f\frac{b - a}{h}
 \tag{E25.8.1}
@@ -2067,7 +2063,7 @@ f(x, y) = 4e^{0.8x} - 0.5y
 </section>
 <section id="sec-25-3-5" class="level3" data-number="25.3.5">
 <h3 data-number="25.3.5" class="anchored" data-anchor-id="sec-25-3-5"><span class="header-section-number">25.3.5</span> Рунге–Куттагийн аргуудын компьютерийн алгоритм</h3>
-<p>Энэ бүлэгт авч үзсэн бүх аргын нэгэн адил РК арга нь <a href="#fig-25-7" class="quarto-xref">Зураг&nbsp;<span>25.7</span></a><span></span>-д бүтээсэн ерөнхий алгоритмд сайн тохирно. <a href="#fig-25-17" class="quarto-xref">Зураг&nbsp;<span>25.17</span></a> нь сонгодог дөрөвдүгээр эрэмбийн РК аргын <a href="#eq-25-40" class="quarto-xref">(&nbsp;<span>25.40</span></a> налууг тодорхойлох псевдокодыг үзүүлнэ. Бусад бүх хувилбарын налууг тооцох дэд программыг ижил маягаар хялбархан программчилж болно.</p>
+<p>Энэ бүлэгт авч үзсэн бүх аргын нэгэн адил РК арга нь <a href="#fig-25-7" class="quarto-xref">Зураг&nbsp;<span>25.7</span></a><span></span>-д бүтээсэн ерөнхий алгоритмд сайн тохирно. <a href="#fig-25-17" class="quarto-xref">Зураг&nbsp;<span>25.17</span></a> нь сонгодог дөрөвдүгээр эрэмбийн РК аргын (<a href="#eq-25-40" class="quarto-xref"><span>25.40</span></a>) налууг тодорхойлох псевдокодыг үзүүлнэ. Бусад бүх хувилбарын налууг тооцох дэд программыг ижил маягаар хялбархан программчилж болно.</p>
 <div id="fig-25-17" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-25-17-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2111,7 +2107,7 @@ END SUB</code></pre>
 <p><span class="math display">\[
 \frac{dy_1}{dx} = -0.5y_1 \qquad \frac{dy_2}{dx} = 4 - 0.3y_2 - 0.1y_1
 \]</span></p>
-<p><strong>Бодолт.</strong> Эйлерийн аргыг (1)-ын дагуу хувьсагч бүрд хэрэгжүүлнэ:</p>
+<p><strong>Бодолт.</strong> Эйлерийн аргыг (<a href="#eq-25-2" class="quarto-xref"><span>25.2</span></a>)-ын дагуу хувьсагч бүрд хэрэгжүүлнэ:</p>
 <p><span class="math display">\[
 y_1(0.5) = 4 + \left[-0.5(4)\right]0.5 = 3
 \]</span></p>
@@ -2159,7 +2155,7 @@ y_2(0.5) = 6 + \left[4 - 0.3(6) - 0.1(4)\right]0.5 = 6.9
 </section>
 <section id="sec-25-4-2" class="level3" data-number="25.4.2">
 <h3 data-number="25.4.2" class="anchored" data-anchor-id="sec-25-4-2"><span class="header-section-number">25.4.2</span> Рунге–Куттагийн аргууд</h3>
-<p>Энэ бүлгийн өндөр эрэмбийн РК аргын аль ч нь тэгшитгэлийн системд хэрэглэгдэж болохыг анхаарна уу. Гэхдээ налууг тодорхойлохдоо болгоомжтой байх хэрэгтэй. <a href="#fig-25-15" class="quarto-xref">Зураг&nbsp;<span>25.15</span></a> нь дөрөвдүгээр эрэмбийн аргын хувьд үүнийг зөв хийхийг дүрслэхэд тусална. Өөрөөр хэлбэл эхлээд эхний утга дээрх бүх хувьсагчийн налууг гаргана. Эдгээр налуу (<span class="math inline">\(k_1\)</span>-үүдийн олонлог)-ыг ашиглан завсрын дунд цэг дэх хамаарагч хувьсагчийн таамаглалыг хийнэ. Дунд цэгийн эдгээр утгыг ашиглан дунд цэг дэх налууны олонлог (<span class="math inline">\(k_2\)</span>-ууд)-ыг тооцоолно. Эдгээр шинэ налууг эхлэх цэг рүү буцааж аваачиж, дунд цэг дэх өөр таамаглал, улмаар дунд цэг дэх шинэ налууны таамаглал (<span class="math inline">\(k_3\)</span>-ууд)-ыг гаргана. Дараа нь эдгээрийг ашиглан завсрын төгсгөл дэх таамаглал хийж, завсрын төгсгөл дэх налуу (<span class="math inline">\(k_4\)</span>-үүд)-ыг гаргана. Эцэст нь <span class="math inline">\(k\)</span>-уудыг <a href="#eq-25-40" class="quarto-xref">(&nbsp;<span>25.40</span></a> өсөлтийн функцийн олонлог болгон нэгтгэж, эцсийн таамаглал хийхээр эхлэл рүү буцаана. Дараах жишээ энэ аргыг дүрслэнэ.</p>
+<p>Энэ бүлгийн өндөр эрэмбийн РК аргын аль ч нь тэгшитгэлийн системд хэрэглэгдэж болохыг анхаарна уу. Гэхдээ налууг тодорхойлохдоо болгоомжтой байх хэрэгтэй. <a href="#fig-25-15" class="quarto-xref">Зураг&nbsp;<span>25.15</span></a> нь дөрөвдүгээр эрэмбийн аргын хувьд үүнийг зөв хийхийг дүрслэхэд тусална. Өөрөөр хэлбэл эхлээд эхний утга дээрх бүх хувьсагчийн налууг гаргана. Эдгээр налуу (<span class="math inline">\(k_1\)</span>-үүдийн олонлог)-ыг ашиглан завсрын дунд цэг дэх хамаарагч хувьсагчийн таамаглалыг хийнэ. Дунд цэгийн эдгээр утгыг ашиглан дунд цэг дэх налууны олонлог (<span class="math inline">\(k_2\)</span>-ууд)-ыг тооцоолно. Эдгээр шинэ налууг эхлэх цэг рүү буцааж аваачиж, дунд цэг дэх өөр таамаглал, улмаар дунд цэг дэх шинэ налууны таамаглал (<span class="math inline">\(k_3\)</span>-ууд)-ыг гаргана. Дараа нь эдгээрийг ашиглан завсрын төгсгөл дэх таамаглал хийж, завсрын төгсгөл дэх налуу (<span class="math inline">\(k_4\)</span>-үүд)-ыг гаргана. Эцэст нь <span class="math inline">\(k\)</span>-уудыг (<a href="#eq-25-40" class="quarto-xref"><span>25.40</span></a>)-д шиг өсөлтийн функцийн олонлог болгон нэгтгэж, эцсийн таамаглал хийхээр эхлэл рүү буцаана. Дараах жишээ энэ аргыг дүрслэнэ.</p>
 <div id="exm-25-10" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 25.10 (Дөрөвдүгээр эрэмбийн РК аргаар ЖДТ-ийн систем бодох)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дөрөвдүгээр эрэмбийн РК аргыг ашиглан 25.9-р жишээний ЖДТ-ийг бод.</p>
 <p><strong>Бодолт.</strong> Эхлээд завсрын эхэн дэх бүх налууг бодно:</p>
@@ -2211,7 +2207,7 @@ k_{4,1} = f_1(0.5, 3.109375, 6.857563) = -1.554688
 <p><span class="math display">\[
 k_{4,2} = f_2(0.5, 3.109375, 6.857563) = 1.631794
 \]</span></p>
-<p><span class="math inline">\(k\)</span>-ийн утгуудыг ашиглан <a href="#eq-25-40" class="quarto-xref">(&nbsp;<span>25.40</span></a> дараахыг тооцно:</p>
+<p><span class="math inline">\(k\)</span>-ийн утгуудыг ашиглан (<a href="#eq-25-40" class="quarto-xref"><span>25.40</span></a>) дараахыг тооцно:</p>
 <p><span class="math display">\[
 y_1(0.5) = 4 + \frac{1}{6}\left[-2 + 2(-1.75 - 1.78125) - 1.554688\right]0.5 = 3.115234
 \]</span></p>
@@ -2409,9 +2405,7 @@ I = \int_a^b f(x)\,dx
 <p><span id="eq-25-43"><span class="math display">\[
 \Delta = y_2 - y_1
 \tag{25.43}\]</span></span></p>
-<ol start="3" class="example" type="1">
-<li>нь алхмын хэмжээг удирдах шалгуурыг өгөхөөс гадна <span class="math inline">\(y_2\)</span> таамаглалыг залруулахад бас хэрэглэгдэж болно. Дөрөвдүгээр эрэмбийн РК хувилбарын хувьд залруулга нь:</li>
-</ol>
+<p>(<a href="#eq-25-43" class="quarto-xref"><span>25.43</span></a>) нь алхмын хэмжээг удирдах шалгуурыг өгөхөөс гадна <span class="math inline">\(y_2\)</span> таамаглалыг залруулахад бас хэрэглэгдэж болно. Дөрөвдүгээр эрэмбийн РК хувилбарын хувьд залруулга нь:</p>
 <p><span id="eq-25-44"><span class="math display">\[
 y_2 \leftarrow y_2 + \frac{\Delta}{15}
 \tag{25.44}\]</span></span></p>
@@ -2467,7 +2461,7 @@ k_5 &amp;= f\!\left(x_i + h,\ y_i - \tfrac{11}{54}k_1h + \tfrac{5}{2}k_2h - \tfr
 k_6 &amp;= f\!\left(x_i + \tfrac{7}{8}h,\ y_i + \tfrac{1631}{55{,}296}k_1h + \tfrac{175}{512}k_2h + \tfrac{575}{13{,}824}k_3h + \tfrac{44{,}275}{110{,}592}k_4h + \tfrac{253}{4096}k_5h\right)
 \end{aligned}
 \]</span></p>
-<p>Иймд ЖДТ-ийг (<a href="#eq-25-46" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.46</span></a>)-аар бодож, алдааг тавдугаар ба дөрөвдүгээр эрэмбийн тооцооны зөрүүгээр үнэлж болно. Дээр ашигласан коэффициентүүдийг Cash ба Karp <span class="citation" data-cites="cash1990">(<a href="biblio.html#ref-cash1990" role="doc-biblioref">1990</a>)</span> боловсруулсан гэдгийг анхаарах хэрэгтэй. Иймээс үүнийг заримдаа Cash–Karp-ийн РК арга гэж нэрлэдэг.</p>
+<p>Иймд ЖДТ-ийг (<a href="#eq-25-46" class="quarto-xref"><span>25.46</span></a>)-аар бодож, алдааг тавдугаар ба дөрөвдүгээр эрэмбийн тооцооны зөрүүгээр үнэлж болно. Дээр ашигласан коэффициентүүдийг Cash ба Karp <span class="citation" data-cites="cash1990">(<a href="biblio.html#ref-cash1990" role="doc-biblioref">1990</a>)</span> боловсруулсан гэдгийг анхаарах хэрэгтэй. Иймээс үүнийг заримдаа Cash–Karp-ийн РК арга гэж нэрлэдэг.</p>
 <div id="exm-25-13" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 25.13 (Рунге–Куттагийн–Фельбергийн арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Рунге–Куттагийн–Фельбергийн аргын Cash–Karp хувилбарыг ашиглан 25.12-р жишээтэй ижил тооцоог <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(2\)</span> хүртэл <span class="math inline">\(h = 2\)</span> алхмаар гүйцэтгэ.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(k\)</span>-уудын тооцоог дараах хүснэгтэд нэгтгэж болно:</p>
@@ -2540,7 +2534,7 @@ E_a = 14.83677 - 14.83192 = 0.004842
 h_{new} = h_{present}\left|\frac{\Delta_{new}}{\Delta_{present}}\right|^{\alpha}
 \tag{25.47}\]</span></span></p>
 <p>энд <span class="math inline">\(h_{present}\)</span> ба <span class="math inline">\(h_{new}\)</span> нь харгалзан одоогийн ба шинэ алхмын хэмжээ, <span class="math inline">\(\Delta_{present}\)</span> нь тооцоолсон одоогийн нарийвчлал, <span class="math inline">\(\Delta_{new}\)</span> нь хүссэн нарийвчлал, <span class="math inline">\(\alpha\)</span> нь алхмын хэмжээг нэмэгдүүлэх үед (<span class="math inline">\(\Delta_{present} \leq \Delta_{new}\)</span>) 0.2, багасгах үед (<span class="math inline">\(\Delta_{present} &gt; \Delta_{new}\)</span>) 0.25-тай тэнцүү тогтмол зэрэг.</p>
-<p>(<a href="#eq-25-47" class="quarto-xref">Тэгшитгэл&nbsp;<span>25.47</span></a>)-ийн гол параметр нь мэдээж <span class="math inline">\(\Delta_{new}\)</span> бөгөөд энэ нь хүссэн нарийвчлалаа заах хэрэгсэл юм. Үүнийг хийх нэг арга нь <span class="math inline">\(\Delta_{new}\)</span>-г харьцангуй алдааны түвшинтэй холбох явдал. Зөвхөн эерэг утга гарах үед энэ сайн ажиллах ч тэг дайрч өнгөрөх шийдүүдэд асуудал үүсгэж болно. Жишээлбэл, тэг дайран олон удаа өнгөрдөг боловч хамгийн их абсолют утгаараа хязгаарлагдсан хэлбэлзэх функцийг загварчилж байж болно. Ийм тохиолдолд хүссэн нарийвчлалд эдгээр хамгийн их утгыг оруулах хэрэгтэй.</p>
+<p>(<a href="#eq-25-47" class="quarto-xref"><span>25.47</span></a>)-ийн гол параметр нь мэдээж <span class="math inline">\(\Delta_{new}\)</span> бөгөөд энэ нь хүссэн нарийвчлалаа заах хэрэгсэл юм. Үүнийг хийх нэг арга нь <span class="math inline">\(\Delta_{new}\)</span>-г харьцангуй алдааны түвшинтэй холбох явдал. Зөвхөн эерэг утга гарах үед энэ сайн ажиллах ч тэг дайрч өнгөрөх шийдүүдэд асуудал үүсгэж болно. Жишээлбэл, тэг дайран олон удаа өнгөрдөг боловч хамгийн их абсолют утгаараа хязгаарлагдсан хэлбэлзэх функцийг загварчилж байж болно. Ийм тохиолдолд хүссэн нарийвчлалд эдгээр хамгийн их утгыг оруулах хэрэгтэй.</p>
 <p>Ийм тохиолдлыг зохицуулах илүү ерөнхий арга нь <span class="math inline">\(\Delta_{new}\)</span>-г дараах байдлаар тодорхойлох явдал юм:</p>
 <p><span class="math display">\[
 \Delta_{new} = \varepsilon\, y_{scale}
@@ -2554,7 +2548,7 @@ y_{scale} = |y| + \left|h\frac{dy}{dx}\right|
 <section id="sec-25-5-4" class="level3" data-number="25.5.4">
 <h3 data-number="25.5.4" class="anchored" data-anchor-id="sec-25-5-4"><span class="header-section-number">25.5.4</span> Компьютерийн алгоритм</h3>
 <p><a href="#fig-25-21" class="quarto-xref">Зураг&nbsp;<span>25.21</span></a> ба <a href="#fig-25-22" class="quarto-xref">Зураг&nbsp;<span>25.22</span></a><span></span>-д Рунге–Куттагийн–Фельбергийн алгоритмын Cash–Karp хувилбарыг хэрэгжүүлэх псевдокодыг тоймлов. Энэ алгоритм нь Press нар (2007)-ын ЖДТ-ийн системд зориулсан илүү нарийвчилсан хэрэгжүүлэлтэд үндэслэсэн.</p>
-<p><a href="#fig-25-21" class="quarto-xref">Зураг&nbsp;<span>25.21</span></a> нь Cash–Karp дэд программын нэг алхмыг <a href="#eq-25-45" class="quarto-xref">өөрөөр хэлбэл (&nbsp;<span>25.45</span></a> хэрэгжүүлнэ. <a href="#fig-25-22" class="quarto-xref">Зураг&nbsp;<span>25.22</span></a> нь ерөнхий үндсэн программ болон алхмын хэмжээг дасан зохицуулдаг дэд программыг тоймлоно.</p>
+<p><a href="#fig-25-21" class="quarto-xref">Зураг&nbsp;<span>25.21</span></a> нь Cash–Karp дэд программын нэг алхмыг [өөрөөр хэлбэл (<a href="#eq-25-45" class="quarto-xref"><span>25.45</span></a>) ба (<a href="#eq-25-46" class="quarto-xref"><span>25.46</span></a>)] хэрэгжүүлнэ. <a href="#fig-25-22" class="quarto-xref">Зураг&nbsp;<span>25.22</span></a> нь ерөнхий үндсэн программ болон алхмын хэмжээг дасан зохицуулдаг дэд программыг тоймлоно.</p>
 <div id="fig-25-21" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-25-21-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">

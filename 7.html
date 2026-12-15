@@ -818,7 +818,7 @@ f_n(x)=a_0+a_1x+a_2x^2+\cdots+a_nx^n
 <section id="sec-7-1" class="level2" data-number="7.1">
 <h2 data-number="7.1" class="anchored" data-anchor-id="sec-7-1"><span class="header-section-number">7.1</span> Инженерчлэл ба шинжлэх ухаан дахь олон гишүүнт</h2>
 <p>Олон гишүүнтийг инженерчлэл, шинжлэх ухаанд олон зорилгоор, тухайлбал өгөгдөлд муруй тохируулахад өргөн хэрэглэдэг. Хамгийн сонирхолтой, үр өгөөжтэй хэрэглээний нэг нь динамик систем, ялангуяа шугаман системийн шинжийг тодорхойлох явдал юм. Механик төхөөрөмж, барилга байгууламж, цахилгаан хэлхээ зэрэг жишээг номын дараагийн бүлгүүдийн инженерийн хэрэглээнд дэлгэрүүлнэ.</p>
-<p>Эхлээд дараах шугаман ердийн дифференциал тэгшитгэлээр (ЕДТ) тодорхойлогдох хоёрдугаар эрэмбийн энгийн системийг авч үзье.</p>
+<p>Эхлээд дараах шугаман жирийн дифференциал тэгшитгэлээр (ЖДТ) тодорхойлогдох хоёрдугаар эрэмбийн энгийн системийг авч үзье.</p>
 <p><span id="eq-7-2"><span class="math display">\[
 a_2\frac{d^2y}{dt^2}+a_1\frac{dy}{dt}+a_0y=F(t)
 \tag{7.2}\]</span></span></p>
@@ -827,19 +827,19 @@ a_2\frac{d^2y}{dt^2}+a_1\frac{dy}{dt}+a_0y=F(t)
 <p><span id="eq-7-3"><span class="math display">\[
 z=\frac{dy}{dt}
 \tag{7.3}\]</span></span></p>
-<p>гэж тодорхойлбол <a href="#eq-7-2" class="quarto-xref"><span>7.2</span></a> тэгшитгэлийг нэгдүгээр эрэмбийн хоёр ЕДТ-ээр илэрхийлж болно. <a href="#eq-7-3" class="quarto-xref"><span>7.3</span></a> тэгшитгэл болон түүний уламжлалыг орлуулан хоёрдугаар уламжлалыг арилгахад</p>
+<p>гэж тодорхойлбол (<a href="#eq-7-2" class="quarto-xref"><span>7.2</span></a>) тэгшитгэлийг нэгдүгээр эрэмбийн хоёр ЖДТ-ээр илэрхийлж болно. (<a href="#eq-7-3" class="quarto-xref"><span>7.3</span></a>) тэгшитгэл болон түүний уламжлалыг орлуулан хоёрдугаар уламжлалыг арилгахад</p>
 <p><span id="eq-7-4"><span class="math display">\[
 \frac{dz}{dt}=\frac{F(t)-a_1z-a_0y}{a_2}
 \tag{7.4}\]</span></span></p>
 <p><span id="eq-7-5"><span class="math display">\[
 \frac{dy}{dt}=z
 \tag{7.5}\]</span></span></p>
-<p>гэсэн систем гарна.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Үүнтэй адил <span class="math inline">\(n\)</span> эрэмбийн шугаман ЕДТ-ийг нэгдүгээр эрэмбийн <span class="math inline">\(n\)</span> ЕДТ-ийн системээр үргэлж илэрхийлж болно.</p>
+<p>гэсэн систем гарна.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Үүнтэй адил <span class="math inline">\(n\)</span> эрэмбийн шугаман ЖДТ-ийг нэгдүгээр эрэмбийн <span class="math inline">\(n\)</span> ЖДТ-ийн системээр үргэлж илэрхийлж болно.</p>
 <p>Одоо шийдийг авч үзье. Гаднын үйлчлэл тэг байх тохиолдолд харгалзах <em>нэгэн төрлийн тэгшитгэлийн ерөнхий шийд</em> нь гаднын өдөөлтгүй үед систем хэрхэн өөрчлөгдөхийг харуулна.</p>
 <p><span id="eq-7-6"><span class="math display">\[
 a_2\frac{d^2y}{dt^2}+a_1\frac{dy}{dt}+a_0y=0
 \tag{7.6}\]</span></span></p>
-<p>Ийм системийн шийдийг <span class="math inline">\(y=e^{rt}\)</span> хэлбэрээр эрье. Уламжлалуудыг олоод <a href="#eq-7-6" class="quarto-xref"><span>7.6</span></a> тэгшитгэлд орлуулбал</p>
+<p>Ийм системийн шийдийг <span class="math inline">\(y=e^{rt}\)</span> хэлбэрээр эрье. Уламжлалуудыг олоод (<a href="#eq-7-6" class="quarto-xref"><span>7.6</span></a>) тэгшитгэлд орлуулбал</p>
 <p><span class="math display">\[
 a_2r^2e^{rt}+a_1re^{rt}+a_0e^{rt}=0.
 \]</span></p>
@@ -849,7 +849,7 @@ a_2r^2+a_1r+a_0=0.
 \tag{7.7}\]</span></span></p>
 <p>Энэ олон гишүүнт тэгшитгэлийг <em>характеристик тэгшитгэл</em> гэнэ. Түүнийг хангах <span class="math inline">\(r\)</span> утгууд буюу язгууруудыг системийн <em>характеристик утга</em> буюу <em>хувийн утга</em> (eigenvalue) гэдэг.</p>
 <p>Олон гишүүнтийн язгуур инженерчлэл, шинжлэх ухаантай ийнхүү холбогдоно. Загварчилж буй системийн үндсэн шинжийг хувийн утгууд илэрхийлдэг бөгөөд тэдгээрийг олохын тулд олон гишүүнтийн язгуурыг бодно. Хоёрдугаар зэргийн тэгшитгэлийг квадрат тэгшитгэлийн томьёогоор хялбархан бодно. Өндөр эрэмбийн системд харгалзах өндөр зэргийн олон гишүүнтийн язгуурыг аналитик аргаар олоход бэрх тул энэ бүлэгт судлах тоон аргууд хэрэгтэй болдог.</p>
-<p>Хувийн утгууд физик системийн төлөвийн талаар юу хэлж өгөхийг нарийвчлан үзье. <a href="#eq-7-7" class="quarto-xref"><span>7.7</span></a> тэгшитгэлийн хоёр язгуур нь</p>
+<p>Хувийн утгууд физик системийн төлөвийн талаар юу хэлж өгөхийг нарийвчлан үзье. (<a href="#eq-7-7" class="quarto-xref"><span>7.7</span></a>) тэгшитгэлийн хоёр язгуур нь</p>
 <p><span class="math display">\[
 r_{1,2}=\frac{-a_1\pm\sqrt{a_1^2-4a_2a_0}}{2a_2}.
 \]</span></p>
@@ -872,14 +872,14 @@ y=c_1e^{(\lambda+\mu i)t}+c_2e^{(\lambda-\mu i)t}
 y=c_1e^{\lambda t}\cos\mu t+c_2e^{\lambda t}\sin\mu t
 \tag{7.10}\]</span></span></p>
 <p>Үүнийг <em>сул замхралтай</em> (underdamped) тохиолдол гэдэг.</p>
-<p><a href="#eq-7-8" class="quarto-xref"><span>7.8</span></a>–<a href="#eq-7-10" class="quarto-xref"><span>7.10</span></a> тэгшитгэлүүд шугаман системийн динамик хариу үйлдлийн боломжит хэлбэрүүдийг илэрхийлнэ. Хувийн утгын бодит хэсэг сөрөг бол экспоненциал гишүүн хугацааны явцад буурч, эерэг бол өснө (<a href="#fig-7-1" class="quarto-xref">Зураг&nbsp;<span>7.1</span></a>, <strong>a</strong>). Хуурмаг хэсгээс үүсэх синусоид гишүүд хэлбэлзэл бий болгоно (<strong>b</strong>). Хоёр хэсэг хоёулаа тэгээс ялгаатай бол эдгээр хэлбэр хосолно (<strong>c</strong>). Физик системийг ойлгох, зохион бүтээх, удирдахад ийм мэдээлэл зайлшгүй чухал тул характеристик олон гишүүнт өргөн хэрэглэгддэг. 8-р бүлэгт хэд хэдэн инженерийн системийн динамикийг судална.</p>
+<p>(<a href="#eq-7-8" class="quarto-xref"><span>7.8</span></a>)–(<a href="#eq-7-10" class="quarto-xref"><span>7.10</span></a>) тэгшитгэлүүд шугаман системийн динамик хариу үйлдлийн боломжит хэлбэрүүдийг илэрхийлнэ. Хувийн утгын бодит хэсэг сөрөг бол экспоненциал гишүүн хугацааны явцад буурч, эерэг бол өснө (<a href="#fig-7-1" class="quarto-xref">Зураг&nbsp;<span>7.1</span></a>, <strong>a</strong>). Хуурмаг хэсгээс үүсэх синусоид гишүүд хэлбэлзэл бий болгоно (<strong>b</strong>). Хоёр хэсэг хоёулаа тэгээс ялгаатай бол эдгээр хэлбэр хосолно (<strong>c</strong>). Физик системийг ойлгох, зохион бүтээх, удирдахад ийм мэдээлэл зайлшгүй чухал тул характеристик олон гишүүнт өргөн хэрэглэгддэг. 8-р бүлэгт хэд хэдэн инженерийн системийн динамикийг судална.</p>
 <div id="fig-7-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-7-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-7-1.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-7-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;7.1: Шугаман ЕДТ-ийн ерөнхий шийдийн <strong>(a)</strong> экспоненциал ба <strong>(b)</strong> синусоид бүрэлдэхүүн. Хоёрыг хослуулбал <strong>(c)</strong> замхрах синусоид үүснэ.
+Зураг&nbsp;7.1: Шугаман ЖДТ-ийн ерөнхий шийдийн <strong>(a)</strong> экспоненциал ба <strong>(b)</strong> синусоид бүрэлдэхүүн. Хоёрыг хослуулбал <strong>(c)</strong> замхрах синусоид үүснэ.
 </figcaption>
 </figure>
 </div>
@@ -889,7 +889,7 @@ y=c_1e^{\lambda t}\cos\mu t+c_2e^{\lambda t}\sin\mu t
 <p>Язгуур хайхаас өмнө олон гишүүнттэй ажиллах компьютерын үндсэн үйлдлүүдийг авч үзье. Эдгээр нь бие даасан хэрэглээтэйгээс гадна язгуур олоход тустай.</p>
 <section id="sec-7-2-1" class="level3" data-number="7.2.1">
 <h3 data-number="7.2.1" class="anchored" data-anchor-id="sec-7-2-1"><span class="header-section-number">7.2.1</span> Олон гишүүнтийн утга ба уламжлалыг бодох нь</h3>
-<p><a href="#eq-7-1" class="quarto-xref"><span>7.1</span></a> хэлбэр хамгийн түгээмэл ч өгсөн <span class="math inline">\(x\)</span> дээр утга бодоход үр ашиг муутай. Жишээлбэл,</p>
+<p>(<a href="#eq-7-1" class="quarto-xref"><span>7.1</span></a>) хэлбэр хамгийн түгээмэл ч өгсөн <span class="math inline">\(x\)</span> дээр утга бодоход үр ашиг муутай. Жишээлбэл,</p>
 <p><span id="eq-7-11"><span class="math display">\[
 f_3(x)=a_3x^3+a_2x^2+a_1x+a_0
 \tag{7.11}\]</span></span></p>
@@ -915,7 +915,7 @@ END DO</code></pre>
 <section id="sec-7-2-2" class="level3" data-number="7.2.2">
 <h3 data-number="7.2.2" class="anchored" data-anchor-id="sec-7-2-2"><span class="header-section-number">7.2.2</span> Олон гишүүнтийн зэргийг бууруулах нь</h3>
 <p><span class="math inline">\(n\)</span> зэргийн олон гишүүнтийн нэг язгуурыг олсон гэж бодъё. Хайлтыг давтахад мөнөөх язгуур дахин гарч мэднэ. Иймээс цааш хайхын өмнө олсон язгуурт харгалзах үржигдэхүүнийг салгаж авбал сайн. Энэ үйл явцыг <em>олон гишүүнтийн зэргийг бууруулах</em> (polynomial deflation) гэдэг.</p>
-<p>Тавдугаар зэргийн олон гишүүнтийг <a href="#eq-7-1" class="quarto-xref"><span>7.1</span></a> хэлбэрээр бичье.</p>
+<p>Тавдугаар зэргийн олон гишүүнтийг (<a href="#eq-7-1" class="quarto-xref"><span>7.1</span></a>) хэлбэрээр бичье.</p>
 <p><span id="eq-7-14"><span class="math display">\[
 f_5(x)=-120-46x+79x^2-3x^3-7x^4+x^5
 \tag{7.14}\]</span></span></p>
@@ -923,7 +923,7 @@ f_5(x)=-120-46x+79x^2-3x^3-7x^4+x^5
 <p><span id="eq-7-15"><span class="math display">\[
 f_5(x)=(x+1)(x-4)(x-5)(x+3)(x-2).
 \tag{7.15}\]</span></span></p>
-<p>Үржүүлж ижил гишүүдийг нэгтгэвэл <a href="#eq-7-14" class="quarto-xref"><span>7.14</span></a> гарна. Харин <a href="#eq-7-15" class="quarto-xref"><span>7.15</span></a> хэлбэрт <span class="math inline">\(x=-1,4,5,-3,2\)</span> утга бүр нэг үржигдэхүүнийг тэг болгох тул бүгд язгуур гэдэг нь шууд харагдана. Аль нэг үржигдэхүүнд, жишээлбэл <span class="math inline">\(x+3\)</span>-д хуваавал дөрөвдүгээр зэргийн олон гишүүнт гарч, үлдэгдэл тэг болно.</p>
+<p>Үржүүлж ижил гишүүдийг нэгтгэвэл (<a href="#eq-7-14" class="quarto-xref"><span>7.14</span></a>) гарна. Харин (<a href="#eq-7-15" class="quarto-xref"><span>7.15</span></a>) хэлбэрт <span class="math inline">\(x=-1,4,5,-3,2\)</span> утга бүр нэг үржигдэхүүнийг тэг болгох тул бүгд язгуур гэдэг нь шууд харагдана. Аль нэг үржигдэхүүнд, жишээлбэл <span class="math inline">\(x+3\)</span>-д хуваавал дөрөвдүгээр зэргийн олон гишүүнт гарч, үлдэгдэл тэг болно.</p>
 <p><span id="eq-7-16"><span class="math display">\[
 f_4(x)=(x+1)(x-4)(x-5)(x-2)=-40-2x+27x^2-10x^3+x^4
 \tag{7.16}\]</span></span></p>
@@ -1009,7 +1009,7 @@ f(x_1)=a(x_1-x_2)^2+b(x_1-x_2)+c
 <p><span id="eq-7-20"><span class="math display">\[
 f(x_2)=a(x_2-x_2)^2+b(x_2-x_2)+c.
 \tag{7.20}\]</span></span></p>
-<p>Товчлохын тулд функцийн «2» индексийг орхив. Гурван тэгшитгэлээс <span class="math inline">\(a,b,c\)</span> гурван коэффициентыг олж болно. <a href="#eq-7-20" class="quarto-xref"><span>7.20</span></a> тэгшитгэлийн эхний хоёр гишүүн тэг тул <span class="math inline">\(c=f(x_2)\)</span> буюу гурав дахь ойролцоололд харгалзах функцийн утгатай тэнцүү. Эхний хоёр тэгшитгэлд орлуулбал</p>
+<p>Товчлохын тулд функцийн «2» индексийг орхив. Гурван тэгшитгэлээс <span class="math inline">\(a,b,c\)</span> гурван коэффициентыг олж болно. (<a href="#eq-7-20" class="quarto-xref"><span>7.20</span></a>) тэгшитгэлийн эхний хоёр гишүүн тэг тул <span class="math inline">\(c=f(x_2)\)</span> буюу гурав дахь ойролцоололд харгалзах функцийн утгатай тэнцүү. Эхний хоёр тэгшитгэлд орлуулбал</p>
 <p><span id="eq-7-21"><span class="math display">\[
 f(x_0)-f(x_2)=a(x_0-x_2)^2+b(x_0-x_2)
 \tag{7.21}\]</span></span></p>
@@ -1020,7 +1020,7 @@ f(x_1)-f(x_2)=a(x_1-x_2)^2+b(x_1-x_2).
 <p><span id="eq-7-23"><span class="math display">\[
 \begin{aligned}h_0&amp;=x_1-x_0,&amp;h_1&amp;=x_2-x_1,\\\delta_0&amp;=\frac{f(x_1)-f(x_0)}{x_1-x_0},&amp;\delta_1&amp;=\frac{f(x_2)-f(x_1)}{x_2-x_1}.\end{aligned}
 \tag{7.23}\]</span></span></p>
-<p><a href="#eq-7-21" class="quarto-xref"><span>7.21</span></a> ба <a href="#eq-7-22" class="quarto-xref"><span>7.22</span></a> тэгшитгэлд орлуулбал</p>
+<p>(<a href="#eq-7-21" class="quarto-xref"><span>7.21</span></a>) ба (<a href="#eq-7-22" class="quarto-xref"><span>7.22</span></a>) тэгшитгэлд орлуулбал</p>
 <p><span class="math display">\[
 \begin{aligned}(h_0+h_1)b-(h_0+h_1)^2a&amp;=h_0\delta_0+h_1\delta_1,\\h_1b-h_1^2a&amp;=h_1\delta_1.\end{aligned}
 \]</span></p>
@@ -1034,7 +1034,7 @@ b=ah_1+\delta_1
 <p><span id="eq-7-26"><span class="math display">\[
 c=f(x_2).
 \tag{7.26}\]</span></span></p>
-<p>Язгуурыг олохын тулд <a href="#eq-7-17" class="quarto-xref"><span>7.17</span></a> тэгшитгэлд квадрат тэгшитгэлийн томьёог хэрэглэнэ. Тоймлолтын алдаа гарч болзошгүй тул 3.13 томьёоны хувилбарыг сонгоё.</p>
+<p>Язгуурыг олохын тулд (<a href="#eq-7-17" class="quarto-xref"><span>7.17</span></a>) тэгшитгэлд квадрат тэгшитгэлийн томьёог хэрэглэнэ. Тоймлолтын алдаа гарч болзошгүй тул 3.13 томьёоны хувилбарыг сонгоё.</p>
 <p><span class="math display">\[
 x_3-x_2=\frac{-2c}{b\pm\sqrt{b^2-4ac}}\tag{7.27a}
 \]</span></p>
@@ -1062,7 +1062,7 @@ f(4.5)=20.625,\quad f(5.5)=82.875,\quad f(5)=48
 <p><span class="math display">\[
 \begin{aligned}h_0&amp;=5.5-4.5=1,&amp;h_1&amp;=5-5.5=-0.5,\\ \delta_0&amp;=\frac{82.875-20.625}{5.5-4.5}=62.25,&amp;\delta_1&amp;=\frac{48-82.875}{5-5.5}=69.75.\end{aligned}
 \]</span></p>
-<p><a href="#eq-7-24" class="quarto-xref"><span>7.24</span></a>–<a href="#eq-7-26" class="quarto-xref"><span>7.26</span></a> томьёонд орлуулбал</p>
+<p>(<a href="#eq-7-24" class="quarto-xref"><span>7.24</span></a>)–(<a href="#eq-7-26" class="quarto-xref"><span>7.26</span></a>) томьёонд орлуулбал</p>
 <p><span class="math display">\[
 a=\frac{69.75-62.25}{-0.5+1}=15,\quad b=15(-0.5)+69.75=62.25,\quad c=48.
 \]</span></p>

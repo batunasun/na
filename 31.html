@@ -871,7 +871,7 @@ u_2 &amp;= a_0 + a_1x_2
 <p><span class="math display">\[
 a_0 = \frac{u_1x_2 - u_2x_1}{x_2 - x_1} \qquad a_1 = \frac{u_2 - u_1}{x_2 - x_1}
 \]</span></p>
-<p>Эдгээр үр дүнг (<a href="#eq-31-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.1</span></a>)-д орлуулж, гишүүдийг бүлэглэвэл:</p>
+<p>Эдгээр үр дүнг (<a href="#eq-31-1" class="quarto-xref"><span>31.1</span></a>)-д орлуулж, гишүүдийг бүлэглэвэл:</p>
 <p><span id="eq-31-2"><span class="math display">\[
 u = N_1u_1 + N_2u_2
 \tag{31.2}\]</span></span></p>
@@ -883,7 +883,7 @@ N_1 = \frac{x_2 - x}{x_2 - x_1}
 <p><span id="eq-31-4"><span class="math display">\[
 N_2 = \frac{x - x_1}{x_2 - x_1}
 \tag{31.4}\]</span></span></p>
-<p>(<a href="#eq-31-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.2</span></a>)-ыг ойролцоолох буюу <em>хэлбэрийн функц</em> (shape function), <span class="math inline">\(N_1\)</span> ба <span class="math inline">\(N_2\)</span>-ыг <em>интерполяцийн функц</em> гэнэ. Анхааралтай харвал (<a href="#eq-31-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.2</span></a>) нь үнэндээ Лагранжийн нэгдүгээр эрэмбийн интерполяцийн олон гишүүнт юм. Энэ нь зангилаа дахь өгөгдсөн <span class="math inline">\(u_1\)</span> ба <span class="math inline">\(u_2\)</span> утгуудын хоорондох завсрын утгыг таамаглах (өөрөөр хэлбэл интерполяц хийх) боломж олгоно.</p>
+<p>(<a href="#eq-31-2" class="quarto-xref"><span>31.2</span></a>)-ыг ойролцоолох буюу <em>хэлбэрийн функц</em> (shape function), <span class="math inline">\(N_1\)</span> ба <span class="math inline">\(N_2\)</span>-ыг <em>интерполяцийн функц</em> гэнэ. Анхааралтай харвал (<a href="#eq-31-2" class="quarto-xref"><span>31.2</span></a>) нь үнэндээ Лагранжийн нэгдүгээр эрэмбийн интерполяцийн олон гишүүнт юм. Энэ нь зангилаа дахь өгөгдсөн <span class="math inline">\(u_1\)</span> ба <span class="math inline">\(u_2\)</span> утгуудын хоорондох завсрын утгыг таамаглах (өөрөөр хэлбэл интерполяц хийх) боломж олгоно.</p>
 <p><a href="#fig-31-3" class="quarto-xref">Зураг&nbsp;<span>31.3</span></a><span></span>-д хэлбэрийн функцийг харгалзах интерполяцийн функцүүдийн хамт үзүүлэв. Интерполяцийн функцүүдийн нийлбэр 1-тэй тэнцүү байгааг анхаар.</p>
 <div id="fig-31-3" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -895,13 +895,11 @@ N_2 = \frac{x - x_1}{x_2 - x_1}
 </figcaption>
 </figure>
 </div>
-<p>Нэмж хэлэхэд бид шугаман тэгшитгэлтэй ажиллаж байгаа нь дифференциалчлах, интегралчлах зэрэг үйлдлийг хөнгөвчилдөг. Эдгээр боловсруулалт нь дараагийн хэсгүүдэд чухал болно. (<a href="#eq-31-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.2</span></a>)-ын уламжлал нь:</p>
+<p>Нэмж хэлэхэд бид шугаман тэгшитгэлтэй ажиллаж байгаа нь дифференциалчлах, интегралчлах зэрэг үйлдлийг хөнгөвчилдөг. Эдгээр боловсруулалт нь дараагийн хэсгүүдэд чухал болно. (<a href="#eq-31-2" class="quarto-xref"><span>31.2</span></a>)-ын уламжлал нь:</p>
 <p><span id="eq-31-5"><span class="math display">\[
 \frac{du}{dx} = \frac{dN_1}{dx}u_1 + \frac{dN_2}{dx}u_2
 \tag{31.5}\]</span></span></p>
-<ol class="example" type="1">
-<li>ба (<a href="#eq-31-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.4</span></a>)-өөр <span class="math inline">\(N\)</span>-үүдийн уламжлалыг дараах байдлаар тооцоолж болно:</li>
-</ol>
+<p>(<a href="#eq-31-3" class="quarto-xref"><span>31.3</span></a>) ба (<a href="#eq-31-4" class="quarto-xref"><span>31.4</span></a>)-өөр <span class="math inline">\(N\)</span>-үүдийн уламжлалыг дараах байдлаар тооцоолж болно:</p>
 <p><span id="eq-31-6"><span class="math display">\[
 \frac{dN_1}{dx} = -\frac{1}{x_2 - x_1} \qquad \frac{dN_2}{dx} = \frac{1}{x_2 - x_1}
 \tag{31.6}\]</span></span></p>
@@ -923,7 +921,7 @@ N_2 = \frac{x - x_1}{x_2 - x_1}
 \int_{x_1}^{x_2}u\,dx = \frac{u_1 + u_2}{2}(x_2 - x_1)
 \tag{31.8}\]</span></span></p>
 <p>Өөрөөр хэлбэл энэ нь зүгээр л трапецийн дүрэм юм.</p>
-<p><strong>Функцийг шийдэд оновчтой тааруулах.</strong> Интерполяцийн функцийг сонгосны дараа элементийн биеийг зохицуулах тэгшитгэлийг боловсруулах ёстой. Энэ тэгшитгэл нь функцийг үндсэн дифференциал тэгшитгэлийн шийдэд тааруулахыг илэрхийлнэ. Үүний тулд хэд хэдэн арга байдаг. Хамгийн түгээмэл нь шууд арга, жигнэсэн үлдэгдлийн арга, вариацын арга юм. Эдгээр бүх аргын үр дүн нь муруй тааруулахтай төстэй. Гэхдээ функцийг өгөгдөлд тааруулахын оронд эдгээр арга нь (<a href="#eq-31-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.2</span></a>)-ын үл мэдэгдэхүүдийн хоорондох үндсэн ХДТ-ийг оновчтой байдлаар хангах хамаарлыг тодорхойлдог.</p>
+<p><strong>Функцийг шийдэд оновчтой тааруулах.</strong> Интерполяцийн функцийг сонгосны дараа элементийн биеийг зохицуулах тэгшитгэлийг боловсруулах ёстой. Энэ тэгшитгэл нь функцийг үндсэн дифференциал тэгшитгэлийн шийдэд тааруулахыг илэрхийлнэ. Үүний тулд хэд хэдэн арга байдаг. Хамгийн түгээмэл нь шууд арга, жигнэсэн үлдэгдлийн арга, вариацын арга юм. Эдгээр бүх аргын үр дүн нь муруй тааруулахтай төстэй. Гэхдээ функцийг өгөгдөлд тааруулахын оронд эдгээр арга нь (<a href="#eq-31-2" class="quarto-xref"><span>31.2</span></a>)-ын үл мэдэгдэхүүдийн хоорондох үндсэн ХДТ-ийг оновчтой байдлаар хангах хамаарлыг тодорхойлдог.</p>
 <p>Математикийн хувьд гарсан элементийн тэгшитгэлүүд ихэвчлэн матриц хэлбэрээр илэрхийлж болох шугаман алгебрийн тэгшитгэлийн системээс бүрдэнэ:</p>
 <p><span id="eq-31-9"><span class="math display">\[
 [k]\{u\} = \{F\}
@@ -933,7 +931,7 @@ N_2 = \frac{x - x_1}{x_2 - x_1}
 <section id="sec-31-1-3" class="level3" data-number="31.1.3">
 <h3 data-number="31.1.3" class="anchored" data-anchor-id="sec-31-1-3"><span class="header-section-number">31.1.3</span> Угсралт</h3>
 <p>Элемент тус бүрийн тэгшитгэлийг гаргасны дараа тэдгээрийг холбож буюу <em>угсарч</em> нийт системийн нэгдсэн биеийг тодорхойлно. Угсралтын процесс тасралтгүй байдлын ойлголтоор зохицуулагдана. Өөрөөр хэлбэл зэргэлдээ элементүүдийн шийдүүдийг тэдний нийтлэг зангилаа дахь үл мэдэгдэх утга (заримдаа уламжлал)-ууд тэнцүү байхаар таардаг. Иймд нийт шийд тасралтгүй болно.</p>
-<p>(<a href="#eq-31-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.9</span></a>)-ийн бүх нэг бүрийн хувилбарыг угсарсны дараа бүх системийг матриц хэлбэрээр дараах байдлаар илэрхийлнэ:</p>
+<p>(<a href="#eq-31-9" class="quarto-xref"><span>31.9</span></a>)-ийн бүх нэг бүрийн хувилбарыг угсарсны дараа бүх системийг матриц хэлбэрээр дараах байдлаар илэрхийлнэ:</p>
 <p><span id="eq-31-10"><span class="math display">\[
 [K']\{u'\} = \{F'\}
 \tag{31.10}\]</span></span></p>
@@ -941,7 +939,7 @@ N_2 = \frac{x - x_1}{x_2 - x_1}
 </section>
 <section id="sec-31-1-4" class="level3" data-number="31.1.4">
 <h3 data-number="31.1.4" class="anchored" data-anchor-id="sec-31-1-4"><span class="header-section-number">31.1.4</span> Хилийн нөхцөл</h3>
-<p>(<a href="#eq-31-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.10</span></a>)-ыг бодохоос өмнө системийн хилийн нөхцөлийг тооцохоор өөрчлөх ёстой. Эдгээр тохируулгын үр дүнд:</p>
+<p>(<a href="#eq-31-10" class="quarto-xref"><span>31.10</span></a>)-ыг бодохоос өмнө системийн хилийн нөхцөлийг тооцохоор өөрчлөх ёстой. Эдгээр тохируулгын үр дүнд:</p>
 <p><span id="eq-31-11"><span class="math display">\[
 [\bar{K}]\{\bar{u}\} = \{\bar{F}\}
 \tag{31.11}\]</span></span></p>
@@ -949,7 +947,7 @@ N_2 = \frac{x - x_1}{x_2 - x_1}
 </section>
 <section id="sec-31-1-5" class="level3" data-number="31.1.5">
 <h3 data-number="31.1.5" class="anchored" data-anchor-id="sec-31-1-5"><span class="header-section-number">31.1.5</span> Шийд</h3>
-<p>(<a href="#eq-31-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.11</span></a>)-ийн шийдийг III хэсэгт тайлбарласан LU задаргаа зэрэг аргаар гаргаж болно. Олон тохиолдолд элементүүдийг тохируулж, гарах тэгшитгэлүүд туузан бүтэцтэй байлгаж болно. Иймд ийм системд хэрэглэх өндөр үр дүнтэй бодох схемүүдийг ашиглаж болно.</p>
+<p>(<a href="#eq-31-11" class="quarto-xref"><span>31.11</span></a>)-ийн шийдийг III хэсэгт тайлбарласан LU задаргаа зэрэг аргаар гаргаж болно. Олон тохиолдолд элементүүдийг тохируулж, гарах тэгшитгэлүүд туузан бүтэцтэй байлгаж болно. Иймд ийм системд хэрэглэх өндөр үр дүнтэй бодох схемүүдийг ашиглаж болно.</p>
 </section>
 <section id="sec-31-1-6" class="level3" data-number="31.1.6">
 <h3 data-number="31.1.6" class="anchored" data-anchor-id="sec-31-1-6"><span class="header-section-number">31.1.6</span> Дараах боловсруулалт</h3>
@@ -983,7 +981,7 @@ T(L, t) = T_2
 </figure>
 </div>
 <div id="exm-31-1" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 31.1 (Халсан савааны аналитик шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 10 см урттай саваанд (<a href="#eq-31-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.12</span></a>)-ыг бод. Хилийн нөхцөл <span class="math inline">\(T(0, t) = 40\)</span> ба <span class="math inline">\(T(10, t) = 200\)</span>, жигд дулааны эх үүсвэр <span class="math inline">\(f(x) = 10\)</span>.</p>
+<p><span class="theorem-title"><strong>Жишээ 31.1 (Халсан савааны аналитик шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 10 см урттай саваанд (<a href="#eq-31-12" class="quarto-xref"><span>31.12</span></a>)-ыг бод. Хилийн нөхцөл <span class="math inline">\(T(0, t) = 40\)</span> ба <span class="math inline">\(T(10, t) = 200\)</span>, жигд дулааны эх үүсвэр <span class="math inline">\(f(x) = 10\)</span>.</p>
 <p><strong>Бодолт.</strong> Бодох тэгшитгэл нь:</p>
 <p><span class="math display">\[
 \frac{d^2T}{dx^2} = -10
@@ -1026,7 +1024,7 @@ T = -5x^2 + 66x + 40
 <p><span id="eq-31-13"><span class="math display">\[
 \tilde{T} = N_1T_1 + N_2T_2
 \tag{31.13}\]</span></span></p>
-<p>энд <span class="math inline">\(N_1\)</span> ба <span class="math inline">\(N_2\)</span> нь тус тус (1) ба (<a href="#eq-31-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.4</span></a>)-өөр тодорхойлогдох шугаман интерполяцийн функцүүд. Иймд <a href="#fig-31-6" class="quarto-xref">Зураг&nbsp;<span>31.6</span></a> (b)-д дүрсэлснээр ойролцоолох функц нь хоёр зангилааны температурын хоорондох шугаман интерполяцтай тэнцүү.</p>
+<p>энд <span class="math inline">\(N_1\)</span> ба <span class="math inline">\(N_2\)</span> нь тус тус (<a href="#eq-31-3" class="quarto-xref"><span>31.3</span></a>) ба (<a href="#eq-31-4" class="quarto-xref"><span>31.4</span></a>)-өөр тодорхойлогдох шугаман интерполяцийн функцүүд. Иймд <a href="#fig-31-6" class="quarto-xref">Зураг&nbsp;<span>31.6</span></a> (b)-д дүрсэлснээр ойролцоолох функц нь хоёр зангилааны температурын хоорондох шугаман интерполяцтай тэнцүү.</p>
 <div id="fig-31-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-31-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1058,26 +1056,26 @@ q_1 = -k\frac{dT(x_1)}{dx} \qquad q_2 = k\frac{dT(x_2)}{dx}
 <p><span id="eq-31-14"><span class="math display">\[
 \frac{1}{x_2 - x_1}\begin{bmatrix} 1 &amp; -1\\ -1 &amp; 1 \end{bmatrix}\begin{Bmatrix} T_1\\ T_2 \end{Bmatrix} = \begin{Bmatrix} -\dfrac{dT(x_1)}{dx}\\[2mm] \dfrac{dT(x_2)}{dx} \end{Bmatrix}
 \tag{31.14}\]</span></span></p>
-<p>гарна. (<a href="#eq-31-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.14</span></a>) нь (<a href="#eq-31-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.9</span></a>)-ийн хэлбэрт бичигдсэнийг анхаар. Иймд бид системийн ердийн элементийн биеийг дүрслэх матрицан тэгшитгэлийг амжилттай гаргав.</p>
+<p>гарна. (<a href="#eq-31-14" class="quarto-xref"><span>31.14</span></a>) нь (<a href="#eq-31-9" class="quarto-xref"><span>31.9</span></a>)-ийн хэлбэрт бичигдсэнийг анхаар. Иймд бид системийн ердийн элементийн биеийг дүрслэх матрицан тэгшитгэлийг амжилттай гаргав.</p>
 <p>Шууд арга нь ойлгоход өөрөө маш ойлгомжтой. Нэмж хэлэхэд механик зэрэг салбарт утга учиртай бодлогуудыг бодоход хэрэглэж болно. Гэвч бусад нөхцөлд төгсгөлөг элементийн тэгшитгэлийг шууд гарган авах нь ихэвчлэн хэцүү, эсвэл боломжгүй. Иймд дараа нь тайлбарлах ёсоор илүү ерөнхий математикийн аргууд шаардлагатай болно.</p>
-<p><strong>Жигнэсэн үлдэгдлийн арга.</strong> Дифференциал тэгшитгэл (<a href="#eq-31-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.12</span></a>)-ыг дараах хэлбэрээр дахин бичиж болно:</p>
+<p><strong>Жигнэсэн үлдэгдлийн арга.</strong> Дифференциал тэгшитгэл (<a href="#eq-31-12" class="quarto-xref"><span>31.12</span></a>)-ыг дараах хэлбэрээр дахин бичиж болно:</p>
 <p><span class="math display">\[
 0 = \frac{d^2T}{dx^2} + f(x)
 \]</span></p>
-<p>Ойролцоо шийд (<a href="#eq-31-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.13</span></a>)-ыг энэ тэгшитгэлд орлуулж болно. (<a href="#eq-31-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.13</span></a>) нь яг шийд биш тул гарсан тэгшитгэлийн зүүн тал тэг биш, харин үлдэгдэлтэй тэнцүү болно:</p>
+<p>Ойролцоо шийд (<a href="#eq-31-13" class="quarto-xref"><span>31.13</span></a>)-ыг энэ тэгшитгэлд орлуулж болно. (<a href="#eq-31-13" class="quarto-xref"><span>31.13</span></a>) нь яг шийд биш тул гарсан тэгшитгэлийн зүүн тал тэг биш, харин үлдэгдэлтэй тэнцүү болно:</p>
 <p><span id="eq-31-15"><span class="math display">\[
 R = \frac{d^2\tilde{T}}{dx^2} + f(x)
 \tag{31.15}\]</span></span></p>
-<p>Жигнэсэн үлдэгдлийн арга (JҮА, method of weighted residuals) нь үлдэгдлийн минимумыг дараах ерөнхий томьёоны дагуу олох явдал юм:</p>
+<p>Жигнэсэн үлдэгдлийн арга (ЖҮА, method of weighted residuals) нь үлдэгдлийн минимумыг дараах ерөнхий томьёоны дагуу олох явдал юм:</p>
 <p><span id="eq-31-16"><span class="math display">\[
 \int_D RW_i\,dD = 0 \qquad i = 1, 2, \ldots, m
 \tag{31.16}\]</span></span></p>
 <p>энд <span class="math inline">\(D\)</span> — бодлогын муж, <span class="math inline">\(W_i\)</span> — шугаман бие даасан жингийн функцүүд.</p>
-<p>Энэ цэгт жингийн функцэд хэд хэдэн сонголт хийж болно (Хайрцаг 31.1). Төгсгөлөг элементийн аргад хамгийн түгээмэл хандлага нь интерполяцийн функц <span class="math inline">\(N_i\)</span>-ийг жингийн функц болгон хэрэглэх явдал юм. Эдгээрийг (<a href="#eq-31-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.16</span></a>)-д орлуулсны үр дүнг <em>Галеркины арга</em> гэнэ:</p>
+<p>Энэ цэгт жингийн функцэд хэд хэдэн сонголт хийж болно (Хайрцаг 31.1). Төгсгөлөг элементийн аргад хамгийн түгээмэл хандлага нь интерполяцийн функц <span class="math inline">\(N_i\)</span>-ийг жингийн функц болгон хэрэглэх явдал юм. Эдгээрийг (<a href="#eq-31-16" class="quarto-xref"><span>31.16</span></a>)-д орлуулсны үр дүнг <em>Галеркины арга</em> гэнэ:</p>
 <p><span class="math display">\[
 \int_D RN_i\,dD = 0 \qquad i = 1, 2, \ldots, m
 \]</span></p>
-<p>Манай нэг хэмжээст савааны хувьд (<a href="#eq-31-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.15</span></a>)-ыг энэ томьёололд орлуулбал:</p>
+<p>Манай нэг хэмжээст савааны хувьд (<a href="#eq-31-15" class="quarto-xref"><span>31.15</span></a>)-ыг энэ томьёололд орлуулбал:</p>
 <p><span class="math display">\[
 \int_{x_1}^{x_2}\left[\frac{d^2\tilde{T}}{dx^2} + f(x)\right]N_i\,dx = 0 \qquad i = 1, 2
 \]</span></p>
@@ -1089,13 +1087,13 @@ R = \frac{d^2\tilde{T}}{dx^2} + f(x)
 </section>
 <section id="хайрцаг-31.1.-жүа-ийн-үлдэгдлийг-шийдэх-өөр-схемүүд" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="хайрцаг-31.1.-жүа-ийн-үлдэгдлийг-шийдэх-өөр-схемүүд">Хайрцаг 31.1. ЖҮА-ийн үлдэгдлийг шийдэх өөр схемүүд</h2>
-<p>(<a href="#eq-31-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.16</span></a>)-ын жингийн функцэд хэд хэдэн сонголт хийж болно. Тус бүр нь ЖҮА-ийн өөр арга юм.</p>
+<p>(<a href="#eq-31-16" class="quarto-xref"><span>31.16</span></a>)-ын жингийн функцэд хэд хэдэн сонголт хийж болно. Тус бүр нь ЖҮА-ийн өөр арга юм.</p>
 <p><em>Коллокацийн аргад</em> үл мэдэгдэх коэффициентийн тоотой тэнцүү тооны байрлал сонгоно. Дараа нь коэффициентүүдийг эдгээр байрлал бүрт үлдэгдэл тэг болтол тохируулна. Иймд ойролцоолох функц сонгосон байрлалуудад төгс үр дүн өгөх боловч бусад газар тэгээс өөр үлдэгдэлтэй байна. Иймд энэ нь 18-р бүлгийн интерполяцийн аргуудтай төстэй. Коллокац нь дараах жингийн функцийг хэрэглэхтэй тэнцүү гэдгийг анхаар:</p>
 <p><span class="math display">\[
 W_i = \delta(x - x_i) \qquad i = 1, 2, \ldots, n
 \]</span></p>
 <p>энд <span class="math inline">\(n\)</span> — үл мэдэгдэх коэффициентийн тоо, <span class="math inline">\(\delta(x - x_i)\)</span> — <span class="math inline">\(x = x_i\)</span>-аас бусад бүх газар тэг, <span class="math inline">\(x = x_i\)</span> дээр 1-тэй тэнцүү Дирак-ийн дельта функц.</p>
-<p><em>Дэд мужийн аргад</em> завсрыг үл мэдэгдэх коэффициентийн тоотой тэнцүү тооны сегмент буюу “дэд муж”-д хуваана. Дараа нь коэффициентүүдийг дэд муж бүрт үлдэгдлийн дундаж утга тэг болтол тохируулна. Иймд дэд муж бүрийн хувьд жингийн функц 1-тэй тэнцүү бөгөөд (<a href="#eq-31-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.16</span></a>) нь:</p>
+<p><em>Дэд мужийн аргад</em> завсрыг үл мэдэгдэх коэффициентийн тоотой тэнцүү тооны сегмент буюу “дэд муж”-д хуваана. Дараа нь коэффициентүүдийг дэд муж бүрт үлдэгдлийн дундаж утга тэг болтол тохируулна. Иймд дэд муж бүрийн хувьд жингийн функц 1-тэй тэнцүү бөгөөд (<a href="#eq-31-16" class="quarto-xref"><span>31.16</span></a>) нь:</p>
 <p><span class="math display">\[
 \int_{x_{i-1}}^{x_i}R\,dx = 0 \qquad i = 1, 2, \ldots, n
 \]</span></p>
@@ -1104,7 +1102,7 @@ W_i = \delta(x - x_i) \qquad i = 1, 2, \ldots, n
 <p><span class="math display">\[
 W_i = \frac{\partial R}{\partial a_i}
 \]</span></p>
-<p>бөгөөд үүнийг (<a href="#eq-31-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.16</span></a>)-д орлуулбал:</p>
+<p>бөгөөд үүнийг (<a href="#eq-31-16" class="quarto-xref"><span>31.16</span></a>)-д орлуулбал:</p>
 <p><span class="math display">\[
 \int_D R\frac{\partial R}{\partial a_i}\,dD = 0 \qquad i = 1, 2, \ldots, n
 \]</span></p>
@@ -1115,16 +1113,16 @@ W_i = \frac{\partial R}{\partial a_i}
 <p>гарна. Энэ томьёолол нь 17-р бүлгийнхтэй харьцуулахад регрессийн тасралтгүй хэлбэр болохыг харуулна.</p>
 <p><em>Галеркины арга</em> нь интерполяцийн функц <span class="math inline">\(N_i\)</span>-ийг жингийн функц болгон хэрэглэнэ. Эдгээр функцийн нийлбэр элемент доторх аль ч байрлалд ямагт 1-тэй тэнцүү байдгийг санаарай. Олон бодлогын нөхцөлд Галеркины арга нь вариацын аргаар гарах үр дүнтэй ижил үр дүн өгдөг. Иймд энэ нь төгсгөлөг элементийн шинжилгээнд хамгийн түгээмэл хэрэглэгддэг ЖҮА-ийн хувилбар юм.</p>
 <hr>
-<p>Энэ цэгт (<a href="#eq-31-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.17</span></a>)-ыг хялбарчилж, тооцоолохын тулд хэд хэдэн математик боловсруулалт хийнэ. Хамгийн чухал нь зүүн талыг <em>хэсэгчлэн интегралчлалаар</em> хялбарчлах явдал юм. Математик анализаас хэсэгчлэн интегралчлалыг ерөнхийд нь дараах байдлаар илэрхийлж болохыг санаарай:</p>
+<p>Энэ цэгт (<a href="#eq-31-17" class="quarto-xref"><span>31.17</span></a>)-ыг хялбарчилж, тооцоолохын тулд хэд хэдэн математик боловсруулалт хийнэ. Хамгийн чухал нь зүүн талыг <em>хэсэгчлэн интегралчлалаар</em> хялбарчлах явдал юм. Математик анализаас хэсэгчлэн интегралчлалыг ерөнхийд нь дараах байдлаар илэрхийлж болохыг санаарай:</p>
 <p><span class="math display">\[
 \int_a^b u\,dv = uv\Big|_a^b - \int_a^b v\,du
 \]</span></p>
-<p>Хэрэв <span class="math inline">\(u\)</span> ба <span class="math inline">\(v\)</span>-г зөв сонговол баруун талын шинэ интеграл нь зүүн талын анхны интегралаас тооцоолоход хялбар болно. (<a href="#eq-31-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.17</span></a>)-ын зүүн талын гишүүний хувьд <span class="math inline">\(N_i(x)\)</span>-ийг <span class="math inline">\(u\)</span>, <span class="math inline">\((d^2\tilde{T}/dx^2)\,dx\)</span>-ийг <span class="math inline">\(dv\)</span> болгон сонгож хийж болно:</p>
+<p>Хэрэв <span class="math inline">\(u\)</span> ба <span class="math inline">\(v\)</span>-г зөв сонговол баруун талын шинэ интеграл нь зүүн талын анхны интегралаас тооцоолоход хялбар болно. (<a href="#eq-31-17" class="quarto-xref"><span>31.17</span></a>)-ын зүүн талын гишүүний хувьд <span class="math inline">\(N_i(x)\)</span>-ийг <span class="math inline">\(u\)</span>, <span class="math inline">\((d^2\tilde{T}/dx^2)\,dx\)</span>-ийг <span class="math inline">\(dv\)</span> болгон сонгож хийж болно:</p>
 <p><span id="eq-31-18"><span class="math display">\[
 \int_{x_1}^{x_2}N_i(x)\frac{d^2\tilde{T}}{dx^2}\,dx = N_i(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} - \int_{x_1}^{x_2}\frac{d\tilde{T}}{dx}\frac{dN_i}{dx}\,dx \qquad i = 1, 2
 \tag{31.18}\]</span></span></p>
 <p>Иймд бид томьёололын хамгийн өндөр эрэмбийн гишүүнийг хоёрдугаар эрэмбээс нэгдүгээр эрэмбийн уламжлал болгон бууруулах чухал алхам хийв.</p>
-<p>Дараа нь (<a href="#eq-31-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.18</span></a>)-д үүсгэсэн тус тусын гишүүдийг тооцоолж болно. <span class="math inline">\(i = 1\)</span> үед (<a href="#eq-31-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.18</span></a>)-ын баруун талын эхний гишүүнийг дараах байдлаар тооцоолж болно:</p>
+<p>Дараа нь (<a href="#eq-31-18" class="quarto-xref"><span>31.18</span></a>)-д үүсгэсэн тус тусын гишүүдийг тооцоолж болно. <span class="math inline">\(i = 1\)</span> үед (<a href="#eq-31-18" class="quarto-xref"><span>31.18</span></a>)-ын баруун талын эхний гишүүнийг дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
 N_1(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = N_1(x_2)\frac{d\tilde{T}(x_2)}{dx} - N_1(x_1)\frac{d\tilde{T}(x_1)}{dx}
 \]</span></p>
@@ -1136,8 +1134,8 @@ N_1(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = -\frac{d\tilde{T}(x_1)}{dx}
 <p><span id="eq-31-20"><span class="math display">\[
 N_2(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = \frac{d\tilde{T}(x_2)}{dx}
 \tag{31.20}\]</span></span></p>
-<p>Иймд (<a href="#eq-31-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.18</span></a>)-ын баруун талын эхний гишүүн нь элементийн төгсгөл дэх <em>байгалийн хилийн нөхцөлийг</em> илэрхийлнэ.</p>
-<p>Одоо цааш үргэлжлүүлэхийн өмнө үр дүнгээ анхны тэгшитгэлд буцаан орлуулж нэгтгэе. (<a href="#eq-31-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.18</span></a>)-аас (<a href="#eq-31-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.20</span></a>)-ыг (<a href="#eq-31-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.17</span></a>)-д орлуулж, дахин зохион байгуулбал <span class="math inline">\(i = 1\)</span> үед:</p>
+<p>Иймд (<a href="#eq-31-18" class="quarto-xref"><span>31.18</span></a>)-ын баруун талын эхний гишүүн нь элементийн төгсгөл дэх <em>байгалийн хилийн нөхцөлийг</em> илэрхийлнэ.</p>
+<p>Одоо цааш үргэлжлүүлэхийн өмнө үр дүнгээ анхны тэгшитгэлд буцаан орлуулж нэгтгэе. (<a href="#eq-31-18" class="quarto-xref"><span>31.18</span></a>)-аас (<a href="#eq-31-20" class="quarto-xref"><span>31.20</span></a>)-ыг (<a href="#eq-31-17" class="quarto-xref"><span>31.17</span></a>)-д орлуулж, дахин зохион байгуулбал <span class="math inline">\(i = 1\)</span> үед:</p>
 <p><span id="eq-31-21"><span class="math display">\[
 \int_{x_1}^{x_2}\frac{d\tilde{T}}{dx}\frac{dN_1}{dx}\,dx = -\frac{d\tilde{T}(x_1)}{dx} + \int_{x_1}^{x_2}f(x)N_1(x)\,dx
 \tag{31.21}\]</span></span></p>
@@ -1151,34 +1149,34 @@ N_2(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = \frac{d\tilde{T}(x_2)}{dx}
 <p><span id="eq-31-23"><span class="math display">\[
 \int_{x_1}^{x_2}\frac{d\tilde{T}}{dx}\frac{dN_1}{dx}\,dx
 \tag{31.23}\]</span></span></p>
-<p>31.1.2-оос шугаман хэлбэрийн функц нь дифференциалчлах, интегралчлахыг хялбар болгодгийг санаарай. (<a href="#eq-31-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.6</span></a>) ба (<a href="#eq-31-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.7</span></a>)-ыг (<a href="#eq-31-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.23</span></a>)-д орлуулбал:</p>
+<p>31.1.2-оос шугаман хэлбэрийн функц нь дифференциалчлах, интегралчлахыг хялбар болгодгийг санаарай. (<a href="#eq-31-6" class="quarto-xref"><span>31.6</span></a>) ба (<a href="#eq-31-7" class="quarto-xref"><span>31.7</span></a>)-ыг (<a href="#eq-31-23" class="quarto-xref"><span>31.23</span></a>)-д орлуулбал:</p>
 <p><span id="eq-31-24"><span class="math display">\[
 \int_{x_1}^{x_2}\frac{T_1 - T_2}{(x_2 - x_1)^2}\,dx = \frac{1}{x_2 - x_1}\left(T_1 - T_2\right)
 \tag{31.24}\]</span></span></p>
-<p><span class="math inline">\(i = 2\)</span> үед <a href="#eq-31-22" class="quarto-xref">(&nbsp;<span>31.22</span></a> үүнтэй адил орлуулалтаар:</p>
+<p><span class="math inline">\(i = 2\)</span> үед (<a href="#eq-31-22" class="quarto-xref"><span>31.22</span></a>) үүнтэй адил орлуулалтаар:</p>
 <p><span id="eq-31-25"><span class="math display">\[
 \int_{x_1}^{x_2}\frac{-T_1 + T_2}{(x_2 - x_1)^2}\,dx = \frac{1}{x_2 - x_1}\left(-T_1 + T_2\right)
 \tag{31.25}\]</span></span></p>
-<p>гарна. (<a href="#eq-31-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.14</span></a>)-тэй харьцуулахад эдгээр нь шууд аргаар Фурьегийн хуулийг ашиглан гаргасан хамаарлуудтай төстэй байна. (<a href="#eq-31-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.24</span></a>) ба (<a href="#eq-31-25" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.25</span></a>)-ыг матриц хэлбэрээр дахин илэрхийлбэл үүнийг бүр ч тодорхой болгож болно:</p>
+<p>гарна. (<a href="#eq-31-14" class="quarto-xref"><span>31.14</span></a>)-тэй харьцуулахад эдгээр нь шууд аргаар Фурьегийн хуулийг ашиглан гаргасан хамаарлуудтай төстэй байна. (<a href="#eq-31-24" class="quarto-xref"><span>31.24</span></a>) ба (<a href="#eq-31-25" class="quarto-xref"><span>31.25</span></a>)-ыг матриц хэлбэрээр дахин илэрхийлбэл үүнийг бүр ч тодорхой болгож болно:</p>
 <p><span class="math display">\[
 \frac{1}{x_2 - x_1}\begin{bmatrix} 1 &amp; -1\\ -1 &amp; 1 \end{bmatrix}\begin{Bmatrix} T_1\\ T_2 \end{Bmatrix}
 \]</span></p>
-<p>Энэ үр дүнг (<a href="#eq-31-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.21</span></a>) ба (<a href="#eq-31-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.22</span></a>)-д орлуулж, үр дүнг матриц хэлбэрээр илэрхийлбэл элементийн тэгшитгэлийн эцсийн хувилбар гарна:</p>
+<p>Энэ үр дүнг (<a href="#eq-31-21" class="quarto-xref"><span>31.21</span></a>) ба (<a href="#eq-31-22" class="quarto-xref"><span>31.22</span></a>)-д орлуулж, үр дүнг матриц хэлбэрээр илэрхийлбэл элементийн тэгшитгэлийн эцсийн хувилбар гарна:</p>
 <p><span id="eq-31-26"><span class="math display">\[
 \underbrace{\frac{1}{x_2 - x_1}\begin{bmatrix} 1 &amp; -1\\ -1 &amp; 1 \end{bmatrix}}_{\text{Элементийн хөшүүнгийн матриц}}\begin{Bmatrix} T_1\\ T_2 \end{Bmatrix} = \underbrace{\begin{Bmatrix} -\dfrac{dT(x_1)}{dx}\\[2mm] \dfrac{dT(x_2)}{dx} \end{Bmatrix}}_{\text{Хилийн нөхцөл}} + \underbrace{\begin{Bmatrix} \displaystyle\int_{x_1}^{x_2}f(x)N_1(x)\,dx\\[2mm] \displaystyle\int_{x_1}^{x_2}f(x)N_2(x)\,dx \end{Bmatrix}}_{\text{Гадны нөлөө}}
 \tag{31.26}\]</span></span></p>
 <p>Шууд ба жигнэсэн үлдэгдлийн аргаас гадна элементийн тэгшитгэлийг вариацын тооцооллоор гаргаж болохыг анхаар, жишээлбэл, <span class="citation" data-cites="allaire1985">(<a href="biblio.html#ref-allaire1985" role="doc-biblioref">Allaire 1985</a>)</span>-ыг үз. Одоогийн тохиолдолд энэ арга дээр гаргасан тэгшитгэлүүдтэй ижил тэгшитгэл өгнө.</p>
 <div id="exm-31-2" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 31.2 (Халсан савааны элементийн тэгшитгэл)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 10 см урттай саваанд зориулан (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-аар элементийн тэгшитгэлийг гарга. Хилийн нөхцөл <span class="math inline">\(T(0, t) = 40\)</span> ба <span class="math inline">\(T(10, t) = 200\)</span>, жигд дулааны эх үүсвэр <span class="math inline">\(f(x) = 10\)</span>. Урт нь 2.5 см тэнцүү хэмжээтэй дөрвөн элемент ашигла.</p>
-<p><strong>Бодолт.</strong> (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-ын эхний мөр дэх дулааны эх үүсвэрийн гишүүнийг (1)-ыг орлуулж интегралчилбал тооцоолж болно:</p>
+<p><span class="theorem-title"><strong>Жишээ 31.2 (Халсан савааны элементийн тэгшитгэл)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 10 см урттай саваанд зориулан (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-аар элементийн тэгшитгэлийг гарга. Хилийн нөхцөл <span class="math inline">\(T(0, t) = 40\)</span> ба <span class="math inline">\(T(10, t) = 200\)</span>, жигд дулааны эх үүсвэр <span class="math inline">\(f(x) = 10\)</span>. Урт нь 2.5 см тэнцүү хэмжээтэй дөрвөн элемент ашигла.</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-ын эхний мөр дэх дулааны эх үүсвэрийн гишүүнийг (<a href="#eq-31-3" class="quarto-xref"><span>31.3</span></a>)-ыг орлуулж интегралчилбал тооцоолж болно:</p>
 <p><span class="math display">\[
 \int_0^{2.5}10\frac{2.5 - x}{2.5}\,dx = 12.5
 \]</span></p>
-<p>Үүнтэй адил (<a href="#eq-31-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.4</span></a>)-ыг (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-ын хоёр дахь мөрийн дулааны эх үүсвэрийн гишүүнд орлуулж интегралчилбал:</p>
+<p>Үүнтэй адил (<a href="#eq-31-4" class="quarto-xref"><span>31.4</span></a>)-ыг (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-ын хоёр дахь мөрийн дулааны эх үүсвэрийн гишүүнд орлуулж интегралчилбал:</p>
 <p><span class="math display">\[
 \int_0^{2.5}10\frac{x - 0}{2.5}\,dx = 12.5
 \]</span></p>
-<p>Эдгээр үр дүнг бусад параметрийн утгуудын хамт (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-д орлуулбал:</p>
+<p>Эдгээр үр дүнг бусад параметрийн утгуудын хамт (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-д орлуулбал:</p>
 <p><span class="math display">\[
 0.4T_1 - 0.4T_2 = -\frac{dT}{dx}(x_1) + 12.5
 \]</span></p>
@@ -1251,14 +1249,14 @@ N_2(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = \frac{d\tilde{T}(x_2)}{dx}
 </div>
 </figure>
 </div>
-<p>Топологийг тодорхойлсны дараа элементийн тэгшитгэл (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-ыг глобал координат ашиглан элемент бүрт бичиж болно. Дараа нь тэднийг нэг нэгээр нэмж нийт системийн матрицыг угсарна (энэ процессыг 32.4-т цаашид судална). Процессыг <a href="#fig-31-7" class="quarto-xref">Зураг&nbsp;<span>31.7</span></a><span></span>-д үзүүлэв.</p>
+<p>Топологийг тодорхойлсны дараа элементийн тэгшитгэл (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-ыг глобал координат ашиглан элемент бүрт бичиж болно. Дараа нь тэднийг нэг нэгээр нэмж нийт системийн матрицыг угсарна (энэ процессыг 32.4-т цаашид судална). Процессыг <a href="#fig-31-7" class="quarto-xref">Зураг&nbsp;<span>31.7</span></a><span></span>-д үзүүлэв.</p>
 <div id="fig-31-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-31-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-31-7.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-31-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;31.7: Нийт системийн тэгшитгэлийн угсралт. (a) Элемент 1-ийн тэгшитгэл (5 × 5 матрицын зүүн дээд хэсэгт): <span class="math inline">\(0.4T_1 - 0.4T_2 = -dT(x_1)/dx + 12.5\)</span>, <span class="math inline">\(-0.4T_1 + 0.4T_2 = dT(x_2)/dx + 12.5\)</span>. (b) Элемент 2-ыг нэмсний дараа: хоёр дахь зангилааны мөрийн диагональ нь <span class="math inline">\(0.4 + 0.4 = 0.8\)</span>, баруун тал <span class="math inline">\(12.5 + 12.5 = 25\)</span> (дотоод хилийн нөхцөл хасагдана). (c) Элемент 3-ыг нэмсний дараа: гурав дахь зангилааны диагональ 0.8, баруун тал 25. (d) Элемент 4-ийг нэмсний дараа: дөрөв дэх зангилааны диагональ 0.8, баруун тал 25. (e) Эцсийн угсралт — доорх (<a href="#eq-31-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.27</span></a>)-ийн өмнөх матриц.
+Зураг&nbsp;31.7: Нийт системийн тэгшитгэлийн угсралт. (a) Элемент 1-ийн тэгшитгэл (5 × 5 матрицын зүүн дээд хэсэгт): <span class="math inline">\(0.4T_1 - 0.4T_2 = -dT(x_1)/dx + 12.5\)</span>, <span class="math inline">\(-0.4T_1 + 0.4T_2 = dT(x_2)/dx + 12.5\)</span>. (b) Элемент 2-ыг нэмсний дараа: хоёр дахь зангилааны мөрийн диагональ нь <span class="math inline">\(0.4 + 0.4 = 0.8\)</span>, баруун тал <span class="math inline">\(12.5 + 12.5 = 25\)</span> (дотоод хилийн нөхцөл хасагдана). (c) Элемент 3-ыг нэмсний дараа: гурав дахь зангилааны диагональ 0.8, баруун тал 25. (d) Элемент 4-ийг нэмсний дараа: дөрөв дэх зангилааны диагональ 0.8, баруун тал 25. (e) Эцсийн угсралт — доорх (<a href="#eq-31-27" class="quarto-xref"><span>31.27</span></a>)-ийн өмнөх матриц.
 </figcaption>
 </figure>
 </div>
@@ -1293,7 +1291,7 @@ N_2(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = \frac{d\tilde{T}(x_2)}{dx}
 </section>
 <section id="sec-31-2-5" class="level3" data-number="31.2.5">
 <h3 data-number="31.2.5" class="anchored" data-anchor-id="sec-31-2-5"><span class="header-section-number">31.2.5</span> Шийд</h3>
-<p>(<a href="#eq-31-27" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.27</span></a>)-ыг бодвол:</p>
+<p>(<a href="#eq-31-27" class="quarto-xref"><span>31.27</span></a>)-ыг бодвол:</p>
 <p><span class="math display">\[
 \frac{dT}{dx}(x_1) = 66 \qquad T_2 = 173.75 \qquad T_3 = 245 \qquad T_4 = 253.75 \qquad \frac{dT}{dx}(x_5) = -34
 \]</span></p>
@@ -1332,7 +1330,7 @@ N_2(x)\frac{d\tilde{T}}{dx}\bigg|_{x_1}^{x_2} = \frac{d\tilde{T}(x_2)}{dx}
 </section>
 <section id="sec-31-3-2" class="level3" data-number="31.3.2">
 <h3 data-number="31.3.2" class="anchored" data-anchor-id="sec-31-3-2"><span class="header-section-number">31.3.2</span> Элементийн тэгшитгэл</h3>
-<p>Нэг хэмжээст тохиолдлын адил дараагийн алхам нь элементийн шийдийг ойролцоолох тэгшитгэл боловсруулах явдал юм. Гурвалжин элементийн хувьд хамгийн энгийн арга нь шугаман олон гишүүнт <a href="#eq-31-1" class="quarto-xref">(&nbsp;<span>31.1</span></a> юм:</p>
+<p>Нэг хэмжээст тохиолдлын адил дараагийн алхам нь элементийн шийдийг ойролцоолох тэгшитгэл боловсруулах явдал юм. Гурвалжин элементийн хувьд хамгийн энгийн арга нь шугаман олон гишүүнт (<a href="#eq-31-1" class="quarto-xref"><span>31.1</span></a>)-тэй харьцуул юм:</p>
 <p><span id="eq-31-28"><span class="math display">\[
 u(x, y) = a_0 + a_{1,1}x + a_{1,2}y
 \tag{31.28}\]</span></span></p>
@@ -1369,7 +1367,7 @@ a_{1,2} = \frac{1}{2A_e}\left[u_1(x_3 - x_2) + u_2(x_1 - x_3) + u_3(x_2 - x_1)\r
 <p><span class="math display">\[
 A_e = \frac{1}{2}\left[(x_2y_3 - x_3y_2) + (x_3y_1 - x_1y_3) + (x_1y_2 - x_2y_1)\right]
 \]</span></p>
-<p>(<a href="#eq-31-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.29</span></a>)-өөс (<a href="#eq-31-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.31</span></a>)-ийг (<a href="#eq-31-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.28</span></a>)-д орлуулж, гишүүдийг бүлэглэвэл үр дүнг дараах байдлаар илэрхийлж болно:</p>
+<p>(<a href="#eq-31-29" class="quarto-xref"><span>31.29</span></a>)-өөс (<a href="#eq-31-31" class="quarto-xref"><span>31.31</span></a>)-ийг (<a href="#eq-31-28" class="quarto-xref"><span>31.28</span></a>)-д орлуулж, гишүүдийг бүлэглэвэл үр дүнг дараах байдлаар илэрхийлж болно:</p>
 <p><span id="eq-31-32"><span class="math display">\[
 u = N_1u_1 + N_2u_2 + N_3u_3
 \tag{31.32}\]</span></span></p>
@@ -1381,9 +1379,7 @@ N_2 &amp;= \frac{1}{2A_e}\left[(x_3y_1 - x_1y_3) + (y_3 - y_1)x + (x_1 - x_3)y\r
 N_3 &amp;= \frac{1}{2A_e}\left[(x_1y_2 - x_2y_1) + (y_1 - y_2)x + (x_2 - x_1)y\right]
 \end{aligned}
 \]</span></p>
-<ol start="2" class="example" type="1">
-<li>нь элементийн зангилаа дахь утгад үндэслэн элементийн завсрын утгыг таамаглах боломж олгоно. <a href="#fig-31-10" class="quarto-xref">Зураг&nbsp;<span>31.10</span></a><span></span>-д хэлбэрийн функцийг харгалзах интерполяцийн функцүүдийн хамт үзүүлэв. Интерполяцийн функцүүдийн нийлбэр ямагт 1-тэй тэнцүү байгааг анхаар.</li>
-</ol>
+<p>(<a href="#eq-31-32" class="quarto-xref"><span>31.32</span></a>) нь элементийн зангилаа дахь утгад үндэслэн элементийн завсрын утгыг таамаглах боломж олгоно. <a href="#fig-31-10" class="quarto-xref">Зураг&nbsp;<span>31.10</span></a><span></span>-д хэлбэрийн функцийг харгалзах интерполяцийн функцүүдийн хамт үзүүлэв. Интерполяцийн функцүүдийн нийлбэр ямагт 1-тэй тэнцүү байгааг анхаар.</p>
 <div id="fig-31-10" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-31-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1394,7 +1390,7 @@ N_3 &amp;= \frac{1}{2A_e}\left[(x_1y_2 - x_2y_1) + (y_1 - y_2)x + (x_2 - x_1)y\r
 </figcaption>
 </figure>
 </div>
-<p>Нэг хэмжээст тохиолдлын адил үндсэн ХДТ ба ойролцоолох функцэд тулгуурлан элементийн тэгшитгэлийг гаргах хэд хэдэн арга бий. Гарах тэгшитгэлүүд (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-аас нэлээд төвөгтэй. Гэхдээ ойролцоолох функцүүд нь ихэвчлэн (<a href="#eq-31-28" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.28</span></a>) шиг доод эрэмбийн олон гишүүнт байдаг тул элементийн эцсийн матрицын гишүүд доод эрэмбийн олон гишүүнт ба тогтмолуудаас бүрдэнэ.</p>
+<p>Нэг хэмжээст тохиолдлын адил үндсэн ХДТ ба ойролцоолох функцэд тулгуурлан элементийн тэгшитгэлийг гаргах хэд хэдэн арга бий. Гарах тэгшитгэлүүд (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-аас нэлээд төвөгтэй. Гэхдээ ойролцоолох функцүүд нь ихэвчлэн (<a href="#eq-31-28" class="quarto-xref"><span>31.28</span></a>) шиг доод эрэмбийн олон гишүүнт байдаг тул элементийн эцсийн матрицын гишүүд доод эрэмбийн олон гишүүнт ба тогтмолуудаас бүрдэнэ.</p>
 </section>
 <section id="sec-31-3-3" class="level3" data-number="31.3.3">
 <h3 data-number="31.3.3" class="anchored" data-anchor-id="sec-31-3-3"><span class="header-section-number">31.3.3</span> Хилийн нөхцөл ба угсралт</h3>
@@ -1442,7 +1438,7 @@ N_3 &amp;= \frac{1}{2A_e}\left[(x_1y_2 - x_2y_1) + (y_1 - y_2)x + (x_2 - x_1)y\r
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-31-13" class="quarto-xref">Зураг&nbsp;<span>31.13</span></a> (b)-д үзүүлснээр Дирихлегийн хилийн нөхцөлийг нүднүүдийн блокийн периметрт эхлээд оруулж болно. Либманы аргын томьёог дотоод нүднүүдийн нэгэнд (<a href="#fig-31-13" class="quarto-xref">Зураг&nbsp;<span>31.13</span></a> (b)-ийн B2 нүд шиг) (<a href="29.html#eq-29-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>29.11</span></a>)-ийг бичиж хэрэгжүүлж болно. Иймд нүдний утгыг түүний зэргэлдээ нүднүүдийн функцээр тооцоолж болно. Дараа нь нүдийг бусад дотоод нүдэнд хуулна. Excel-ийн хуулах командын харьцангуй шинж чанараас болж бусад бүх нүд зэргэлдээ нүднүүдээсээ зөв хамаарна.</p>
+<p><a href="#fig-31-13" class="quarto-xref">Зураг&nbsp;<span>31.13</span></a> (b)-д үзүүлснээр Дирихлегийн хилийн нөхцөлийг нүднүүдийн блокийн периметрт эхлээд оруулж болно. Либманы аргын томьёог дотоод нүднүүдийн нэгэнд (<a href="#fig-31-13" class="quarto-xref">Зураг&nbsp;<span>31.13</span></a> (b)-ийн B2 нүд шиг) (<a href="29.html#eq-29-11" class="quarto-xref"><span>29.11</span></a>)-ийг бичиж хэрэгжүүлж болно. Иймд нүдний утгыг түүний зэргэлдээ нүднүүдийн функцээр тооцоолж болно. Дараа нь нүдийг бусад дотоод нүдэнд хуулна. Excel-ийн хуулах командын харьцангуй шинж чанараас болж бусад бүх нүд зэргэлдээ нүднүүдээсээ зөв хамаарна.</p>
 <p>Томьёог хуулсны дараа “Cannot resolve circular references” гэсэн алдааны мэдэгдэл гарах магадлалтай. Үүнийг File, Options-ыг сонгож Formulas ангилал дээр дарж засаж болно. Дараа нь Calculation options хэсэгт очиж Iterative calculation (давталтат тооцоолол) шалгах нүдийг идэвхжүүл. Ингэснээр хүснэгт дахин тооцоолж (өгөгдмөл нь 100 давталт) Либманы аргыг давталтаар бодох боломжтой болно. Энэ болсны дараа хариу өөрчлөгдөхөө болих хүртэл F9 товчийг дарж хүснэгтийг гараар дахин тооцоол. Энэ нь шийд нийлсэн гэсэн үг.</p>
 <p>Бодлогыг бодсоны дараа Excel-ийн график хэрэгслээр үр дүнг дүрслэн харуулж болно. Жишээг <a href="#fig-31-14" class="quarto-xref">Зураг&nbsp;<span>31.14</span></a> (a)-д үзүүлэв. Энэ тохиолдолд бид:</p>
 <ul>
@@ -1475,7 +1471,7 @@ N_3 &amp;= \frac{1}{2A_e}\left[(x_1y_2 - x_2y_1) + (y_1 - y_2)x + (x_2 - x_1)y\r
 <p>Эцэст нь график байгуулахад цуваа командыг хэрэглэж болно. <code>contour</code> команд өгөгдлийн контурын график байгуулна. <code>clabel</code> команд графикт контурын шошго нэмнэ. Эцэст нь <code>quiver</code> градиентийн өгөгдлийг сум хэлбэрээр графикт нэмнэ:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span><span class="va">cs</span><span class="op">=</span><span class="va">contour</span>(<span class="va">plate</span>)<span class="op">;</span><span class="va">clabel</span>(<span class="va">cs</span>)<span class="op">;</span><span class="va">hold</span> <span class="va">on</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span><span class="va">quiver</span>(<span class="op">-</span><span class="va">px</span><span class="op">,-</span><span class="va">py</span>)<span class="op">;</span><span class="va">hold</span> <span class="va">off</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Фурьегийн хуулийн <a href="29.html#eq-29-4" class="quarto-xref">(&nbsp;<span>29.4</span></a> сөрөг тэмдгээс болж сөрөг тэмдэг нэмсэнийг анхаар. <a href="#fig-31-15" class="quarto-xref">Зураг&nbsp;<span>31.15</span></a><span></span>-д үзүүлснээр гарсан график шийдийн маш сайн дүрслэл болно.</p>
+<p>Фурьегийн хуулийн (<a href="29.html#eq-29-4" class="quarto-xref"><span>29.4</span></a>) сөрөг тэмдгээс болж сөрөг тэмдэг нэмсэнийг анхаар. <a href="#fig-31-15" class="quarto-xref">Зураг&nbsp;<span>31.15</span></a><span></span>-д үзүүлснээр гарсан график шийдийн маш сайн дүрслэл болно.</p>
 <div id="fig-31-15" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-31-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1510,7 +1506,7 @@ N_3 &amp;= \frac{1}{2A_e}\left[(x_1y_2 - x_2y_1) + (y_1 - y_2)x + (x_2 - x_1)y\r
 <p><strong>31.1</strong> Жишээ 31.1-ийг давт, гэхдээ <span class="math inline">\(T(0, t) = 75\)</span> ба <span class="math inline">\(T(10, t) = 150\)</span>, жигд дулааны эх үүсвэр 15 байх тохиолдолд.</p>
 <p><strong>31.2</strong> Жишээ 31.2-ыг давт, гэхдээ хилийн нөхцөл <span class="math inline">\(T(0, t) = 75\)</span> ба <span class="math inline">\(T(10, t) = 150\)</span>, дулааны эх үүсвэр 15 байх тохиолдолд.</p>
 <p><strong>31.3</strong> 31.2-р бодлогын үр дүнг ашиглан төгсгөлөг элементийн аргаар бүх савааны температурын тархалтыг тооцоол.</p>
-<p><strong>31.4</strong> 30.7-р бодлогод тайлбарласан конвекц–диффузын тэгшитгэлийн тогтвортой төлөвийн хувилбарт зориулан Галеркины аргаар элементийн тэгшитгэл боловсруул. Гарсан үр дүнг (<a href="#eq-31-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>31.26</span></a>)-ийн хэлбэрээр илэрхийл, ингэснээр гишүүн бүр физик утгатай болно.</p>
+<p><strong>31.4</strong> 30.7-р бодлогод тайлбарласан конвекц–диффузын тэгшитгэлийн тогтвортой төлөвийн хувилбарт зориулан Галеркины аргаар элементийн тэгшитгэл боловсруул. Гарсан үр дүнг (<a href="#eq-31-26" class="quarto-xref"><span>31.26</span></a>)-ийн хэлбэрээр илэрхийл, ингэснээр гишүүн бүр физик утгатай болно.</p>
 <p><strong>31.5</strong> Механикт тохиолддог Пуассоны тэгшитгэлийн нэг хувилбар нь тархсан ачаа <span class="math inline">\(P(x)\)</span>-тэй дам нуруу (bar)-ны босоо хазайлтын дараах загвар юм:</p>
 <p><span class="math display">\[
 A_cE\frac{\partial^2 u}{\partial x^2} = P(x)
@@ -1559,7 +1555,7 @@ T\big|_{x=0} = 100\ {}^\circ\text{C} \qquad T\big|_{x=50} = 50\ {}^\circ\text{C}
 <p><img src="images/fig-p31-12.png" class="img-fluid"></p>
 <p><strong>Зураг P31.12.</strong> Нарийссан саваа: <span class="math inline">\(kA = 100\)</span> ба <span class="math inline">\(kA = 50\)</span> Вт·м/°C, <span class="math inline">\(f(x) = 30\)</span> Вт/см, урт 50 см; <span class="math inline">\(x = 0\)</span> дээр <span class="math inline">\(T = 100\)</span> °C, <span class="math inline">\(x = 50\)</span> дээр <span class="math inline">\(T = 50\)</span> °C.</p>
 </div>
-<p><strong>31.13</strong> <a href="#pfig-29-18">Зураг P29.18</a>-д үзүүлсэн L хэлбэрийн хавтангийн температурын тархалтыг программын багц ашиглан бод. Үр дүнгээ урсгалын сумтай контурын график хэлбэрээр үзүүл.</p>
+<p><strong>31.13</strong> <a href="./29.html#pfig-29-18">Зураг P29.18</a>-д үзүүлсэн L хэлбэрийн хавтангийн температурын тархалтыг программын багц ашиглан бод. Үр дүнгээ урсгалын сумтай контурын график хэлбэрээр үзүүл.</p>
 <p><strong>31.14</strong> <a href="#pfig-31-14">Зураг P31.14</a>-д дүрслэгдсэн хавтангийн температурын тархалт ба дулааны урсгалыг Excel эсвэл MATLAB зэрэг программын багц ашиглан тодорхойл. Хавтан 60 × 60 × 1 см хэмжээтэй, хөнгөн цагаанаар хийгдсэн [<span class="math inline">\(k' = 0.49\)</span> кал/(с·см·°C)] бөгөөд дундаж зангилаанд 10 кал/с дулаан оруулна.</p>
 <div id="pfig-31-14" class="prob-figure">
 <p><img src="images/fig-p31-14.png" class="img-fluid"></p>
