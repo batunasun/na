@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8&nbsp; Тэгшитгэлийн язгуур олох инженерийн жишээнүүд – Инженерүүдэд зориулсан тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./7.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./8.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Инженерүүдэд зориулсан тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-8-1" id="toc-sec-8-1" class="nav-link active" data-scroll-target="#sec-8-1"><span class="header-section-number">8.1</span> Идеал ба бодит хийн хуулиуд (химийн болон биоинженерчлэл)</a></li>
+  <li><a href="#sec-8-2" id="toc-sec-8-2" class="nav-link" data-scroll-target="#sec-8-2"><span class="header-section-number">8.2</span> Хүлэмжийн хий ба борооны ус (барилга, хүрээлэн буй орчны инженерчлэл)</a></li>
+  <li><a href="#sec-8-3" id="toc-sec-8-3" class="nav-link" data-scroll-target="#sec-8-3"><span class="header-section-number">8.3</span> Цахилгаан хэлхээний тооцоо (цахилгааны инженерчлэл)</a></li>
+  <li><a href="#sec-8-4" id="toc-sec-8-4" class="nav-link" data-scroll-target="#sec-8-4"><span class="header-section-number">8.4</span> Хоолойн үрэлт (механик ба нисэх, сансрын инженерчлэл)</a></li>
+  <li><a href="#sec-8-problems" id="toc-sec-8-problems" class="nav-link" data-scroll-target="#sec-8-problems">Бодлогууд</a>
+  <ul class="collapse">
+  <li><a href="#химийн-болон-биоинженерчлэл" id="toc-химийн-болон-биоинженерчлэл" class="nav-link" data-scroll-target="#химийн-болон-биоинженерчлэл">Химийн болон биоинженерчлэл</a></li>
+  <li><a href="#барилга-ба-хүрээлэн-буй-орчны-инженерчлэл" id="toc-барилга-ба-хүрээлэн-буй-орчны-инженерчлэл" class="nav-link" data-scroll-target="#барилга-ба-хүрээлэн-буй-орчны-инженерчлэл">Барилга ба хүрээлэн буй орчны инженерчлэл</a></li>
+  <li><a href="#цахилгааны-инженерчлэл" id="toc-цахилгааны-инженерчлэл" class="nav-link" data-scroll-target="#цахилгааны-инженерчлэл">Цахилгааны инженерчлэл</a></li>
+  <li><a href="#механик-ба-нисэх-сансрын-инженерчлэл" id="toc-механик-ба-нисэх-сансрын-инженерчлэл" class="nav-link" data-scroll-target="#механик-ба-нисэх-сансрын-инженерчлэл">Механик ба нисэх, сансрын инженерчлэл</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch8" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Энэ бүлгийн зорилго бол 5, 6, 7-р бүлэгт судалсан тоон аргуудыг инженерийн бодит бодлогод хэрэглэх явдал юм. Инженерүүдэд аналитик аргаар шийдэх боломжгүй асуудал олонтоо тулгардаг. Тухайлбал, аналитик шийдтэй энгийн математик загвар бодит нөхцөлд тохирохгүй байж болно. Тэгвэл илүү нарийн загвар сонгож, компьютероор тоон шийд олох нь зүйтэй. Заримдаа зураг төслийн тооцоонд нийлмэл тэгшитгэлд далд хэлбэрээр орсон хувьсагчийг олох хэрэг гарна.</p>
+<p>Дараах жишээнүүд ахлах курс болон төгсөлтийн дараах сургалтад түгээмэл тохиолддог. Мэргэжлээрээ ажиллахад ч ийм бодлого шийдвэрлэх болно. Хими, барилга, цахилгаан, механик гэсэн инженерийн дөрвөн үндсэн салбараас сонгосон эдгээр жишээ нь тоон аргуудын аль давуу талыг ямар нөхцөлд илүүд үзэхийг харуулна.</p>
+<p>Химийн инженерчлэлийн эхний жишээнд язгуур олох аргаар бодит нөхцөлийг илүү сайн тусгасан томьёо хэрэглэх боломжтойг үзнэ. Язгуурыг олон дахин бодох үед Ньютон–Рафсоны аргын хурд ямар ач холбогдолтойг ч харуулна.</p>
+<p>Дараагийн гурван бодлого барилга, цахилгаан, механикийн инженерчлэлд хамаарна. 8.2 хэсэгт агаар мандлын нүүрсхүчлийн хий нэмэгдэхэд борооны усны химийн найрлага хэрхэн өөрчлөгдөхийг таллан хуваах аргаар олно. 8.3 хэсэгт трансцендент тэгшитгэлийн язгуурыг цахилгаан хэлхээний тооцоонд ашиглана. Энэ хоёр жишээнд графикийн арга язгуур олох үйл явцыг ойлгоход тустайг харуулна. Эцэст нь 8.4 хэсэгт хоолой дахь урсгалын үрэлтийн коэффициентыг хэд хэдэн тоон аргаар бодно.</p>
+<section id="sec-8-1" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="sec-8-1"><span class="header-section-number">8.1</span> Идеал ба бодит хийн хуулиуд (химийн болон биоинженерчлэл)</h2>
+<p><strong>Үндэслэл.</strong> Идеал хийн хууль</p>
+<p><span id="eq-8-1"><span class="math display">\[
+pV=nRT
+\tag{8.1}\]</span></span></p>
+<p>хэлбэртэй. Энд <span class="math inline">\(p\)</span> нь абсолют даралт, <span class="math inline">\(V\)</span> нь эзлэхүүн, <span class="math inline">\(n\)</span> нь молийн тоо, <span class="math inline">\(R\)</span> нь хийн универсал тогтмол, <span class="math inline">\(T\)</span> нь абсолют температур. Инженер, эрдэмтэд энэ тэгшитгэлийг өргөн хэрэглэдэг ч даралт, температурын хязгаарлагдмал мужид л нарийн үр дүн өгдөг. Мөн зарим хийд бусдаас илүү сайн тохирно.</p>
+<p>Хийн төлөвийг илэрхийлэх өөр нэг тэгшитгэл нь</p>
+<p><span id="eq-8-2"><span class="math display">\[
+\left(p+\frac{a}{v^2}\right)(v-b)=RT
+\tag{8.2}\]</span></span></p>
+<p>бөгөөд үүнийг <em>Ван дер Ваальсын тэгшитгэл</em> гэдэг. Энд <span class="math inline">\(v=V/n\)</span> нь молийн эзлэхүүн, <span class="math inline">\(a,b\)</span> нь хийн төрлөөс хамаарах туршилтын тогтмолууд юм.</p>
+<p>Химийн үйлдвэрийн зураг төсөлд тохирох сав сонгохын тулд нүүрсхүчлийн хий ба хүчилтөрөгчийн молийн эзлэхүүнийг даралт, температурын хэд хэдэн хослолд нарийн үнэлэх шаардлагатай болжээ. Мөн <a href="#eq-8-1" class="quarto-xref"><span>8.1</span></a> ба <a href="#eq-8-2" class="quarto-xref"><span>8.2</span></a> тэгшитгэлээр бодсон утгуудыг харьцуулж, хий тус бүр идеал хийн хуульд хэр нийцэж байгааг судална. Хийн тогтмол <span class="math inline">\(R=0.082054\)</span> л·атм/(моль·К).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Хий</th>
+<th style="text-align: right;"><span class="math inline">\(a\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(b\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Нүүрсхүчлийн хий</td>
+<td style="text-align: right;">3.592</td>
+<td style="text-align: right;">0.04267</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Хүчилтөрөгч</td>
+<td style="text-align: right;">1.360</td>
+<td style="text-align: right;">0.03183</td>
+</tr>
+</tbody>
+</table>
+<p>Тооцооны даралтууд <span class="math inline">\(1\)</span>, <span class="math inline">\(10\)</span>, <span class="math inline">\(100\)</span> атм, температур нь <span class="math inline">\(300\)</span>, <span class="math inline">\(500\)</span>, <span class="math inline">\(700\)</span> К байна.</p>
+<p><strong>Бодолт.</strong> Хоёр хийн молийн эзлэхүүнийг эхлээд <span class="math inline">\(n=1\)</span> гэж авч идеал хийн хуулиар бодно. Жишээлбэл, <span class="math inline">\(p=1\)</span> атм, <span class="math inline">\(T=300\)</span> К үед</p>
+<p><span class="math display">\[
+v=\frac{V}{n}=\frac{RT}{p}=\frac{0.082054(300)}{1}=24.6162\ \text{л/моль}.
+\]</span></p>
+<p>Даралт, температурын бүх хослолд тооцоог давтаж <a href="#tbl-8-1" class="quarto-xref">Хүснэгт&nbsp;<span>8.1</span></a> дээр нэгтгэв.</p>
+<div id="tbl-8-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-8-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;8.1: Молийн эзлэхүүний тооцоо (л/моль).
+</figcaption>
+<div aria-describedby="tbl-8-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(T\)</span> (К)</th>
+<th style="text-align: right;"><span class="math inline">\(p\)</span> (атм)</th>
+<th style="text-align: right;">Идеал хий</th>
+<th style="text-align: right;">Ван дер Ваальс, <span class="math inline">\(\mathrm{CO_2}\)</span></th>
+<th style="text-align: right;">Ван дер Ваальс, <span class="math inline">\(\mathrm{O_2}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">24.6162</td>
+<td style="text-align: right;">24.5126</td>
+<td style="text-align: right;">24.5928</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2.4616</td>
+<td style="text-align: right;">2.3545</td>
+<td style="text-align: right;">2.4384</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0.2462</td>
+<td style="text-align: right;">0.0795</td>
+<td style="text-align: right;">0.2264</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">41.0270</td>
+<td style="text-align: right;">40.9821</td>
+<td style="text-align: right;">41.0259</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4.1027</td>
+<td style="text-align: right;">4.0578</td>
+<td style="text-align: right;">4.1016</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0.4103</td>
+<td style="text-align: right;">0.3663</td>
+<td style="text-align: right;">0.4116</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">57.4378</td>
+<td style="text-align: right;">57.4179</td>
+<td style="text-align: right;">57.4460</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">5.7438</td>
+<td style="text-align: right;">5.7242</td>
+<td style="text-align: right;">5.7521</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0.5744</td>
+<td style="text-align: right;">0.5575</td>
+<td style="text-align: right;">0.5842</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Ван дер Ваальсын тэгшитгэлээс молийн эзлэхүүнийг олохдоо дараах функцэд 5–7-р бүлэгт үзсэн язгуур олох аргуудаас хэрэглэж болно.</p>
+<p><span id="eq-8-3"><span class="math display">\[
+f(v)=\left(p+\frac{a}{v^2}\right)(v-b)-RT
+\tag{8.3}\]</span></span></p>
+<p>Энэ функцийн уламжлал хялбархан олдох тул Ньютон–Рафсоны арга тохиромжтой бөгөөд үр ашигтай.</p>
+<p><span id="eq-8-4"><span class="math display">\[
+f'(v)=p-\frac{a}{v^2}+\frac{2ab}{v^3}
+\tag{8.4}\]</span></span></p>
+<p><a href="6.html#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёог хэрэглэвэл</p>
+<p><span class="math display">\[
+v_{i+1}=v_i-\frac{f(v_i)}{f'(v_i)}.
+\]</span></p>
+<p>Жишээлбэл, <span class="math inline">\(300\)</span> К, <span class="math inline">\(1\)</span> атм нөхцөлд нүүрсхүчлийн хийн молийн эзлэхүүнийг <span class="math inline">\(24.6162\)</span>-оос эхлэн бодоход ердөө хоёр итерацийн дараа <span class="math inline">\(24.5126\)</span> л/моль гарч, <span class="math inline">\(\varepsilon_a&lt;0.001\%\)</span> болов.</p>
+<p><a href="#tbl-8-1" class="quarto-xref">Хүснэгт&nbsp;<span>8.1</span></a> дээр хоёр хийн хувьд бүх хослолын үр дүнг харьцуулжээ. Төлөвийн хоёр тэгшитгэлээр олсон утгуудын зөрүү <span class="math inline">\(p,T\)</span>-ээс хамаарна. Зарим нөхцөлд зөрүү их тул аль тэгшитгэлийг сонгосноос шалтгаалан савны зураг төсөл нэлээд өөр гарна. Энд илүү нийлмэл төлөвийн тэгшитгэлийн <span class="math inline">\(f'(v)\)</span> уламжлалыг хялбархан бодож чадсан учир Ньютон–Рафсоны аргын хурдан нийлэх давуу талыг ашиглав.</p>
+<p>Энэ аргын ач холбогдол олон давтан тооцоо хийхэд бүр тод илэрнэ. Орчин үеийн тоон компьютерын хурдаар нэг язгуур олоход аргуудын үр ашгийн ялгаа бараг анзаарагдахгүй. Энгийн таллан хуваах арга Ньютон–Рафсоны аргаас нэг секундээр удаан байлаа ч ганц тооцоонд төдийлөн нөлөөлөхгүй. Харин сая сая удаа язгуур бодох шаардлагатай бол хурд нь аргыг сонгох шийдвэрлэх хүчин зүйл болж болно.</p>
+<p>Жишээ нь, химийн үйлдвэрлэлийн процессыг компьютероор автоматаар удирдах систем зохион бүтээх даалгавар авсан гэе. Эцсийн бүтээгдэхүүнийг зохих чанартай үйлдвэрлэхийн тулд молийн эзлэхүүнийг бараг тасралтгүй, нарийн тооцох шаардлагатай. Багажууд даралт, температурын агшин зуурын утгыг өгнө. Үйлдвэрлэлд оролцдог олон төрлийн хийн <span class="math inline">\(v\)</span>-г эдгээр хэмжилтээр тодорхойлно.</p>
+<p>Таллан хуваах болон хуурамч байрлалын арга ийм ажилд хэт удаан байж болно. Хоёр анхны утга сонгох шаардлага ч чухал мөчид тооцоог саатуулж мэднэ. Огтлогчийн аргад мөн ийм дутагдал бий.</p>
+<p>Ньютон–Рафсоны аргад ганц анхны утга хангалттай. Процесс эхлэхэд идеал хийн хуулиар түүнийг олно. Хэрэв дараалсан тооцооны хоорондох хугацаа богино, даралт ба температур огцом өөрчлөгдөхгүй бол өмнөх шийд дараагийн тооцоонд сайн анхны утга болно. Ийнхүү нийлэлтэд шаардагддаг язгуурт ойр эхний утга аяндаа бэлэн байх тул ийм бодлогод Ньютон–Рафсоны арга онцгой тохиромжтой.</p>
+</section>
+<section id="sec-8-2" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="sec-8-2"><span class="header-section-number">8.2</span> Хүлэмжийн хий ба борооны ус (барилга, хүрээлэн буй орчны инженерчлэл)</h2>
+<p><strong>Үндэслэл.</strong> Барилгын инженерчлэл нь бүтээц, геотехник, тээвэр, усны нөөц, хүрээлэн буй орчны инженерчлэл зэрэг олон чиглэлийг хамардаг. Сүүлийн чиглэл уламжлал ёсоор бохирдлыг хянах асуудлыг судалж ирсэн. Сүүлийн жилүүдэд хүрээлэн буй орчны инженерүүд химийн инженерүүдийн хамт уур амьсгалын өөрчлөлт зэрэг өргөн хүрээний асуудлыг авч үзэх болжээ.</p>
+<p>Агаар мандал дахь хэд хэдэн хүлэмжийн хийн агууламж номд авч үзсэн 60 жилийн хугацаанд өссөнийг хэмжилтүүд харуулдаг. Тухайлбал, <a href="#fig-8-1" class="quarto-xref">Зураг&nbsp;<span>8.1</span></a> дээр Хавайн Мауна Лоа станцад 1958–2003 онд хэмжсэн нүүрсхүчлийн хийн (<span class="math inline">\(\mathrm{CO_2}\)</span>) парциал даралтыг үзүүлэв. Өгөгдлийн хандлагыг дараах квадрат олон гишүүнтээр сайн ойролцоолно. Ийм олон гишүүнтийг хэрхэн олохыг V хэсэгт үзнэ.</p>
+<p><span class="math display">\[
+p_{\mathrm{CO_2}}=0.011825(t-1980.5)^2+1.356975(t-1980.5)+339
+\]</span></p>
+<p>Энд <span class="math inline">\(t\)</span> нь он, <span class="math inline">\(p_{\mathrm{CO_2}}\)</span> нь агаар мандал дахь нүүрсхүчлийн хийн парциал даралтыг саяны хэсгээр (ppm) илэрхийлсэн утга юм. Хэмжилтийн хугацаанд энэ үзүүлэлт <span class="math inline">\(315\)</span>-аас <span class="math inline">\(376\)</span> ppm болж өсжээ.</p>
+<div id="fig-8-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-8-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.1: Хавайн Мауна Лоа станцад хэмжсэн агаар мандлын нүүрсхүчлийн хийн жилийн дундаж парциал даралт (ppm).
+</figcaption>
+</figure>
+</div>
+<p>Хүлэмжийн хий дэлхийн дулаарлаас гадна агаар мандлын химийн найрлагад нөлөөлж болно. Нүүрсхүчлийн хийн өсөлт борооны усны pH-д хэрхэн нөлөөлөхийг судалъя. Хот суурин, үйлдвэрийн бүсээс алс газар борооны усны pH-ийг тодорхойлох гол хүчин зүйл нь нүүрсхүчлийн хий байдаг. pH нь устөрөгчийн ионы идэвх, улмаар хүчиллэгийн хэмжүүр юм. Шингэрүүлсэн усан уусмалд</p>
+<p><span id="eq-8-5"><span class="math display">\[
+\mathrm{pH}=-\log_{10}[\mathrm H^+]
+\tag{8.5}\]</span></span></p>
+<p>гэж бодно. Энд <span class="math inline">\([\mathrm H^+]\)</span> нь устөрөгчийн ионы молийн концентрац. Борооны усны химийн тэнцвэрийг дараах таван шугаман бус тэгшитгэлээр тодорхойлно.</p>
+<p><span id="eq-8-6"><span class="math display">\[
+K_1=10^6\frac{[\mathrm H^+][\mathrm{HCO}_3^-]}{K_Hp_{\mathrm{CO_2}}}
+\tag{8.6}\]</span></span></p>
+<p><span id="eq-8-7"><span class="math display">\[
+K_2=\frac{[\mathrm H^+][\mathrm{CO}_3^{2-}]}{[\mathrm{HCO}_3^-]}
+\tag{8.7}\]</span></span></p>
+<p><span id="eq-8-8"><span class="math display">\[
+K_w=[\mathrm H^+][\mathrm{OH}^-]
+\tag{8.8}\]</span></span></p>
+<p><span id="eq-8-9"><span class="math display">\[
+c_T=\frac{K_Hp_{\mathrm{CO_2}}}{10^6}+[\mathrm{HCO}_3^-]+[\mathrm{CO}_3^{2-}]
+\tag{8.9}\]</span></span></p>
+<p><span id="eq-8-10"><span class="math display">\[
+0=[\mathrm{HCO}_3^-]+2[\mathrm{CO}_3^{2-}]+[\mathrm{OH}^-]-[\mathrm H^+]
+\tag{8.10}\]</span></span></p>
+<p><span class="math inline">\(K_H\)</span> нь Генрийн тогтмол, <span class="math inline">\(K_1,K_2,K_w\)</span> нь тэнцвэрийн тогтмолууд. Таван үл мэдэгдэх нь нийт органик бус нүүрстөрөгч <span class="math inline">\(c_T\)</span> болон гидрокарбонат <span class="math inline">\([\mathrm{HCO}_3^-]\)</span>, карбонат <span class="math inline">\([\mathrm{CO}_3^{2-}]\)</span>, устөрөгч <span class="math inline">\([\mathrm H^+]\)</span>, гидроксид <span class="math inline">\([\mathrm{OH}^-]\)</span> ионуудын концентрац юм. Нүүрсхүчлийн хийн парциал даралт <a href="#eq-8-6" class="quarto-xref"><span>8.6</span></a> ба <a href="#eq-8-9" class="quarto-xref"><span>8.9</span></a> тэгшитгэлд орсныг ажиглаарай.</p>
+<p><span class="math inline">\(K_H=10^{-1.46}\)</span>, <span class="math inline">\(K_1=10^{-6.3}\)</span>, <span class="math inline">\(K_2=10^{-10.3}\)</span>, <span class="math inline">\(K_w=10^{-14}\)</span> гэж авч борооны усны pH-ийг ол. 1958 оны <span class="math inline">\(315\)</span> ppm ба 2003 оны тооцоонд өгсөн <span class="math inline">\(375\)</span> ppm утгуудад үр дүнг харьцуул. Тоон аргаа сонгохдоо дараахыг анхаар.</p>
+<ul>
+<li>Бохирдолгүй газрын борооны усны pH үргэлж <span class="math inline">\(2\)</span>-оос <span class="math inline">\(12\)</span>-ын хооронд байдаг нь мэдэгдэж байгаа.</li>
+<li>Хэмжих багаж pH-ийг аравтын бутархайн хоёр орны нарийвчлалтай л хэмжинэ.</li>
+</ul>
+<p><strong>Бодолт.</strong> Таван тэгшитгэлтэй энэ системийг олон аргаар бодож болно. Нэг арга нь үл мэдэгдэхүүдийг дараалан зайлуулж, зөвхөн <span class="math inline">\([\mathrm H^+]\)</span>-ээс хамаарах ганц функц гаргах явдал юм. Эхлээд <a href="#eq-8-6" class="quarto-xref"><span>8.6</span></a>, <a href="#eq-8-7" class="quarto-xref"><span>8.7</span></a> тэгшитгэлээс</p>
+<p><span id="eq-8-11"><span class="math display">\[
+[\mathrm{HCO}_3^-]=\frac{K_1}{10^6[\mathrm H^+]}K_Hp_{\mathrm{CO_2}}
+\tag{8.11}\]</span></span></p>
+<p><span id="eq-8-12"><span class="math display">\[
+[\mathrm{CO}_3^{2-}]=\frac{K_2[\mathrm{HCO}_3^-]}{[\mathrm H^+]}
+\tag{8.12}\]</span></span></p>
+<p>гэж олно. <a href="#eq-8-11" class="quarto-xref"><span>8.11</span></a> илэрхийллийг <a href="#eq-8-12" class="quarto-xref"><span>8.12</span></a> томьёонд орлуулбал</p>
+<p><span id="eq-8-13"><span class="math display">\[
+[\mathrm{CO}_3^{2-}]=\frac{K_2K_1}{10^6[\mathrm H^+]^2}K_Hp_{\mathrm{CO_2}}.
+\tag{8.13}\]</span></span></p>
+<p><a href="#eq-8-11" class="quarto-xref"><span>8.11</span></a>, <a href="#eq-8-13" class="quarto-xref"><span>8.13</span></a> болон <a href="#eq-8-8" class="quarto-xref"><span>8.8</span></a> илэрхийллүүдийг <a href="#eq-8-10" class="quarto-xref"><span>8.10</span></a> тэгшитгэлд орлуулъя.</p>
+<p><span id="eq-8-14"><span class="math display">\[
+0=\frac{K_1K_Hp_{\mathrm{CO_2}}}{10^6[\mathrm H^+]}+2\frac{K_2K_1K_Hp_{\mathrm{CO_2}}}{10^6[\mathrm H^+]^2}+\frac{K_w}{[\mathrm H^+]}-[\mathrm H^+]
+\tag{8.14}\]</span></span></p>
+<p>Хоёр талыг <span class="math inline">\([\mathrm H^+]^2\)</span>-аар үржүүлбэл устөрөгчийн ионы концентрацаар илэрхийлсэн гуравдугаар зэргийн тэгшитгэл болох нь харагдана. Язгуураар нь борооны усны pH-ийг олж болно.</p>
+<p>Таллан хуваах аргыг сонгох хоёр үндэслэл бий. Нэгдүгээрт, pH-ийн <span class="math inline">\(2\)</span> ба <span class="math inline">\(12\)</span> гэсэн хоёр сайн эхний хязгаар мэдэгдэж байна. Хоёрдугаарт, багаж аравтын бутархайн хоёр орон хүртэл хэмждэг тул <span class="math inline">\(E_{a,d}=0.005\)</span> абсолют алдаа хангалттай. <span class="math inline">\([\mathrm H^+]=10^{-\mathrm{pH}}\)</span> гэж орлуулж pH-ийн завсрыг таллан хуваая. Анхны завсар болон хүссэн абсолют алдаагаар итерацийн тоог <a href="5.html#eq-5-5" class="quarto-xref"><span>5.5</span></a> томьёогоор урьдчилан олбол</p>
+<p><span class="math display">\[
+n=\log_2\left(\frac{10}{0.005}\right)=10.9658.
+\]</span></p>
+<p>Иймээс 11 итераци хангалттай. 1958 оны нөхцөлд <span class="math inline">\(\mathrm{pH}=5.6279\)</span>, харьцангуй алдаа <span class="math inline">\(0.0868\%\)</span> гарна. Хоёр орон хүртэл тоймловол <span class="math inline">\(5.63\)</span>. Үүнийг олон итерациар шалгаж болно. Жишээлбэл, 35 итераци хийхэд <span class="math inline">\(5.6304\)</span> гарч, ойролцоо харьцангуй алдаа <span class="math inline">\(\varepsilon_a=5.17\times10^{-9}\%\)</span> болно. 2003 оны нөхцөлд ижил тооцоогоор <span class="math inline">\(\mathrm{pH}=5.59\)</span>, <span class="math inline">\(\varepsilon_a=0.0874\%\)</span> гарна.</p>
+<p>Агаар мандлын <span class="math inline">\(\mathrm{CO_2}\)</span>-ийн хэмжээ <span class="math inline">\(19\%\)</span>-аар өсөхөд pH ердөө <span class="math inline">\(0.67\%\)</span>-аар буурсан нь сонирхолтой. Гэвч <a href="#eq-8-5" class="quarto-xref"><span>8.5</span></a> томьёогоор pH нь логарифмын хэмжээс гэдгийг санаарай. pH нэг нэгжээр буурахад устөрөгчийн ионы концентрац арав дахин өснө. <span class="math inline">\([\mathrm H^+]=10^{-\mathrm{pH}}\)</span> хамаарлаар хувийн өөрчлөлтийг бодвол <span class="math inline">\(9.1\%\)</span> гарна. Өөрөөр хэлбэл, устөрөгчийн ионы концентрац ойролцоогоор <span class="math inline">\(9\%\)</span>-аар өсжээ.</p>
+<p>Хүлэмжийн хийн өөрчлөлтийн үр дагаврын талаар олон санал зөрөлддөг. Ямар ч байсан агаар мандал шиг асар том систем харьцангуй богино хугацаанд ийнхүү өөрчлөгдсөн нь анхаарал татна. Ийм хандлагад шинжилгээ хийж, утгыг нь тайлбарлахад тоон аргыг хэрхэн ашиглаж болохыг энэ жишээ харууллаа. Цаашид инженер, эрдэмтэд ийм хэрэгслээр ойлголтоо гүнзгийрүүлж, үр дагаврын талаарх хэлэлцүүлгийг илүү үндэслэлтэй болгох боломжтой.</p>
+</section>
+<section id="sec-8-3" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="sec-8-3"><span class="header-section-number">8.3</span> Цахилгаан хэлхээний тооцоо (цахилгааны инженерчлэл)</h2>
+<p><strong>Үндэслэл.</strong> Цахилгааны инженерүүд хэлхээний хугацаанаас үл хамаарах тогтсон горимыг Кирхгофын хуулиудаар судалдаг. Үүнийг 12.3 хэсэгт үзнэ. Өөр нэг чухал асуудал бол хугацааны хувьд огцом өөрчлөлт явагдах шилжилтийн горим юм. <a href="#fig-8-2" class="quarto-xref">Зураг&nbsp;<span>8.2</span></a> дээрх унтраалгыг залгахад ийм өөрчлөлт эхэлнэ. Шинэ тогтсон горимд хүрэх хүртэл тодорхой хугацаа шаардагдах бөгөөд энэ хугацаа конденсатор ба ороомгийн энерги хуримтлуулах шинжээс ихээхэн хамаарна. Шилжилтийн үед энерги хоёр элементийн хооронд ээлжлэн шилжиж болно. Хэлхээний эсэргүүцлээс болж хэлбэлзлийн далайц буурна.</p>
+<div id="fig-8-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-8-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.2: Цахилгаан хэлхээ. Унтраалгыг залгасны дараа шинэ тогтсон горимд ортол гүйдэл хэд хэдэн удаа хэлбэлзэнэ.
+</figcaption>
+</figure>
+</div>
+<p>Эсэргүүцлээр гүйдэл гүйхэд үүсэх хүчдэлийн уналт</p>
+<p><span class="math display">\[
+V_R=iR.
+\]</span></p>
+<p>Энд <span class="math inline">\(i\)</span> нь гүйдлийн хүч, <span class="math inline">\(R\)</span> нь резисторын эсэргүүцэл. <span class="math inline">\(R\)</span>-ийг омоор, <span class="math inline">\(i\)</span>-г ампераар илэрхийлбэл <span class="math inline">\(V_R\)</span> вольтоор гарна.</p>
+<p>Ороомог гүйдлийн өөрчлөлтийг эсэргүүцэх тул түүн дээрх хүчдэлийн уналт</p>
+<p><span class="math display">\[
+V_L=L\frac{di}{dt}.
+\]</span></p>
+<p><span class="math inline">\(L\)</span> нь индукцлэл. <span class="math inline">\(L\)</span>-ийг генригээр, <span class="math inline">\(i\)</span>-г ампераар, <span class="math inline">\(t\)</span>-г секундээр илэрхийлбэл <span class="math inline">\(V_L\)</span> вольтоор гарна. Конденсатор дээрх хүчдэл <span class="math inline">\(V_C\)</span> нь түүний цэнэг <span class="math inline">\(q\)</span>-ээс хамаарна.</p>
+<p><span id="eq-8-15"><span class="math display">\[
+V_C=\frac{q}{C}
+\tag{8.15}\]</span></span></p>
+<p>Энд <span class="math inline">\(C\)</span> нь багтаамж. Цэнэгийг кулоноор илэрхийлэхэд багтаамжийн нэгж нь фарад байна.</p>
+<p>Кирхгофын хоёрдугаар хуулиар битүү хүрээн дэх хүчдэлийн уналтуудын алгебрын нийлбэр тэгтэй тэнцүү. Унтраалгыг залгасны дараа</p>
+<p><span id="eq-8-16"><span class="math display">\[
+L\frac{di}{dt}+Ri+\frac{q}{C}=0.
+\tag{8.16}\]</span></span></p>
+<p>Гүйдэл ба цэнэгийн хамаарал нь</p>
+<p><span id="eq-8-17"><span class="math display">\[
+i=\frac{dq}{dt}.
+\tag{8.17}\]</span></span></p>
+<p>Иймд</p>
+<p><span id="eq-8-18"><span class="math display">\[
+L\frac{d^2q}{dt^2}+R\frac{dq}{dt}+\frac{1}{C}q=0.
+\tag{8.18}\]</span></span></p>
+<p>Энэ нь математик анализийн аргаар бодож болох хоёрдугаар эрэмбийн шугаман ердийн дифференциал тэгшитгэл юм. Энд авч үзэх шийд нь</p>
+<p><span id="eq-8-19"><span class="math display">\[
+q(t)=q_0e^{-Rt/(2L)}\cos\left[t\sqrt{\frac{1}{LC}-\left(\frac{R}{2L}\right)^2}\right].
+\tag{8.19}\]</span></span></p>
+<p><span class="math inline">\(t=0\)</span> үед <span class="math inline">\(q=q_0=V_0C\)</span>, энд <span class="math inline">\(V_0\)</span> нь цэнэглэх батарейн хүчдэл. <a href="#eq-8-19" class="quarto-xref"><span>8.19</span></a> тэгшитгэл конденсаторын цэнэг хугацааны явцад хэрхэн өөрчлөгдөхийг илэрхийлнэ.</p>
+<div id="fig-8-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-8-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.3: Зураг 8.2 дахь унтраалгыг залгасны дараах конденсаторын цэнэгийн хугацааны хамаарал <span class="math inline">\(q(t)\)</span>.
+</figcaption>
+</figure>
+</div>
+<p><span class="math inline">\(L,C\)</span> өгөгдсөн үед энергийг тогтоосон хурдаар сарниулах резистор сонгох нь цахилгааны инженерийн түгээмэл бодлого юм. <span class="math inline">\(L=5\)</span> Гн, <span class="math inline">\(C=10^{-4}\)</span> Ф байхад <span class="math inline">\(t=0.05\)</span> с-ийн дотор цэнэг анхны утгынхаа <span class="math inline">\(1\%\)</span> хүртэл буурах буюу <span class="math inline">\(q/q_0=0.01\)</span> болох ёстой гэе.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(q,q_0,L,C\)</span> мэдэгдэж байгаа тул <a href="#eq-8-19" class="quarto-xref"><span>8.19</span></a> тэгшитгэлийг <span class="math inline">\(R\)</span>-ийн хувьд бодно. <span class="math inline">\(R\)</span> далд хэлбэрээр орсон учир тоон ойролцоолол хэрэглэнэ. Энд таллан хуваах аргыг сонгоё. 5, 6-р бүлгийн бусад арга ч тохирно. Харин уламжлал авахад бага зэрэг төвөгтэй тул Ньютон–Рафсоны арга эвгүй байж магадгүй. Тэгшитгэлийг хувиргавал</p>
+<p><span class="math display">\[
+f(R)=e^{-Rt/(2L)}\cos\left[t\sqrt{\frac1{LC}-\left(\frac{R}{2L}\right)^2}\right]-\frac q{q_0}.
+\]</span></p>
+<p>Өгөгдсөн тоон утгуудыг орлуулъя.</p>
+<p><span id="eq-8-20"><span class="math display">\[
+f(R)=e^{-0.005R}\cos\left[0.05\sqrt{2000-0.01R^2}\right]-0.01
+\tag{8.20}\]</span></span></p>
+<p><span class="math inline">\(2000-0.01R^2\)</span> эерэг байх ёстойг харгалзан <span class="math inline">\(R\)</span>-ийн анхны завсрыг <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(400\)</span> Ом хүртэл авбал зохимжтой. <a href="#fig-8-4" class="quarto-xref">Зураг&nbsp;<span>8.4</span></a> дээрх график үүнийг батална. Завсрыг 21 удаа таллан хуваахад <span class="math inline">\(R=328.1515\)</span> Ом гарч, алдаа <span class="math inline">\(0.0001\%\)</span>-аас бага болно.</p>
+<div id="fig-8-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-8-4.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.4: <span class="math inline">\(R\)</span>-ийн язгуурыг хаших эхний утгуудыг сонгоход ашигласан (8.20) тэгшитгэлийн график. Графикаас язгуур ойролцоогоор <span class="math inline">\(325\)</span> Ом байна.
+</figcaption>
+</figure>
+</div>
+<p>Ийм эсэргүүцэлтэй резистор сонговол <a href="#fig-8-2" class="quarto-xref">Зураг&nbsp;<span>8.2</span></a> дээрх хэлхээний цэнэг бодлогын шаардлагад нийцэн буурна гэж тооцож болно. 5, 6-р бүлгийн тоон аргуудгүйгээр энэ зураг төслийн бодлогыг үр ашигтай бодоход бэрх.</p>
+</section>
+<section id="sec-8-4" class="level2" data-number="8.4">
+<h2 data-number="8.4" class="anchored" data-anchor-id="sec-8-4"><span class="header-section-number">8.4</span> Хоолойн үрэлт (механик ба нисэх, сансрын инженерчлэл)</h2>
+<p><strong>Үндэслэл.</strong> Хоолой, гуурс дахь урсгалыг тодорхойлох нь инженерчлэл, шинжлэх ухааны олон салбарт чухал. Механик болон нисэх, сансрын инженерчлэлд хөргөлтийн системээр шингэн ба хий урсах нь түгээмэл жишээ юм.</p>
+<p>Хоолой дахь урсгалын эсэргүүцлийг <em>үрэлтийн коэффициент</em> хэмээх хэмжээсгүй тоогоор илэрхийлнэ. Турбулент урсгалд уг коэффициентыг Коулбрукийн тэгшитгэлээр бодно.</p>
+<p><span id="eq-8-21"><span class="math display">\[
+0=\frac{1}{\sqrt f}+2.0\log_{10}\left(\frac{\varepsilon}{3.7D}+\frac{2.51}{\mathrm{Re}\sqrt f}\right)
+\tag{8.21}\]</span></span></p>
+<p>Энд <span class="math inline">\(\varepsilon\)</span> нь барзгаршлын өндөр (м), <span class="math inline">\(D\)</span> нь диаметр (м), <span class="math inline">\(\mathrm{Re}\)</span> нь Рейнольдсын тоо.</p>
+<p><span class="math display">\[
+\mathrm{Re}=\frac{\rho VD}{\mu}
+\]</span></p>
+<p><span class="math inline">\(\rho\)</span> нь урсах орчны нягт (кг/м³), <span class="math inline">\(V\)</span> нь хурд (м/с), <span class="math inline">\(\mu\)</span> нь динамик зуурамтгай чанар (Н·с/м²). Рейнольдсын тоо <a href="#eq-8-21" class="quarto-xref"><span>8.21</span></a> тэгшитгэлд орохын зэрэгцээ урсгал турбулент эсэхийг тогтоох шалгуур болдог (<span class="math inline">\(\mathrm{Re}&gt;4000\)</span>).</p>
+<p>Гөлгөр, нарийн гуурсаар урсах агаарын <span class="math inline">\(f\)</span>-ийг энэ хэсэгт үзсэн тоон аргуудаар олъё. <span class="math inline">\(\rho=1.23\)</span> кг/м³, <span class="math inline">\(\mu=1.79\times10^{-5}\)</span> Н·с/м², <span class="math inline">\(D=0.005\)</span> м, <span class="math inline">\(V=40\)</span> м/с, <span class="math inline">\(\varepsilon=0.0015\)</span> мм. Үрэлтийн коэффициент ойролцоогоор <span class="math inline">\(0.008\)</span>–<span class="math inline">\(0.08\)</span> завсарт байдаг. Мөн Свами–Жейний ил хэлбэрийн тэгшитгэлээр баримжаа утга олж болно.</p>
+<p><span id="eq-8-22"><span class="math display">\[
+f=\frac{1.325}{\left[\ln\left(\frac{\varepsilon}{3.7D}+\frac{5.74}{\mathrm{Re}^{0.9}}\right)\right]^2}
+\tag{8.22}\]</span></span></p>
+<p><strong>Бодолт.</strong> Рейнольдсын тоог бодвол</p>
+<p><span class="math display">\[
+\mathrm{Re}=\frac{\rho VD}{\mu}=\frac{1.23(40)0.005}{1.79\times10^{-5}}\approx13\,743.
+\]</span></p>
+<p>Бусад параметрийн хамт <a href="#eq-8-21" class="quarto-xref"><span>8.21</span></a> тэгшитгэлд орлуулбал</p>
+<p><span class="math display">\[
+g(f)=\frac1{\sqrt f}+2.0\log_{10}\left(\frac{0.0000015}{3.7(0.005)}+\frac{2.51}{13\,743\sqrt f}\right).
+\]</span></p>
+<p>Анхны утгыг сонгох, гарч болох хүндрэлийг урьдчилан харахын тулд язгуурыг олохоос өмнө график байгуулбал сайн. Үүнийг MATLAB, Excel, Mathcad-аар хялбархан хийнэ. Жишээлбэл, MATLAB-д дараах командуудыг өгнө.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">rho</span><span class="op">=</span><span class="fl">1.23</span><span class="op">;</span> <span class="va">mu</span><span class="op">=</span><span class="fl">1.79e-5</span><span class="op">;</span> <span class="va">D</span><span class="op">=</span><span class="fl">0.005</span><span class="op">;</span> <span class="va">V</span><span class="op">=</span><span class="fl">40</span><span class="op">;</span> <span class="va">e</span><span class="op">=</span><span class="fl">0.0015</span><span class="op">/</span><span class="fl">1000</span><span class="op">;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="va">Re</span><span class="op">=</span><span class="va">rho</span><span class="op">*</span><span class="va">V</span><span class="op">*</span><span class="va">D</span><span class="op">/</span><span class="va">mu</span><span class="op">;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="va">g</span><span class="op">=@</span>(<span class="va">f</span>) <span class="fl">1</span><span class="op">/</span><span class="va">sqrt</span>(<span class="va">f</span>)<span class="op">+</span><span class="fl">2</span><span class="op">*</span><span class="va">log10</span>(<span class="va">e</span><span class="op">/</span>(<span class="fl">3.7</span><span class="op">*</span><span class="va">D</span>)<span class="op">+</span><span class="fl">2.51</span><span class="op">/</span>(<span class="va">Re</span><span class="op">*</span><span class="va">sqrt</span>(<span class="va">f</span>)))<span class="op">;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="va">fplot</span>(<span class="va">g</span><span class="op">,</span>[<span class="fl">0.008</span> <span class="fl">0.08</span>])<span class="op">,</span> <span class="va">grid</span><span class="op">,</span> <span class="va">xlabel</span>(<span class="ss">'f'</span>)<span class="op">,</span> <span class="va">ylabel</span>(<span class="ss">'g(f)'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-8-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-8-5.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.5: Коулбрукийн тэгшитгэлийн <span class="math inline">\(g(f)\)</span> функцийн график. Язгуур нь <span class="math inline">\(0.03\)</span> орчим байна.
+</figcaption>
+</figure>
+</div>
+<p>Эхний хоёр утга <span class="math inline">\(x_l=0.008\)</span>, <span class="math inline">\(x_u=0.08\)</span> өгөгдсөн тул 5-р бүлгийн хаших хоёр аргын аль алиныг ашиглаж болно. Таллан хуваах аргаар 22 итерацийн дараа <span class="math inline">\(f=0.0289678\)</span>, харьцангуй алдаа <span class="math inline">\(5.926\times10^{-5}\%\)</span> гарна. Хуурамч байрлалын аргаар адил нарийвчлалд хүрэхэд 26 итераци шаардагдана. Хоёулаа зөв хариу өгдөг ч үр ашиг төдийлөн сайн биш. Ганц удаагийн тооцоонд энэ нь чухал биш боловч олон дахин бодоход ихээхэн саад болно.</p>
+<p>Нээлттэй аргаар хурдыг нэмэгдүүлэхийг оролдъё. <a href="#eq-8-21" class="quarto-xref"><span>8.21</span></a> тэгшитгэлийг уламжлахад харьцангуй хялбар тул Ньютон–Рафсоны арга тохиромжтой. Доод захаас буюу <span class="math inline">\(x_0=0.008\)</span>-аас эхэлбэл ердөө зургаан итерациар <span class="math inline">\(0.0289678\)</span> утгад нийлж, ойролцоо алдаа <span class="math inline">\(6.87\times10^{-6}\%\)</span> гарна. Харин дээд захын <span class="math inline">\(x_0=0.08\)</span> утгаас эхлэхэд арга сарнина!</p>
+<p><a href="#fig-8-5" class="quarto-xref">Зураг&nbsp;<span>8.5</span></a> дээрээс харахад дээд зах дахь налалтаас болж эхний итераци шууд сөрөг утгад шилжиж байна. Дахин хэд хэдэн удаа бодож үзэхэд эхний утга ойролцоогоор <span class="math inline">\(0.066\)</span>-аас бага үед л арга нийлж байв.</p>
+<p>Иймээс Ньютон–Рафсоны арга хурдан боловч сайн эхний утга шаарддаг. Коулбрукийн тэгшитгэлийн хувьд Свами–Жейний <a href="#eq-8-22" class="quarto-xref"><span>8.22</span></a> томьёогоор анхны утгыг олох нь оновчтой.</p>
+<p><span class="math display">\[
+f=\frac{1.325}{\left[\ln\left(\frac{0.0000015}{3.7(0.005)}+\frac{5.74}{13\,743^{0.9}}\right)\right]^2}=0.029031
+\]</span></p>
+<p>Энэ удаад гуравхан итерациар <span class="math inline">\(0.0289678\)</span> утгад нийлж, ойролцоо алдаа <span class="math inline">\(8.51\times10^{-10}\%\)</span> болов.</p>
+<p>Өөрсдийн бичсэн функцүүдээс гадна MATLAB-ын <strong>fzero</strong> зэрэг бэлэн функцийг хэрэглэж болно. Ганц утгаас эхлэхэд энд ч тооцоо амжилтгүй болж болно. Харин энэ удаад завсрын доод захын утга хүндрэл учруулна.</p>
+<pre class="text"><code>&gt;&gt; rho=1.23; mu=1.79e-5; D=0.005; V=40; e=0.0015/1000;
+&gt;&gt; Re=rho*V*D/mu
+&gt;&gt; g=@(f) 1/sqrt(f)+2*log10(e/(3.7*D)+2.51/(Re*sqrt(f)));
+&gt;&gt; fzero(g,0.008)
+Exiting fzero: aborting search for an interval containing a
+sign change because complex function value encountered
+during search. (Function value at -0.0028 is -4.92028-20.2423i.)
+Check function or try again with a different starting value.
+ans =
+    NaN</code></pre>
+<p>Мэдэгдлийн утга нь хайлтын явцад <span class="math inline">\(-0.0028\)</span> цэгт комплекс утга гарсан тул тэмдэг солигдох завсрыг хайхаа зогсоожээ. Функцээ шалгах эсвэл өөр эхний утгаас дахин оролдохыг зөвлөж байна. <strong>optimset</strong>-ээр итерациудыг харуулбал (<a href="7.html#sec-7-7-2" class="quarto-xref"><span>7.7.2</span></a> хэсэг) тэмдэг солигдохоос өмнө сөрөг утгад хүрээд зогссон нь харагдана. Харин ойролцоогоор <span class="math inline">\(0.016\)</span>-аас их ганц утга өгвөл арга сайн ажиллана. Тухайлбал, Ньютон–Рафсоны аргад бэрхшээл учруулсан <span class="math inline">\(0.08\)</span> утгаар оролдоё.</p>
+<pre class="text"><code>&gt;&gt; fzero(g,0.08)
+ans =
+    0.02896781017144</code></pre>
+<p>Эцэст нь тогтмол цэгийн энгийн итераци нийлэх эсэхийг шалгая. Хамгийн шууд хувилбар нь <a href="#eq-8-21" class="quarto-xref"><span>8.21</span></a> тэгшитгэлийн эхний гишүүн дэх <span class="math inline">\(f\)</span>-ийг ялган бодох явдал юм.</p>
+<p><span id="eq-8-23"><span class="math display">\[
+f_{i+1}=\frac{0.25}{\left[\log_{10}\left(\frac{\varepsilon}{3.7D}+\frac{2.51}{\mathrm{Re}\sqrt{f_i}}\right)\right]^2}
+\tag{8.23}\]</span></span></p>
+<div id="fig-8-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-8-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-8-6.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;8.6: Тогтмол цэгийн итерацийн <span class="math inline">\(y_1=x\)</span> ба <span class="math inline">\(y_2=g(x)\)</span> муруйгаар байгуулсан аалзны торон диаграмм.
+</figcaption>
+</figure>
+</div>
+<p>Диаграммаас сонирхолтой үр дүн харагдана. <span class="math inline">\(y_2\)</span> муруй харьцангуй бага налалттай буюу <span class="math inline">\(|g'(\xi)|&lt;1\)</span> үед итераци нийлдгийг санаарай. <span class="math inline">\(f=0.008\)</span>-аас <span class="math inline">\(0.08\)</span> хүртэл муруй маш бага налалттай тул арга нэлээд хурдан нийлнэ. Уг завсрын хаанаас ч эхэлсэн зургаа буюу түүнээс цөөн итерациар харьцангуй алдаа <span class="math inline">\(0.008\%\)</span>-аас бага болдог. Ганц эхний утга шаарддаг, уламжлал үнэлэх хэрэггүй энэ энгийн арга тус бодлогод тун сайн ажиллаж байна.</p>
+<p>Энэ жишээнээс MATLAB шиг мэргэжлийн программ ч бүх нөхцөлд амжилттай ажиллах баталгаагүйг харж болно. Бүх бодлогод хамгийн сайн тохирох ганц арга гэж ихэвчлэн байдаггүй. Тоон аргуудын давуу ба сул тал, тэдгээрийн онолын үндэс суурийг ойлгосон хэрэглэгч аль нэг арга доголдоход шалтгааныг нь олж, тохирох арга хэмжээ авч чадна.</p>
+</section>
+<section id="sec-8-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-8-problems">Бодлогууд</h2>
+<section id="химийн-болон-биоинженерчлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="химийн-болон-биоинженерчлэл">Химийн болон биоинженерчлэл</h3>
+<p><strong>8.1</strong> <a href="#sec-8-1" class="quarto-xref"><span>8.1</span></a> хэсгийн тооцоог ацетоны хувьд (<span class="math inline">\(a=14.09\)</span>, <span class="math inline">\(b=0.0994\)</span>) <span class="math inline">\(400\)</span> К температур, <span class="math inline">\(p=2.5\)</span> атм даралтад давт. Үр дүнгээ идеал хийн хуулиар олсонтой харьцуул. 5, 6-р бүлэгт үзсэн тоон аргуудаас аль нэгийг сонгон хэрэглэж, сонголтоо үндэслэ.</p>
+<p><strong>8.2</strong> Химийн инженерчлэлд урвалжийг бүтээгдэхүүн болгоход түрэлтэт урсгалтай реактор өргөн хэрэглэдэг. Түүн дотор урсгал нэг захаас нөгөө зах руу шилжихдээ уртын дагуу бараг холилддоггүй. Заримдаа бүтээгдэхүүний урсгалын нэг хэсгийг оролтод буцааж, реактороор дахин нэвтрүүлэхэд хувирлын үр ашиг дээшилдэг (зураг P8.2). Буцаан эргэлтийн харьцааг</p>
+<p><span class="math display">\[
+R=\frac{\text{оролтод буцаасан шингэний эзлэхүүн}}{\text{системээс гарсан шингэний эзлэхүүн}}
+\]</span></p>
+<p>гэж тодорхойлно. <span class="math inline">\(A\)</span> бодисоос <span class="math inline">\(B\)</span> бүтээгдэхүүн гарган авч байг. Бүтээгдэхүүний нэг нь урвалыг өөрийг нь хурдасгадаг автокаталитик урвалаар <span class="math inline">\(A\)</span> нь <span class="math inline">\(B\)</span> болж хувирдаг бол оновчтой харьцаа дараах нөхцөлийг хангана.</p>
+<p><span class="math display">\[
+\ln\frac{1+R(1-X_{Af})}{R(1-X_{Af})}=\frac{R+1}{R[1+R(1-X_{Af})]}
+\]</span></p>
+<p>Энд <span class="math inline">\(X_{Af}\)</span> нь <span class="math inline">\(A\)</span> урвалжаас <span class="math inline">\(B\)</span> бүтээгдэхүүнд шилжсэн хувь хэмжээ. Өгсөн хувирлыг хамгийн бага эзлэхүүнтэй реакторт хангах буцаан эргэлтийн харьцааг оновчтой гэнэ. <span class="math inline">\(X_{Af}=0.96\)</span> үед уг харьцааг тоон аргаар ол.</p>
+<!-- ![](images/fig-p8-2.png) -->
+<p><em>Зураг P8.2. Бүтээгдэхүүний урсгалын хэсгийг оролтод буцаах түрэлтэт урсгалтай реакторын бүдүүвч.</em></p>
+<p><strong>8.3</strong> Усны уурыг хангалттай өндөр температурт халаахад усны үлэмж хэсэг диссоциацид орж устөрөгч ба хүчилтөрөгч үүсгэнэ.</p>
+<p><span class="math display">\[
+\mathrm{H_2O}\rightleftharpoons\mathrm{H_2}+\tfrac12\mathrm{O_2}
+\]</span></p>
+<p>Зөвхөн энэ урвал явагдана гэж үзвэл задарсан усны молийн хувь <span class="math inline">\(x\)</span> дараах хамаарлыг хангана.</p>
+<p><span class="math display">\[
+K=\frac{x}{1-x}\sqrt{\frac{2p_t}{2+x}}\tag{P8.3.1}
+\]</span></p>
+<p><span class="math inline">\(K\)</span> нь урвалын тэнцвэрийн тогтмол, <span class="math inline">\(p_t\)</span> нь хольцын нийт даралт. <span class="math inline">\(p_t=3\)</span> атм, <span class="math inline">\(K=0.05\)</span> бол <span class="math inline">\(x\)</span>-ийг ол.</p>
+<p><strong>8.4</strong> Бүрэн холилддог реактор дахь бодисын концентрац <span class="math inline">\(c=c_{\mathrm{in}}(1-e^{-0.04t})+c_0e^{-0.04t}\)</span> хамаарлаар өгөгджээ. Анхны концентрац <span class="math inline">\(c_0=4\)</span>, орох урсгалын концентрац <span class="math inline">\(c_{\mathrm{in}}=10\)</span> бол <span class="math inline">\(c\)</span> нь <span class="math inline">\(c_{\mathrm{in}}\)</span>-ийн <span class="math inline">\(93\%\)</span>-д хүрэх хугацааг ол.</p>
+<p><strong>8.5</strong> <span class="math inline">\(2A+B\rightleftharpoons C\)</span> буцах урвалын тэнцвэрийн хамаарал нь</p>
+<p><span class="math display">\[
+K=\frac{c_c}{c_a^2c_b}.
+\]</span></p>
+<p><span class="math inline">\(c_i\)</span> нь <span class="math inline">\(i\)</span> бүрэлдэхүүний концентрац. Үүссэн <span class="math inline">\(C\)</span>-ийн молийн тоог <span class="math inline">\(x\)</span> гэж тэмдэглээд масс хадгалагдах хуулиар</p>
+<p><span class="math display">\[
+K=\frac{c_{c,0}+x}{(c_{a,0}-2x)^2(c_{b,0}-x)}
+\]</span></p>
+<p>гэж бичиж болно. Тэг индекс анхны концентрацыг заана. <span class="math inline">\(K=0.016\)</span>, <span class="math inline">\(c_{a,0}=42\)</span>, <span class="math inline">\(c_{b,0}=28\)</span>, <span class="math inline">\(c_{c,0}=4\)</span> үед <span class="math inline">\(x\)</span>-ийг ол. <strong>(a)</strong> Графикаар бод. <strong>(b)</strong> Графикт үндэслэн <span class="math inline">\(x_l=0\)</span>, <span class="math inline">\(x_u=20\)</span> гэж авч таллан хуваах эсвэл хуурамч байрлалын аргаар <span class="math inline">\(\varepsilon_s=0.5\%\)</span> нарийвчлалтай ол. Аргын сонголтоо үндэслэ.</p>
+<p><strong>8.6</strong> Битүү системд <span class="math inline">\(2A+B\rightleftharpoons C\)</span>, <span class="math inline">\(A+D\rightleftharpoons C\)</span> урвал явагдана. Тэнцвэрийн үед</p>
+<p><span class="math display">\[
+K_1=\frac{c_c}{c_a^2c_b},\qquad K_2=\frac{c_c}{c_ac_d}.
+\]</span></p>
+<p><span class="math inline">\(c_i\)</span> нь <span class="math inline">\(i\)</span> бүрэлдэхүүний концентрац. Эхний болон хоёр дахь урвалаар үүссэн <span class="math inline">\(C\)</span>-ийн молийн тоог харгалзан <span class="math inline">\(x_1,x_2\)</span> гэе. 8.5-р бодлогын адил тэнцвэрийн хамаарлуудыг анхны концентрацуудаар илэрхийл. <span class="math inline">\(K_1=4\times10^{-4}\)</span>, <span class="math inline">\(K_2=3.7\times10^{-2}\)</span>, <span class="math inline">\(c_{a,0}=50\)</span>, <span class="math inline">\(c_{b,0}=20\)</span>, <span class="math inline">\(c_{c,0}=5\)</span>, <span class="math inline">\(c_{d,0}=10\)</span> үед шугаман бус хоёр тэгшитгэлээс <span class="math inline">\(x_1,x_2\)</span>-ыг Ньютон–Рафсоны аргаар ол. Эхний утгуудыг графикаар сонго.</p>
+<p><strong>8.7</strong> Редлих–Квонгийн төлөвийн тэгшитгэл</p>
+<p><span class="math display">\[
+p=\frac{RT}{v-b}-\frac{a}{v(v+b)\sqrt T}.
+\]</span></p>
+<p>Энд <span class="math inline">\(R=0.518\)</span> кЖ/(кг·К) нь хийн тогтмол, <span class="math inline">\(T\)</span> нь абсолют температур (К), <span class="math inline">\(p\)</span> нь абсолют даралт (кПа), <span class="math inline">\(v\)</span> нь нэг кг хийн эзлэхүүн (м³/кг). Параметрүүдийг</p>
+<p><span class="math display">\[
+a=0.427\frac{R^2T_c^{2.5}}{p_c},\qquad b=0.0866R\frac{T_c}{p_c}
+\]</span></p>
+<p>гэж бодно. <span class="math inline">\(p_c\)</span> нь критик даралт (кПа), <span class="math inline">\(T_c\)</span> нь критик температур (К). <span class="math inline">\(3\)</span> м³ саванд <span class="math inline">\(-40\)</span> °C температур, <span class="math inline">\(65\,000\)</span> кПа даралтад хэдий хэмжээний метан түлш (<span class="math inline">\(p_c=4600\)</span> кПа, <span class="math inline">\(T_c=191\)</span> К) хадгалж болохыг тодорхойлох даалгавар химийн инженер танд өгчээ. Сонгосон аргаар язгуур <span class="math inline">\(v\)</span>-г олж сав дахь метаны массыг бод.</p>
+<p><strong>8.8</strong> <span class="math inline">\(r\)</span> радиус, <span class="math inline">\(L\)</span> урттай хэвтээ цилиндр сав дахь шингэний эзлэхүүн <span class="math inline">\(V\)</span> ба гүн <span class="math inline">\(h\)</span>-ийн хамаарал нь</p>
+<p><span class="math display">\[
+V=\left[r^2\cos^{-1}\left(\frac{r-h}{r}\right)-(r-h)\sqrt{2rh-h^2}\right]L.
+\]</span></p>
+<p><span class="math inline">\(r=2\)</span> м, <span class="math inline">\(L=5\)</span> м, <span class="math inline">\(V=8\)</span> м³ бол <span class="math inline">\(h\)</span>-ийг ол. Ашиглаж буй хэл эсвэл программд арккосинус байхгүй бол дараах томьёог ашиглаж болно.</p>
+<p><span class="math display">\[
+\cos^{-1}x=\frac{\pi}{2}-\tan^{-1}\left(\frac{x}{\sqrt{1-x^2}}\right)
+\]</span></p>
+<p><strong>8.9</strong> <span class="math inline">\(r\)</span> радиустай бөмбөрцөг сав дахь шингэний эзлэхүүн <span class="math inline">\(V=\pi h^2(3r-h)/3\)</span>. <span class="math inline">\(r=0.9\)</span> м, <span class="math inline">\(V=0.6\)</span> м³ үед шингэний гүн <span class="math inline">\(h\)</span>-ийг ол.</p>
+<p><strong>8.10</strong> 8.9-р бодлогын саванд дараах хоёр тогтмол цэгийн томьёог гаргаж болно.</p>
+<p><span class="math display">\[
+h=\sqrt{\frac{h^3+3V/\pi}{3r}},\qquad h=\sqrt[3]{3\left(rh^2-\frac V\pi\right)}
+\]</span></p>
+<p><span class="math inline">\(r=1\)</span> м, <span class="math inline">\(V=0.5\)</span> м³ үед аль томьёо тогтвортой болох, ямар мужийн анхны утгуудад тогтвортой байхыг тогтоо.</p>
+<p><strong>8.11</strong> Ферментийн урвалаар бодис үүсгэдэг, нягт нь тогтмол түрэлтэт урсгалтай реакторын ажиллагааг дараах тэгшитгэлээр илэрхийлнэ.</p>
+<p><span class="math display">\[
+\frac VF=-\int_{C_{\mathrm{in}}}^{C_{\mathrm{out}}}\left(\frac{K}{k_{\max}C}+\frac1{k_{\max}}\right)dC
+\]</span></p>
+<p>Энд <span class="math inline">\(V\)</span> нь реакторын эзлэхүүн, <span class="math inline">\(F\)</span> нь <span class="math inline">\(C\)</span> урвалжийн зарцуулга, <span class="math inline">\(C_{\mathrm{in}}\)</span>, <span class="math inline">\(C_{\mathrm{out}}\)</span> нь оролт, гаралтын концентрац, <span class="math inline">\(K,k_{\max}\)</span> нь тогтмолууд. <span class="math inline">\(500\)</span> л реакторт <span class="math inline">\(C_{\mathrm{in}}=0.5\)</span> М, оролтын зарцуулга <span class="math inline">\(40\)</span> л/с, <span class="math inline">\(k_{\max}=0.005\)</span> с<span class="math inline">\(^{-1}\)</span>, <span class="math inline">\(K=0.1\)</span> М бол гаралт дахь <span class="math inline">\(C\)</span>-ийн концентрацыг ол.</p>
+<p><strong>8.12</strong> Ширхэглэг дүүргэгчтэй үеэр урсах урсгалыг Эргуны тэгшитгэлээр дүрсэлдэг.</p>
+<p><span class="math display">\[
+\frac{\Delta P\rho}{G_o^2}\frac{D_p}{L}\frac{\varepsilon^3}{1-\varepsilon}=150\frac{1-\varepsilon}{D_pG_o/\mu}+1.75
+\]</span></p>
+<p><span class="math inline">\(\Delta P\)</span> нь даралтын уналт, <span class="math inline">\(\rho\)</span> нь нягт, <span class="math inline">\(G_o\)</span> нь массын хурд буюу массын зарцуулгыг хөндлөн огтлолын талбайд хуваасан утга, <span class="math inline">\(D_p\)</span> нь ширхэгийн диаметр, <span class="math inline">\(\mu\)</span> нь зуурамтгай чанар, <span class="math inline">\(L\)</span> нь үеийн урт, <span class="math inline">\(\varepsilon\)</span> нь хоосон зайн эзлэх хувь. Дараах утгууд өгөгдвөл <span class="math inline">\(\varepsilon\)</span>-ийг ол.</p>
+<p><span class="math display">\[
+\frac{D_pG_o}{\mu}=1000,\qquad\frac{\Delta P\rho D_p}{G_o^2L}=10
+\]</span></p>
+<p><strong>8.13</strong> Хоолойн нэг хэсгийн даралтын уналтыг</p>
+<p><span class="math display">\[
+\Delta p=f\frac{L\rho V^2}{2D}
+\]</span></p>
+<p>гэж бодно. <span class="math inline">\(\Delta p\)</span> нь даралтын уналт (Па), <span class="math inline">\(f\)</span> нь үрэлтийн коэффициент, <span class="math inline">\(L\)</span> нь урт (м), <span class="math inline">\(\rho\)</span> нь нягт (кг/м³), <span class="math inline">\(V\)</span> нь хурд (м/с), <span class="math inline">\(D\)</span> нь диаметр (м). Турбулент урсгалд Коулбрукийн тэгшитгэл хэрэглэнэ.</p>
+<p><span class="math display">\[
+\frac1{\sqrt f}=-2.0\log_{10}\left(\frac{\varepsilon}{3.7D}+\frac{2.51}{\mathrm{Re}\sqrt f}\right),\qquad \mathrm{Re}=\frac{\rho VD}{\mu}
+\]</span></p>
+<p>Энд <span class="math inline">\(\varepsilon\)</span> нь барзгаршил (м), <span class="math inline">\(\mathrm{Re}\)</span> нь Рейнольдсын тоо, <span class="math inline">\(\mu\)</span> нь динамик зуурамтгай чанар (Н·с/м²).</p>
+<ul>
+<li><strong>(a)</strong> Хэвтээ байрласан, татаж хийсэн гөлгөр гуурсны <span class="math inline">\(0.2\)</span> м урт хэсэгт <span class="math inline">\(\rho=1.23\)</span> кг/м³, <span class="math inline">\(\mu=1.79\times10^{-5}\)</span> Н·с/м², <span class="math inline">\(D=0.006\)</span> м, <span class="math inline">\(V=45\)</span> м/с, <span class="math inline">\(\varepsilon=0.0014\)</span> мм бол <span class="math inline">\(\Delta p\)</span>-г ол. Үрэлтийн коэффициентыг тоон аргаар бод. Гөлгөр хоолойд <span class="math inline">\(\mathrm{Re}&lt;10^5\)</span> бол Блазиусын <span class="math inline">\(f=0.316/\mathrm{Re}^{0.25}\)</span> томьёогоор сайн эхний утга олж болно.</li>
+<li><strong>(b)</strong> Илүү барзгар, ердийн ган хоолойд (<span class="math inline">\(\varepsilon=0.045\)</span> мм) тооцоог давт.</li>
+</ul>
+<p><strong>8.14</strong> Зураг P8.14-д тасралтгүй хутгалттай, нэвтрэх урсгал бүхий биореактор доторх бактерийн өсгөвөр ба тэжээлийн эх үүсвэрийн (субстратын) концентрацыг тодорхойлох кинетик харилцан үйлчлэлийг харуулав. Бактерийн биомасс <span class="math inline">\(X\)</span> (г C/м³), субстратын концентрац <span class="math inline">\(S\)</span> (г C/м³)-ын массын баланс нь</p>
+<p><span class="math display">\[
+\frac{dX}{dt}=\left(Yk_{g,\max}\frac{S}{K_s+S}-k_d-k_r-\frac1{\tau_w}\right)X
+\]</span></p>
+<p><span class="math display">\[
+\frac{dS}{dt}=-k_{g,\max}\frac{S}{K_s+S}X+k_dX+\frac1{\tau_w}(S_{\mathrm{in}}-S).
+\]</span></p>
+<p><span class="math inline">\(t\)</span> нь хугацаа (цаг), <span class="math inline">\(k_{g,\max}\)</span> нь өсөлтийн дээд хурд, <span class="math inline">\(K_s\)</span> нь хагас ханалтын тогтмол (г C/м³), <span class="math inline">\(k_d\)</span> нь үхлийн, <span class="math inline">\(k_r\)</span> нь амьсгалын хурд, <span class="math inline">\(Q\)</span> нь зарцуулга (м³/цаг), <span class="math inline">\(V\)</span> нь эзлэхүүн (м³), <span class="math inline">\(Y\)</span> нь гарцын коэффициент, <span class="math inline">\(S_{\mathrm{in}}\)</span> нь оролтын субстратын концентрац. Эхэд хурдны нэгжийг хоног<span class="math inline">\(^{-1}\)</span>, оролтын концентрацыг мг C/м³ гэж тодорхойлсон бол доорх тооцооны өгөгдөл цаг, граммаар өгөгджээ.</p>
+<p>Саатах хугацаа <span class="math inline">\(\tau_w=20\)</span> цаг үед тогтсон горим дахь субстрат, бактери, нийт органик нүүрстөрөгчийн (<span class="math inline">\(X+S\)</span>) концентрацыг язгуур олох аргаар тодорхойл. Загварт <span class="math inline">\(X(0)=100\)</span> г C/м³, <span class="math inline">\(S(0)=0\)</span>, <span class="math inline">\(k_{g,\max}=0.2\)</span> цаг<span class="math inline">\(^{-1}\)</span>, <span class="math inline">\(K_s=150\)</span> г C/м³, <span class="math inline">\(k_d=k_r=0.01\)</span> цаг<span class="math inline">\(^{-1}\)</span>, <span class="math inline">\(Y=0.5\)</span> г эсийн нүүрстөрөгч/г субстратын нүүрстөрөгч, <span class="math inline">\(V=0.01\)</span> м³, <span class="math inline">\(S_{\mathrm{in}}=1000\)</span> г C/м³ гэж ав. Хариугаа тогтсон горимын массын балансын тэгшитгэлүүдэд орлуулж шалга.</p>
+<!-- ![](images/fig-p8-14.png) -->
+<p><em>Зураг P8.14. Бактерийн өсгөврийн тасралтгүй хутгалттай, нэвтрэх урсгал бүхий биореактор.</em></p>
+<p><strong>8.15</strong> Фермент нь бактериас хүн хүртэлх амьд бие махбодод үүсэж, биохимийн урвалыг хурдасгадаг уураг юм. Ферментийн үйлчлэлд ордог молекулыг субстрат гэнэ. Жишээлбэл, шүлс болон нойр булчирхайн шүүсэнд агуулагддаг амилаза цардуулыг энгийн сахар болгон хувиргана. Нэг субстратын хувирлын хурдыг Михаэлис–Ментений загвараар</p>
+<p><span class="math display">\[
+\frac{dS}{dt}=-\frac{V_{\max}S}{K_m+S}
+\]</span></p>
+<p>гэж бичнэ. <span class="math inline">\(S\)</span> нь субстратын концентрац (мМ), <span class="math inline">\(t\)</span> нь хугацаа (мин), <span class="math inline">\(V_{\max}\)</span> нь хувирлын дээд хурд (мМ/мин), <span class="math inline">\(K_m\)</span> нь Михаэлисын буюу хагас ханалтын тогтмол (мМ). Хурд дээд утгынхаа хагаст хүрэх үеийн концентрац <span class="math inline">\(K_m\)</span>-тэй тэнцүү (зураг P8.15).</p>
+<!-- ![](images/fig-p8-15.png) -->
+<p><em>Зураг P8.15. Урвалын хурд <span class="math inline">\(-dS/dt\)</span> ба субстратын концентрац <span class="math inline">\(S\)</span>-ийн хамаарлыг харуулах Михаэлис–Ментений муруй.</em></p>
+<p>Тэгшитгэлийг интегралчилбал хугацаанаас хамаарах концентрацыг тодорхойлох далд шугаман бус тэгшитгэл гарна.</p>
+<p><span class="math display">\[
+K_m\ln\left(\frac{S}{S_0}\right)-(S_0-S)=-V_{\max}t
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(S_0=2.5\)</span> мМ, <span class="math inline">\(K_m=1\)</span> мМ, <span class="math inline">\(V_{\max}=0.5\)</span> мМ/мин бол <span class="math inline">\(t=8\)</span> мин дараах субстратын концентрацыг язгуур олох аргаар тодорхойл.</li>
+<li><strong>(b)</strong> Ижил өгөгдлөөр <span class="math inline">\(t=0\)</span>-ээс <span class="math inline">\(10\)</span> мин хүртэлх концентрацын хугацааны хамаарлын график байгуул.</li>
+</ul>
+</section>
+<section id="барилга-ба-хүрээлэн-буй-орчны-инженерчлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="барилга-ба-хүрээлэн-буй-орчны-инженерчлэл">Барилга ба хүрээлэн буй орчны инженерчлэл</h3>
+<p><strong>8.16</strong> Бүтээцийн инженерчлэлд өгсөн туяншил <span class="math inline">\(L/k\)</span>-тай баганад <span class="math inline">\(\sigma_m\)</span> хамгийн их хүчдэл үүсгэх нэгж талбайд ногдох хүч <span class="math inline">\(P/A\)</span>-г секансын томьёогоор илэрхийлнэ.</p>
+<p><span class="math display">\[
+\frac PA=\frac{\sigma_m}{1+(ec/k^2)\sec\left[0.5\sqrt{P/(EA)}(L/k)\right]}
+\]</span></p>
+<p><span class="math inline">\(ec/k^2\)</span> нь төвийн бус байдлын харьцаа, <span class="math inline">\(E\)</span> нь харимхайн модуль. Ган элементийн хувьд <span class="math inline">\(E=200\,000\)</span> МПа, <span class="math inline">\(ec/k^2=0.4\)</span>, <span class="math inline">\(\sigma_m=250\)</span> МПа, <span class="math inline">\(L/k=50\)</span> бол <span class="math inline">\(P/A\)</span>-г ол. <span class="math inline">\(\sec x=1/\cos x\)</span> гэдгийг санаарай.</p>
+<p><strong>8.17</strong> Бохир ус нийлүүлсэн цэгээс доош голын усан дахь хүчилтөрөгчийн агууламж <span class="math inline">\(c\)</span>-г (мг/л) хүрээлэн буй орчны инженерчлэлд дараах тэгшитгэлээр тооцож болно.</p>
+<p><span class="math display">\[
+c=10-20(e^{-0.15x}-e^{-0.5x})
+\]</span></p>
+<p>Энд <span class="math inline">\(x\)</span> нь урсгалын дагуух зай (км).</p>
+<ul>
+<li><strong>(a)</strong> Хүчилтөрөгчийн агууламж анх <span class="math inline">\(5\)</span> мг/л хүртэл буурах газрыг <span class="math inline">\(1\%\)</span>-ийн алдаатай ол. Энэ цэг бохир ус нийлүүлсэн газраас <span class="math inline">\(2\)</span> км дотор бий. <span class="math inline">\(5\)</span> мг/л-ээс доош агууламж нь хулд, яргай зэрэг загасанд ерөнхийдөө хортойг анхаар.</li>
+<li><strong>(b)</strong> Хүчилтөрөгч хамгийн бага болох хүртэлх зайг ол. Тэр цэгт агууламж хэд байх вэ?</li>
+</ul>
+<p><strong>8.18</strong> Нуурын ус бохирдуулагч бактерийн концентрац <span class="math inline">\(c=75e^{-1.5t}+20e^{-0.075t}\)</span> хуулиар буурна. Концентрац <span class="math inline">\(9\)</span> болтол буурах хугацааг <strong>(a)</strong> графикаар, <strong>(b)</strong> Ньютон–Рафсоны аргаар <span class="math inline">\(t=6\)</span>-аас эхэлж, <span class="math inline">\(0.5\%\)</span> зогсоох шалгуураар ол. Хариугаа шалга.</p>
+<p><strong>8.19</strong> Нэг босоо шулуун дээр оршдоггүй хоёр цэгийн хооронд зөвхөн өөрийн жингээр унжсан уян кабель гинжин шугам үүсгэнэ (зураг P8.19a). Кабелийн нэгж уртад ногдох жин <span class="math inline">\(w\)</span> (Н/м) нь уртын дагуу жигд ачаа болно. <strong>(b)</strong> хэсэгт <span class="math inline">\(AB\)</span> хэсгийг тусгаарлаж үзүүлсэн бөгөөд төгсгөлүүдийн татах хүч нь <span class="math inline">\(T_A,T_B\)</span>. Хэвтээ ба босоо хүчний тэнцвэрээс</p>
+<p><span class="math display">\[
+\frac{d^2y}{dx^2}=\frac{w}{T_A}\sqrt{1+\left(\frac{dy}{dx}\right)^2}
+\]</span></p>
+<p>гэсэн дифференциал тэгшитгэл гарна. Үүнийг бодож кабелийн өндөр <span class="math inline">\(y\)</span>-ийг зай <span class="math inline">\(x\)</span>-ээс хамааруулан илэрхийлбэл</p>
+<p><span class="math display">\[
+y=\frac{T_A}{w}\cosh\left(\frac{w}{T_A}x\right)+y_0-\frac{T_A}{w},\qquad \cosh x=\tfrac12(e^x+e^{-x}).
+\]</span></p>
+<p><span class="math inline">\(w=12\)</span>, <span class="math inline">\(y_0=6\)</span> байхад <span class="math inline">\(x=50\)</span> цэгт кабелийн өндөр <span class="math inline">\(y=15\)</span> байх <span class="math inline">\(T_A\)</span>-г тоон аргаар ол.</p>
+<!-- ![](images/fig-p8-19.png) -->
+<p><em>Зураг P8.19. <strong>(a)</strong> Дүүжин кабелийн <span class="math inline">\(AB\)</span> хэсэгт үйлчлэх хүчнүүд. Ачаа кабелийн уртаар жигд боловч хэвтээ зай <span class="math inline">\(x\)</span>-ээр жигд биш. <strong>(b)</strong> Уг хэсгийн чөлөөт биеийн диаграмм.</em></p>
+<p><strong>8.20</strong> Зураг P8.20a-д шугаман өсөлттэй тархмал ачаа үйлчилж буй жигд дам нурууг харуулжээ. Үүсэх хотойлтын муруйн тэгшитгэл нь</p>
+<p><span class="math display">\[
+y=\frac{w_0}{120EIL}(-x^5+2L^2x^3-L^4x).\tag{P8.20}
+\]</span></p>
+<p>Таллан хуваах аргаар хамгийн их хотойлт үүсэх цэг буюу <span class="math inline">\(dy/dx=0\)</span> байх <span class="math inline">\(x\)</span>-ийг ол. Уг утгыг (P8.20)-д орлуулж хамгийн их хотойлтыг тодорхойл. <span class="math inline">\(L=600\)</span> см, <span class="math inline">\(E=50\,000\)</span> кН/см², <span class="math inline">\(I=30\,000\)</span> см⁴, <span class="math inline">\(w_0=2.5\)</span> кН/см гэж ав.</p>
+<!-- ![](images/fig-p8-20.png) -->
+<p><em>Зураг P8.20. <strong>(a)</strong> Шугаман өсөлттэй ачаа, <strong>(b)</strong> хоёр тулгуур дээрээ <span class="math inline">\(y=0\)</span> байх дам нурууны хотойлтын муруй.</em></p>
+<p><strong>8.21</strong> Замхрах хэлбэлзэлтэй бүтээцийн шилжилт <span class="math inline">\(y=9e^{-kt}\cos\omega t\)</span>, энд <span class="math inline">\(k=0.7\)</span>, <span class="math inline">\(\omega=4\)</span>.</p>
+<ul>
+<li><strong>(a)</strong> Шилжилт <span class="math inline">\(4\)</span> хүртэл буурах хугацааг графикаас баримжаал.</li>
+<li><strong>(b)</strong> Ньютон–Рафсоны аргаар <span class="math inline">\(\varepsilon_s=0.01\%\)</span> нарийвчлалтай ол.</li>
+<li><strong>(c)</strong> Огтлогчийн аргаар мөн <span class="math inline">\(\varepsilon_s=0.01\%\)</span> нарийвчлалтай ол.</li>
+</ul>
+<p><strong>8.22</strong> Тэгш өнцөгт задгай сувгийн Маннингийн тэгшитгэл</p>
+<p><span class="math display">\[
+Q=\frac{\sqrt S(BH)^{5/3}}{n(B+2H)^{2/3}}.
+\]</span></p>
+<p><span class="math inline">\(Q\)</span> нь зарцуулга (м³/с), <span class="math inline">\(S\)</span> нь налуу (м/м), <span class="math inline">\(B\)</span> нь өргөн (м), <span class="math inline">\(H\)</span> нь гүн (м), <span class="math inline">\(n\)</span> нь Маннингийн барзгаршлын коэффициент. <span class="math inline">\(Q=5\)</span>, <span class="math inline">\(S=0.0002\)</span>, <span class="math inline">\(B=20\)</span>, <span class="math inline">\(n=0.03\)</span> үед <span class="math inline">\(H\)</span>-ийг олох тогтмол цэгийн итерацийн схем зохио. Тэгээс багагүй бүх эхний утгад нийлдэг болохыг батал.</p>
+<p><strong>8.23</strong> Далайн инженерчлэлд боомт дотор ойсон зогсонги долгионыг дараах тэгшитгэлээр илэрхийлнэ. <span class="math inline">\(\lambda=16\)</span>, <span class="math inline">\(t=12\)</span>, <span class="math inline">\(v=48\)</span>.</p>
+<p><span class="math display">\[
+h=h_0\left[\sin\left(\frac{2\pi x}{\lambda}\right)\cos\left(\frac{2\pi tv}{\lambda}\right)+e^{-x}\right]
+\]</span></p>
+<p><span class="math inline">\(h=0.4h_0\)</span> үед <span class="math inline">\(x\)</span>-ийн хамгийн бага эерэг утгыг ол.</p>
+<p><strong>8.24</strong> Та <span class="math inline">\(25\,000\)</span> долларын тоног төхөөрөмжийг урьдчилгаагүй авч, зургаан жилийн турш жил бүр <span class="math inline">\(5500\)</span> доллар төлнө. Та ямар хүү төлж байна вэ? Өнөөгийн үнэ цэн <span class="math inline">\(P\)</span>, жилийн төлбөр <span class="math inline">\(A\)</span>, жилийн тоо <span class="math inline">\(n\)</span>, хүүгийн хувь <span class="math inline">\(i\)</span>-ийн хамаарал нь</p>
+<p><span class="math display">\[
+A=P\frac{i(1+i)^n}{(1+i)^n-1}.
+\]</span></p>
+<p><strong>8.25</strong> Инженерийн олон салбарт хүн амын тоог нарийн үнэлэх шаардлагатай. Жишээлбэл, тээврийн инженер хот болон залгаа захын дүүргийн хүн амын өөрчлөлтийг тусад нь тогтоох хэрэгтэй байж болно. Хотын хүн ам</p>
+<p><span class="math display">\[
+P_u(t)=P_{u,\max}e^{-k_ut}+P_{u,\min}
+\]</span></p>
+<p>хуулиар буурч, захын дүүргийн хүн ам</p>
+<p><span class="math display">\[
+P_s(t)=\frac{P_{s,\max}}{1+[P_{s,\max}/P_0-1]e^{-k_st}}
+\]</span></p>
+<p>хуулиар өснө. Параметрүүдийг ажиглалтаар тогтоожээ. <span class="math inline">\(P_{u,\max}=75\,000\)</span>, <span class="math inline">\(k_u=0.045\)</span> жил<span class="math inline">\(^{-1}\)</span>, <span class="math inline">\(P_{u,\min}=100\,000\)</span> хүн, <span class="math inline">\(P_{s,\max}=300\,000\)</span> хүн, <span class="math inline">\(P_0=10\,000\)</span> хүн, <span class="math inline">\(k_s=0.08\)</span> жил<span class="math inline">\(^{-1}\)</span>. Захын дүүрэг хотынхоос <span class="math inline">\(20\%\)</span>-аар олон хүнтэй болох хугацаа болон тухайн үеийн <span class="math inline">\(P_u(t)\)</span>, <span class="math inline">\(P_s(t)\)</span>-ийг <strong>(a)</strong> графикийн, <strong>(b)</strong> хуурамч байрлалын, <strong>(c)</strong> огтлогчийн сайжруулсан аргаар ол.</p>
+<p><strong>8.26</strong> Энгийн хоёр тулгууртай дам нуруунд зураг P8.26-д үзүүлсэн ачаа үйлчилнэ. Онцгой функц ашиглан дам нурууны дагуух хөндлөн хүчийг дараах байдлаар бичиж болно.</p>
+<p><span class="math display">\[
+V(x)=20[\langle x-0\rangle^1-\langle x-5\rangle^1]-15\langle x-8\rangle^0-57
+\]</span></p>
+<p>Онцгой функцийн тодорхойлолт нь</p>
+<p><span class="math display">\[
+\langle x-a\rangle^n=\begin{cases}(x-a)^n,&amp;x&gt;a,\\0,&amp;x\le a.\end{cases}
+\]</span></p>
+<p>Хөндлөн хүч тэг болох бүх цэгийг тоон аргаар ол.</p>
+<!-- ![](images/fig-p8-26.png) -->
+<p><em>Зураг P8.26. Хоёр тулгууртай дам нуруунд үйлчлэх тархмал ачаа, төвлөрсөн момент ба хүч.</em></p>
+<p><strong>8.27</strong> 8.26-р бодлогын дам нурууны дагуух гулзайлтын момент</p>
+<p><span class="math display">\[
+M(x)=-10[\langle x-0\rangle^2-\langle x-5\rangle^2]+15\langle x-8\rangle^1+150\langle x-7\rangle^0+57x.
+\]</span></p>
+<p>Момент тэг болох бүх цэгийг тоон аргаар ол.</p>
+<p><strong>8.28</strong> Мөн дам нурууны хотойлтын муруйн налалт</p>
+<p><span class="math display">\[
+\begin{aligned}\frac{du_y}{dx}(x)={}&amp;-\frac{10}{3}[\langle x-0\rangle^3-\langle x-5\rangle^3]+\frac{15}{2}\langle x-8\rangle^2\\&amp;+150\langle x-7\rangle^1+\frac{57}{2}x^2-238.25.\end{aligned}
+\]</span></p>
+<p>Налалт тэг болох бүх цэгийг тоон аргаар ол.</p>
+<p><strong>8.29</strong> 8.26-р бодлогын дам нурууны шилжилт</p>
+<p><span class="math display">\[
+\begin{aligned}u_y(x)={}&amp;-\frac56[\langle x-0\rangle^4-\langle x-5\rangle^4]+\frac{15}{6}\langle x-8\rangle^3\\&amp;+75\langle x-7\rangle^2+\frac{57}{6}x^3-238.25x.\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Шилжилт тэг болох бүх цэгийг ол.</li>
+<li><strong>(b)</strong> Шилжилт хамгийн бага байх цэгийг язгуур олох аргаар хэрхэн тодорхойлох вэ?</li>
+</ul>
+<p><strong>8.30</strong> <a href="#sec-8-2" class="quarto-xref"><span>8.2</span></a> хэсэгт онцлоогүй боловч <a href="#eq-8-10" class="quarto-xref"><span>8.10</span></a> нь үнэндээ цахилгаан саармаг байдлыг буюу эерэг, сөрөг цэнэг тэнцэх ёстойг илэрхийлдэг. Тэгшитгэлийг дараах хэлбэрээр бичвэл энэ нь илүү тодорхой харагдана.</p>
+<p><span class="math display">\[
+[\mathrm H^+]=[\mathrm{HCO}_3^-]+2[\mathrm{CO}_3^{2-}]+[\mathrm{OH}^-]
+\]</span></p>
+<p>Нуур зэрэг байгалийн усны pH-ийг тооцохдоо бусад ионыг бас харгалзана. Эдгээр нь урвалд ордоггүй давснаас үүссэн бол цэнэгийн зөрүүг <em>шүлтлэг чанар</em> гэж нэрлэсэн нэг хэмжигдэхүүнд нэгтгэн тэгшитгэлийг хувиргана.</p>
+<p><span class="math display">\[
+\mathrm{Alk}+[\mathrm H^+]=[\mathrm{HCO}_3^-]+2[\mathrm{CO}_3^{2-}]+[\mathrm{OH}^-]\tag{P8.30}
+\]</span></p>
+<p><span class="math inline">\(\mathrm{Alk}\)</span> нь шүлтлэг чанар (экв/л). Тухайлбал, Дээд нуурын (Lake Superior) шүлтлэг чанар ойролцоогоор <span class="math inline">\(0.4\times10^{-3}\)</span> экв/л. <a href="#sec-8-2" class="quarto-xref"><span>8.2</span></a> хэсгийн тооцоог давтаж, уг нуурын усны 2008 оны pH-ийг ол. Борооны дуслын адил нуурын ус агаар мандлын <span class="math inline">\(\mathrm{CO_2}\)</span>-той тэнцвэрт байна гэж үзээд (P8.30)-ын дагуу шүлтлэг чанарыг тооц.</p>
+<p><strong>8.31</strong> Далайн түвшинд агаар дахь цэнгэг усны ханасан уурын даралт агаарын температур <span class="math inline">\(T_{\mathrm{air}}\)</span> (°C)-аас хамаарна.</p>
+<p><span class="math display">\[
+e_s=4.596\exp\left(\frac{17.27T_{\mathrm{air}}}{237.3+T_{\mathrm{air}}}\right)
+\]</span></p>
+<p>Уурын даралт энэ утгаас их бол уур өтгөрч шингэн болж, манан, үүл, шүүдэр зэрэг үзэгдэл үүснэ. Агаарын чийгийн агууламж ихэнхдээ ханалтаас бага байдаг. Уурын бодит даралтыг</p>
+<p><span class="math display">\[
+e_a=4.596\exp\left(\frac{17.27T_{\mathrm{dew}}}{237.3+T_{\mathrm{dew}}}\right)
+\]</span></p>
+<p>гэж бодно. <span class="math inline">\(T_{\mathrm{dew}}\)</span> нь шүүдрийн цэгийн температур буюу тогтмол даралтад агаарыг хөргөхөд усны уур өтгөрч эхлэх температур. Эдгээр даралтын харьцааг <em>харьцангуй чийг</em> гэнэ.</p>
+<p><span class="math display">\[
+R_h=\frac{e_a}{e_s}\times100\%
+\]</span></p>
+<p>Агаарын температур, харьцангуй чийг өгөгдвөл шүүдрийн цэгийн температурыг бодох функц зохио. <span class="math inline">\(T_{\mathrm{air}}=25\)</span> °C, <span class="math inline">\(R_h=50\%\)</span> үед турш.</p>
+<p><strong>8.32</strong> Цөөрмийн гадаргаар нэвтрэх дулааны урсгалын нягт <span class="math inline">\(J\)</span> (Вт/м²) нь дулаан шилжих таван үйл явцын нийлбэр юм (зураг P8.32).</p>
+<p><span class="math display">\[
+\begin{aligned}J={}&amp;J_{sn}+0.97(0.6+0.031\sqrt{e_{\mathrm{air}}})\sigma(T_{\mathrm{air}}+273)^4\\&amp;-0.97\sigma(T_w+273)^4-0.47f(U_w)(T_w-T_{\mathrm{air}})\\&amp;-f(U_w)(e_s-e_{\mathrm{air}}).\end{aligned}
+\]</span></p>
+<p>Гишүүд дарааллаараа нарны цацраг, агаар мандлын цацраг, уснаас буцах цацраг, конвекц, ууршилтыг илэрхийлнэ. <span class="math inline">\(J_{sn}\)</span> нь усны гадарга дахь нарны цэвэр богино долгионы цацраг (Вт/м²), <span class="math inline">\(e_{\mathrm{air}}\)</span> нь агаар дахь уурын даралт (мм м.у.б.), <span class="math inline">\(\sigma=11.7\times10^{-8}\)</span> кал/(см²·хоног·К⁴) нь Стефан–Больцманы тогтмол. <span class="math inline">\(T_{\mathrm{air}}\)</span>, <span class="math inline">\(T_w\)</span> нь агаар ба усны температур (°C), <span class="math inline">\(U_w\)</span> нь усны гадарга дээрх салхины хурд (м/с), <span class="math inline">\(f(U_w)\)</span> нь дулаан шилжилт салхины хурдаас хамаарах хамаарал, <span class="math inline">\(e_s\)</span> нь усны гадарга дээрх ханасан уурын даралт (мм м.у.б.).</p>
+<p><span class="math display">\[
+e_{\mathrm{air}}=4.596\exp\left(\frac{17.27T_{\mathrm{dew}}}{237.3+T_{\mathrm{dew}}}\right)\tag{P8.32.1}
+\]</span></p>
+<p><span class="math display">\[
+e_s=4.596\exp\left(\frac{17.27T_w}{237.3+T_w}\right)\tag{P8.32.2}
+\]</span></p>
+<p><span class="math display">\[
+f(U_w)=19.0+0.95U_w^2\tag{P8.32.3}
+\]</span></p>
+<p><span class="math inline">\(T_{\mathrm{dew}}\)</span> нь шүүдрийн цэгийн температур (°C). <span class="math inline">\(J_{sn}=300\)</span> кал/(см²·хоног), <span class="math inline">\(T_{\mathrm{air}}=25\)</span> °C, <span class="math inline">\(T_{\mathrm{dew}}=16.7\)</span> °C, <span class="math inline">\(U_w=3\)</span> м/с үед тогтсон горимын (<span class="math inline">\(J=0\)</span>) усны температур болон ууршилтын дулааны урсгалын нягтыг ол.</p>
+<!-- ![](images/fig-p8-32.png) -->
+<p><em>Зураг P8.32. Нуурын гадарга дахь дулаан солилцооны бүрэлдэхүүн хэсгүүд.</em></p>
+</section>
+<section id="цахилгааны-инженерчлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="цахилгааны-инженерчлэл">Цахилгааны инженерчлэл</h3>
+<p><strong>8.33</strong> <a href="#sec-8-3" class="quarto-xref"><span>8.3</span></a> хэсгийн тооцоог давт. Энэ удаад <span class="math inline">\(R=280\)</span> Ом, <span class="math inline">\(L=7.5\)</span> Гн өгөгджээ. <span class="math inline">\(t=0.05\)</span> с дараа цэнэг анхны утгынхаа <span class="math inline">\(1\%\)</span> хүртэл буурахад шаардлагатай <span class="math inline">\(C\)</span>-г <strong>(a)</strong> графикаар, <strong>(b)</strong> таллан хуваах аргаар, <strong>(c)</strong> Excel-ийн <strong>Solver</strong>, MATLAB-ын <strong>fzero</strong> эсвэл Mathcad-ын <strong>root</strong> зэрэг хэрэгслээр ол.</p>
+<p><strong>8.34</strong> Цахилгаан хэлхээний хэлбэлзэх гүйдэл <span class="math inline">\(i=9e^{-t}\cos(2\pi t)\)</span> хуулиар өөрчлөгдөнө. <span class="math inline">\(t\)</span>-г секундээр авна. <span class="math inline">\(i=3.5\)</span> болох <span class="math inline">\(t\)</span>-ийн хамгийн бага утгыг ол.</p>
+<p><strong>8.35</strong> Хольц оруулсан цахиурын хувийн эсэргүүцэл <span class="math inline">\(\rho\)</span> нь электроны цэнэгийн хэмжээ <span class="math inline">\(q\)</span>, электроны нягт <span class="math inline">\(n\)</span>, хөдөлгөөнт чанар <span class="math inline">\(\mu\)</span>-ээс хамаарна. Электроны нягтыг хольцын нягт <span class="math inline">\(N\)</span> болон өөрийн цэнэг зөөгчдийн нягт <span class="math inline">\(n_i\)</span>-ээр, хөдөлгөөнт чанарыг температур <span class="math inline">\(T\)</span>, жишиг температур <span class="math inline">\(T_0\)</span>, жишиг хөдөлгөөнт чанар <span class="math inline">\(\mu_0\)</span>-ээр илэрхийлнэ.</p>
+<p><span class="math display">\[
+\rho=\frac1{qn\mu},\qquad n=\frac12\left(N+\sqrt{N^2+4n_i^2}\right),\qquad\mu=\mu_0\left(\frac T{T_0}\right)^{-2.42}
+\]</span></p>
+<p><span class="math inline">\(T_0=300\)</span> К, <span class="math inline">\(T=1000\)</span> К, <span class="math inline">\(\mu_0=1350\)</span> см²/(В·с), <span class="math inline">\(q_e=1.602\times10^{-19}\)</span> Кл, <span class="math inline">\(n_i=6.21\times10^9\)</span> см<span class="math inline">\(^{-3}\)</span> ба шаардагдах <span class="math inline">\(\rho=6.5\times10^6\)</span> В·с·см/Кл бол <span class="math inline">\(N\)</span>-ийг <strong>(a)</strong> таллан хуваах, <strong>(b)</strong> огтлогчийн сайжруулсан аргаар ол.</p>
+<p><strong>8.36</strong> <span class="math inline">\(a\)</span> радиустай цагираг дамжуулагчийн дагуу нийт <span class="math inline">\(Q\)</span> цэнэг жигд тархжээ. Төвөөс тэнхлэгийн дагуу <span class="math inline">\(x\)</span> зайд <span class="math inline">\(q\)</span> цэнэг байрлана (зураг P8.36). Цагиргаас энэ цэнэгт үйлчлэх хүч</p>
+<p><span class="math display">\[
+F=\frac1{4\pi\varepsilon_0}\frac{qQx}{(x^2+a^2)^{3/2}}.
+\]</span></p>
+<p>Энд <span class="math inline">\(\varepsilon_0=8.854\times10^{-12}\)</span> Кл²/(Н·м²). <span class="math inline">\(q=Q=2.25\times10^{-5}\)</span> Кл, <span class="math inline">\(a=0.9\)</span> м бол хүч <span class="math inline">\(1.2\)</span> Н байх <span class="math inline">\(x\)</span> зайг ол.</p>
+<!-- ![](images/fig-p8-36.png) -->
+<p><em>Зураг P8.36. Цэнэгтэй цагираг ба түүний тэнхлэг дээрх цэгэн цэнэг.</em></p>
+<p><strong>8.37</strong> Зураг P8.37-д резистор, ороомог, конденсаторыг зэрэгцээ холбожээ. Кирхгофын дүрмүүдээр хэлхээний бүрэн эсэргүүцлийг</p>
+<p><span class="math display">\[
+\frac1Z=\sqrt{\frac1{R^2}+\left(\omega C-\frac1{\omega L}\right)^2}
+\]</span></p>
+<p>гэж илэрхийлнэ. <span class="math inline">\(Z\)</span> нь бүрэн эсэргүүцэл (Ом), <span class="math inline">\(\omega\)</span> нь өнцгийн давтамж. <span class="math inline">\(R=225\)</span> Ом, <span class="math inline">\(C=0.6\times10^{-6}\)</span> Ф, <span class="math inline">\(L=0.5\)</span> Гн үед <span class="math inline">\(Z=75\)</span> Ом болох <span class="math inline">\(\omega\)</span>-г таллан хуваах ба хуурамч байрлалын аргаар ол. Анхны утгуудыг <span class="math inline">\(1\)</span> ба <span class="math inline">\(1000\)</span> гэж ав. <span class="math inline">\(\varepsilon_s=0.1\%\)</span> нарийвчлалд хүрэхэд арга тус бүрд хэдэн итераци хэрэгтэй вэ? Гарсан хүндрэлийг графикаар тайлбарла.</p>
+<!-- ![](images/fig-p8-37.png) -->
+<p><em>Зураг P8.37. <span class="math inline">\(R\)</span>, <span class="math inline">\(L\)</span>, <span class="math inline">\(C\)</span> элементүүдийг зэрэгцээ холбосон хэлхээ.</em></p>
+<p><strong>8.38</strong> <span class="math inline">\(5\times5\times1\)</span> мм хэмжээтэй цахиурын чипийг сууринд суулгажээ (зураг P8.38). Тогтсон горимд чип <span class="math inline">\(0.03\)</span> Вт илүүдэл дулаан ялгаруулна. Ёроол ба хажуу талууд нь дулаан тусгаарлагчтай. Харин дээд гадарга нь агаарын урсгалд ил тул цацраг болон конвекцоор дулаан солилцоно. Цацрагийн дулааны урсгалын нягтыг Стефан–Больцманы хуулиар, конвекцийнхийг дараах хамаарлаар бодно. Хоёулынх нь нэгж Вт/м².</p>
+<p><span class="math display">\[
+J_{\mathrm{rad}}=\varepsilon\sigma(T_{a,\infty}^4-T_{a,s}^4),\qquad J_{\mathrm{conv}}=h(T_{a,\infty}-T_{a,s})
+\]</span></p>
+<p>Энд <span class="math inline">\(\varepsilon\)</span> нь цацруулах чадвар, <span class="math inline">\(\sigma=5.67\times10^{-8}\)</span> Вт/(м²·К⁴) нь Стефан–Больцманы тогтмол, <span class="math inline">\(T_{a,\infty}\)</span> нь орчны, <span class="math inline">\(T_{a,s}\)</span> нь чипийн гадаргын температур (К), <span class="math inline">\(h\)</span> нь конвекцийн дулаан шилжилтийн коэффициент. <span class="math inline">\(\varepsilon=0.9\)</span>, <span class="math inline">\(T_{a,\infty}=293.15\)</span> К, <span class="math inline">\(h=50\)</span> Вт/(м²·К) үед тогтсон горимын дулааны балансаар чипийн гадаргын температурыг ол.</p>
+<!-- ![](images/fig-p8-38.png) -->
+<p><em>Зураг P8.38. Зөвхөн дээд гадаргаараа орчны агаартай цацраг ба конвекцоор дулаан солилцдог, бусад талаараа тусгаарлагдсан цахиурын чип.</em></p>
+</section>
+<section id="механик-ба-нисэх-сансрын-инженерчлэл" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="механик-ба-нисэх-сансрын-инженерчлэл">Механик ба нисэх, сансрын инженерчлэл</h3>
+<p><strong>8.39</strong> Хоолойн үрэлтийг үнэлэхэд Коулбрукийн тэгшитгэлээс гадна Фаннингийн үрэлтийн коэффициент <span class="math inline">\(f\)</span> зэрэг хэмжигдэхүүнийг ашигладаг. Хоолойн хэмжээ, урсах орчноос хамаарах параметрүүдийг Рейнольдсын тоо <span class="math inline">\(\mathrm{Re}\)</span>-д нэгтгэж болно. Өгсөн <span class="math inline">\(\mathrm{Re}\)</span>-ээр <span class="math inline">\(f\)</span>-ийг тооцох фон Карманы тэгшитгэл нь</p>
+<p><span class="math display">\[
+\frac1{\sqrt f}=4\log_{10}(\mathrm{Re}\sqrt f)-0.4.
+\]</span></p>
+<p>Турбулент урсгалд <span class="math inline">\(\mathrm{Re}\)</span> ихэвчлэн <span class="math inline">\(10\,000\)</span>–<span class="math inline">\(500\,000\)</span>, Фаннингийн коэффициент <span class="math inline">\(0.001\)</span>–<span class="math inline">\(0.01\)</span> байдаг. Хэрэглэгч <span class="math inline">\(\mathrm{Re}\)</span>-ийг <span class="math inline">\(2500\)</span>-аас <span class="math inline">\(1\,000\,000\)</span> хүртэлх мужаас өгөхөд <span class="math inline">\(f\)</span>-ийг таллан хуваах аргаар олох функц зохио. Хариуны абсолют алдаа <span class="math inline">\(E_{a,d}&lt;0.000005\)</span> байхыг баталгаажуул.</p>
+<p><strong>8.40</strong> Бодит механик системд шугаман бус пүршний хэв гажилт тохиолддог. Зураг P8.40-д <span class="math inline">\(m\)</span> масстай биеийг пүршнээс дээш <span class="math inline">\(h\)</span> өндрөөс суллан унагажээ. Пүршний эсэргүүцлийн хүч <span class="math inline">\(F=-(k_1d+k_2d^{3/2})\)</span>. Энерги хадгалагдах хуулиас</p>
+<p><span class="math display">\[
+0=\frac{2k_2d^{5/2}}5+\frac12k_1d^2-mgd-mgh
+\]</span></p>
+<p>гарна. <span class="math inline">\(k_1=40\,000\)</span> г/с², <span class="math inline">\(k_2=40\)</span> г/(с²·м<span class="math inline">\(^{0.5}\)</span>), <span class="math inline">\(m=95\)</span> г, <span class="math inline">\(g=9.81\)</span> м/с², <span class="math inline">\(h=0.43\)</span> м бол шахагдал <span class="math inline">\(d\)</span>-г ол.</p>
+<!-- ![](images/fig-p8-40.png) -->
+<p><em>Зураг P8.40. <strong>(a)</strong> Пүршнээс <span class="math inline">\(h\)</span> өндөрт байгаа бие, <strong>(b)</strong> бие <span class="math inline">\(h+d\)</span> зайд унаж пүршийг <span class="math inline">\(d\)</span> хэмжээгээр шахсан байдал.</em></p>
+<p><strong>8.41</strong> Механикийн инженерүүд бусад салбарын инженерүүдийн нэгэн адил термодинамикийг өргөн хэрэглэдэг. Тэг даралт дахь хуурай агаарын хувийн дулаан багтаамж <span class="math inline">\(c_p\)</span> [кЖ/(кг·К)] ба температур <span class="math inline">\(T\)</span> (К)-ын хамаарлыг дараах олон гишүүнтээр илэрхийлж болно.</p>
+<p><span class="math display">\[
+\begin{aligned}c_p={}&amp;0.99403+1.671\times10^{-4}T+9.7215\times10^{-8}T^2\\&amp;-9.5838\times10^{-11}T^3+1.9520\times10^{-14}T^4.\end{aligned}
+\]</span></p>
+<p>Хувийн дулаан багтаамж <span class="math inline">\(1.2\)</span> кЖ/(кг·К) байх температурыг ол.</p>
+<p><strong>8.42</strong> Нисэх, сансрын инженерүүд пуужин зэрэг биетийн нисэлтийн замыг тооцдог. Үүнтэй төстэй бодлого бол шидсэн бөмбөгийн зам юм. Зураг P8.42 дахь <span class="math inline">\((x,y)\)</span> координатаар замыг</p>
+<p><span class="math display">\[
+y=(\tan\theta_0)x-\frac{g}{2v_0^2\cos^2\theta_0}x^2+y_0
+\]</span></p>
+<p>гэж загварчилна. Анхны хурд <span class="math inline">\(v_0=20\)</span> м/с, бөмбөг барих хүн хүртэлх зай <span class="math inline">\(x=40\)</span> м бол тохирох шидэлтийн өнцөг <span class="math inline">\(\theta_0\)</span>-г ол. Бөмбөг шидэгчийн гараас <span class="math inline">\(y_0=1.8\)</span> м өндөрт гарч, нөгөө хүн <span class="math inline">\(1\)</span> м өндөрт барина. <span class="math inline">\(g=9.81\)</span> м/с² гэж авч, анхны утгуудаа графикаар сонго. Эцсийн хариуг градусаар илэрхийл.</p>
+<!-- ![](images/fig-p8-42.png) -->
+<p><em>Зураг P8.42. <span class="math inline">\(v_0\)</span> анхны хурд, <span class="math inline">\(\theta_0\)</span> өнцгөөр шидсэн бөмбөгийн зам.</em></p>
+<p><strong>8.43</strong> Гурван хэмжээст хүчдэлийн орны ерөнхий хэлбэр болон өгөгдсөн хүчдэлийн орон (МПа) нь</p>
+<p><span class="math display">\[
+\begin{bmatrix}\sigma_{xx}&amp;\sigma_{xy}&amp;\sigma_{xz}\\\sigma_{xy}&amp;\sigma_{yy}&amp;\sigma_{yz}\\\sigma_{xz}&amp;\sigma_{yz}&amp;\sigma_{zz}\end{bmatrix},\qquad \begin{bmatrix}10&amp;14&amp;25\\14&amp;7&amp;15\\25&amp;15&amp;16\end{bmatrix}.
+\]</span></p>
+<p>Диагоналийн гишүүд суналтын эсвэл шахалтын, бусад гишүүд шүргэх хүчдэлийг илэрхийлнэ. Гол хүчдэлүүдийг олохын тулд дараах матрицыг байгуулна (МПа).</p>
+<p><span class="math display">\[
+\begin{bmatrix}10-\sigma&amp;14&amp;25\\14&amp;7-\sigma&amp;15\\25&amp;15&amp;16-\sigma\end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\(\sigma_1,\sigma_2,\sigma_3\)</span> нь <span class="math inline">\(\sigma^3-\mathrm I\sigma^2+\mathrm{II}\sigma-\mathrm{III}=0\)</span> тэгшитгэлийн язгуурууд. Энд</p>
+<p><span class="math display">\[
+\begin{aligned}\mathrm I&amp;=\sigma_{xx}+\sigma_{yy}+\sigma_{zz},\\ \mathrm{II}&amp;=\sigma_{xx}\sigma_{yy}+\sigma_{xx}\sigma_{zz}+\sigma_{yy}\sigma_{zz}-\sigma_{xy}^2-\sigma_{xz}^2-\sigma_{yz}^2,\\ \mathrm{III}&amp;=\sigma_{xx}\sigma_{yy}\sigma_{zz}-\sigma_{xx}\sigma_{yz}^2-\sigma_{yy}\sigma_{xz}^2-\sigma_{zz}\sigma_{xy}^2+2\sigma_{xy}\sigma_{xz}\sigma_{yz}.\end{aligned}
+\]</span></p>
+<p><span class="math inline">\(\mathrm I,\mathrm{II},\mathrm{III}\)</span>-ыг хүчдэлийн инвариантууд гэнэ. Язгуур олох аргаар <span class="math inline">\(\sigma_1,\sigma_2,\sigma_3\)</span>-ыг тодорхойл.</p>
+<p><strong>8.44</strong> Пуужингийн эгц дээш хөөрөх хурдыг</p>
+<p><span class="math display">\[
+v=u\ln\frac{m_0}{m_0-qt}-gt
+\]</span></p>
+<p>гэж бодно. <span class="math inline">\(v\)</span> нь дээш чиглэсэн хурд, <span class="math inline">\(u\)</span> нь пуужинтай харьцангуй түлшний хий гадагшлах хурд, <span class="math inline">\(m_0\)</span> нь <span class="math inline">\(t=0\)</span> үеийн масс, <span class="math inline">\(q\)</span> нь түлшний зарцуулга, <span class="math inline">\(g\)</span> нь доош чиглэсэн хүндийн хүчний хурдатгал бөгөөд <span class="math inline">\(9.81\)</span> м/с² гэж тогтмол авна. <span class="math inline">\(u=2200\)</span> м/с, <span class="math inline">\(m_0=160\,000\)</span> кг, <span class="math inline">\(q=2680\)</span> кг/с үед <span class="math inline">\(v=1000\)</span> м/с болох хугацааг ол. <span class="math inline">\(t\)</span> нь <span class="math inline">\(10\)</span>–<span class="math inline">\(50\)</span> с-ийн хооронд байна. Хариуг үнэн утгаас <span class="math inline">\(1\%\)</span>-ийн дотор зөрөхөөр олж шалга.</p>
+<p><strong>8.45</strong> Замын бартаанаас үүсэх албадмал хэлбэлзэл ба автомашины хөдөлгөөний фазын зөрүү <span class="math inline">\(\phi\)</span> нь</p>
+<p><span class="math display">\[
+\tan\phi=\frac{2(c/c_c)(\omega/p)}{1-(\omega/p)^2}.
+\]</span></p>
+<p>Механикийн инженер та <span class="math inline">\(\phi=\omega/2-1\)</span> байх тохиолдол бий эсэхийг мэдэхийг хүсжээ. Хэсэгт өгсөн бусад параметрийг ашиглан язгуур олох бодлого болгон томьёолж, <span class="math inline">\(\omega\)</span>-г ол.</p>
+<p><strong>8.46</strong> Өөр өөр температуртай хоёр шингэн холигчид орж нэг температуртай гарна. <span class="math inline">\(A\)</span> ба <span class="math inline">\(B\)</span> шингэний дулаан багтаамж харгалзан</p>
+<p><span class="math display">\[
+\begin{aligned}c_{p,A}&amp;=3.381+1.804\times10^{-2}T-4.300\times10^{-6}T^2,\\c_{p,B}&amp;=8.592+1.290\times10^{-1}T-4.078\times10^{-5}T^2.\end{aligned}
+\]</span></p>
+<p><span class="math inline">\(c_p\)</span>-ийн нэгж кал/(моль·К), <span class="math inline">\(T\)</span>-ийн нэгж К. Энтальпийн өөрчлөлт <span class="math inline">\(\Delta H=\int_{T_1}^{T_2}c_p\,dT\)</span>. <span class="math inline">\(A\)</span> шингэн <span class="math inline">\(400\)</span> °C, <span class="math inline">\(B\)</span> шингэн <span class="math inline">\(600\)</span> °C температуртай орно. Орох <span class="math inline">\(A\)</span>-ийн хэмжээ <span class="math inline">\(B\)</span>-ийнхээс хоёр дахин их бол хольц ямар температуртай гарах вэ?</p>
+<p><strong>8.47</strong> Компрессорын шахалтын харьцаа <span class="math inline">\(R_c=3.0\)</span>. Өөрөөр хэлбэл гаралтын хийн даралт оролтынхоос гурав дахин их. Шаардагдах чадлыг дараах тэгшитгэлээр тооцно.</p>
+<p><span class="math display">\[
+H_P=\frac{zRT_1}{MW}\frac{n}{n-1}\left(R_c^{(n-1)/n}-1\right)
+\]</span></p>
+<p>Чадал яг <span class="math inline">\(zRT_1/MW\)</span>-тэй тэнцүү гэж үзээд компрессорын политроп үр ашгийн үзүүлэлт <span class="math inline">\(n\)</span>-ийг ол. <span class="math inline">\(z\)</span> нь ажлын нөхцөл дэх хийн шахагдах чанарын коэффициент, <span class="math inline">\(R\)</span> нь хийн тогтмол, <span class="math inline">\(T_1\)</span> нь оролтын температур, <span class="math inline">\(MW\)</span> нь хийн молекул масс.</p>
+<p><strong>8.48</strong> Зураг P8.48 дахь халуун савны хамгийн доторх сав ба дунд савны хооронд вакуум орчин бий. Дунд үеийг гадна бүрхүүлээс нимгэн агаарын үе тусгаарлана. Гадна бүрхүүл өрөөний агаартай шүргэлцэнэ. Вакуум завсраар дотор савнаас дараагийн үе рүү зөвхөн цацрагаар <span class="math inline">\(q_1\)</span>, нарийн агаарын завсраар дунд үеэс гадна бүрхүүл рүү конвекцоор <span class="math inline">\(q_2\)</span>, гадна бүрхүүлээс агаарт чөлөөт конвекцоор <span class="math inline">\(q_3\)</span> дулаан шилжинэ. Тогтсон горимд <span class="math inline">\(q_1=q_2=q_3\)</span>. <span class="math inline">\(T_0=500\)</span> °C, <span class="math inline">\(T_3=25\)</span> °C бол <span class="math inline">\(T_1,T_2\)</span> температурыг ол.</p>
+<p><span class="math display">\[
+\begin{aligned}q_1&amp;=10^{-9}[(T_0+273)^4-(T_1+273)^4],\\q_2&amp;=4(T_1-T_2),\\q_3&amp;=1.3(T_2-T_3)^{4/3}.\end{aligned}
+\]</span></p>
+<!-- ![](images/fig-p8-48.png) -->
+<p><em>Зураг P8.48. Халуун савны дотор хэсэг, завсрын үе, гадна бүрхүүл ба орчны температур.</em></p>
+<p><strong>8.49</strong> Зураг P8.49-д дугуй огтлолтой хоолойгоор холбосон гурван усан санг үзүүлэв. Асфальтан бүрхүүлтэй ширмэн хоолойнуудын барзгаршил <span class="math inline">\(\varepsilon=0.0012\)</span> м.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Хоолой</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Урт (м)</td>
+<td style="text-align: right;">1800</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">1400</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Диаметр (м)</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">0.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Зарцуулга (м³/с)</td>
+<td style="text-align: right;">?</td>
+<td style="text-align: right;">0.1</td>
+<td style="text-align: right;">?</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\(A\)</span> ба <span class="math inline">\(C\)</span> усан сангийн усны гадаргын өндөр харгалзан <span class="math inline">\(200\)</span> ба <span class="math inline">\(172.5\)</span> м бол <span class="math inline">\(B\)</span> сангийн усны түвшин, 1 ба 3-р хоолойн зарцуулгыг ол. Усны кинематик зуурамтгай чанар <span class="math inline">\(1\times10^{-6}\)</span> м²/с. Үрэлтийн коэффициентыг Коулбрукийн тэгшитгэлээр тодорхойл (8.13-р бодлогыг санаарай).</p>
+<!-- ![](images/fig-p8-49.png) -->
+<p><em>Зураг P8.49. <span class="math inline">\(A,B,C\)</span> усан санг нийтлэг зангилаанд холбосон гурван хоолой.</em></p>
+<p><strong>8.50</strong> Зураг P8.50 дахь сүлжээнд шингэнийг шахуургаар өгнө. Тогтсон горимд дараах зарцуулгын баланс биелнэ.</p>
+<p><span class="math display">\[
+Q_1=Q_2+Q_3,\qquad Q_3=Q_4+Q_5,\qquad Q_5=Q_6+Q_7
+\]</span></p>
+<p><span class="math inline">\(Q_i\)</span> нь <span class="math inline">\(i\)</span> дугаар хоолойн зарцуулга (м³/с). Мөн баруун талын гурван битүү хүрээ тус бүрийг тойрсон даралтын уналтын алгебрын нийлбэр тэг байна. Дугуй огтлолтой хоолойн хэсэг бүрийн даралтын уналтыг</p>
+<p><span class="math display">\[
+\Delta P=\frac{16}{\pi^2}\frac{fL\rho}{2D^5}Q^2
+\]</span></p>
+<p>гэж тооцно. Энд <span class="math inline">\(\Delta P\)</span> нь даралтын уналт (Па), <span class="math inline">\(f\)</span> нь хэмжээсгүй үрэлтийн коэффициент, <span class="math inline">\(L\)</span> нь хоолойн урт (м), <span class="math inline">\(\rho\)</span> нь шингэний нягт (кг/м³), <span class="math inline">\(D\)</span> нь диаметр (м). <span class="math inline">\(Q_1=1\)</span> м³/с, <span class="math inline">\(\rho=1.23\)</span> кг/м³ үед хэсэг бүрийн зарцуулгыг бодох программ бич эсвэл математикийн багц программд алгоритм боловсруул. Бүх хоолойн <span class="math inline">\(D=500\)</span> мм, <span class="math inline">\(f=0.005\)</span>. Уртууд нь <span class="math inline">\(L_3=L_5=L_8=L_9=2\)</span> м, <span class="math inline">\(L_2=L_4=L_6=4\)</span> м, <span class="math inline">\(L_7=8\)</span> м.</p>
+<!-- ![](images/fig-p8-50.png) -->
+<p><em>Зураг P8.50. Шахуургатай хоолойн сүлжээ. Дээд мөчрүүдээр <span class="math inline">\(Q_1,Q_3,Q_5\)</span> баруун тийш, босоо мөчрүүдээр <span class="math inline">\(Q_2,Q_4,Q_6,Q_7\)</span> доош, доод мөчрүүдээр <span class="math inline">\(Q_8,Q_9,Q_{10}\)</span> зүүн тийш чиглэнэ.</em></p>
+<p><strong>8.51</strong> 8.50-р бодлогыг давтахдаа үрэлтийн коэффициентыг фон Карманы тэгшитгэлээр тооц.</p>
+<p><span class="math display">\[
+\frac1{\sqrt f}=4\log_{10}(\mathrm{Re}\sqrt f)-0.4,\qquad \mathrm{Re}=\frac{\rho VD}{\mu}
+\]</span></p>
+<p><span class="math inline">\(\mathrm{Re}\)</span> нь Рейнольдсын тоо, <span class="math inline">\(V\)</span> нь хоолой дахь шингэний хурд (м/с), <span class="math inline">\(\mu\)</span> нь динамик зуурамтгай чанар (Н·с/м²). Дугуй хоолойд <span class="math inline">\(V=4Q/(\pi D^2)\)</span>. Зуурамтгай чанарыг <span class="math inline">\(1.79\times10^{-5}\)</span> Н·с/м² гэж ав.</p>
+<p><strong>8.52</strong> Сансрын олон дахин ашиглах хөлөг хөөрөх тавцангаас хөндийрөх агшинд түүнд дөрвөн хүч үйлчилнэ (зураг P8.52). Хатуу түлшний хоёр хурдасгуур ба гадна түлшний савны нийлбэр жин <span class="math inline">\(W_B=1.663\times10^6\)</span> фунт-хүч, бүрэн ачаатай тойрог замын хөлгийн жин <span class="math inline">\(W_S=0.23\times10^6\)</span> фунт-хүч. Хоёр хурдасгуурын нийлбэр түлхэлт <span class="math inline">\(T_B=5.30\times10^6\)</span> фунт-хүч, тойрог замын хөлгийн шингэн түлшний гурван хөдөлгүүрийн нийлбэр түлхэлт <span class="math inline">\(T_S=1.125\times10^6\)</span> фунт-хүч.</p>
+<p>Хөөрөх үед бүх угсралтад үйлчлэх нийлбэр момент тэг байхаар тойрог замын хөлгийн хөдөлгүүрийн түлхэлтийг <span class="math inline">\(\theta\)</span> өнцгөөр чиглүүлнэ. Ингэвэл хөлөг массын төв <span class="math inline">\(G\)</span>-г тойрон эргэхгүй. Нийлбэр хүчний босоо бүрэлдэхүүн хөлгийг тавцангаас хөндийрүүлж дээш, хэвтээ бүрэлдэхүүн нь хөндлөн чиглэлд хөдөлгөнө. Өнцгийг буруу тохируулбал үлдэгдэл момент хөлгийг массын төвийг нь тойруулан эргүүлэх хандлагатай.</p>
+<!-- ![](images/fig-p8-52.png) -->
+<p><em>Зураг P8.52. Хөөрөх агшны чөлөөт биеийн диаграмм. Босоо тэнхлэгүүдийн хоорондох хэвтээ зай <span class="math inline">\(28\)</span> фут, зүүн тэнхлэгээс <span class="math inline">\(G\)</span> хүртэлх хэвтээ зай <span class="math inline">\(4\)</span> фут, <span class="math inline">\(G\)</span>-ээс түлхэлт үйлчлэх цэг хүртэлх босоо зай <span class="math inline">\(38\)</span> фут.</em></p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(T_S\)</span> түлхэлтийг хэвтээ ба босоо бүрэлдэхүүнд задалж, <span class="math inline">\(G\)</span> цэгийн хувьд моментуудыг нэм. Нийлбэрийг тэгтэй тэнцүүлж хөөрөхөд шаардагдах <span class="math inline">\(\theta\)</span> өнцгийг олох тэгшитгэл байгуул.</li>
+<li><strong>(b)</strong> Нийлбэр моментыг <span class="math inline">\(\theta\)</span>-ийн функцээр илэрхийлж <span class="math inline">\(-5\)</span>-аас <span class="math inline">\(+5\)</span> радиан хүртэл график байгуул.</li>
+<li><strong>(c)</strong> Нийлбэр моментын тэгшитгэлийн язгуурыг Ньютоны аргаар олж <span class="math inline">\(\theta\)</span>-г бодох программ бич. Анхны утга сонгоход графикаа ашигла. Өнцгийн нарийвчлал таван утгатай цифрээс давмагц итерацийг зогсоо.</li>
+<li><strong>(d)</strong> Хамгийн бага ачаатай хөлгийн хувьд <span class="math inline">\(W_S=195\,000\)</span> фунт-хүч гэж авч программаа дахин ажиллуул.</li>
+</ul>
+<p><strong>8.53</strong> Шингэн дотор тунах бөөмийн хурдыг тодорхойлох нь инженерчлэл, шинжлэх ухааны олон салбарт чухал. Тооцоо нь хэмжээсгүй Рейнольдсын тоогоор илэрхийлэх урсгалын горимоос хамаарна.</p>
+<p><span class="math display">\[
+\mathrm{Re}=\frac{\rho dv}{\mu}\tag{P8.53.1}
+\]</span></p>
+<p>Энд <span class="math inline">\(\rho\)</span> нь шингэний нягт (кг/м³), <span class="math inline">\(d\)</span> нь бөөмийн диаметр (м), <span class="math inline">\(v\)</span> нь тунах хурд (м/с), <span class="math inline">\(\mu\)</span> нь шингэний динамик зуурамтгай чанар (Н·с/м²). Ламинар нөхцөлд (<span class="math inline">\(\mathrm{Re}&lt;0.1\)</span>) бөмбөлөг бөөмийн тунах хурдыг Стоксын хуульд үндэслэн</p>
+<p><span class="math display">\[
+v=\frac g{18}\left(\frac{\rho_s-\rho}{\mu}\right)d^2\tag{P8.53.2}
+\]</span></p>
+<p>гэж бодно. <span class="math inline">\(g=9.81\)</span> м/с² нь хүндийн хүчний хурдатгал, <span class="math inline">\(\rho_s\)</span> нь бөөмийн нягт (кг/м³). Турбулент нөхцөлд буюу Рейнольдсын тоо их үед өөр томьёо хэрэглэнэ.</p>
+<p><span class="math display">\[
+v=\sqrt{\frac{4g(\rho_s-\rho)d}{3C_D\rho}}\tag{P8.53.3}
+\]</span></p>
+<p><span class="math inline">\(C_D\)</span> нь Рейнольдсын тооноос хамаарах эсэргүүцлийн коэффициент юм.</p>
+<p><span class="math display">\[
+C_D=\frac{24}{\mathrm{Re}}+\frac3{\sqrt{\mathrm{Re}}}+0.34\tag{P8.53.4}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> (P8.53.2), (P8.53.3), (P8.53.4) хамаарлуудыг нэгтгэж <span class="math inline">\(v\)</span>-г тодорхойлох бодлогыг <span class="math inline">\(f(v)=0\)</span> хэлбэрийн язгуур олох бодлого болгон бич.</li>
+<li><strong>(b)</strong> Усанд тунах бөмбөлөг төмрийн бөөмийн хувьд <span class="math inline">\(d=200\)</span> мкм, <span class="math inline">\(\rho=1\)</span> г/см³, <span class="math inline">\(\rho_s=7.874\)</span> г/см³, <span class="math inline">\(\mu=0.014\)</span> г/(см·с) гэж ав. Огтлогчийн сайжруулсан аргаар <span class="math inline">\(\delta=10^{-3}\)</span>, <span class="math inline">\(\varepsilon_s=0.05\%\)</span> үед <span class="math inline">\(v\)</span>-г ол. Анхны утгыг (P8.53.2)-оор тооц.</li>
+<li><strong>(c)</strong> <strong>(b)</strong> хэсгийн хариугаар Рейнольдсын тоо болон эсэргүүцлийн коэффициентыг бод. Сүүлчийн утгыг ашиглан урсгал ламинар биш болохыг баталгаажуул.</li>
+<li><strong>(d)</strong> <strong>(b)</strong> хэсгийн нөхцөлд тогтмол цэгийн итерацийн шийд боловсруул.</li>
+<li><strong>(e)</strong> <strong>(d)</strong> хэсгийн томьёо дурын эерэг утгаас эхлэхэд нийлэхийг графикаар үзүүл.</li>
+</ul>
+<p><strong>8.54</strong> <span class="math inline">\(xy\)</span> хавтгайд хоёр пуужингийн замыг дараах параметрт тэгшитгэлүүдээр дүрсэлжээ.</p>
+<p><span class="math display">\[
+\begin{aligned}x_1&amp;=200t,&amp;x_2&amp;=800-100(\cos\alpha)t,\\y_1&amp;=80t-16t^2,&amp;y_2&amp;=50(\sin\alpha)t-0.8t^2.\end{aligned}
+\]</span></p>
+<p>Энд <span class="math inline">\(t\)</span> нь хугацаа, <span class="math inline">\(\alpha\)</span> нь хоёр дахь пуужингийн хөөрөх өнцөг. Зураг P8.54-д хоёр зам огтлолцож байгаа ч хоёр бие нэг цэгт нэгэн зэрэг хүрсэн үед л мөргөлдөнө. Ийм байх <span class="math inline">\(t\)</span> ба <span class="math inline">\(\alpha\)</span>-г тодорхойл.</p>
+<!-- ![](images/fig-p8-54.png) -->
+<p><em>Зураг P8.54. Хавтгай дээрх хоёр хөдөлгөөний замын огтлолцол.</em></p>
+<p><strong>8.55</strong> Нягт тогтмол, тогтсон урсгалын нэг урсгалын шугам дээрх дурын хоёр цэгийн даралт, хурд, өндрийг Бернуллийн тэгшитгэлээр холбож болно. Зураг P8.55-д <span class="math inline">\(\rho=1264\)</span> кг/м³ нягттай шингэнийг хоолойгоор 1-р цэгээс 2-р цэг рүү шахаж байна. Хоёр цэгийн хооронд шахуурга урсгалд <span class="math inline">\(18\)</span> кВт чадал өгнө. <span class="math inline">\(D_1=60\)</span> см, <span class="math inline">\(p_1=310\)</span> кПа, <span class="math inline">\(D_2=30\)</span> см, <span class="math inline">\(p_2=350\)</span> кПа, <span class="math inline">\(z_1=0\)</span>, <span class="math inline">\(z_2=-100\)</span> см бол үрэлтийн алдагдлыг үл тооцон <span class="math inline">\(Q\)</span>-г ол. Бернуллийн тэгшитгэлээр</p>
+<p><span class="math display">\[
+\left(\frac{p_1}{\rho g}+z_1+\frac{V_1^2}{2g}\right)+h_p=\left(\frac{p_2}{\rho g}+z_2+\frac{V_2^2}{2g}\right).
+\]</span></p>
+<p>Энд <span class="math inline">\(g\cong9.81\)</span> м/с² нь хүндийн хүчний хурдатгал, <span class="math inline">\(h_p\)</span> нь шахуургаас урсгалд нэмсэн түрэлт (м). Тогтмол диаметртэй хэсэг бүрд тасралтгүйн тэгшитгэл <span class="math inline">\(Q=AV\)</span> биелнэ. Шахуургын чадал <span class="math inline">\(P\)</span> ба зарцуулгын хамаарал нь</p>
+<p><span class="math display">\[
+P=\rho gQh_p.
+\]</span></p>
+<!-- ![](images/fig-p8-55.png) -->
+<p><em>Зураг P8.55. Өндөр, диаметр нь ялгаатай хоёр огтлолын хооронд шахуургатай хоолой.</em></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./7.html" class="pagination-link" aria-label="Олон гишүүнтийн язгуур">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

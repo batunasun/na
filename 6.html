@@ -1,0 +1,2190 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>6&nbsp; Нээлттэй аргууд – Инженерүүдэд зориулсан тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./7.html" rel="next">
+<link href="./5.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./6.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Инженерүүдэд зориулсан тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-6-1" id="toc-sec-6-1" class="nav-link active" data-scroll-target="#sec-6-1"><span class="header-section-number">6.1</span> Тогтмол цэгийн энгийн итераци</a>
+  <ul class="collapse">
+  <li><a href="#sec-6-1-1" id="toc-sec-6-1-1" class="nav-link" data-scroll-target="#sec-6-1-1"><span class="header-section-number">6.1.1</span> Нийлэлт</a></li>
+  <li><a href="#sec-6-1-2" id="toc-sec-6-1-2" class="nav-link" data-scroll-target="#sec-6-1-2"><span class="header-section-number">6.1.2</span> Тогтмол цэгийн итерацийн алгоритм</a></li>
+  </ul></li>
+  <li><a href="#sec-6-2" id="toc-sec-6-2" class="nav-link" data-scroll-target="#sec-6-2"><span class="header-section-number">6.2</span> Ньютон–Рафсоны арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-6-2-1" id="toc-sec-6-2-1" class="nav-link" data-scroll-target="#sec-6-2-1"><span class="header-section-number">6.2.1</span> Зогсоох шалгуур ба алдааны үнэлгээ</a></li>
+  <li><a href="#sec-6-2-2" id="toc-sec-6-2-2" class="nav-link" data-scroll-target="#sec-6-2-2"><span class="header-section-number">6.2.2</span> Ньютон–Рафсоны аргыг хэрэглэхэд гарах хүндрэлүүд</a></li>
+  <li><a href="#sec-6-2-3" id="toc-sec-6-2-3" class="nav-link" data-scroll-target="#sec-6-2-3"><span class="header-section-number">6.2.3</span> Ньютон–Рафсоны алгоритм</a></li>
+  </ul></li>
+  <li><a href="#sec-6-3" id="toc-sec-6-3" class="nav-link" data-scroll-target="#sec-6-3"><span class="header-section-number">6.3</span> Огтлогчийн арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-6-3-1" id="toc-sec-6-3-1" class="nav-link" data-scroll-target="#sec-6-3-1"><span class="header-section-number">6.3.1</span> Огтлогчийн болон хуурамч байрлалын аргын ялгаа</a></li>
+  <li><a href="#sec-6-3-2" id="toc-sec-6-3-2" class="nav-link" data-scroll-target="#sec-6-3-2"><span class="header-section-number">6.3.2</span> Огтлогчийн аргын алгоритм</a></li>
+  <li><a href="#sec-6-3-3" id="toc-sec-6-3-3" class="nav-link" data-scroll-target="#sec-6-3-3"><span class="header-section-number">6.3.3</span> Огтлогчийн сайжруулсан арга</a></li>
+  </ul></li>
+  <li><a href="#sec-6-4" id="toc-sec-6-4" class="nav-link" data-scroll-target="#sec-6-4"><span class="header-section-number">6.4</span> Брентийн арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-6-4-1" id="toc-sec-6-4-1" class="nav-link" data-scroll-target="#sec-6-4-1"><span class="header-section-number">6.4.1</span> Урвуу квадрат интерполяци</a></li>
+  <li><a href="#sec-6-4-2" id="toc-sec-6-4-2" class="nav-link" data-scroll-target="#sec-6-4-2"><span class="header-section-number">6.4.2</span> Брентийн аргын алгоритм</a></li>
+  </ul></li>
+  <li><a href="#sec-6-5" id="toc-sec-6-5" class="nav-link" data-scroll-target="#sec-6-5"><span class="header-section-number">6.5</span> Давтагдсан язгуур</a></li>
+  <li><a href="#sec-6-6" id="toc-sec-6-6" class="nav-link" data-scroll-target="#sec-6-6"><span class="header-section-number">6.6</span> Шугаман бус тэгшитгэлийн систем</a>
+  <ul class="collapse">
+  <li><a href="#sec-6-6-1" id="toc-sec-6-6-1" class="nav-link" data-scroll-target="#sec-6-6-1"><span class="header-section-number">6.6.1</span> Тогтмол цэгийн итераци</a></li>
+  <li><a href="#sec-6-6-2" id="toc-sec-6-6-2" class="nav-link" data-scroll-target="#sec-6-6-2"><span class="header-section-number">6.6.2</span> Ньютон–Рафсоны арга</a></li>
+  </ul></li>
+  <li><a href="#sec-6-problems" id="toc-sec-6-problems" class="nav-link" data-scroll-target="#sec-6-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch6" class="quarto-section-identifier"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="5.html" class="quarto-xref"><span>5</span></a>-р бүлэгт үзсэн хаших аргуудад язгуур нь доод ба дээд хязгаараар заагласан завсар дотор оршдог. Үйлдлийг давтах тусам язгуурын үнэн утгыг улам нарийн тогтооно. Тооцоо ахихын хэрээр шийдэд ойртдог ийм аргыг <em>нийлдэг</em> арга гэнэ (<a href="#fig-6-1" class="quarto-xref">Зураг&nbsp;<span>6.1</span></a>, <strong>a</strong>).</p>
+<p>Энэ бүлэгт үзэх <em>нээлттэй аргуудын</em> (open methods) томьёонд <span class="math inline">\(x\)</span>-ийн ганц эхний утга, эсвэл язгуурыг заавал хоёр талаас нь хаших албагүй хоёр эхний утга шаардлагатай. Иймээс тооцоо үргэлжлэхэд ойролцоолол заримдаа жинхэнэ язгуураас улам холдож, <em>сарнина</em> (<strong>b</strong>). Харин нээлттэй аргууд нийлэх үедээ (<strong>c</strong>) хаших аргуудаас ихэвчлэн хавьгүй хурдан нийлдэг. Эдгээр аргын ерөнхий хэлбэр болон нийлэлт гэж юу болохыг харуулахад тохиромжтой энгийн хувилбараас яриагаа эхэлье.</p>
+<div id="fig-6-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.1: Язгуур олох <strong>(a)</strong> хаших ба <strong>(b), (c)</strong> нээлттэй аргын үндсэн ялгаа. <strong>(a)</strong> Таллан хуваахад язгуур <span class="math inline">\(x_l\)</span>, <span class="math inline">\(x_u\)</span>-ийн хооронд байна. <strong>(b), (c)</strong> Нээлттэй аргад итерацийн томьёогоор <span class="math inline">\(x_i\)</span>-ээс <span class="math inline">\(x_{i+1}\)</span>-ийг олно. Анхны утгаас хамаарч арга <strong>(b)</strong> сарних эсвэл <strong>(c)</strong> хурдан нийлэх боломжтой.
+</figcaption>
+</figure>
+</div>
+<section id="sec-6-1" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="sec-6-1"><span class="header-section-number">6.1</span> Тогтмол цэгийн энгийн итераци</h2>
+<p>Нээлттэй аргууд язгуурыг урьдчилан тооцоолохдоо томьёо ашигладаг. <em>Тогтмол цэгийн энгийн итераци</em> (simple fixed-point iteration) буюу <em>нэг цэгийн итераци</em>, эсвэл <em>дараалсан орлуулалтын арга</em>-ын томьёог гаргахын тулд <span class="math inline">\(f(x)=0\)</span> тэгшитгэлийн зүүн талд <span class="math inline">\(x\)</span>-ийг дангаар нь үлдээж хувиргана.</p>
+<p><span id="eq-6-1"><span class="math display">\[
+x=g(x)
+\tag{6.1}\]</span></span></p>
+<p>Үүний тулд алгебрын хувиргалт хийх эсвэл анхны тэгшитгэлийн хоёр талд <span class="math inline">\(x\)</span>-ийг нэмж болно. Жишээлбэл,</p>
+<p><span class="math display">\[
+x^2-2x+3=0
+\]</span></p>
+<p>тэгшитгэлийг хялбархан хувиргавал</p>
+<p><span class="math display">\[
+x=\frac{x^2+3}{2}
+\]</span></p>
+<p>болно. Харин <span class="math inline">\(\sin x=0\)</span> тэгшитгэлийн хоёр талд <span class="math inline">\(x\)</span>-ийг нэмбэл <a href="#eq-6-1" class="quarto-xref"><span>6.1</span></a> хэлбэрт орно.</p>
+<p><span class="math display">\[
+x=\sin x+x
+\]</span></p>
+<p><a href="#eq-6-1" class="quarto-xref"><span>6.1</span></a> тэгшитгэлийн ач холбогдол нь <span class="math inline">\(x\)</span>-ийн хуучин утгаар шинэ утгыг нь олох томьёо өгдөгт оршино. Язгуурын анхны ойролцоолол <span class="math inline">\(x_i\)</span> өгөгдвөл дараагийн ойролцоолол <span class="math inline">\(x_{i+1}\)</span>-ийг дараах итерацийн томьёогоор бодно.</p>
+<p><span id="eq-6-2"><span class="math display">\[
+x_{i+1}=g(x_i)
+\tag{6.2}\]</span></span></p>
+<p>Энэ номд үзэх бусад итерацийн томьёоны нэгэн адил ойролцоо алдааг <a href="3.html#eq-3-5" class="quarto-xref"><span>3.5</span></a> томьёогоор үнэлж болно.</p>
+<p><span class="math display">\[
+\varepsilon_a=\left|\frac{x_{i+1}-x_i}{x_{i+1}}\right|100\%
+\]</span></p>
+<div id="exm-6-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.1 (Тогтмол цэгийн энгийн итераци)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн язгуурыг тогтмол цэгийн энгийн итерациар ол.</p>
+<p><strong>Бодолт.</strong> Тэгшитгэлийн гишүүдийг хоёр талд салган бичвэл <a href="#eq-6-2" class="quarto-xref"><span>6.2</span></a> хэлбэр шууд гарна.</p>
+<p><span class="math display">\[
+x_{i+1}=e^{-x_i}
+\]</span></p>
+<p><span class="math inline">\(x_0=0\)</span> гэж аваад энэ томьёог давтан хэрэглэе.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_a\)</span> (%)</th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">100.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1.000000</td>
+<td style="text-align: right;">100.0</td>
+<td style="text-align: right;">76.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.367879</td>
+<td style="text-align: right;">171.8</td>
+<td style="text-align: right;">35.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.692201</td>
+<td style="text-align: right;">46.9</td>
+<td style="text-align: right;">22.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.500473</td>
+<td style="text-align: right;">38.3</td>
+<td style="text-align: right;">11.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.606244</td>
+<td style="text-align: right;">17.4</td>
+<td style="text-align: right;">6.89</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0.545396</td>
+<td style="text-align: right;">11.2</td>
+<td style="text-align: right;">3.83</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0.579612</td>
+<td style="text-align: right;">5.90</td>
+<td style="text-align: right;">2.20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0.560115</td>
+<td style="text-align: right;">3.48</td>
+<td style="text-align: right;">1.24</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0.571143</td>
+<td style="text-align: right;">1.93</td>
+<td style="text-align: right;">0.705</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0.564879</td>
+<td style="text-align: right;">1.11</td>
+<td style="text-align: right;">0.399</td>
+</tr>
+</tbody>
+</table>
+<p>Итераци бүрд ойролцоолол язгуурын үнэн утга <span class="math inline">\(0.56714329\)</span>-д улам ойртож байна.</p>
+</div>
+<section id="sec-6-1-1" class="level3" data-number="6.1.1">
+<h3 data-number="6.1.1" class="anchored" data-anchor-id="sec-6-1-1"><span class="header-section-number">6.1.1</span> Нийлэлт</h3>
+<p><a href="#exm-6-1" class="quarto-xref">Жишээ&nbsp;<span>6.1</span></a> дэх итераци бүрийн үнэн харьцангуй алдаа өмнөх итерацийн алдаатай бараг шууд пропорционал, тухайлбал өмнөх алдааг <span class="math inline">\(0.5\)</span>–<span class="math inline">\(0.6\)</span> орчим коэффициентоор үржүүлсэнтэй тэнцүү байгааг анзаараарай. Тогтмол цэгийн итерацийн энэ шинжийг <em>шугаман нийлэлт</em> (linear convergence) гэнэ.</p>
+<p>Нийлэлтийн хурдаас гадна ер нь нийлэх боломжтой эсэхийг авч үзэх хэрэгтэй. Нийлэлт, сарнилтыг графикаар үзүүлж болно. <a href="5.html#sec-5-1" class="quarto-xref"><span>5.1</span></a> хэсэгт функцийн бүтэц, өөрчлөлтийг харахын тулд графикийг нь байгуулсан (<a href="5.html#exm-5-1" class="quarto-xref">Жишээ&nbsp;<span>5.1</span></a>). <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> дээрх <strong>(a)</strong> хэсэгт <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийг мөн ингэж дүрсэлжээ. Өөр нэг арга нь тэгшитгэлийг хоёр хэсэгт салгаж</p>
+<p><span class="math display">\[
+f_1(x)=f_2(x)
+\]</span></p>
+<p>гэж бичээд</p>
+<p><span id="eq-6-3"><span class="math display">\[
+y_1=f_1(x)
+\tag{6.3}\]</span></span></p>
+<p>ба</p>
+<p><span id="eq-6-4"><span class="math display">\[
+y_2=f_2(x)
+\tag{6.4}\]</span></span></p>
+<p>гэсэн хоёр графикийг тус тусад нь байгуулах явдал юм (<strong>b</strong>). Муруйнуудын огтлолцлын цэгүүдийн <span class="math inline">\(x\)</span> координат нь <span class="math inline">\(f(x)=0\)</span> тэгшитгэлийн язгуурууд болно.</p>
+<div id="exm-6-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.2 (Хоёр муруйн графикийн арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(e^{-x}-x=0\)</span> тэгшитгэлийг хоёр хэсэгт салгаж, язгуурыг графикаар ол.</p>
+<p><strong>Бодолт.</strong> Тэгшитгэлийг <span class="math inline">\(y_1=x\)</span>, <span class="math inline">\(y_2=e^{-x}\)</span> гэж бичээд дараах утгуудыг бодно.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(y_1\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(y_2\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0.2</td>
+<td style="text-align: right;">0.2</td>
+<td style="text-align: right;">0.819</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">0.670</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">0.549</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">0.449</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">0.368</td>
+</tr>
+</tbody>
+</table>
+<p>Эдгээр цэгийг <a href="#fig-6-2" class="quarto-xref">Зураг&nbsp;<span>6.2</span></a> дээрх <strong>(b)</strong> хэсэгт тэмдэглэв. Хоёр муруйн огтлолцлоос <span class="math inline">\(x\approx0.57\)</span> гэж уншина. Энэ нь <strong>(a)</strong> хэсгийн ганц муруй <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэгийн абсцисстай тохирно.</p>
+<div id="fig-6-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.2: <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн язгуурыг графикаар олох хоёр арга. <strong>(a)</strong> График <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэгээр, <strong>(b)</strong> бүрэлдэхүүн функцүүдийн график огтлолцох цэгээр язгуурыг олно.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Одоо хоёр муруйн аргаар тогтмол цэгийн итераци хэрхэн нийлж, сарнихыг үзүүлье. <a href="#eq-6-1" class="quarto-xref"><span>6.1</span></a> тэгшитгэлийг <span class="math inline">\(y_1=x\)</span>, <span class="math inline">\(y_2=g(x)\)</span> гэж салган бичиж тус бүрийн графикийг байгуулна. <a href="#eq-6-3" class="quarto-xref"><span>6.3</span></a> ба <a href="#eq-6-4" class="quarto-xref"><span>6.4</span></a> тэгшитгэлийн нэгэн адил огтлолцлын цэгийн абсцисс нь <span class="math inline">\(f(x)=0\)</span> тэгшитгэлийн язгуур болно. <a href="#fig-6-3" class="quarto-xref">Зураг&nbsp;<span>6.3</span></a> дээр <span class="math inline">\(y_1=x\)</span> шулуун болон дөрвөн өөр хэлбэртэй <span class="math inline">\(y_2=g(x)\)</span> муруйг үзүүлэв.</p>
+<div id="fig-6-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.3: Тогтмол цэгийн энгийн итерацийн <strong>(a), (b)</strong> нийлэлт ба <strong>(c), (d)</strong> сарнилтыг харуулах аалзны торон диаграмм. <strong>(a), (c)</strong> нь монотон, <strong>(b), (d)</strong> нь хэлбэлзэх буюу мушгиа хэлбэртэй. <span class="math inline">\(|g'(x)|&lt;1\)</span> үед итераци нийлнэ.
+</figcaption>
+</figure>
+</div>
+<p>Эхний тохиолдолд (<strong>a</strong>) <span class="math inline">\(x_0\)</span>-оос эхлэн <span class="math inline">\(y_2\)</span> муруй дээрх <span class="math inline">\([x_0,g(x_0)]\)</span> цэгийг олно. Эндээс зүүн тийш хэвтээгээр явж <span class="math inline">\(y_1\)</span> шулуун дээрх <span class="math inline">\((x_1,x_1)\)</span> цэгт хүрнэ. Энэ шилжилт тогтмол цэгийн аргын эхний итерацитай дүйцнэ.</p>
+<p><span class="math display">\[
+x_1=g(x_0)
+\]</span></p>
+<p>Томьёогоор ч, графикаар ч <span class="math inline">\(x_0\)</span>-ийг ашиглан <span class="math inline">\(x_1\)</span>-ийг оллоо. Дараагийн итерацид <span class="math inline">\([x_1,g(x_1)]\)</span> цэгт, тэндээс <span class="math inline">\((x_2,x_2)\)</span> цэгт шилжинэ. Үүнийг тэгшитгэлээр бичвэл</p>
+<p><span class="math display">\[
+x_2=g(x_1)
+\]</span></p>
+<p>болно. <strong>(a)</strong> хэсэгт <span class="math inline">\(x\)</span>-ийн ойролцоолол алхам бүрд язгуурт ойртох тул шийд нийлж байна. <strong>(b)</strong> хэсэгт ч мөн адил. Харин <strong>(c)</strong> ба <strong>(d)</strong> хэсэгт итераци язгуураас улам холдож сарнина. <span class="math inline">\(y_2=g(x)\)</span> муруйн налалтын абсолют утга <span class="math inline">\(y_1=x\)</span> шулууны налалтаас бага буюу <span class="math inline">\(|g'(x)|&lt;1\)</span> үед нийлж байгааг ажиглаарай. Үүний онолын үндэслэлийг Хайрцаг 6.1-д үзүүлэв.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Хайрцаг 6.1. Тогтмол цэгийн итерацийн нийлэлт
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#fig-6-3" class="quarto-xref">Зураг&nbsp;<span>6.3</span></a> дээр ажигласан налалтын нөхцөлийг баталъя. Итерацийн томьёо ба үнэн шийдийг бичвэл</p>
+<p><span class="math display">\[
+x_{i+1}=g(x_i),\qquad x_r=g(x_r).
+\]</span></p>
+<p>Хоёр дахь тэгшитгэлээс эхнийхийг хасвал</p>
+<p><span class="math display">\[
+x_r-x_{i+1}=g(x_r)-g(x_i)\tag{B6.1.1}
+\]</span></p>
+<p>гарна. Уламжлалын дундаж утгын теоремоор (<a href="4.html#sec-4-1-1" class="quarto-xref"><span>4.1.1</span></a> хэсэг) <span class="math inline">\(g(x)\)</span> болон түүний нэгдүгээр уламжлал <span class="math inline">\(a\le x\le b\)</span> завсарт тасралтгүй бол энэ завсарт дараах нөхцөлийг хангах дор хаяж нэг <span class="math inline">\(x=\xi\)</span> цэг бий.</p>
+<p><span class="math display">\[
+g'(\xi)=\frac{g(b)-g(a)}{b-a}\tag{B6.1.2}
+\]</span></p>
+<p>Баруун тал нь <span class="math inline">\((a,g(a))\)</span> ба <span class="math inline">\((b,g(b))\)</span> цэгүүдийг холбосон шулууны налалт. Иймд <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-ийн хооронд шүргэгч нь энэ шулуунтай параллель байх дор хаяж нэг цэг байна (<a href="4.html#fig-4-3" class="quarto-xref">Зураг&nbsp;<span>4.3</span></a>).</p>
+<p><span class="math inline">\(a=x_i\)</span>, <span class="math inline">\(b=x_r\)</span> гэж тавибал (B6.1.1)-ийн баруун талыг</p>
+<p><span class="math display">\[
+g(x_r)-g(x_i)=(x_r-x_i)g'(\xi)
+\]</span></p>
+<p>гэж бичнэ. Энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_r\)</span>-ийн хооронд оршино. Үүнийг (B6.1.1)-д орлуулбал</p>
+<p><span class="math display">\[
+x_r-x_{i+1}=(x_r-x_i)g'(\xi)\tag{B6.1.3}
+\]</span></p>
+<p>гарна. <span class="math inline">\(i\)</span> дэх итерацийн үнэн алдааг <span class="math inline">\(E_{t,i}=x_r-x_i\)</span> гэвэл</p>
+<p><span class="math display">\[
+E_{t,i+1}=g'(\xi)E_{t,i}.
+\]</span></p>
+<p>Иймээс <span class="math inline">\(|g'(x)|&lt;1\)</span> үед алдааны хэмжээ итераци бүрд багасаж, <span class="math inline">\(|g'(x)|&gt;1\)</span> үед өснө. Уламжлал эерэг бол дараалсан алдаанууд ижил тэмдэгтэй тул шийд монотон өөрчлөгдөнө (<strong>a</strong>, <strong>c</strong>). Уламжлал сөрөг бол алдааны тэмдэг ээлжлэн солигдоно (<strong>b</strong>, <strong>d</strong>).</p>
+<p>Арга нийлэх үед алдаа нь өмнөх алхмын алдаатай ойролцоогоор шууд пропорционал бөгөөд хэмжээгээрээ түүнээс бага болох нь мөн харагдаж байна. Ийм учраас тогтмол цэгийн энгийн итерацийг шугаман нийлэлттэй гэдэг.</p>
+</div>
+</div>
+</section>
+<section id="sec-6-1-2" class="level3" data-number="6.1.2">
+<h3 data-number="6.1.2" class="anchored" data-anchor-id="sec-6-1-2"><span class="header-section-number">6.1.2</span> Тогтмол цэгийн итерацийн алгоритм</h3>
+<p>Алгоритм тун энгийн. Зогсоох шалгуур биелтэл шинэ ойролцооллыг мөчлөг дотор давтан тооцно. <a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> дээр псевдокодыг үзүүлэв. Бусад нээлттэй аргыг ч энэ загвараар программчилж болно. Гол өөрчлөлт нь язгуурын шинэ ойролцооллыг бодох итерацийн томьёонд орно.</p>
+<div id="fig-6-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-4.png) -->
+<pre class="text"><code>FUNCTION Fixpt(x0, es, imax, iter, ea)
+  xr = x0
+  iter = 0
+  DO
+    xrold = xr
+    xr = g(xrold)
+    iter = iter + 1
+    IF xr ≠ 0 THEN
+      ea = ABS((xr − xrold) / xr) * 100
+    END IF
+    IF ea &lt; es OR iter ≥ imax EXIT
+  END DO
+  Fixpt = xr
+END Fixpt</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.4: Тогтмол цэгийн итерацийн псевдокод. Бусад нээлттэй аргыг мөн энэ ерөнхий хэлбэрт оруулж болно.
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-6-2" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="sec-6-2"><span class="header-section-number">6.2</span> Ньютон–Рафсоны арга</h2>
+<p>Язгуур олох томьёонуудаас хамгийн өргөн хэрэглэдэг нь Ньютон–Рафсоны тэгшитгэл байж магадгүй. Язгуурын анхны ойролцоолол <span class="math inline">\(x_i\)</span> бол <span class="math inline">\([x_i,f(x_i)]\)</span> цэгт шүргэгч татаж болно. Шүргэгчийн <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэг нь ихэвчлэн язгуурыг илүү сайн ойролцоолно.</p>
+<div id="fig-6-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-5.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.5: Ньютон–Рафсоны аргын геометр дүрслэл. <span class="math inline">\(x_i\)</span> цэгт <span class="math inline">\(f'(x_i)\)</span> налалттай шүргэгч татаж, <span class="math inline">\(x\)</span> тэнхлэг хүртэл сунган язгуурын шинэ ойролцоолол <span class="math inline">\(x_{i+1}\)</span>-ийг олно.
+</figcaption>
+</figure>
+</div>
+<p>Энэ геометр тайлбараас аргын томьёог гаргаж болно. Тейлорын цуваанд тулгуурласан өөр гаргалгааг Хайрцаг 6.2-т үзүүлэв. <a href="#fig-6-5" class="quarto-xref">Зураг&nbsp;<span>6.5</span></a> дээрх шүргэгчийн налалт нь нэгдүгээр уламжлалтай тэнцүү.</p>
+<p><span id="eq-6-5"><span class="math display">\[
+f'(x_i)=\frac{f(x_i)-0}{x_i-x_{i+1}}
+\tag{6.5}\]</span></span></p>
+<p>Үүнийг хувиргахад <em>Ньютон–Рафсоны томьёо</em> гарна.</p>
+<p><span id="eq-6-6"><span class="math display">\[
+x_{i+1}=x_i-\frac{f(x_i)}{f'(x_i)}
+\tag{6.6}\]</span></span></p>
+<div id="exm-6-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.3 (Ньютон–Рафсоны арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_0=0\)</span> гэж авч, <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн язгуурыг Ньютон–Рафсоны аргаар ойролцоол.</p>
+<p><strong>Бодолт.</strong> Функцийн нэгдүгээр уламжлал <span class="math inline">\(f'(x)=-e^{-x}-1\)</span>. Үүнийг анхны функцийн хамт <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёонд орлуулбал</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{e^{-x_i}-x_i}{-e^{-x_i}-1}.
+\]</span></p>
+<p><span class="math inline">\(x_0=0\)</span> утгаас эхлэн итераци хийвэл дараах үр дүн гарна.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+<th style="text-align: right;"><span class="math inline">\(E_t\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.000000000</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0.567143290</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.500000000</td>
+<td style="text-align: right;">11.8</td>
+<td style="text-align: right;">0.067143290</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.566311003</td>
+<td style="text-align: right;">0.147</td>
+<td style="text-align: right;">0.000832287</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.567143165</td>
+<td style="text-align: right;">0.0000221</td>
+<td style="text-align: right;">0.000000125</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.567143290</td>
+<td style="text-align: right;"><span class="math inline">\(&lt;10^{-8}\)</span></td>
+<td style="text-align: right;">0.000000000</td>
+</tr>
+</tbody>
+</table>
+<p>Арга жинхэнэ язгуур руу хурдан нийлж байна. Үнэн харьцангуй алдаа итераци бүрд тогтмол цэгийн энгийн итерацийнхаас хавьгүй хурдан буурч байгааг <a href="#exm-6-1" class="quarto-xref">Жишээ&nbsp;<span>6.1</span></a> дээрхтэй харьцуулж үзээрэй.</p>
+</div>
+<section id="sec-6-2-1" class="level3" data-number="6.2.1">
+<h3 data-number="6.2.1" class="anchored" data-anchor-id="sec-6-2-1"><span class="header-section-number">6.2.1</span> Зогсоох шалгуур ба алдааны үнэлгээ</h3>
+<p>Язгуур олох бусад аргын нэгэн адил <a href="3.html#eq-3-5" class="quarto-xref"><span>3.5</span></a> томьёог зогсоох шалгуурт хэрэглэж болно. Мөн Тейлорын цуваагаар гаргасан үндэслэлээс (Хайрцаг 6.2) нийлэлтийн хурдыг <span class="math inline">\(E_{i+1}=O(E_i^2)\)</span> гэж тодорхойлно. Алдаа нь өмнөх алдааны квадраттай ойролцоогоор шууд пропорционал тул зөв утгатай цифрийн тоо итераци бүрд бараг хоёр дахин нэмэгдэнэ. Дараагийн жишээнд үүнийг шалгая.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Хайрцаг 6.2. Ньютон–Рафсоны аргын гаргалгаа ба алдааны шинжилгээ
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#eq-6-5" class="quarto-xref"><span>6.5</span></a>, <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> геометр гаргалгаанаас гадна Тейлорын цуваа ашиглаж болно. Энэ нь нийлэлтийн хурдыг ойлгоход давхар тустай. 4-р бүлэгт үзсэн задаргааг бичье.</p>
+<p><span class="math display">\[
+f(x_{i+1})=f(x_i)+f'(x_i)(x_{i+1}-x_i)+\frac{f''(\xi)}{2!}(x_{i+1}-x_i)^2\tag{B6.2.1}
+\]</span></p>
+<p>Энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(x_{i+1}\)</span>-ийн хооронд оршино. Цувааг нэгдүгээр уламжлалтай гишүүний дараа тасалбал</p>
+<p><span class="math display">\[
+f(x_{i+1})\cong f(x_i)+f'(x_i)(x_{i+1}-x_i).
+\]</span></p>
+<p><span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэгт <span class="math inline">\(f(x_{i+1})=0\)</span> гэж үзэхэд</p>
+<p><span class="math display">\[
+0=f(x_i)+f'(x_i)(x_{i+1}-x_i)\tag{B6.2.2}
+\]</span></p>
+<p>болно. Эндээс <span class="math inline">\(x_{i+1}=x_i-f(x_i)/f'(x_i)\)</span> буюу <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёо гарлаа.</p>
+<p>Цуваагаар алдааг ч үнэлж болно. Үлдэгдэл гишүүнийг хадгалбал яг шийд гарах тул <span class="math inline">\(x_{i+1}=x_r\)</span> гэж авъя. Энд <span class="math inline">\(x_r\)</span> нь жинхэнэ язгуур. <span class="math inline">\(f(x_r)=0\)</span> болохыг ашиглан (B6.2.1)-д орлуулбал</p>
+<p><span class="math display">\[
+0=f(x_i)+f'(x_i)(x_r-x_i)+\frac{f''(\xi)}{2!}(x_r-x_i)^2\tag{B6.2.3}
+\]</span></p>
+<p>гарна. Үүнээс (B6.2.2)-ыг хасвал</p>
+<p><span class="math display">\[
+0=f'(x_i)(x_r-x_{i+1})+\frac{f''(\xi)}{2!}(x_r-x_i)^2\tag{B6.2.4}
+\]</span></p>
+<p>болно. Үнэн алдаа <span class="math inline">\(E_{t,i+1}=x_r-x_{i+1}\)</span> тул</p>
+<p><span class="math display">\[
+0=f'(x_i)E_{t,i+1}+\frac{f''(\xi)}{2!}E_{t,i}^2.\tag{B6.2.5}
+\]</span></p>
+<p>Итераци нийлнэ гэж үзвэл яваандаа <span class="math inline">\(x_i\)</span> болон <span class="math inline">\(\xi\)</span>-г хоёуланг нь <span class="math inline">\(x_r\)</span>-ээр ойролцоолж болно. Иймд</p>
+<p><span class="math display">\[
+E_{t,i+1}\cong-\frac{f''(x_r)}{2f'(x_r)}E_{t,i}^2.\tag{B6.2.6}
+\]</span></p>
+<p>Алдаа өмнөх алдааны квадраттай ойролцоогоор шууд пропорционал байна. Аравтын бутархайн зөв орны тоо итераци бүрд бараг хоёр дахин нэмэгдэх энэ шинжийг <em>квадрат нийлэлт</em> (quadratic convergence) гэнэ.</p>
+</div>
+</div>
+<div id="exm-6-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.4 (Ньютон–Рафсоны аргын алдааны шинжилгээ)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Хайрцаг 6.2-т гаргаснаар Ньютон–Рафсоны арга квадрат нийлэлттэй. Өөрөөр хэлбэл,</p>
+<p><span class="math display">\[
+E_{t,i+1}\cong-\frac{f''(x_r)}{2f'(x_r)}E_{t,i}^2.\tag{E6.4.1}
+\]</span></p>
+<p>Энэ томьёо <a href="#exm-6-3" class="quarto-xref">Жишээ&nbsp;<span>6.3</span></a> дахь үр дүнд тохирч байгаа эсэхийг шалга.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн уламжлалуудыг <span class="math inline">\(x_r=0.56714329\)</span> дээр бодвол</p>
+<p><span class="math display">\[
+\begin{aligned}f'(x)&amp;=-e^{-x}-1,&amp;f'(x_r)&amp;=-1.56714329,\\f''(x)&amp;=e^{-x},&amp;f''(x_r)&amp;=0.56714329.\end{aligned}
+\]</span></p>
+<p>Эдгээрийг (E6.4.1)-д орлуулъя.</p>
+<p><span class="math display">\[
+E_{t,i+1}\cong-\frac{0.56714329}{2(-1.56714329)}E_{t,i}^2=0.18095E_{t,i}^2
+\]</span></p>
+<p><a href="#exm-6-3" class="quarto-xref">Жишээ&nbsp;<span>6.3</span></a> дахь анхны алдаа <span class="math inline">\(E_{t,0}=0.56714329\)</span> тул</p>
+<p><span class="math display">\[
+E_{t,1}\cong0.18095(0.56714329)^2=0.0582.
+\]</span></p>
+<p>Энэ нь үнэн алдаа <span class="math inline">\(0.06714329\)</span>-д ойрхон. Дараагийн итерацид</p>
+<p><span class="math display">\[
+E_{t,2}\cong0.18095(0.06714329)^2=0.0008158
+\]</span></p>
+<p>гарсан нь мөн үнэн алдаа <span class="math inline">\(0.0008323\)</span>-тай ойролцоо. Гурав дахь итерацид</p>
+<p><span class="math display">\[
+E_{t,3}\cong0.18095(0.0008323)^2=0.000000125
+\]</span></p>
+<p>буюу өмнөх жишээний алдаатай адил утга гарлаа. Язгуурт ойртох тусам <span class="math inline">\(x_i\)</span> ба <span class="math inline">\(\xi\)</span>-г <span class="math inline">\(x_r\)</span>-ээр илүү сайн ойролцоолдог тул алдааны үнэлгээ сайжирна. (B6.2.5)-аас (B6.2.6)-д шилжихдээ тавьсан нөхцөлийг санаарай. Эцэст нь</p>
+<p><span class="math display">\[
+E_{t,4}\cong0.18095(0.000000125)^2=2.84\times10^{-15}.
+\]</span></p>
+<p>Иймд энэ бодлогод алдаа нь өмнөх итерацийн алдааны квадраттай үнэхээр ойролцоогоор шууд пропорционал бөгөөд пропорционалийн коэффициент нь <span class="math inline">\(0.18095\)</span> байна.</p>
+</div>
+</section>
+<section id="sec-6-2-2" class="level3" data-number="6.2.2">
+<h3 data-number="6.2.2" class="anchored" data-anchor-id="sec-6-2-2"><span class="header-section-number">6.2.2</span> Ньютон–Рафсоны аргыг хэрэглэхэд гарах хүндрэлүүд</h3>
+<p>Ньютон–Рафсоны арга ихэвчлэн үр ашигтай ч заримдаа тааруухан ажилладаг. Давтагдсан язгуурын онцгой тохиолдлыг энэ бүлэгт хожим үзнэ. Гэвч энгийн язгуур олоход ч бэрхшээл гарч болно.</p>
+<div id="exm-6-5" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.5 (Ньютон–Рафсоны арга удаан нийлэх функц)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_0=0.5\)</span> гэж авч, <span class="math inline">\(f(x)=x^{10}-1\)</span> функцийн эерэг язгуурыг Ньютон–Рафсоны аргаар ол.</p>
+<p><strong>Бодолт.</strong> Энэ тохиолдолд итерацийн томьёо нь</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{x_i^{10}-1}{10x_i^9}.
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">51.65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">46.485</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">41.8365</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">37.65285</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">33.887565</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(\vdots\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;"><span class="math inline">\(\infty\)</span></td>
+<td style="text-align: right;">1.0000000</td>
+</tr>
+</tbody>
+</table>
+<p>Эхний таамаглал их зөрүүтэй гарсны дараа арга жинхэнэ язгуур <span class="math inline">\(1\)</span> рүү маш удаан нийлж байна.</p>
+</div>
+<p>Функцийн шинжээс шалтгаалсан удаан нийлэлтээс гадна <a href="#fig-6-6" class="quarto-xref">Зураг&nbsp;<span>6.6</span></a> дээрх хүндрэлүүд гарч болно. <strong>(a)</strong> Язгуурын ойролцоо нугаралтын цэг <span class="math inline">\([f''(x)=0]\)</span> байна. <span class="math inline">\(x_0\)</span>-оос эхэлсэн итерациуд язгуураас улам холдоно. <strong>(b)</strong> Орон нутгийн максимум эсвэл минимумын орчимд ойролцоолол хэлбэлзэх хандлагатай. Хэлбэлзэл үргэлжилсээр ч байж болно. Эсвэл зурагт үзүүлсэн шиг налалт нь бараг тэг цэгт хүрээд дараагийн утга судалж буй мужаас хол гарна. <strong>(c)</strong> Нэг язгуурын дэргэдээс эхэлсэн ойролцоолол хэд хэдэн язгуурыг алгасан үсэрч болно. Үүний шалтгаан мөн л тэгт ойр налалт юм.</p>
+<p><span class="math inline">\(f'(x)=0\)</span> үед <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёонд тэгээр хуваахад хүрнэ. График дээр бол шүргэгч хэвтээ болж, <span class="math inline">\(x\)</span> тэнхлэгийг огтлохгүй (<strong>d</strong>).</p>
+<div id="fig-6-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-6.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.6: Ньютон–Рафсоны аргын нийлэлт муудах дөрвөн тохиолдол.
+</figcaption>
+</figure>
+</div>
+<p>Иймд бүх бодлогод тохирох нийлэлтийн нэгдсэн шалгуур байхгүй. Нийлэлт нь функцийн шинж болон анхны ойролцооллын нарийвчлалаас хамаарна. Эхний утгыг язгуурт «хангалттай» ойр сонгох хэрэгтэй. Зарим функцийн хувьд ямар ч сонголт амжилтгүй байж болно. Бодлогын физик утгыг ойлгох, шийдийн төлөвийг харуулсан график ашиглах нь зөв сонголт хийхэд тустай. Сайн программ удаан нийлэлт ба сарнилтыг таних чадвартай байх шаардлага ч эндээс урган гарна.</p>
+</section>
+<section id="sec-6-2-3" class="level3" data-number="6.2.3">
+<h3 data-number="6.2.3" class="anchored" data-anchor-id="sec-6-2-3"><span class="header-section-number">6.2.3</span> Ньютон–Рафсоны алгоритм</h3>
+<p><a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> дээрх <a href="#eq-6-2" class="quarto-xref"><span>6.2</span></a> томьёог <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёогоор солиход Ньютон–Рафсоны алгоритм гарна. Нэгдүгээр уламжлалыг тооцохын тулд хэрэглэгчийн тодорхойлсон функц нэмж болно. Дээр дурдсан бэрхшээлүүдийг харгалзан дараах боломжуудыг программд тусгах нь зүйтэй.</p>
+<ol type="1">
+<li>График байгуулах дэд программ оруул.</li>
+<li>Эцсийн ойролцооллыг анхны функцэд орлуулж, утга нь тэгт ойр эсэхийг заавал шалга. Удаан буюу хэлбэлзэн нийлэхэд шийд язгуураас хол байхад ч <span class="math inline">\(\varepsilon_a\)</span> бага гарч болох тул энэ шалгалт эндүүрлээс тодорхой хэмжээгээр хамгаална.</li>
+<li>Хэлбэлзэх, удаан нийлэх, сарних үед тооцоо төгсгөлгүй үргэлжлэхээс сэргийлж итерацийн тоонд дээд хязгаар тавь.</li>
+<li>Тооцооны аль ч үед <span class="math inline">\(f'(x)=0\)</span> болж болохыг харгалзаж, ийм үед хэрэглэгчид анхааруул.</li>
+</ol>
+</section>
+</section>
+<section id="sec-6-3" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="sec-6-3"><span class="header-section-number">6.3</span> Огтлогчийн арга</h2>
+<p>Ньютон–Рафсоны аргыг хэрэгжүүлэхэд уламжлал бодох шаардлага хүндрэл учруулж болно. Олон гишүүнт болон бусад олон функцийн уламжлалыг хялбархан боддог ч заримынх нь хувьд энэ нь нэн төвөгтэй. Тийм үед уламжлалыг хойш авсан төгсгөлөг хуваагдсан ялгавраар ойролцоолж болно (<a href="#fig-6-7" class="quarto-xref">Зураг&nbsp;<span>6.7</span></a>).</p>
+<p><span class="math display">\[
+f'(x_i)\cong\frac{f(x_{i-1})-f(x_i)}{x_{i-1}-x_i}
+\]</span></p>
+<p>Үүнийг <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёонд орлуулбал <em>огтлогчийн аргын</em> (secant method) итерацийн тэгшитгэл гарна.</p>
+<p><span id="eq-6-7"><span class="math display">\[
+x_{i+1}=x_i-\frac{f(x_i)(x_{i-1}-x_i)}{f(x_{i-1})-f(x_i)}
+\tag{6.7}\]</span></span></p>
+<div id="fig-6-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-7.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.7: Огтлогчийн аргын график дүрслэл. Ньютон–Рафсоны аргын адил шулууныг <span class="math inline">\(x\)</span> тэнхлэг хүртэл сунгаж язгуурыг ойролцоолно. Энд налалтыг уламжлалын оронд ялгавраар үнэлнэ.
+</figcaption>
+</figure>
+</div>
+<p>Энэ аргад <span class="math inline">\(x\)</span>-ийн хоёр анхны утга хэрэгтэй. Тэдгээрийн хооронд <span class="math inline">\(f(x)\)</span> тэмдгээ солих шаардлагагүй учраас хаших аргын ангилалд орохгүй.</p>
+<div id="exm-6-6" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.6 (Огтлогчийн арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_{-1}=0\)</span>, <span class="math inline">\(x_0=1.0\)</span> утгуудаас эхэлж <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн язгуурыг огтлогчийн аргаар ойролцоол.</p>
+<p><strong>Бодолт.</strong> Жинхэнэ язгуур <span class="math inline">\(0.56714329\ldots\)</span> болохыг санаарай.</p>
+<p><strong>Нэгдүгээр итераци.</strong> <span class="math inline">\(x_{-1}=0\)</span>, <span class="math inline">\(f(x_{-1})=1.00000\)</span>, <span class="math inline">\(x_0=1\)</span>, <span class="math inline">\(f(x_0)=-0.63212\)</span>.</p>
+<p><span class="math display">\[
+x_1=1-\frac{-0.63212(0-1)}{1-(-0.63212)}=0.61270,\qquad\varepsilon_t=8.0\%
+\]</span></p>
+<p><strong>Хоёрдугаар итераци.</strong> <span class="math inline">\(x_0=1\)</span>, <span class="math inline">\(f(x_0)=-0.63212\)</span>, <span class="math inline">\(x_1=0.61270\)</span>, <span class="math inline">\(f(x_1)=-0.07081\)</span>. Хоёр ойролцоолол одоо язгуурын нэг талд байна.</p>
+<p><span class="math display">\[
+x_2=0.61270-\frac{-0.07081(1-0.61270)}{-0.63212-(-0.07081)}=0.56384,\qquad\varepsilon_t=0.58\%
+\]</span></p>
+<p><strong>Гуравдугаар итераци.</strong> <span class="math inline">\(x_1=0.61270\)</span>, <span class="math inline">\(f(x_1)=-0.07081\)</span>, <span class="math inline">\(x_2=0.56384\)</span>, <span class="math inline">\(f(x_2)=0.00518\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p><span class="math display">\[
+x_3=0.56384-\frac{0.00518(0.61270-0.56384)}{-0.07081-0.00518}=0.56717,\qquad\varepsilon_t=0.0048\%
+\]</span></p>
+</div>
+<section id="sec-6-3-1" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="sec-6-3-1"><span class="header-section-number">6.3.1</span> Огтлогчийн болон хуурамч байрлалын аргын ялгаа</h3>
+<p><a href="#eq-6-7" class="quarto-xref"><span>6.7</span></a> ба <a href="5.html#eq-5-7" class="quarto-xref"><span>5.7</span></a> томьёог гишүүн гишүүнээр нь харьцуулбал ижил. Аль аль нь хоёр анхны утгаар налалтыг ойролцоолж, шулуунаа <span class="math inline">\(x\)</span> тэнхлэг хүртэл сунгаж шинэ утга олно. Гол ялгаа нь өмнөх хоёр утгын алийг нь солиход оршино.</p>
+<p>Хуурамч байрлалын аргад функцийн утга нь <span class="math inline">\(f(x_r)\)</span>-тэй ижил тэмдэгтэй байгаа захыг шинэ ойролцооллоор солино. Ингэхэд хоёр утга язгуурыг үргэлж хаших тул практикт бараг ямагт нийлдэг. Огтлогчийн аргад утгуудыг хатуу дарааллаар шилжүүлнэ. <span class="math inline">\(x_i\)</span>-ийн байрыг <span class="math inline">\(x_{i+1}\)</span>, <span class="math inline">\(x_{i-1}\)</span>-ийн байрыг <span class="math inline">\(x_i\)</span> эзэлнэ. Иймээс хоёр утга язгуурын нэг талд гарч, заримдаа арга сарнидаг.</p>
+<div id="exm-6-7" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.7 (Огтлогчийн ба хуурамч байрлалын аргын нийлэлт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(f(x)=\ln x\)</span> функцийн язгуурыг хоёр аргаар ойролцоол. <span class="math inline">\(x_l=x_{-1}=0.5\)</span>, <span class="math inline">\(x_u=x_0=5.0\)</span> гэж ав.</p>
+<p><strong>Бодолт.</strong> Хуурамч байрлалын <a href="5.html#eq-5-7" class="quarto-xref"><span>5.7</span></a> томьёог хэрэглэж, язгуурыг хаших нөхцөлөөр захуудыг шинэчилбэл</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x_l\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_u\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_r\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: right;">1.8546</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">1.8546</td>
+<td style="text-align: right;">1.2163</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">1.2163</td>
+<td style="text-align: right;">1.0585</td>
+</tr>
+</tbody>
+</table>
+<p>гарна. <a href="#fig-6-8" class="quarto-xref">Зураг&nbsp;<span>6.8</span></a> дээрх <strong>(a)</strong>, <strong>(c)</strong> хэсгээс харахад ойролцооллууд жинхэнэ язгуур <span class="math inline">\(1\)</span> рүү нийлж байна.</p>
+<p>Огтлогчийн <a href="#eq-6-7" class="quarto-xref"><span>6.7</span></a> томьёонд утгуудыг дарааллаар нь сольбол</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x_{i-1}\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_{i+1}\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: right;">1.8546</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5.0</td>
+<td style="text-align: right;">1.8546</td>
+<td style="text-align: right;">−0.10438</td>
+</tr>
+</tbody>
+</table>
+<p>гарна. Зургийн <strong>(d)</strong> хэсэгт үзүүлснээр арга сарниж байна.</p>
+<div id="fig-6-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-8.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.8: Хуурамч байрлалын болон огтлогчийн аргын харьцуулалт. Эхний итерациуд <strong>(a), (b)</strong> ижил. Хоёр дахь итерацид <strong>(c), (d)</strong> өөр өөр цэг ашигласнаас огтлогчийн арга <strong>(d)</strong> сарниж болно.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Огтлогчийн арга сарних боломжтой ч нийлэхдээ ихэвчлэн хуурамч байрлалын аргаас хурдан байдаг (<a href="#fig-6-9" class="quarto-xref">Зураг&nbsp;<span>6.9</span></a>). Хуурамч байрлалын аргад язгуурыг хашихын тулд нэг зах хөдөлгөөнгүй үлддэг. Энэ шинж сарнилтаас хамгаалдаг сайн талтай боловч төгсгөлөг ялгавраар уламжлалыг ойролцоолох нарийвчлалыг бууруулж, нийлэлтийг удаашруулна.</p>
+<div id="fig-6-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-9.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.9: <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн язгуурыг таллан хуваах, хуурамч байрлалын, огтлогчийн болон Ньютон–Рафсоны аргаар олох үеийн үнэн харьцангуй алдаа <span class="math inline">\(\varepsilon_t\)</span>-ийн харьцуулалт.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-6-3-2" class="level3" data-number="6.3.2">
+<h3 data-number="6.3.2" class="anchored" data-anchor-id="sec-6-3-2"><span class="header-section-number">6.3.2</span> Огтлогчийн аргын алгоритм</h3>
+<p><a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> дээрх алгоритмд хоёр анхны утга оруулдаг болгож, язгуурыг <a href="#eq-6-7" class="quarto-xref"><span>6.7</span></a> томьёогоор бодно. <a href="#sec-6-2-3" class="quarto-xref"><span>6.2.3</span></a> хэсэгт Ньютон–Рафсоны аргад санал болгосон нэмэлт боломжуудыг энэ программд ч ашиглаж болно.</p>
+</section>
+<section id="sec-6-3-3" class="level3" data-number="6.3.3">
+<h3 data-number="6.3.3" class="anchored" data-anchor-id="sec-6-3-3"><span class="header-section-number">6.3.3</span> Огтлогчийн сайжруулсан арга</h3>
+<p>Уламжлалыг хоёр дурын утгаар үнэлэхийн оронд үл хамаарах хувьсагчийг нь өөрийнх нь багахан хувиар өөрчилж болно.</p>
+<p><span class="math display">\[
+f'(x_i)\cong\frac{f(x_i+\delta x_i)-f(x_i)}{\delta x_i}
+\]</span></p>
+<p>Энд <span class="math inline">\(\delta\)</span> нь харьцангуй бага өөрчлөлт. Үүнийг <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёонд орлуулбал</p>
+<p><span id="eq-6-8"><span class="math display">\[
+x_{i+1}=x_i-\frac{\delta x_i f(x_i)}{f(x_i+\delta x_i)-f(x_i)}
+\tag{6.8}\]</span></span></p>
+<p>гарна.</p>
+<div id="exm-6-8" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.8 (Огтлогчийн сайжруулсан арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(f(x)=e^{-x}-x\)</span> функцийн язгуурыг огтлогчийн сайжруулсан аргаар ол. <span class="math inline">\(\delta=0.01\)</span>, <span class="math inline">\(x_0=1.0\)</span> гэж ав. Үнэн утга <span class="math inline">\(0.56714329\ldots\)</span>.</p>
+<p><strong>Бодолт.</strong> <strong>Нэгдүгээр итераци.</strong> <span class="math inline">\(x_0=1\)</span>, <span class="math inline">\(f(x_0)=-0.63212\)</span>, <span class="math inline">\(x_0+\delta x_0=1.01\)</span>, <span class="math inline">\(f(1.01)=-0.64578\)</span>.</p>
+<p><span class="math display">\[
+x_1=1-\frac{0.01(-0.63212)}{-0.64578-(-0.63212)}=0.537263,\quad |\varepsilon_t|=5.3\%
+\]</span></p>
+<p><strong>Хоёрдугаар итераци.</strong> <span class="math inline">\(x_1=0.537263\)</span>, <span class="math inline">\(f(x_1)=0.047083\)</span>, <span class="math inline">\(x_1+\delta x_1=0.542635\)</span>, <span class="math inline">\(f(0.542635)=0.038579\)</span>.</p>
+<p><span class="math display">\[
+x_2=0.537263-\frac{0.005373(0.047083)}{0.038579-0.047083}=0.56701,\quad |\varepsilon_t|=0.0236\%
+\]</span></p>
+<p><strong>Гуравдугаар итераци.</strong> <span class="math inline">\(x_2=0.56701\)</span>, <span class="math inline">\(f(x_2)=0.000209\)</span>, <span class="math inline">\(x_2+\delta x_2=0.572680\)</span>, <span class="math inline">\(f(0.572680)=-0.00867\)</span>.</p>
+<p><span class="math display">\[
+x_3=0.56701-\frac{0.00567(0.000209)}{-0.00867-0.000209}=0.567143,\quad |\varepsilon_t|=2.365\times10^{-5}\%
+\]</span></p>
+</div>
+<p><span class="math inline">\(\delta\)</span>-г сонгох бэлэн дүрэм байхгүй. Хэт бага бол <a href="#eq-6-8" class="quarto-xref"><span>6.8</span></a> томьёоны хуваарьт ойролцоо тоонуудыг хасахад утгатай цифрүүд алдагдаж, тоймлолтын алдаа давамгайлна. Хэт их бол аргын үр ашиг буурч, бүр сарниж ч болно. Харин зөв сонговол уламжлал бодоход хэцүү, хоёр анхны утга сонгоход төвөгтэй үед энэ арга тохиромжтой.</p>
+</section>
+</section>
+<section id="sec-6-4" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="sec-6-4"><span class="header-section-number">6.4</span> Брентийн арга</h2>
+<p>Хаших аргын найдвартай байдал, нээлттэй аргын хурдыг нэгтгэвэл ямар вэ? Ричард Брент (1973) Теодорус Деккерийн (1969) өмнөх алгоритмд тулгуурлан ийм арга боловсруулжээ. Боломжтой үед хурдан нээлттэй аргыг хэрэглэж, шаардлагатай үед найдвартай хаших аргад буцаж шилжинэ. Хаших арга нь завсрыг таллан хуваах арга (<a href="5.html#sec-5-2" class="quarto-xref"><span>5.2</span></a>), нээлттэй хоёр арга нь огтлогчийн арга (<a href="#sec-6-3" class="quarto-xref"><span>6.3</span></a>) болон одоо үзэх урвуу квадрат интерполяци юм.</p>
+<section id="sec-6-4-1" class="level3" data-number="6.4.1">
+<h3 data-number="6.4.1" class="anchored" data-anchor-id="sec-6-4-1"><span class="header-section-number">6.4.1</span> Урвуу квадрат интерполяци</h3>
+<p>Огтлогчийн аргад хоёр цэг дайруулан шулуун татаж, <span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэгээр нь язгуурыг шинээр ойролцоолдог (<a href="#fig-6-10" class="quarto-xref">Зураг&nbsp;<span>6.10</span></a>, <strong>a</strong>). Ийм учраас үүнийг заримдаа шугаман интерполяцийн арга гэдэг.</p>
+<p>Одоо гурван цэг өгөгдсөн гэе. Тэдгээрийг дайрсан <span class="math inline">\(x\)</span>-ийн квадрат функцийг олж болно (<strong>b</strong>). Огтлогчийн аргатай адил параболын <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэг нь язгуурын шинэ ойролцоолол болно. Муруй ашиглахад шулуун ашигласнаас илүү сайн утга гарах нь элбэг. Гэвч нэг үндсэн дутагдал бий. Квадрат тэгшитгэлийн язгуурууд комплекс бол парабол <span class="math inline">\(x\)</span> тэнхлэгийг огтлохгүй. <a href="#fig-6-11" class="quarto-xref">Зураг&nbsp;<span>6.11</span></a> дээрх <span class="math inline">\(y=f(x)\)</span> муруй ийм тохиолдлыг харуулна.</p>
+<div id="fig-6-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-10.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.10: <strong>(a)</strong> Огтлогчийн арга ба <strong>(b)</strong> урвуу квадрат интерполяци. Гурван цэгийг дайрсан бараан параболыг <span class="math inline">\(y\)</span>-ийн функц болгон бичсэн тул «урвуу» гэж нэрлэнэ.
+</figcaption>
+</figure>
+</div>
+<p>Энэ бэрхшээлийг <em>урвуу квадрат интерполяциар</em> (inverse quadratic interpolation) шийдэж болно. Өгсөн цэгүүдээр <span class="math inline">\(y\)</span>-ийн квадрат функц байгуулъя. Энэ нь тэнхлэгүүдийн үүргийг сольж, хажуу тийшээ нээгдсэн парабол үүсгэж буй хэрэг юм. Гурван цэгийг <span class="math inline">\((x_{i-2},y_{i-2})\)</span>, <span class="math inline">\((x_{i-1},y_{i-1})\)</span>, <span class="math inline">\((x_i,y_i)\)</span> гэвэл тэдгээрийг дайрсан квадрат функц нь</p>
+<p><span id="eq-6-9"><span class="math display">\[
+\begin{aligned}g(y)={}&amp;\frac{(y-y_{i-1})(y-y_i)}{(y_{i-2}-y_{i-1})(y_{i-2}-y_i)}x_{i-2}\\ &amp;+\frac{(y-y_{i-2})(y-y_i)}{(y_{i-1}-y_{i-2})(y_{i-1}-y_i)}x_{i-1}\\ &amp;+\frac{(y-y_{i-2})(y-y_{i-1})}{(y_i-y_{i-2})(y_i-y_{i-1})}x_i.\end{aligned}
+\tag{6.9}\]</span></span></p>
+<p>Энэ хэлбэрийг <em>Лагранжийн олон гишүүнт</em> гэдгийг 18.2 хэсэгт үзнэ. Язгуурын ойролцоолол <span class="math inline">\(x_{i+1}\)</span> нь <span class="math inline">\(y=0\)</span>-д харгалзах тул <a href="#eq-6-9" class="quarto-xref"><span>6.9</span></a> томьёонд орлуулбал</p>
+<p><span id="eq-6-10"><span class="math display">\[
+\begin{aligned}x_{i+1}={}&amp;\frac{y_{i-1}y_i}{(y_{i-2}-y_{i-1})(y_{i-2}-y_i)}x_{i-2}\\ &amp;+\frac{y_{i-2}y_i}{(y_{i-1}-y_{i-2})(y_{i-1}-y_i)}x_{i-1}\\ &amp;+\frac{y_{i-2}y_{i-1}}{(y_i-y_{i-2})(y_i-y_{i-1})}x_i.\end{aligned}
+\tag{6.10}\]</span></span></p>
+<p>Ийм парабол <span class="math inline">\(x\)</span> тэнхлэгийг үргэлж огтолно.</p>
+<div id="fig-6-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-11.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.11: Гурван цэгээр байгуулсан хоёр парабол. <span class="math inline">\(y=f(x)\)</span> квадрат функц комплекс язгууртай тул график нь <span class="math inline">\(x\)</span> тэнхлэгийг огтлохгүй. Хувьсагчдын үүргийг сольж <span class="math inline">\(x=g(y)\)</span> гэж бичсэн парабол уг тэнхлэгийг огтолно.
+</figcaption>
+</figure>
+</div>
+<div id="exm-6-9" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.9 (Урвуу квадрат интерполяци)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-6-11" class="quarto-xref">Зураг&nbsp;<span>6.11</span></a> дээрх <span class="math inline">\((1,2)\)</span>, <span class="math inline">\((2,1)\)</span>, <span class="math inline">\((4,5)\)</span> цэгүүдээр <span class="math inline">\(x\)</span> болон <span class="math inline">\(y\)</span>-ийн квадрат тэгшитгэлүүд байгуул. <span class="math inline">\(y=f(x)\)</span>-ийн язгуурууд комплекс болохыг квадрат тэгшитгэлийн томьёогоор харуул. <span class="math inline">\(x=g(y)\)</span> тохиолдолд <a href="#eq-6-10" class="quarto-xref"><span>6.10</span></a> томьёогоор язгуурыг ойролцоол.</p>
+<p><strong>Бодолт.</strong> <a href="#eq-6-9" class="quarto-xref"><span>6.9</span></a> томьёонд <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>-ийн байрыг сольё.</p>
+<p><span class="math display">\[
+f(x)=\frac{(x-2)(x-4)}{(1-2)(1-4)}2+\frac{(x-1)(x-4)}{(2-1)(2-4)}1+\frac{(x-1)(x-2)}{(4-1)(4-2)}5
+\]</span></p>
+<p>Ижил гишүүдийг нэгтгэвэл зураг дээрх <span class="math inline">\(f(x)=x^2-4x+5\)</span> парабол гарна. Язгуурууд нь</p>
+<p><span class="math display">\[
+x=\frac{4\pm\sqrt{(-4)^2-4(1)(5)}}{2}=2\pm i.
+\]</span></p>
+<p>Одоо <a href="#eq-6-9" class="quarto-xref"><span>6.9</span></a> томьёогоор <span class="math inline">\(y\)</span>-ийн квадрат функцийг байгуулъя.</p>
+<p><span class="math display">\[
+g(y)=\frac{(y-1)(y-5)}{(2-1)(2-5)}1+\frac{(y-2)(y-5)}{(1-2)(1-5)}2+\frac{(y-2)(y-1)}{(5-2)(5-1)}4
+\]</span></p>
+<p>Нэгтгэвэл <span class="math inline">\(g(y)=0.5y^2-2.5y+4\)</span>. Эцэст нь <a href="#eq-6-10" class="quarto-xref"><span>6.10</span></a> томьёогоор</p>
+<p><span class="math display">\[
+x_{i+1}=\frac{-1(-5)}{(2-1)(2-5)}1+\frac{-2(-5)}{(1-2)(1-5)}2+\frac{-2(-1)}{(5-2)(5-1)}4=4.
+\]</span></p>
+</div>
+<p>Урвуу квадрат интерполяци хэрэглэх боломжгүй бас нэг тохиолдол бий. Гурван <span class="math inline">\(y\)</span>-ийн утга хос хосоороо ялгаатай биш бол урвуу квадрат функцийг дээрх байдлаар байгуулах боломжгүй. Тэгвэл хоёр цэгээр огтлогчийн арга хэрэглэнэ. <span class="math inline">\(y_{i-2}=y_{i-1}\)</span> бол <span class="math inline">\(x_{i-1}\)</span> ба <span class="math inline">\(x_i\)</span>-ийг, <span class="math inline">\(y_{i-1}=y_i\)</span> бол <span class="math inline">\(x_{i-2}\)</span> ба <span class="math inline">\(x_{i-1}\)</span>-ийг сонгоно.</p>
+</section>
+<section id="sec-6-4-2" class="level3" data-number="6.4.2">
+<h3 data-number="6.4.2" class="anchored" data-anchor-id="sec-6-4-2"><span class="header-section-number">6.4.2</span> Брентийн аргын алгоритм</h3>
+<p>Боломж гарвал хурдан нээлттэй аргуудын аль нэгийг хэрэглэнэ. Үр дүн нь шаардлага хангахгүй, тухайлбал ойролцоолол завсрын гадна гарвал илүү найдвартай таллан хуваах аргад шилжинэ. Удаан байж болох ч шинэ утга завсар дотор заавал орно. Зөвшөөрөх хүлцэлд хүртэл энэ үйлдлийг давтана. Ихэвчлэн эхэндээ таллан хуваах арга зонхилж, язгуурт ойртохын хэрээр хурдан нээлттэй аргуудад шилжинэ.</p>
+<p><a href="#fig-6-12" class="quarto-xref">Зураг&nbsp;<span>6.12</span></a> дээр Клив Молерын (2004) MATLAB-д зориулан бичсэн M-файлд үндэслэсэн псевдокодыг үзүүлэв. MATLAB-ын язгуур олох үндсэн функц <strong>fzero</strong>-гийн хялбаршуулсан хувилбар тул <strong>fzerosimp</strong> гэж нэрлэсэн. Язгуурыг нь олох тэгшитгэлийг агуулсан <strong>f</strong> функц давхар хэрэгтэй.</p>
+<div id="fig-6-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-12.png) -->
+<pre class="text"><code>FUNCTION fzerosimp(xl, xu)
+  eps = 2.22044604925031E-16
+  tol = 0.000001
+  a = xl: b = xu: fa = f(a): fb = f(b)
+  c = a: fc = fa: d = b − c: e = d
+  DO
+    IF fb = 0 EXIT
+    IF Sgn(fa) = Sgn(fb) THEN   (Шаардлагатай бол цэгүүдийг сэлгэнэ)
+      a = c: fa = fc: d = b − c: e = d
+    ENDIF
+    IF |fa| &lt; |fb| THEN
+      c = b: b = a: a = c
+      fc = fb: fb = fa: fa = fc
+    ENDIF
+    m = 0.5 * (a − b)           (Зогсоох нөхцөлийг шалгана)
+    tol = 2 * eps * max(|b|, 1)
+    IF |m| ≤ tol OR fb = 0 THEN
+      EXIT
+    ENDIF
+    (Нээлттэй арга эсвэл таллан хуваах аргыг сонгоно)
+    IF |e| ≥ tol AND |fc| &gt; |fb| THEN
+      s = fb / fc
+      IF a = c THEN             (Огтлогчийн арга)
+        p = 2 * m * s
+        q = 1 − s
+      ELSE                      (Урвуу квадрат интерполяци)
+        q = fc / fa: r = fb / fa
+        p = s * (2 * m * q * (q − r) − (b − c) * (r − 1))
+        q = (q − 1) * (r − 1) * (s − 1)
+      ENDIF
+      IF p &gt; 0 THEN q = −q ELSE p = −p
+      IF 2 * p &lt; 3 * m * q − |tol * q| AND p &lt; |0.5 * e * q| THEN
+        e = d: d = p / q
+      ELSE
+        d = m: e = m
+      ENDIF
+    ELSE                        (Таллан хуваах арга)
+      d = m: e = m
+    ENDIF
+    c = b: fc = fb
+    IF |d| &gt; tol THEN b = b + d ELSE b = b − Sgn(b − a) * tol
+    fb = f(b)
+  ENDDO
+  fzerosimp = b
+END fzerosimp</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.12: Клив Молерын (2004) MATLAB M-файлд тулгуурласан Брентийн алгоритмын псевдокод.
+</figcaption>
+</figure>
+</div>
+<p><strong>fzerosimp</strong> функцэд язгуурыг хашсан хоёр утга дамжуулна. Машины эпсилон ба хүлцлийг оноосны дараа хайлтын завсрыг тодорхойлох <span class="math inline">\(a,b,c\)</span> хувьсагчдад анхны утга өгч, захуудад <span class="math inline">\(f\)</span>-ийг бодно.</p>
+<p>Үндсэн мөчлөгт шаардлагатай бол гурван цэгийг аргын ажиллах нөхцөлд тохируулан сэлгэнэ. Зогсоох шалгуур биелсэн бол мөчлөгөөс гарна. Үгүй бол салаалсан бүтцээр гурван аргаас нэгийг сонгож, үр дүнг зөвшөөрч болох эсэхийг шалгана. Шинэ цэгт <span class="math inline">\(f\)</span>-ийг бодоод мөчлөгийг давтана. Шалгуур биелмэгц эцсийн ойролцооллыг буцаана.</p>
+<p>7.7.2 хэсэгт MATLAB-ын <strong>fzero</strong> функцээр Брентийн аргыг тайлбарлана. Мөн 8.4 судалгаанд хоолойгоор урсах агаарын үрэлтийн коэффициентыг энэ аргаар олно.</p>
+</section>
+</section>
+<section id="sec-6-5" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="sec-6-5"><span class="header-section-number">6.5</span> Давтагдсан язгуур</h2>
+<p>Функцийн график <span class="math inline">\(x\)</span> тэнхлэгийг шүргэх цэгт давтагдсан язгуур тохиолдоно. Жишээлбэл,</p>
+<p><span id="eq-6-11"><span class="math display">\[
+f(x)=(x-3)(x-1)(x-1)
+\tag{6.11}\]</span></span></p>
+<p>буюу үржүүлбэл <span class="math inline">\(f(x)=x^3-5x^2+7x-3\)</span>. Нэг <span class="math inline">\(x\)</span>-ийн утгад хоёр үржигдэхүүн тэг болдог тул энэ нь давхар язгууртай. <a href="#fig-6-13" class="quarto-xref">Зураг&nbsp;<span>6.13</span></a> дээрх <strong>(a)</strong> хэсэгт <span class="math inline">\(x=1\)</span> цэгт муруй тэнхлэгийг шүргээд нөгөө талд гарахгүй байна.</p>
+<p>Нэг утгад гурван үржигдэхүүн зэрэг тэг болбол гурав дахин давтагдсан язгуур үүснэ.</p>
+<p><span class="math display">\[
+f(x)=(x-3)(x-1)(x-1)(x-1)=x^4-6x^3+12x^2-10x+3
+\]</span></p>
+<p>Энэ удаад график тэнхлэгийг шүргэхийн зэрэгцээ нөгөө талд нь гарна (<strong>b</strong>). Ерөнхийдөө давталтын зэрэг сондгой бол муруй тэнхлэгийг нэвт огтолж, тэгш бол нэвт огтлохгүй. <strong>(c)</strong> хэсэгт дөрөв дахин давтагдсан язгуурын жишээ бий.</p>
+<div id="fig-6-13" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-6-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-6-13.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-6-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;6.13: <span class="math inline">\(x\)</span> тэнхлэгийг шүргэж буй функцүүдийн давтагдсан язгуур. <strong>(a)</strong> Давхар, <strong>(c)</strong> дөрөв дахин давтагдсан язгуурын хоёр талд функц ижил тэмдэгтэй. <strong>(b)</strong> Гурав дахин давтагдсан язгуур дээр тэмдэг солигдоно.
+</figcaption>
+</figure>
+</div>
+<p>Давтагдсан язгуур нь II хэсэгт үзсэн олон аргад дараах хүндрэл учруулна.</p>
+<ol type="1">
+<li>Тэгш тоо дахин давтагдсан язгуур дээр тэмдэг солигдохгүй тул 5-р бүлэгт үзсэн найдвартай хаших аргуудыг шууд хэрэглэхгүй. Өдий хүртэл үзсэнээс сарниж болзошгүй нээлттэй аргууд үлдэнэ.</li>
+<li>Язгуур дээр <span class="math inline">\(f(x)\)</span> болон <span class="math inline">\(f'(x)\)</span> хоёулаа тэг болно. Ньютон–Рафсоны болон огтлогчийн аргын хуваарьт уламжлал эсвэл түүний ойролцоолол байдаг тул язгуурт тун ойртоход тэгээр хуваах эрсдэлтэй. <span class="math inline">\(f(x)\)</span> нь <span class="math inline">\(f'(x)\)</span>-ээс түрүүлж тооцооны нарийвчлалын хүрээнд тэг болдгийг ашиглаж болно (Ralston ба Rabinowitz 1978). Программд <span class="math inline">\(f(x)=0\)</span> эсэхийг шалгавал уламжлал тэг болохоос өмнө тооцоог зогсооно.</li>
+<li>Давтагдсан язгуурын хувьд Ньютон–Рафсоны болон огтлогчийн арга шугаман нийлэлттэй болдог. Ralston ба Rabinowitz (1978) Ньютон–Рафсоны томьёонд багахан өөрчлөлт оруулж квадрат нийлэлтээ сэргээхийг санал болгожээ.</li>
+</ol>
+<p><span id="eq-6-12"><span class="math display">\[
+x_{i+1}=x_i-m\frac{f(x_i)}{f'(x_i)}
+\tag{6.12}\]</span></span></p>
+<p>Энд <span class="math inline">\(m\)</span> нь язгуурын давталтын зэрэг. Давхар язгуурт <span class="math inline">\(m=2\)</span>, гурав дахин давтагдвал <span class="math inline">\(m=3\)</span> гэх мэт. Уг зэргийг урьдчилан мэдэх шаардлагатай нь энэ хувилбарын дутагдал юм.</p>
+<p>Мөн дээрх зохиогчид функцийг уламжлалд нь харьцуулж шинэ функц тодорхойлохыг санал болгосон.</p>
+<p><span id="eq-6-13"><span class="math display">\[
+u(x)=\frac{f(x)}{f'(x)}
+\tag{6.13}\]</span></span></p>
+<p>Харьцааг хязгаараар нь үргэлжлүүлэхэд язгуурууд анхны функцийнхтэй давхцана. Иймд <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёог шинэ функцэд хэрэглэвэл</p>
+<p><span id="eq-6-14"><span class="math display">\[
+x_{i+1}=x_i-\frac{u(x_i)}{u'(x_i)}.
+\tag{6.14}\]</span></span></p>
+<p><a href="#eq-6-13" class="quarto-xref"><span>6.13</span></a> томьёог уламжилбал</p>
+<p><span id="eq-6-15"><span class="math display">\[
+u'(x)=\frac{f'(x)f'(x)-f(x)f''(x)}{[f'(x)]^2}.
+\tag{6.15}\]</span></span></p>
+<p><a href="#eq-6-13" class="quarto-xref"><span>6.13</span></a> ба <a href="#eq-6-15" class="quarto-xref"><span>6.15</span></a> илэрхийллийг <a href="#eq-6-14" class="quarto-xref"><span>6.14</span></a> томьёонд орлуулж хялбарчилбал</p>
+<p><span id="eq-6-16"><span class="math display">\[
+x_{i+1}=x_i-\frac{f(x_i)f'(x_i)}{[f'(x_i)]^2-f(x_i)f''(x_i)}.
+\tag{6.16}\]</span></span></p>
+<div id="exm-6-10" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.10 (Давтагдсан язгуур олох Ньютон–Рафсоны сайжруулсан арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_0=0\)</span> гэж авч, <a href="#eq-6-11" class="quarto-xref"><span>6.11</span></a> тэгшитгэлийн давтагдсан язгуурыг Ньютон–Рафсоны ердийн болон сайжруулсан аргаар ол.</p>
+<p><strong>Бодолт.</strong> Нэгдүгээр уламжлал <span class="math inline">\(f'(x)=3x^2-10x+7\)</span> тул ердийн <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a> томьёо дараах хэлбэртэй болно.</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{x_i^3-5x_i^2+7x_i-3}{3x_i^2-10x_i+7}
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.4285714</td>
+<td style="text-align: right;">57</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.6857143</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.8328654</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.9133290</td>
+<td style="text-align: right;">8.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.9557833</td>
+<td style="text-align: right;">4.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0.9776551</td>
+<td style="text-align: right;">2.2</td>
+</tr>
+</tbody>
+</table>
+<p>Хүлээж байснаар арга үнэн утга <span class="math inline">\(1.0\)</span> рүү шугаман хурдаар нийлж байна. Сайжруулсан аргад <span class="math inline">\(f''(x)=6x-10\)</span> тул <a href="#eq-6-16" class="quarto-xref"><span>6.16</span></a> томьёо нь</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{(x_i^3-5x_i^2+7x_i-3)(3x_i^2-10x_i+7)}{(3x_i^2-10x_i+7)^2-(x_i^3-5x_i^2+7x_i-3)(6x_i-10)}.
+\]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1.105263</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1.003082</td>
+<td style="text-align: right;">0.31</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.000002</td>
+<td style="text-align: right;">0.00024</td>
+</tr>
+</tbody>
+</table>
+<p>Иймээс сайжруулсан томьёо квадрат нийлэлттэй. Одоо хоёр аргаар <span class="math inline">\(x=3\)</span> энгийн язгуурыг хайя. <span class="math inline">\(x_0=4\)</span> гэж авбал</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(i\)</span></th>
+<th style="text-align: right;">Ердийн арга</th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+<th style="text-align: right;">Сайжруулсан арга</th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3.4</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">2.636364</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3.1</td>
+<td style="text-align: right;">3.3</td>
+<td style="text-align: right;">2.820225</td>
+<td style="text-align: right;">6.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3.008696</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">2.961728</td>
+<td style="text-align: right;">1.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3.000075</td>
+<td style="text-align: right;">0.0025</td>
+<td style="text-align: right;">2.998479</td>
+<td style="text-align: right;">0.051</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3.000000</td>
+<td style="text-align: right;"><span class="math inline">\(2\times10^{-7}\)</span></td>
+<td style="text-align: right;">2.999998</td>
+<td style="text-align: right;"><span class="math inline">\(7.7\times10^{-5}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>гарна. Аль аль нь хурдан нийлэх боловч ердийн арга арай илүү үр ашигтай байна.</p>
+</div>
+<p>Сайжруулсан хувилбар давтагдсан язгуурт давуу боловч энгийн язгуурт илүү их тооцоо шаардаж, үр ашиг нь бага зэрэг буурдагийг энэ жишээ харууллаа.</p>
+<p>Мөн <a href="#eq-6-13" class="quarto-xref"><span>6.13</span></a> илэрхийллийг <a href="#eq-6-7" class="quarto-xref"><span>6.7</span></a> томьёонд орлуулж, давтагдсан язгуурт тохирох огтлогчийн аргыг гаргаж болно (Ralston ба Rabinowitz 1978).</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{u(x_i)(x_{i-1}-x_i)}{u(x_{i-1})-u(x_i)}
+\]</span></p>
+</section>
+<section id="sec-6-6" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="sec-6-6"><span class="header-section-number">6.6</span> Шугаман бус тэгшитгэлийн систем</h2>
+<p>Өдий хүртэл нэг тэгшитгэлийн язгуурыг хайсан. Үүнтэй төстэй өөр нэг бодлого бол дараах системийг зэрэг хангах язгууруудыг олох явдал юм.</p>
+<p><span id="eq-6-17"><span class="math display">\[
+\begin{aligned}f_1(x_1,x_2,\ldots,x_n)&amp;=0\\ f_2(x_1,x_2,\ldots,x_n)&amp;=0\\ &amp;\vdots\\ f_n(x_1,x_2,\ldots,x_n)&amp;=0\end{aligned}
+\tag{6.17}\]</span></span></p>
+<p>Бүх функцийн утгыг нэгэн зэрэг тэг болгох <span class="math inline">\(x\)</span>-үүдийн цогц нь системийн шийд болно. III хэсэгт системийн тэгшитгэл бүрийг</p>
+<p><span id="eq-6-18"><span class="math display">\[
+f(\mathbf{x})=a_1x_1+a_2x_2+\cdots+a_nx_n-b=0
+\tag{6.18}\]</span></span></p>
+<p>гэж бичиж болох шугаман тохиолдлыг судална. Энд <span class="math inline">\(b\)</span> болон <span class="math inline">\(a\)</span>-ууд тогтмол. Энэ хэлбэрт орохгүй алгебрын болон трансцендент тэгшитгэлүүдийг <em>шугаман бус</em> гэнэ. Жишээлбэл, <span class="math inline">\(x^2+xy=10\)</span>, <span class="math inline">\(y+3xy^2=57\)</span> нь <span class="math inline">\(x,y\)</span> хоёр үл мэдэгдэхтэй шугаман бус хоёр тэгшитгэл юм. <a href="#eq-6-17" class="quarto-xref"><span>6.17</span></a> хэлбэрээр бичвэл</p>
+<p><span class="math display">\[
+u(x,y)=x^2+xy-10=0\tag{6.19a}
+\]</span></p>
+<p><span class="math display">\[
+v(x,y)=y+3xy^2-57=0.\tag{6.19b}
+\]</span></p>
+<p>Шийд нь <span class="math inline">\(u(x,y)\)</span> ба <span class="math inline">\(v(x,y)\)</span>-г зэрэг тэг болгох <span class="math inline">\(x,y\)</span> утгууд юм. Ийм шийд олох ихэнх арга нэг тэгшитгэлийн нээлттэй аргуудын өргөтгөл байдаг. Тэдгээрээс тогтмол цэгийн итераци ба Ньютон–Рафсоны аргыг авч үзье.</p>
+<section id="sec-6-6-1" class="level3" data-number="6.6.1">
+<h3 data-number="6.6.1" class="anchored" data-anchor-id="sec-6-6-1"><span class="header-section-number">6.6.1</span> Тогтмол цэгийн итераци</h3>
+<p><a href="#sec-6-1" class="quarto-xref"><span>6.1</span></a> хэсэгт үзсэн аргыг шугаман бус хоёр тэгшитгэлийн системд хэрхэн тохируулахыг жишээгээр харуулъя.</p>
+<div id="exm-6-11" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.11 (Шугаман бус системийн тогтмол цэгийн итераци)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (6.19) системийг тогтмол цэгийн итерациар бод. Нэг зөв шийд нь <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=3\)</span>. <span class="math inline">\(x=1.5\)</span>, <span class="math inline">\(y=3.5\)</span> утгуудаас эхэл.</p>
+<p><strong>Бодолт.</strong> (6.19a) ба (6.19b)-ийг харгалзан <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span>-ийн хувьд бодъё.</p>
+<p><span class="math display">\[
+x_{i+1}=\frac{10-x_i^2}{y_i}\tag{E6.11.1}
+\]</span></p>
+<p><span class="math display">\[
+y_{i+1}=57-3x_i y_i^2\tag{E6.11.2}
+\]</span></p>
+<p>Цаашид индексүүдийг орхино. Эхлээд (E6.11.1)-ээр <span class="math inline">\(x\)</span>-ийн шинэ утгыг олж, түүнийг <span class="math inline">\(y=3.5\)</span>-тай хамт (E6.11.2)-т орлуулна.</p>
+<p><span class="math display">\[
+\begin{aligned}x&amp;=\frac{10-(1.5)^2}{3.5}=2.21429,\\y&amp;=57-3(2.21429)(3.5)^2=-24.37516.\end{aligned}
+\]</span></p>
+<p>Арга сарниж байгаа мэт байна. Хоёр дахь итерацид энэ нь бүр тодорхой болно.</p>
+<p><span class="math display">\[
+\begin{aligned}x&amp;=\frac{10-(2.21429)^2}{-24.37516}=-0.20910,\\y&amp;=57-3(-0.20910)(-24.37516)^2=429.709.\end{aligned}
+\]</span></p>
+<p>Үр дүн улам муудлаа. Анхны тэгшитгэлүүдийг өөр хэлбэрт оруулж дахин бодъё.</p>
+<p><span class="math display">\[
+x=\sqrt{10-xy},\qquad y=\sqrt{\frac{57-y}{3x}}
+\]</span></p>
+<p>Энэ удаад үр дүн илүү сайн байна.</p>
+<p><span class="math display">\[
+\begin{aligned}x&amp;=\sqrt{10-1.5(3.5)}=2.17945,\\y&amp;=\sqrt{\frac{57-3.5}{3(2.17945)}}=2.86051,\\x&amp;=\sqrt{10-2.17945(2.86051)}=1.94053,\\y&amp;=\sqrt{\frac{57-2.86051}{3(1.94053)}}=3.04955.\end{aligned}
+\]</span></p>
+<p>Ойролцооллууд <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=3\)</span> утгууд руу нийлж байна.</p>
+</div>
+<p>Энд тогтмол цэгийн энгийн итерацийн гол сул тал харагдана. Нийлэлт тэгшитгэлүүдийг хэрхэн хувиргаснаас ихээхэн хамаардаг. Нийлэх боломжтой хэлбэрт оруулсан ч анхны утгууд шийдээс хэт хол бол сарниж болно. Хайрцаг 6.1-тэй төстэй үндэслэлээр итерацийн баруун талын функцүүдийг <span class="math inline">\(u,v\)</span> гэж тэмдэглэвэл дараах хоёр нөхцөл нийлэлтэд хүрэлцээтэйг харуулж болно.</p>
+<p><span class="math display">\[
+\left|\frac{\partial u}{\partial x}\right|+\left|\frac{\partial u}{\partial y}\right|&lt;1,\qquad \left|\frac{\partial v}{\partial x}\right|+\left|\frac{\partial v}{\partial y}\right|&lt;1
+\]</span></p>
+<p>Нөхцөлүүд нэлээд хатуу тул шугаман бус системд энэ аргын хэрэглээ хязгаарлагдмал. Харин шугаман системд ихээхэн тустайг хожим үзнэ.</p>
+</section>
+<section id="sec-6-6-2" class="level3" data-number="6.6.2">
+<h3 data-number="6.6.2" class="anchored" data-anchor-id="sec-6-6-2"><span class="header-section-number">6.6.2</span> Ньютон–Рафсоны арга</h3>
+<p>Нэг хувьсагчийн хувьд уламжлал буюу налалтыг ашиглан шүргэгч хэвтээ тэнхлэгийг хаана огтлохыг олж язгуурыг үнэлсэн (<a href="#fig-6-5" class="quarto-xref">Зураг&nbsp;<span>6.5</span></a>). Үндэс нь Тейлорын нэгдүгээр эрэмбийн задаргаа юм (Хайрцаг 6.2).</p>
+<p><span class="math display">\[
+f(x_{i+1})=f(x_i)+(x_{i+1}-x_i)f'(x_i)\tag{6.20}
+\]</span></p>
+<p>Энд <span class="math inline">\(x_i\)</span> нь анхны ойролцоолол, <span class="math inline">\(x_{i+1}\)</span> нь огтлолцлын цэгийн абсцисс. Уг цэгт <span class="math inline">\(f(x_{i+1})=0\)</span> гэж тавьж хувиргахад нэг тэгшитгэлийн Ньютон–Рафсоны томьёо гарна.</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{f(x_i)}{f'(x_i)}\tag{6.21}
+\]</span></p>
+<p>Системийн хувьд мөн ийм гаргалгаа хийнэ. Язгуурын утгад хэд хэдэн үл хамаарах хувьсагч нөлөөлөх тул олон хувьсагчийн Тейлорын цуваа хэрэгтэй. Хоёр хувьсагчтай үед тэгшитгэл бүрийг нэгдүгээр эрэмбээр задалъя (4.26 томьёог санаарай).</p>
+<p><span class="math display">\[
+u_{i+1}=u_i+(x_{i+1}-x_i)\frac{\partial u_i}{\partial x}+(y_{i+1}-y_i)\frac{\partial u_i}{\partial y}\tag{6.22a}
+\]</span></p>
+<p><span class="math display">\[
+v_{i+1}=v_i+(x_{i+1}-x_i)\frac{\partial v_i}{\partial x}+(y_{i+1}-y_i)\frac{\partial v_i}{\partial y}\tag{6.22b}
+\]</span></p>
+<p>Язгуурын ойролцоололд <span class="math inline">\(u_{i+1}=v_{i+1}=0\)</span> гэж тавьж, гишүүдийг шилжүүлбэл</p>
+<p><span class="math display">\[
+\frac{\partial u_i}{\partial x}x_{i+1}+\frac{\partial u_i}{\partial y}y_{i+1}=-u_i+x_i\frac{\partial u_i}{\partial x}+y_i\frac{\partial u_i}{\partial y}\tag{6.23a}
+\]</span></p>
+<p><span class="math display">\[
+\frac{\partial v_i}{\partial x}x_{i+1}+\frac{\partial v_i}{\partial y}y_{i+1}=-v_i+x_i\frac{\partial v_i}{\partial x}+y_i\frac{\partial v_i}{\partial y}.\tag{6.23b}
+\]</span></p>
+<p><span class="math inline">\(i\)</span> индекстэй бүх утга сүүлийн ойролцооллоор мэдэгдэнэ. Үл мэдэгдэх нь зөвхөн <span class="math inline">\(x_{i+1},y_{i+1}\)</span> тул (6.23) нь хоёр үл мэдэгдэхтэй хоёр <strong>шугаман</strong> тэгшитгэл юм. Үүнийг (6.19)-тэй харьцуулаарай. Алгебрын хувиргалт, тухайлбал Крамерын дүрмээр бодъё.</p>
+<p><span class="math display">\[
+x_{i+1}=x_i-\frac{u_i\frac{\partial v_i}{\partial y}-v_i\frac{\partial u_i}{\partial y}}{\frac{\partial u_i}{\partial x}\frac{\partial v_i}{\partial y}-\frac{\partial u_i}{\partial y}\frac{\partial v_i}{\partial x}}\tag{6.24a}
+\]</span></p>
+<p><span class="math display">\[
+y_{i+1}=y_i-\frac{v_i\frac{\partial u_i}{\partial x}-u_i\frac{\partial v_i}{\partial x}}{\frac{\partial u_i}{\partial x}\frac{\partial v_i}{\partial y}-\frac{\partial u_i}{\partial y}\frac{\partial v_i}{\partial x}}\tag{6.24b}
+\]</span></p>
+<p>Хоёр бутархайн ижил хуваарийг системийн <em>Якобийн матрицын тодорхойлогч</em> гэнэ. (6.24) нь хоёр тэгшитгэлийн Ньютон–Рафсоны томьёо юм. Үүнийг давтан хэрэглэж шийдэд дөхөж болно.</p>
+<div id="exm-6-12" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 6.12 (Шугаман бус системд Ньютон–Рафсоны аргыг хэрэглэх нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (6.19) системийг олон тэгшитгэлийн Ньютон–Рафсоны аргаар бод. Нэг шийд нь <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=3\)</span>. Анхны утгуудыг <span class="math inline">\(x=1.5\)</span>, <span class="math inline">\(y=3.5\)</span> гэж ав.</p>
+<p><strong>Бодолт.</strong> Эхлээд тухайн уламжлалуудыг олж, анхны утгуудад бодъё.</p>
+<p><span class="math display">\[
+\begin{aligned}\frac{\partial u_0}{\partial x}&amp;=2x+y=2(1.5)+3.5=6.5,&amp;\frac{\partial u_0}{\partial y}&amp;=x=1.5,\\\frac{\partial v_0}{\partial x}&amp;=3y^2=3(3.5)^2=36.75,&amp;\frac{\partial v_0}{\partial y}&amp;=1+6xy=32.5.\end{aligned}
+\]</span></p>
+<p>Эхний итерацийн Якобийн матрицын тодорхойлогч <span class="math inline">\(6.5(32.5)-1.5(36.75)=156.125\)</span>. Функцийн утгууд нь</p>
+<p><span class="math display">\[
+\begin{aligned}u_0&amp;=(1.5)^2+1.5(3.5)-10=-2.5,\\v_0&amp;=3.5+3(1.5)(3.5)^2-57=1.625.\end{aligned}
+\]</span></p>
+<p>Эдгээрийг (6.24)-т орлуулбал</p>
+<p><span class="math display">\[
+\begin{aligned}x&amp;=1.5-\frac{-2.5(32.5)-1.625(1.5)}{156.125}=2.03603,\\y&amp;=3.5-\frac{1.625(6.5)-(-2.5)(36.75)}{156.125}=2.84388.\end{aligned}
+\]</span></p>
+<p>Үр дүн <span class="math inline">\(x=2\)</span>, <span class="math inline">\(y=3\)</span> руу ойртож байна. Шаардлагатай нарийвчлалд хүрэх хүртэл тооцоог давтана.</p>
+</div>
+<p>Тогтмол цэгийн итерацийн адил анхны утгууд жинхэнэ язгуураас хол бол Ньютон–Рафсоны арга олонтоо сарнина. Нэг тэгшитгэлд графикаас сайн ойролцоолол сонгож болдог бол олон тэгшитгэлд тийм энгийн арга үгүй. Эхний утга олох нарийн аргууд байдаг ч ихэвчлэн загварчилж буй физик системийн талаарх мэдлэг, туршиж үзсэн үр дүндээ тулгуурлан сонгоно.</p>
+<p>Энэ аргыг <span class="math inline">\(n\)</span> тэгшитгэлд өргөтгөж болно. Үүнийг хамгийн үр ашигтай хэрэгжүүлэхэд матрицын алгебр болон шугаман тэгшитгэлийн систем бодох арга хэрэгтэй тул ерөнхий тохиолдлыг III хэсэгт авч үзнэ.</p>
+</section>
+</section>
+<section id="sec-6-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-6-problems">Бодлогууд</h2>
+<p><strong>6.1</strong> <span class="math inline">\(f(x)=2\sin(\sqrt{x})-x\)</span> функцийн язгуурыг тогтмол цэгийн энгийн итерациар ол. <span class="math inline">\(x_0=0.5\)</span>-аас эхлэн <span class="math inline">\(\varepsilon_a\le0.01\%\)</span> болтол давт. Хайрцаг 6.1-д өгүүлсэнчлэн шугаман нийлэлттэйг шалга.</p>
+<p><strong>6.2</strong> <span class="math inline">\(f(x)=2.1x^3-11.6x^2+17.5x-6\)</span> функцийн хамгийн их бодит язгуурыг ол.</p>
+<ul>
+<li><strong>(a)</strong> Графикаар.</li>
+<li><strong>(b)</strong> Тогтмол цэгийн итерациар (<span class="math inline">\(x_0=3\)</span>). Язгуур руу нийлэх хэлбэр сонго.</li>
+<li><strong>(c)</strong> Ньютон–Рафсоны аргаар (<span class="math inline">\(x_0=3\)</span>).</li>
+<li><strong>(d)</strong> Огтлогчийн аргаар (<span class="math inline">\(x_{-1}=3\)</span>, <span class="math inline">\(x_0=4\)</span>).</li>
+<li><strong>(e)</strong> Огтлогчийн сайжруулсан аргаар (<span class="math inline">\(x_0=3\)</span>, <span class="math inline">\(\delta=0.01\)</span>).</li>
+</ul>
+<p><strong>(b)</strong>–<strong>(e)</strong> тус бүрд гурван итераци хийж, ойролцоо харьцангуй алдааг хувиар тооц.</p>
+<p><strong>6.3</strong> <span class="math inline">\(x_0=5\)</span> гэж авч <span class="math inline">\(f(x)=-x^2+1.8x+2.5\)</span> функцийн нэг язгуурыг <strong>(a)</strong> тогтмол цэгийн итераци, <strong>(b)</strong> Ньютон–Рафсоны аргаар ол. <span class="math inline">\(\varepsilon_a&lt;\varepsilon_s=0.01\%\)</span> болтол бодож, эцсийн хариуны алдааг шалга.</p>
+<p><strong>6.4</strong> <span class="math inline">\(f(x)=-1.5+6x-3.9x^2+0.5x^3\)</span> функцийн бодит язгууруудыг <strong>(a)</strong> графикаар, <strong>(b)</strong> Ньютон–Рафсоны аргаар <span class="math inline">\(\varepsilon_s=0.01\%\)</span> нарийвчлалтай ол.</p>
+<p><strong>6.5</strong> <span class="math inline">\(f(x)=-2+6x-4x^2+0.5x^3\)</span> функцийн бодит язгуурыг Ньютон–Рафсоны аргаар ол. Анхны утгыг <strong>(a)</strong> <span class="math inline">\(4.2\)</span>, <strong>(b)</strong> <span class="math inline">\(4.43\)</span> гэж ав. Үр дүнд илэрсэн онцлогийг график болон аналитик аргаар тайлбарла.</p>
+<p><strong>6.6</strong> <span class="math inline">\(f(x)=-10-20x+16x^2-2.5x^3\)</span> функцийн хамгийн бага бодит язгуурыг <strong>(a)</strong> графикаар, <strong>(b)</strong> огтлогчийн аргаар гурван утгатай цифрт харгалзах <span class="math inline">\(\varepsilon_s\)</span>-ийн нарийвчлалтай ол.</p>
+<p><strong>6.7</strong> <span class="math inline">\(f(x)=\sin x+\cos(1+x^2)-1\)</span> функцийн эхний эерэг язгуурыг ол. <span class="math inline">\(x\)</span>-ийг радианаар ав. Огтлогчийн аргаар дөрвөн итераци хийхдээ <span class="math inline">\((x_{-1},x_0)\)</span> хосыг <strong>(a)</strong> <span class="math inline">\((1.0,3.0)\)</span>, <strong>(b)</strong> <span class="math inline">\((1.5,2.5)\)</span>, <strong>(c)</strong> <span class="math inline">\((1.5,2.25)\)</span> гэж сонго. <strong>(d)</strong> Үр дүнгээ графикаар тайлбарла.</p>
+<p><strong>6.8</strong> <span class="math inline">\(x^{3.6}=75\)</span> тэгшитгэлийн бодит язгуурыг огтлогчийн сайжруулсан аргаар <span class="math inline">\(\varepsilon_s=0.1\%\)</span> нарийвчлалтай ол. <span class="math inline">\(x_0=3.5\)</span>, <span class="math inline">\(\delta=0.01\)</span> гэж ав.</p>
+<p><strong>6.9</strong> <span class="math inline">\(f(x)=0.95x^3-5.9x^2+10.9x-6\)</span> функцийн хамгийн их бодит язгуурыг <strong>(a)</strong> графикаар, <strong>(b)</strong> Ньютон–Рафсоны (<span class="math inline">\(x_0=3.5\)</span>), <strong>(c)</strong> огтлогчийн (<span class="math inline">\(x_{-1}=2.5\)</span>, <span class="math inline">\(x_0=3.5\)</span>), <strong>(d)</strong> огтлогчийн сайжруулсан аргаар (<span class="math inline">\(x_0=3.5\)</span>, <span class="math inline">\(\delta=0.01\)</span>) ол. Тоон арга бүрээр гурван итераци хий.</p>
+<p><strong>6.10</strong> <span class="math inline">\(f(x)=8\sin(x)e^{-x}-1\)</span> функцийн хамгийн бага эерэг язгуурыг ол.</p>
+<ul>
+<li><strong>(a)</strong> Графикаар.</li>
+<li><strong>(b)</strong> Ньютон–Рафсоны аргаар гурван итераци хий (<span class="math inline">\(x_0=0.3\)</span>).</li>
+<li><strong>(c)</strong> Огтлогчийн аргаар таван итераци хий (<span class="math inline">\(x_{-1}=0.5\)</span>, <span class="math inline">\(x_0=0.4\)</span>).</li>
+<li><strong>(d)</strong> Огтлогчийн сайжруулсан аргаар гурван итераци хий (<span class="math inline">\(x_0=0.3\)</span>, <span class="math inline">\(\delta=0.01\)</span>).</li>
+</ul>
+<p><strong>6.11</strong> <span class="math inline">\(f(x)=e^{-0.5x}(4-x)-2\)</span> функцийн язгуурыг Ньютон–Рафсоны аргаар ол. Анхны утгыг <strong>(a)</strong> <span class="math inline">\(2\)</span>, <strong>(b)</strong> <span class="math inline">\(6\)</span>, <strong>(c)</strong> <span class="math inline">\(8\)</span> гэж авч үр дүнгээ тайлбарла.</p>
+<p><strong>6.12</strong> <span class="math inline">\(f(x)=-2x^6-1.5x^4+10x+2\)</span> функцийн максимумыг язгуур олох аргаар тодорхойл. Ойролцоо харьцангуй алдаа <span class="math inline">\(5\%\)</span>-аас бага болтол давт. Хаших аргад <span class="math inline">\(x_l=0\)</span>, <span class="math inline">\(x_u=1\)</span>, Ньютон–Рафсоны эсвэл огтлогчийн сайжруулсан аргад <span class="math inline">\(x_i=1\)</span>, огтлогчийн аргад <span class="math inline">\(x_{-1}=0\)</span>, <span class="math inline">\(x_0=1\)</span> гэж ав. Нийлэлтэд бэрхшээл гарахгүй гэж үзээд хамгийн тохиромжтой аргыг сонгож үндэслэлээ тайлбарла.</p>
+<p><strong>6.13</strong> Уламжлалыг нь хялбархан олох <span class="math inline">\(e^{0.3x}=6-6x\)</span> тэгшитгэлд хамгийн тохиромжтой тоон аргыг сонгон үндэслэж, язгуурыг ол. Эерэг утгаас эхлэхэд тогтмол цэгийн итерациас бусад бүх арга эцэстээ нийлнэ гэдгийг мэдэж байгаа. Ойролцоо харьцангуй алдаа <span class="math inline">\(2\%\)</span>-аас бага болтол давт. Хаших аргад <span class="math inline">\(x_l=0\)</span>, <span class="math inline">\(x_u=2\)</span>, Ньютон–Рафсоны буюу огтлогчийн сайжруулсан аргад <span class="math inline">\(x_i=0.8\)</span>, огтлогчийн аргад <span class="math inline">\(x_{i-1}=0\)</span>, <span class="math inline">\(x_i=2\)</span> гэж ав.</p>
+<p><strong>6.14</strong> Дараах функцийн язгуурыг <strong>(a)</strong> Ньютон–Рафсоны, <strong>(b)</strong> огтлогчийн сайжруулсан аргаар (<span class="math inline">\(\delta=0.05\)</span>) ол. <span class="math inline">\(x_0=0.5825\)</span>, <span class="math inline">\(\varepsilon_s=0.01\%\)</span> гэж ав. Үр дүнгээ тайлбарла.</p>
+<p><span class="math display">\[
+f(x)=x^5-16.05x^4+88.75x^3-192.0375x^2+116.35x+31.6875
+\]</span></p>
+<p><strong>6.15</strong> Эерэг <span class="math inline">\(a\)</span> тооны квадрат язгуурыг ойролцоолдог эртний «хувааж дундажлах» аргыг <span class="math inline">\(x=(x+a/x)/2\)</span> гэж бичиж болно. Энэ арга Ньютон–Рафсоны алгоритмтай дүйцүүг батал.</p>
+<p><strong>6.16</strong> <strong>(a)</strong> <span class="math inline">\(f(x)=\tanh(x^2-9)\)</span> функцийн мэдэгдэж буй <span class="math inline">\(x=3\)</span> бодит язгуурыг Ньютон–Рафсоны аргаар ол. <span class="math inline">\(x_0=3.2\)</span> гэж авч дор хаяж дөрвөн итераци хий. <strong>(b)</strong> Арга бодит язгуур руу нийлсэн үү? Графикийг тоймлон зурж итераци бүрийн үр дүнг тэмдэглэ.</p>
+<p><strong>6.17</strong> <span class="math inline">\(f(x)=0.0074x^4-0.284x^3+3.355x^2-12.183x+5\)</span> олон гишүүнт <span class="math inline">\(15\)</span> ба <span class="math inline">\(20\)</span>-ийн хооронд бодит язгууртай. <span class="math inline">\(x_0=16.15\)</span>-аас эхэлж Ньютон–Рафсоны аргыг хэрэглэн үр дүнгээ тайлбарла.</p>
+<p><strong>6.18</strong> <span class="math inline">\((x+1)^2+(y-2)^2=16\)</span> тойргийн тэгшитгэлийн эерэг бодит язгуурыг огтлогчийн аргаар ол. <span class="math inline">\(x_0=3\)</span>, <span class="math inline">\(x_{-1}=0.5\)</span> гэж авч I болон IV мөчөөс шийдэд дөх. IV мөчид <span class="math inline">\(f(x)\)</span>-ийг илэрхийлэхдээ квадрат язгуурын сөрөг утгыг ав. Шийд яагаад сарниж байна вэ?</p>
+<p><strong>6.19</strong> Хөгжиж буй орны жижиг тосгоны ус нөөцлөх бөмбөрцөг савны зураг төсөл боловсруулж байна (зураг P6.19). Шингэний эзлэхүүн</p>
+<p><span class="math display">\[
+V=\frac{\pi h^2(3R-h)}{3}.
+\]</span></p>
+<p>Энд <span class="math inline">\(V\)</span> нь эзлэхүүн (м³), <span class="math inline">\(h\)</span> нь усны гүн (м), <span class="math inline">\(R\)</span> нь савны радиус (м). <span class="math inline">\(R=4\)</span> м бол <span class="math inline">\(50\)</span> м³ ус багтаахын тулд ямар гүн хүртэл дүүргэх вэ? Ньютон–Рафсоны аргаар гурван итераци хийж, алхам бүрийн ойролцоо харьцангуй алдааг ол. <span class="math inline">\(R\)</span>-ээс эхлэхэд үргэлж нийлнэ.</p>
+<!-- ![](images/fig-p6-19.png) -->
+<p><em>Зураг P6.19. Бөмбөрцөг савны радиус <span class="math inline">\(R\)</span>, усны гүн <span class="math inline">\(h\)</span> ба эзлэхүүн <span class="math inline">\(V\)</span>.</em></p>
+<p><strong>6.20</strong> Тэгш өнцөгт задгай сувгийн Маннингийн тэгшитгэл</p>
+<p><span class="math display">\[
+Q=\frac{\sqrt S(BH)^{5/3}}{n(B+2H)^{2/3}}.
+\]</span></p>
+<p>Энд <span class="math inline">\(Q\)</span> нь зарцуулга (м³/с), <span class="math inline">\(S\)</span> нь налуу (м/м), <span class="math inline">\(B\)</span> нь өргөн (м), <span class="math inline">\(H\)</span> нь гүн (м), <span class="math inline">\(n\)</span> нь Маннингийн барзгаршлын коэффициент. <span class="math inline">\(Q=10\)</span>, <span class="math inline">\(S=0.0001\)</span>, <span class="math inline">\(B=30\)</span>, <span class="math inline">\(n=0.025\)</span> үед <span class="math inline">\(H\)</span>-ийг олох тогтмол цэгийн итерацийн схем зохио. Тэгээс багагүй дурын эхний утгад нийлдэг болохыг батал.</p>
+<p><strong>6.21</strong> <span class="math inline">\(x^3-2x^2-4x+8\)</span> олон гишүүнт <span class="math inline">\(x=2\)</span> давхар язгууртай. Үүнийг Ньютон–Рафсоны <strong>(a)</strong> ердийн <a href="#eq-6-6" class="quarto-xref"><span>6.6</span></a>, <strong>(b)</strong> сайжруулсан <a href="#eq-6-12" class="quarto-xref"><span>6.12</span></a>, <strong>(c)</strong> сайжруулсан <a href="#eq-6-16" class="quarto-xref"><span>6.16</span></a> томьёогоор ол. <span class="math inline">\(x_0=1.2\)</span> үед нийлэлтийн хурдыг харьцуулж хэлэлц.</p>
+<p><strong>6.22</strong> Дараах шугаман бус системийг <strong>(a)</strong> тогтмол цэгийн итераци, <strong>(b)</strong> Ньютон–Рафсоны аргаар бод. <span class="math inline">\(x=y=1.2\)</span>-оос эхэлж үр дүнгээ хэлэлц.</p>
+<p><span class="math display">\[
+y=-x^2+x+0.75,\qquad y+5xy=x^2
+\]</span></p>
+<p><strong>6.23</strong> Дараах системийн шийдүүдийг ол. Анхны утгуудыг графикаар тогтоож, <a href="#sec-6-6-2" class="quarto-xref"><span>6.6.2</span></a> хэсгийн хоёр тэгшитгэлийн Ньютон–Рафсоны аргаар нарийвчил.</p>
+<p><span class="math display">\[
+(x-4)^2+(y-4)^2=5,\qquad x^2+y^2=16
+\]</span></p>
+<p><strong>6.24</strong> 6.23-р бодлогын аргаар <span class="math inline">\(y=x^2+1\)</span>, <span class="math inline">\(y=2\cos x\)</span> системийн эерэг шийдийг ол.</p>
+<p><strong>6.25</strong> Жигд холилдсон нуур дахь бохирдуулагчийн массын баланс</p>
+<p><span class="math display">\[
+V\frac{dc}{dt}=W-Qc-kV\sqrt c.
+\]</span></p>
+<p><span class="math inline">\(V=2\times10^6\)</span> м³, <span class="math inline">\(Q=2\times10^5\)</span> м³/жил, <span class="math inline">\(W=2\times10^6\)</span> г/жил, <span class="math inline">\(k=0.33\)</span> м<span class="math inline">\(^{0.5}\)</span>/(г<span class="math inline">\(^{0.5}\cdot\)</span>жил) үед тогтсон горимын концентрацыг огтлогчийн сайжруулсан аргаар ол. <span class="math inline">\(c=4\)</span> г/м³, <span class="math inline">\(\delta=0.5\)</span> гэж авч гурван итераци хий. Гурав дахь итерацийн дараах харьцангуй алдааг хувиар ол.</p>
+<p><strong>6.26</strong> 6.25-р бодлогын язгуурыг тогтмол цэгийн итерациар олоход дараах хоёр хэлбэрийг ашиглаж болно.</p>
+<p><span class="math display">\[
+c=\left(\frac{W-Qc}{kV}\right)^2,\qquad c=\frac{W-kV\sqrt c}{Q}
+\]</span></p>
+<p><span class="math inline">\(2&lt;c&lt;6\)</span> завсрын анхны утгуудад зөвхөн нэг нь нийлнэ. Түүнийг сонгож, яагаад үргэлж ажиллахыг харуул.</p>
+<p><strong>6.27</strong> <a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> болон <a href="#sec-6-2-3" class="quarto-xref"><span>6.2.3</span></a> хэсэгт тулгуурлан Ньютон–Рафсоны аргын хэрэглэхэд хялбар программ зохио. <a href="#exm-6-3" class="quarto-xref">Жишээ&nbsp;<span>6.3</span></a> дахь тооцоог давтан турш.</p>
+<p><strong>6.28</strong> <a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> болон <a href="#sec-6-3-2" class="quarto-xref"><span>6.3.2</span></a> хэсэгт тулгуурлан огтлогчийн аргын хэрэглэхэд хялбар программ зохио. <a href="#exm-6-6" class="quarto-xref">Жишээ&nbsp;<span>6.6</span></a> дахь тооцоог давтан турш.</p>
+<p><strong>6.29</strong> <a href="#fig-6-4" class="quarto-xref">Зураг&nbsp;<span>6.4</span></a> болон <a href="#sec-6-3-3" class="quarto-xref"><span>6.3.3</span></a> хэсэгт тулгуурлан огтлогчийн сайжруулсан аргын хэрэглэхэд хялбар программ зохио. <a href="#exm-6-8" class="quarto-xref">Жишээ&nbsp;<span>6.8</span></a> дахь тооцоог давтан турш.</p>
+<p><strong>6.30</strong> <a href="#fig-6-12" class="quarto-xref">Зураг&nbsp;<span>6.12</span></a> дээр үндэслэн Брентийн аргаар язгуур олох, хэрэглэхэд хялбар программ зохиож 6.6-р бодлогоор турш.</p>
+<p><strong>6.31</strong> <a href="#sec-6-6-2" class="quarto-xref"><span>6.6.2</span></a> хэсэгт тулгуурлан хоёр тэгшитгэлийг Ньютон–Рафсоны аргаар бодох, хэрэглэхэд хялбар программ зохио. <a href="#exm-6-12" class="quarto-xref">Жишээ&nbsp;<span>6.12</span></a> дахь бодлогоор турш.</p>
+<p><strong>6.32</strong> 6.31-р бодлогод зохиосон программаар 6.22 ба 6.23-р бодлогыг <span class="math inline">\(\varepsilon_s=0.01\%\)</span> хүлцэлтэй бод.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 159-р хуудсанд гурав дахь итерацийн хуваарьт <span class="math inline">\(-0.07081-(-0.00518)\)</span> гэж хэвлэсэн. <span class="math inline">\(f(x_2)&gt;0\)</span> тул (6.7) томьёоны дагуу <span class="math inline">\(-0.07081-0.00518\)</span> гэж авлаа.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./5.html" class="pagination-link" aria-label="Язгуурыг завсраар хаших аргууд">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./7.html" class="pagination-link" aria-label="Олон гишүүнтийн язгуур">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

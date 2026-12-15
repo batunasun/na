@@ -1,0 +1,1880 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Язгуурыг завсраар хаших аргууд – Инженерүүдэд зориулсан тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./6.html" rel="next">
+<link href="./e1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./5.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Инженерүүдэд зориулсан тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-5-1" id="toc-sec-5-1" class="nav-link active" data-scroll-target="#sec-5-1"><span class="header-section-number">5.1</span> Графикийн аргууд</a></li>
+  <li><a href="#sec-5-2" id="toc-sec-5-2" class="nav-link" data-scroll-target="#sec-5-2"><span class="header-section-number">5.2</span> Завсрыг таллан хуваах арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-5-2-1" id="toc-sec-5-2-1" class="nav-link" data-scroll-target="#sec-5-2-1"><span class="header-section-number">5.2.1</span> Зогсоох шалгуур ба алдааны үнэлгээ</a></li>
+  <li><a href="#sec-5-2-2" id="toc-sec-5-2-2" class="nav-link" data-scroll-target="#sec-5-2-2"><span class="header-section-number">5.2.2</span> Завсрыг таллан хуваах алгоритм</a></li>
+  <li><a href="#sec-5-2-3" id="toc-sec-5-2-3" class="nav-link" data-scroll-target="#sec-5-2-3"><span class="header-section-number">5.2.3</span> Функцийн утга бодох тоог цөөлөх нь</a></li>
+  </ul></li>
+  <li><a href="#sec-5-3" id="toc-sec-5-3" class="nav-link" data-scroll-target="#sec-5-3"><span class="header-section-number">5.3</span> Хуурамч байрлалын арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-5-3-1" id="toc-sec-5-3-1" class="nav-link" data-scroll-target="#sec-5-3-1"><span class="header-section-number">5.3.1</span> Хуурамч байрлалын аргыг хэрэглэхэд гарах хүндрэлүүд</a></li>
+  <li><a href="#sec-5-3-2" id="toc-sec-5-3-2" class="nav-link" data-scroll-target="#sec-5-3-2"><span class="header-section-number">5.3.2</span> Хуурамч байрлалын сайжруулсан арга</a></li>
+  </ul></li>
+  <li><a href="#sec-5-4" id="toc-sec-5-4" class="nav-link" data-scroll-target="#sec-5-4"><span class="header-section-number">5.4</span> Алхамт хайлт ба анхны ойролцооллыг сонгох нь</a></li>
+  <li><a href="#sec-5-problems" id="toc-sec-5-problems" class="nav-link" data-scroll-target="#sec-5-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch5" class="quarto-section-identifier"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Функцийн утга язгуурын хоёр талд ихэвчлэн өөр өөр тэмдэгтэй байдаг. Энэ бүлэгт бид уг шинжийг ашиглан тэгшитгэлийн язгуурыг олох аргуудыг судална. Эдгээр аргыг хэрэглэхэд язгуурын хоёр талд тус бүр нэг анхны ойролцоолол сонгох шаардлагатай. Энэ хоёр утга язгуурыг хоёр талаас нь «хашдаг» тул эдгээрийг <em>язгуурыг завсраар хаших аргууд</em> (bracketing methods) гэж нэрлэдэг. Завсрын өргөнийг алхам алхмаар багасгаж, зөв хариунд дөхөхдөө арга бүр өөрийн гэсэн зарчим баримтална.</p>
+<p>Эхлээд функц болон түүний язгуурыг графикаар хэрхэн дүрслэхийг товч авч үзье. Графикаас язгуурын баримжаа утгыг олж болно. Түүнчлэн график нь функцийн шинж чанар, янз бүрийн тоон арга хэрхэн ажилладгийг нүдээр харж ойлгоход тустай.</p>
+<section id="sec-5-1" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="sec-5-1"><span class="header-section-number">5.1</span> Графикийн аргууд</h2>
+<p><span class="math inline">\(f(x)=0\)</span> тэгшитгэлийн язгуурыг ойролцоогоор олох энгийн арга бол функцийн графикийг байгуулж, <span class="math inline">\(x\)</span> тэнхлэгийг хаана огтолж байгааг ажиглах явдал юм. Огтлолцлын цэгийн <span class="math inline">\(x\)</span> координат нь <span class="math inline">\(f(x)=0\)</span> нөхцөлийг хангах тул графикаас уг координатыг уншиж, язгуурын утгыг багцаалж болно.</p>
+<div id="exm-5-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 5.1 (Язгуурыг графикаар олох нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(m=68.1\)</span> кг масстай шүхэрчин <span class="math inline">\(t=10\)</span> с чөлөөтэй унасны дараа <span class="math inline">\(40\)</span> м/с хурдтай байхын тулд агаарын эсэргүүцлийн коэффициент <span class="math inline">\(c\)</span> ямар байхыг графикийн аргаар тодорхойл. Хүндийн хүчний хурдатгал <span class="math inline">\(9.81\)</span> м/с².</p>
+<p><strong>Бодолт.</strong> II хэсгийн оршил дахь (PT2.4) тэгшитгэлд <span class="math inline">\(t=10\)</span>, <span class="math inline">\(g=9.81\)</span>, <span class="math inline">\(v=40\)</span>, <span class="math inline">\(m=68.1\)</span> утгуудыг орлуулж, дараах функцийн язгуурыг олъё.</p>
+<p><span class="math display">\[
+f(c)=\frac{9.81(68.1)}{c}\left(1-e^{-(c/68.1)10}\right)-40
+\]</span></p>
+<p>Тоон коэффициентүүдийг бодож бичвэл</p>
+<p><span class="math display">\[
+f(c)=\frac{668.06}{c}\left(1-e^{-0.146843c}\right)-40
+\tag{E5.1.1}
+\]</span></p>
+<p>Энэ тэгшитгэлд <span class="math inline">\(c\)</span>-ийн хэд хэдэн утгыг орлуулж, график байгуулахад хэрэгтэй цэгүүдийг олно.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(c\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(f(c)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">34.190</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">17.712</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">6.114</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">−2.230</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">−8.368</td>
+</tr>
+</tbody>
+</table>
+<div id="fig-5-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.1: Тэгшитгэлийн язгуурыг графикийн аргаар олох нь.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-5-1" class="quarto-xref">Зураг&nbsp;<span>5.1</span></a> дээр эдгээр цэгээр татсан муруй <span class="math inline">\(c\)</span> тэнхлэгийг <span class="math inline">\(12\)</span> ба <span class="math inline">\(16\)</span>-гийн хооронд огтолж байна. Графикаас харахад язгуур ойролцоогоор <span class="math inline">\(14.75\)</span> байна. Энэ утгыг (E5.1.1) тэгшитгэлд орлуулж шалгавал</p>
+<p><span class="math display">\[
+f(14.75)=\frac{668.06}{14.75}\left(1-e^{-0.146843(14.75)}\right)-40
+=0.100
+\]</span></p>
+<p>гарна. Энэ нь тэгтэй ойрхон утга юм. Мөн <span class="math inline">\(c\)</span>-ийн олсон утгыг бодлогын бусад өгөгдлийн хамт (PT2.3) тэгшитгэлд буюу <a href="1.html#eq-1-10" class="quarto-xref"><span>1.10</span></a> томьёонд орлуулж шалгаж болно.</p>
+<p><span class="math display">\[
+v=\frac{9.81(68.1)}{14.75}\left(1-e^{-(14.75/68.1)10}\right)=40.100
+\]</span></p>
+<p>Энэ нь бидний зорьсон уналтын хурд болох <span class="math inline">\(40\)</span> м/с-д тун ойр байна.</p>
+</div>
+<p>Графикийн аргын нарийвчлал бага тул практик хэрэглээ нь хязгаарлагдмал. Гэсэн ч графикаас олсон язгуурын баримжаа утгуудыг энэ болон дараагийн бүлэгт үзэх тоон аргуудын анхны ойролцоолол болгон ашиглаж болно.</p>
+<p>График нь функцийн шинж чанарыг ойлгох, тоон аргыг хэрэглэхэд ямар хүндрэл гарч болохыг урьдчилан харахад чухал ач холбогдолтой. Тухайлбал, доод хязгаар <span class="math inline">\(x_l\)</span>, дээд хязгаар <span class="math inline">\(x_u\)</span> бүхий завсарт язгуур хэрхэн байрлаж болохыг, мөн ямар үед язгуургүй байж болохыг <a href="#fig-5-2" class="quarto-xref">Зураг&nbsp;<span>5.2</span></a> дээр үзүүлэв. Зургийн <strong>(b)</strong> хэсэгт <span class="math inline">\(f(x)\)</span>-ийн сөрөг ба эерэг утгуудын хооронд ганц язгуур байна. Харин <strong>(d)</strong> хэсэгт <span class="math inline">\(f(x_l)\)</span> ба <span class="math inline">\(f(x_u)\)</span> мөн л <span class="math inline">\(x\)</span> тэнхлэгийн хоёр талд орших боловч завсар дотор гурван язгуур байна. Ерөнхийдөө <span class="math inline">\(f(x_l)\)</span> ба <span class="math inline">\(f(x_u)\)</span> эсрэг тэмдэгтэй бол завсар дахь язгуурын тоо сондгой байдаг. Зургийн <strong>(a)</strong> болон <strong>(c)</strong> хэсгээс харахад хоёр зах дахь утга ижил тэмдэгтэй бол завсар дотор язгуур байхгүй эсвэл тэгш тооны язгуур байна.</p>
+<div id="fig-5-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.2: <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> хязгаартай завсарт язгуур байрлах түгээмэл тохиолдлууд. <strong>(a), (c)</strong> Хоёр захад функц ижил тэмдэгтэй бол завсар нь язгуургүй эсвэл тэгш тооны язгууртай. <strong>(b), (d)</strong> Хоёр захад функц эсрэг тэмдэгтэй бол завсар нь сондгой тооны язгууртай.
+</figcaption>
+</figure>
+</div>
+<p>Энэ зүй тогтол ихэнхдээ биелдэг ч үл хамаарах тохиолдол бий. Тухайлбал, функцийн график <span class="math inline">\(x\)</span> тэнхлэгийг шүргэхэд (<a href="#fig-5-3" class="quarto-xref">Зураг&nbsp;<span>5.3</span></a> дээрх <strong>a</strong> хэсэг) эсвэл функц тасралттай байхад (<strong>b</strong> хэсэг) дээрх дүгнэлт зөрчигдөж болно. Тэнхлэгийг шүргэдэг функцийн нэг жишээ нь <span class="math inline">\(f(x)=(x-2)(x-2)(x-4)\)</span> гэсэн гуравдугаар зэргийн олон гишүүнт юм. <span class="math inline">\(x=2\)</span> үед хоёр үржигдэхүүн нь зэрэг тэг болно. Математикт ийм <span class="math inline">\(x=2\)</span> утгыг <em>давхар язгуур</em> буюу ерөнхийд нь <em>давтагдсан язгуур</em> (multiple root) гэдэг. Давтагдсан язгуурыг олоход тусгайлан зориулсан аргуудыг 6-р бүлгийн төгсгөлд үзнэ.</p>
+<div id="fig-5-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.3: Өмнөх зургийн зүй тогтолд үл хамаарах зарим тохиолдол. <strong>(a)</strong> График <span class="math inline">\(x\)</span> тэнхлэгийг шүргэх цэгт давтагдсан язгуур үүснэ. Хоёр захад функц эсрэг тэмдэгтэй боловч график ба тэнхлэг тэгш тооны ерөнхий цэгтэй. <strong>(b)</strong> Тасралттай функцийн утгууд завсрын хоёр захад эсрэг тэмдэгтэй ч тэдгээрийн хооронд тэгш тооны язгуур байна. Эдгээр тохиолдолд язгуурыг олоход тусгай арга шаардлагатай.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-5-3" class="quarto-xref">Зураг&nbsp;<span>5.3</span></a> дээрхтэй адил тохиолдлууд гардаг учраас өгсөн завсар дахь бүх язгуурыг заавал олдог ерөнхий алгоритм зохиоход бэрх. Гэсэн ч дараагийн хэсгүүдэд үзэх аргуудыг графикийн аргатай хослуулбал инженерүүд болон хэрэглээний математикчдад өдөр тутам тулгардаг тэгшитгэлийн язгуур олох олон бодлогыг амжилттай шийдэж болно.</p>
+<div id="exm-5-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 5.2 (Компьютерын график ашиглан язгуурын байршлыг тогтоох нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Компьютерын график ашиглавал тэгшитгэлийн язгуурыг илүү хурдан, илүү нарийн олж болно.</p>
+<p><span class="math display">\[
+f(x)=\sin(10x)+\cos(3x)
+\]</span></p>
+<p>функц <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=5\)</span> хүртэлх завсарт хэд хэдэн язгууртай. Компьютероор графикийг нь байгуулж, энэ завсарт функц хэрхэн өөрчлөгдөхийг судал.</p>
+<p><strong>Бодолт.</strong> График байгуулахад Excel, MATLAB зэрэг программыг ашиглаж болно. <a href="#fig-5-4" class="quarto-xref">Зураг&nbsp;<span>5.4</span></a> дээрх <strong>(a)</strong> графикт <span class="math inline">\(f(x)\)</span>-ийг <span class="math inline">\(x=0\)</span>-ээс <span class="math inline">\(x=5\)</span> хүртэл дүрслэв. Графикаас хэд хэдэн язгуур байгааг харж болно. Тухайлбал, <span class="math inline">\(x=4.2\)</span> орчимд муруй <span class="math inline">\(x\)</span> тэнхлэгийг шүргэж байгаа мэт харагдах тул энд давхар язгуур байж магадгүй.</p>
+<p>Хэвтээ тэнхлэгийн дагуух мужийг <span class="math inline">\(x=3\)</span>-аас <span class="math inline">\(x=5\)</span> хүртэл багасгавал функцийн өөрчлөлт илүү тодорхой харагдана (<strong>b</strong>). Эцэст нь босоо тэнхлэгийн дагуу <span class="math inline">\(-0.15\leq f(x)\leq 0.15\)</span>, хэвтээ тэнхлэгийн дагуу <span class="math inline">\(4.2\leq x\leq 4.3\)</span> мужийг сонгон томруулъя (<strong>c</strong>). Энд давхар язгуур байхгүй, харин <span class="math inline">\(x\approx 4.23\)</span> ба <span class="math inline">\(x\approx 4.26\)</span> гэсэн хоёр ялгаатай язгуур байгааг сүүлийн график тодорхой харуулж байна.</p>
+<div id="fig-5-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-4.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.4: <span class="math inline">\(f(x)=\sin(10x)+\cos(3x)\)</span> функцийн графикийг компьютероор үе шаттай томруулсан нь. Графикийн масштабыг ийнхүү өөрчилж үзэхэд <span class="math inline">\(x=4.2\)</span> ба <span class="math inline">\(x=4.3\)</span>-ын хооронд хоёр ялгаатай язгуур байгааг тогтоож болно.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Компьютерын график тоон аргуудыг судлахад ихээхэн тус болно. Энэ чадвараа бусад хичээл болон цаашдын мэргэжлийн ажилдаа ч олон янзаар ашиглах боломжтой.</p>
+</section>
+<section id="sec-5-2" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="sec-5-2"><span class="header-section-number">5.2</span> Завсрыг таллан хуваах арга</h2>
+<p><a href="#exm-5-1" class="quarto-xref">Жишээ&nbsp;<span>5.1</span></a> дээр графикийн аргыг хэрэглэхэд язгуурын хоёр талд функцийн тэмдэг өөрчлөгдөж байгааг бид ажигласан (<a href="#fig-5-1" class="quarto-xref">Зураг&nbsp;<span>5.1</span></a>). Ерөнхийд нь авч үзвэл <span class="math inline">\(f(x)\)</span> нь <span class="math inline">\([x_l,x_u]\)</span> завсарт бодит утгатай, тасралтгүй функц бөгөөд <span class="math inline">\(f(x_l)\)</span> ба <span class="math inline">\(f(x_u)\)</span> эсрэг тэмдэгтэй, өөрөөр хэлбэл</p>
+<p><span id="eq-5-1"><span class="math display">\[
+f(x_l)f(x_u)&lt;0
+\tag{5.1}\]</span></span></p>
+<p>бол <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span>-ийн хооронд дор хаяж нэг бодит язгуур оршино.</p>
+<p><em>Алхамт хайлтын аргууд</em> (incremental search methods) энэ шинжид тулгуурладаг. Эхлээд функцийн тэмдэг солигдох завсрыг олно. Дараа нь завсрыг хэд хэдэн дэд завсарт хувааж, тус бүрд нь тэмдэг солигдсон эсэхийг шалгана. Ингэснээр тэмдэг солигдох цэгийг, улмаар язгуурын байршлыг илүү нарийн тогтооно. Олсон дэд завсраа улам жижиг алхмаар хувааж, хайлтыг давтах бүрд язгуурын ойролцоолол нарийсна. Алхамт хайлтын ерөнхий зарчмыг <a href="#sec-5-4" class="quarto-xref"><span>5.4</span></a> хэсэгт дахин авч үзнэ.</p>
+<p><em>Завсрыг таллан хуваах арга</em> (bisection method) нь завсрыг ямагт хоёр тэнцүү хэсэгт хуваадаг алхамт хайлтын нэг төрөл юм. Үүнийг мөн хоёрлон хуваах арга (binary chopping), завсрыг хагаслах арга (interval halving), эсвэл Больцаногийн арга гэж нэрлэдэг. Функцийн тэмдэг солигдох завсрын дундаж цэгт функцийн утгыг бодно. Хоёр хагасын алинд нь тэмдэг солигдож байгааг тогтоогоод, тэр хагасын дундаж цэгийг язгуурын дараагийн ойролцоолол болгон авна. Энэ үйлдлийг давтаж, ойролцооллыг нарийвчилна. <a href="#fig-5-5" class="quarto-xref">Зураг&nbsp;<span>5.5</span></a> дээр тооцооны энгийн алгоритмыг, <a href="#fig-5-6" class="quarto-xref">Зураг&nbsp;<span>5.6</span></a> дээр аргын график дүрслэлийг үзүүлэв. Дараагийн жишээнд тооцоог алхам бүрээр нь хийж үзье.</p>
+<div id="fig-5-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-5.png) -->
+<p><strong>Алхам 1.</strong> Завсрын хоёр захад функц эсрэг тэмдэгтэй байхаар язгуурын доод болон дээд хязгаар <span class="math inline">\(x_l\)</span>, <span class="math inline">\(x_u\)</span>-ийг сонгоно. Үүнийг <span class="math inline">\(f(x_l)f(x_u)&lt;0\)</span> нөхцөлөөр шалгана.</p>
+<p><strong>Алхам 2.</strong> Язгуурын ойролцоо утга <span class="math inline">\(x_r\)</span>-ийг олно.</p>
+<p><span class="math display">\[
+x_r=\frac{x_l+x_u}{2}
+\]</span></p>
+<p><strong>Алхам 3.</strong> Язгуур аль дэд завсарт байгааг дараах байдлаар тогтооно.</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(f(x_l)f(x_r)&lt;0\)</span> бол язгуур зүүн дэд завсарт байна. <span class="math inline">\(x_u=x_r\)</span> гэж аваад 2-р алхамд буцна.</li>
+<li><strong>(b)</strong> <span class="math inline">\(f(x_l)f(x_r)&gt;0\)</span> бол язгуур баруун дэд завсарт байна. <span class="math inline">\(x_l=x_r\)</span> гэж аваад 2-р алхамд буцна.</li>
+<li><strong>(c)</strong> <span class="math inline">\(f(x_l)f(x_r)=0\)</span> бол язгуур <span class="math inline">\(x_r\)</span>-тэй тэнцүү. Тооцоог дуусгана.</li>
+</ul>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.5: Завсрыг таллан хуваах аргын үндсэн алгоритм.
+</figcaption>
+</figure>
+</div>
+<div id="exm-5-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 5.3 (Завсрыг таллан хуваах нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-5-1" class="quarto-xref">Жишээ&nbsp;<span>5.1</span></a> дээр графикийн аргаар бодсон бодлогыг завсрыг таллан хуваах аргаар бод.</p>
+<p><strong>Бодолт.</strong> Эхлээд үл мэдэгдэх хэмжигдэхүүнд (энэ бодлогод <span class="math inline">\(c\)</span>) хоёр утга сонгоно. Эдгээр утгад харгалзах <span class="math inline">\(f(c)\)</span>-ийн утгууд эсрэг тэмдэгтэй байх ёстой. <a href="#fig-5-1" class="quarto-xref">Зураг&nbsp;<span>5.1</span></a> дээрээс харахад функцийн тэмдэг <span class="math inline">\(12\)</span> ба <span class="math inline">\(16\)</span>-гийн хооронд солигдоно. Иймээс язгуурын эхний ойролцоолол <span class="math inline">\(x_r\)</span> нь уг завсрын дундаж цэг байна.</p>
+<p><span class="math display">\[
+x_r=\frac{12+16}{2}=14
+\]</span></p>
+<p>Язгуурын үнэн утга <span class="math inline">\(14.8011\)</span> тул энэ ойролцооллын үнэн харьцангуй алдааг хувиар илэрхийлбэл <span class="math inline">\(\varepsilon_t=5.3\%\)</span> байна. Одоо доод хязгаар болон дундаж цэг дэх функцийн утгуудыг үржүүлье.</p>
+<p><span class="math display">\[
+f(12)f(14)=6.114(1.611)=9.850
+\]</span></p>
+<p>Үржвэр эерэг тул доод хязгаараас дундаж цэг хүртэл функцийн тэмдэг солигдоогүй. Иймд язгуур <span class="math inline">\(14\)</span> ба <span class="math inline">\(16\)</span>-гийн хооронд байна. Доод хязгаарыг <span class="math inline">\(14\)</span> болгож, шинэ завсрын дундаж цэгээр язгуурыг дахин ойролцоолбол</p>
+<p><span class="math display">\[
+x_r=\frac{14+16}{2}=15
+\]</span></p>
+<p>гарна. Энэ удаад үнэн харьцангуй алдаа <span class="math inline">\(\varepsilon_t=1.3\%\)</span>. Ойролцооллыг нарийвчлахын тулд үйлдлээ давтъя.</p>
+<p><span class="math display">\[
+f(14)f(15)=1.611(-0.384)=-0.619
+\]</span></p>
+<p>Иймд язгуур <span class="math inline">\(14\)</span> ба <span class="math inline">\(15\)</span>-ын хооронд байна. Дээд хязгаарыг <span class="math inline">\(15\)</span> болгож, гурав дахь итерацийн ойролцооллыг олбол</p>
+<p><span class="math display">\[
+x_r=\frac{14+15}{2}=14.5
+\]</span></p>
+<p>болно. Үүнд харгалзах үнэн харьцангуй алдаа <span class="math inline">\(\varepsilon_t=2.0\%\)</span>. Хариуг шаардлагатай нарийвчлалтай болтол тооцоог давтаж болно.</p>
+<div id="fig-5-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-6.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.6: Завсрыг таллан хуваах аргын график дүрслэл. Энд жишээ 5.3-ын эхний гурван итерацийг үзүүлэв.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Энэ жишээнд үнэн алдаа итераци бүрд багасаагүйг та анзаарсан байх. Гэхдээ язгуур орших завсрын өргөн алхам бүрд хоёр дахин багассан. Завсрын өргөнөөр алдааны дээд хязгаарыг хэрхэн яг тогтоож болохыг дараагийн хэсэгт авч үзье.</p>
+<section id="sec-5-2-1" class="level3" data-number="5.2.1">
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="sec-5-2-1"><span class="header-section-number">5.2.1</span> Зогсоох шалгуур ба алдааны үнэлгээ</h3>
+<p><a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дээр бид язгуурын ойролцооллыг нарийвчлахын тулд тооцоог үргэлжлүүлж болно гэж дүгнэсэн. Харин тооцоог хэзээ зогсоохоо шийдэхийн тулд одоо тодорхой шалгуур тогтоох хэрэгтэй.</p>
+<p>Эхний санаа нь үнэн алдаа урьдчилан тогтоосон хэмжээнээс бага болмогц тооцоог дуусгах байж болно. Тухайлбал, <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дээр тооцооны явцад харьцангуй алдаа <span class="math inline">\(2.0\%\)</span> болсон. Бид энэ алдааг <span class="math inline">\(0.1\%\)</span>-аас бага болмогц зогсоё гэж шийдэж болох юм. Гэвч жишээнд бид язгуурын үнэн утгыг мэдэж байсан учраас л алдааг тооцож чадсан. Бодит бодлогод ийм мэдээлэл байдаггүй. Хэрэв язгуурыг урьдчилан мэдэж байсан бол түүнийг олох аргыг хэрэглэх шаардлага ч гарахгүй.</p>
+<p>Иймээс язгуурыг урьдчилан мэдэхгүйгээр тооцож болох алдааны үнэлгээ хэрэгтэй. <a href="./3.html#sec-3-3">Алдааны тодорхойлолтууд</a> хэсэгт (эх номын 3.3) үзсэн <a href="3.html#eq-3-5" class="quarto-xref"><span>3.5</span></a> тэгшитгэлийг ашиглан ойролцоо харьцангуй алдаа <span class="math inline">\(\varepsilon_a\)</span>-г хувиар илэрхийлбэл</p>
+<p><span id="eq-5-2"><span class="math display">\[
+\varepsilon_a=\left|\frac{x_r^{\text{шинэ}}-x_r^{\text{хуучин}}}
+{x_r^{\text{шинэ}}}\right|100\%
+\tag{5.2}\]</span></span></p>
+<p>болно. Энд <span class="math inline">\(x_r^{\text{шинэ}}\)</span> нь одоогийн, <span class="math inline">\(x_r^{\text{хуучин}}\)</span> нь өмнөх итерациар олсон язгуурын ойролцоолол юм. Бид гол төлөв <span class="math inline">\(\varepsilon_a\)</span>-ийн хэмжээг сонирхдог учраас тэмдгийг нь үл харгалзан абсолют утгыг авна. <span class="math inline">\(\varepsilon_a\)</span> нь урьдчилан тогтоосон зогсоох шалгуур <span class="math inline">\(\varepsilon_s\)</span>-ээс бага болмогц тооцоог дуусгана.</p>
+<div id="exm-5-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 5.4 (Завсрыг таллан хуваах аргын алдааг үнэлэх нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Ойролцоо алдаа <span class="math inline">\(\varepsilon_s=0.5\%\)</span> гэсэн зогсоох шалгуураас бага болтол <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дахь тооцоог үргэлжлүүл. Алдааг <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёогоор бод.</p>
+<p><strong>Бодолт.</strong> Өмнөх жишээний эхний хоёр итерациар <span class="math inline">\(14\)</span> ба <span class="math inline">\(15\)</span> гэсэн утга гарсан. Эдгээрийг <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёонд орлуулбал</p>
+<p><span class="math display">\[
+|\varepsilon_a|=\left|\frac{15-14}{15}\right|100\%=6.667\%
+\]</span></p>
+<p>болно. Язгуурыг <span class="math inline">\(15\)</span> гэж ойролцоолоход үнэн харьцангуй алдаа <span class="math inline">\(1.3\%\)</span> байсныг санаарай. Иймээс <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_t\)</span>-ээс их байна. Дараагийн итерациудад ч энэ хамаарал хадгалагдана.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x_l\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_u\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_r\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_a\)</span> (%)</th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">5.413</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">6.667</td>
+<td style="text-align: right;">1.344</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">14.5</td>
+<td style="text-align: right;">3.448</td>
+<td style="text-align: right;">2.035</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">14.5</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">14.75</td>
+<td style="text-align: right;">1.695</td>
+<td style="text-align: right;">0.345</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">14.75</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">14.875</td>
+<td style="text-align: right;">0.840</td>
+<td style="text-align: right;">0.499</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">14.75</td>
+<td style="text-align: right;">14.875</td>
+<td style="text-align: right;">14.8125</td>
+<td style="text-align: right;">0.422</td>
+<td style="text-align: right;">0.077</td>
+</tr>
+</tbody>
+</table>
+<p>Зургаа дахь итерацийн дараа <span class="math inline">\(\varepsilon_a\)</span> анх удаа <span class="math inline">\(\varepsilon_s=0.5\%\)</span>-аас бага болсон тул тооцоог энд зогсоож болно.</p>
+<p>Үр дүнг <a href="#fig-5-7" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> дээр нэгтгэн үзүүлэв. Язгуурын үнэн утга хашиж буй завсрын аль ч хэсэгт байж болох учраас үнэн алдааны график өгсөж уруудсан хэлбэртэй гарчээ. Завсрын төв язгуурын үнэн утгатай бараг давхцах үед үнэн ба ойролцоо алдааны зөрүү их байна. Харин язгуур завсрын аль нэг захад ойр байвал хоёр алдаа бараг тэнцэнэ.</p>
+<div id="fig-5-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-7.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.7: Завсрыг таллан хуваах аргын алдаа. Үнэн болон ойролцоо харьцангуй алдааг хувиар илэрхийлж, итерацийн тооноос хамааруулан байгуулав.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Ойролцоо алдаа нь үнэн алдааг яг илэрхийлэхгүй ч <span class="math inline">\(\varepsilon_t\)</span>-ийн буурах ерөнхий хандлагыг <span class="math inline">\(\varepsilon_a\)</span> сайн дагаж байгааг <a href="#fig-5-7" class="quarto-xref">Зураг&nbsp;<span>5.7</span></a> харуулна. Мөн энэ графикаас нэг чухал давуу тал ажиглагдана. Энд <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_t\)</span>-ээс үргэлж их байна. Иймд <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_s\)</span>-ээс бага болоход язгуурыг наад зах нь урьдчилан тогтоосон нарийвчлалтай оллоо гэж үзээд тооцоог зогсоож болно.</p>
+<p>Ганц жишээгээр ерөнхий дүгнэлт хийх нь эрсдэлтэй ч таллан хуваах аргын хувьд алдааны дээд хязгаарыг тогтоож болдог. Үнэхээр ч <span class="math inline">\(x_r=(x_l+x_u)/2\)</span> гэж ойролцоолох бүрд жинхэнэ язгуур дундаж цэгээс аль ч тийшээ хамгийн ихдээ <span class="math inline">\((x_u-x_l)/2=\Delta x/2\)</span> зайд оршино. Өөрөөр хэлбэл, язгуур <span class="math inline">\(x_r\pm\Delta x/2\)</span> хязгаар дотор заавал байна (<a href="#fig-5-8" class="quarto-xref">Зураг&nbsp;<span>5.8</span></a>). Тухайлбал, <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дахь тооцоог зогсоох үед бид дараах дүгнэлтийг баттай хийж болох байв.</p>
+<p><span class="math display">\[
+x_r=14.5\pm 0.5
+\]</span></p>
+<div id="fig-5-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-8.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.8: Завсар дотор язгуур байрлах гурван хувилбар. <strong>(a)</strong> Язгуурын үнэн утга завсрын төвд, <strong>(b)</strong> ба <strong>(c)</strong> тохиолдолд аль нэг захын ойролцоо байна. Язгуурын үнэн утга ба завсрын дундаж цэгийн зөрүү хэзээ ч завсрын уртын хагас буюу <span class="math inline">\(\Delta x/2\)</span>-оос хэтрэхгүй.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-5-9" class="quarto-xref">Зураг&nbsp;<span>5.9</span></a> дээрээс <span class="math inline">\(\Delta x/2=|x_r^{\text{шинэ}}-x_r^{\text{хуучин}}|\)</span> болох нь харагдана. Иймээс <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёоны хүртвэр үнэн алдааны абсолют утгын дээд хязгаарыг яг заана.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Энэ хязгаараас давна гэвэл жинхэнэ язгуур түүнийг хашиж буй завсрын гадна орших ёстой болно. Таллан хуваах аргын зарчмаар ийм зүйл тохиолдох боломжгүй. Язгуур олох бусад аргад ийм таатай шинж тэр бүр байдаггүйг <a href="#exm-5-6" class="quarto-xref">Жишээ&nbsp;<span>5.6</span></a> дээр үзнэ. Таллан хуваах арга ерөнхийдөө бусад аргаас удаан боловч алдааг нь ийнхүү хялбар бөгөөд тодорхой үнэлж болдог нь инженерийн зарим хэрэглээнд чухал давуу тал болдог.</p>
+<div id="fig-5-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-9.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.9: Таллан хуваах аргын алдааны үнэлгээ <span class="math inline">\(\Delta x/2\)</span> нь одоогийн болон өмнөх итерацийн ойролцооллуудын ялгаврын абсолют утгатай яагаад тэнцүү болохыг харуулсан график.
+</figcaption>
+</figure>
+</div>
+<p>Программ бичихээс өмнө ойролцоо харьцангуй алдааг өөр хэлбэрээр илэрхийлж болохыг тэмдэглэе. <a href="#fig-5-9" class="quarto-xref">Зураг&nbsp;<span>5.9</span></a> дээрх</p>
+<p><span class="math display">\[
+\left|x_r^{\text{шинэ}}-x_r^{\text{хуучин}}\right|=\frac{x_u-x_l}{2}
+\]</span></p>
+<p>болон</p>
+<p><span class="math display">\[
+x_r^{\text{шинэ}}=\frac{x_l+x_u}{2}
+\]</span></p>
+<p>хамаарлуудыг <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёонд орлуулбал</p>
+<p><span id="eq-5-3"><span class="math display">\[
+\varepsilon_a=\left|\frac{x_u-x_l}{x_u+x_l}\right|100\%
+\tag{5.3}\]</span></span></p>
+<p>гарна. Таллан хуваах аргын хувьд энэ томьёо <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёотой яг ижил үр дүн өгнө. Үүний бас нэг давуу тал нь анхны хоёр утгаараа л эхний итерацийн алдааг үнэлэх боломжтойд оршино. Жишээлбэл, <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дахь эхний итерацийн ойролцоо алдааг бодвол</p>
+<p><span class="math display">\[
+\varepsilon_a=\left|\frac{16-12}{16+12}\right|100\%=14.29\%
+\]</span></p>
+<p>болно.</p>
+<p>Таллан хуваах аргын өөр нэг давуу тал нь абсолют алдааг өгсөн хэмжээнд хүргэхэд шаардагдах итерацийн тоог тооцоо эхлэхээс өмнө (<em>a priori</em>) тодорхойлж болдог явдал юм. Үүнийг ойлгохын тулд эхлээд абсолют алдааны анхны хязгаарыг авч үзье.</p>
+<p><span class="math display">\[
+E_a^0=x_u^0-x_l^0=\Delta x^0
+\]</span></p>
+<p>Дээд индекс нь итерацийн дугаар юм. Иймээс аргыг хэрэглэж эхлэхийн өмнөх үеийг «тэг дэх итераци» гэж үзнэ. Эхний итерацийн дараа алдааны хязгаар</p>
+<p><span class="math display">\[
+E_a^1=\frac{\Delta x^0}{2}
+\]</span></p>
+<p>болно. Дараагийн итераци бүрд энэ хэмжээ хоёр дахин багасах тул алдааг итерацийн тоо <span class="math inline">\(n\)</span>-тэй холбосон ерөнхий томьёо нь</p>
+<p><span id="eq-5-4"><span class="math display">\[
+E_a^n=\frac{\Delta x^0}{2^n}
+\tag{5.4}\]</span></span></p>
+<p>байна. Зөвшөөрөх абсолют алдааг <span class="math inline">\(E_{a,d}\)</span> гэж тэмдэглээд, энэ тэгшитгэлээс <span class="math inline">\(n\)</span>-ийг олбол</p>
+<p><span id="eq-5-5"><span class="math display">\[
+n=\frac{\log(\Delta x^0/E_{a,d})}{\log 2}
+=\log_2\left(\frac{\Delta x^0}{E_{a,d}}\right)
+\tag{5.5}\]</span></span></p>
+<p>гарна.</p>
+<p>Томьёогоо шалгая. <a href="#exm-5-4" class="quarto-xref">Жишээ&nbsp;<span>5.4</span></a> дээр анхны завсрын өргөн <span class="math inline">\(\Delta x^0=16-12=4\)</span> байсан. Зургаа дахь итерацийн абсолют алдааны үнэлгээ нь</p>
+<p><span class="math display">\[
+E_a=\frac{|14.875-14.75|}{2}=0.0625.
+\]</span></p>
+<p>Эдгээр утгыг <a href="#eq-5-5" class="quarto-xref"><span>5.5</span></a> томьёонд орлуулбал</p>
+<p><span class="math display">\[
+n=\frac{\log(4/0.0625)}{\log 2}=6
+\]</span></p>
+<p>болно. Иймд <span class="math inline">\(0.0625\)</span>-аас хэтрэхгүй алдааг зөвшөөрч болохыг урьдчилан мэдэж байсан бол зургаан итераци хийхэд хангалттайг томьёоноос шууд мэдэх байжээ.</p>
+<p>Бид өмнө нь авч үзсэн шалтгаануудын улмаас харьцангуй алдааг түлхүү хэрэглэж ирсэн. Гэхдээ заримдаа бодлогын онцлогоос нь хамааруулан зөвшөөрөх абсолют алдааг шууд тогтоох боломжтой байдаг. Ийм үед таллан хуваах аргыг <a href="#eq-5-5" class="quarto-xref"><span>5.5</span></a> томьёотой хослуулбал язгуур олох тохиромжтой алгоритм гарна. Бүлгийн төгсгөл дэх бодлогуудад ийм хэрэглээг авч үзнэ.</p>
+</section>
+<section id="sec-5-2-2" class="level3" data-number="5.2.2">
+<h3 data-number="5.2.2" class="anchored" data-anchor-id="sec-5-2-2"><span class="header-section-number">5.2.2</span> Завсрыг таллан хуваах алгоритм</h3>
+<p>Одоо <a href="#fig-5-5" class="quarto-xref">Зураг&nbsp;<span>5.5</span></a> дээрх алгоритмд алдаа шалгах үйлдлийг нэмж өргөтгөе (<a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a>). Язгуур олох болон функцийн утга бодох ажлыг хялбарчлахын тулд хэрэглэгчийн тодорхойлсон функцүүдийг ашиглав. Мөн итерацийн тоонд дээд хязгаар тогтоолоо.</p>
+<p>Алдааг үнэлэхдээ тэгээр хуваахаас сэргийлэх шалгалт оруулсан. Язгуурыг хашсан завсрын дундаж цэг тэг дээр таарвал <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёоны хуваарь тэг болж, харьцангуй алдааг тооцох боломжгүй болно. Энэ тохиолдолд программ тухайн итерацийн алдаа бодох үйлдлийг алгасна.</p>
+<div id="fig-5-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-10.png) -->
+<pre class="text"><code>FUNCTION Bisect(xl, xu, es, imax, xr, iter, ea)
+  iter = 0
+  DO
+    xrold = xr
+    xr = (xl + xu) / 2
+    iter = iter + 1
+    IF xr ≠ 0 THEN
+      ea = ABS((xr − xrold) / xr) * 100
+    END IF
+    test = f(xl) * f(xr)
+    IF test &lt; 0 THEN
+      xu = xr
+    ELSE IF test &gt; 0 THEN
+      xl = xr
+    ELSE
+      ea = 0
+    END IF
+    IF ea &lt; es OR iter ≥ imax EXIT
+  END DO
+  Bisect = xr
+END Bisect</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.10: Завсрыг таллан хуваах аргыг хэрэгжүүлэх функцийн псевдокод.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> дээрх алгоритмыг зөвхөн хариу гаргахаар зохиосон тул хэрэглэгчид төдийлөн эвтэйхэн биш. Бүлгийн төгсгөлийн <a href="#prob-5-21">5.21-р бодлогод</a> та үүнийг ойлгох, хэрэглэхэд хялбар болгоно.</p>
+</section>
+<section id="sec-5-2-3" class="level3" data-number="5.2.3">
+<h3 data-number="5.2.3" class="anchored" data-anchor-id="sec-5-2-3"><span class="header-section-number">5.2.3</span> Функцийн утга бодох тоог цөөлөх нь</h3>
+<p>Утгыг нь бодоход хялбар функцийн нэг язгуурыг ганц удаа олоход <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> дээрх алгоритм бүрэн тохирно. Инженерийн практикт үүнээс өөр нөхцөл олонтоо тохиолддог. Жишээ нь, язгуурыг олон дахин олох шаардлагатай программ бичсэн гэж төсөөлье. Тэгвэл программыг нэг удаа ажиллуулахад л уг алгоритмыг хэдэн мянга, бүр хэдэн сая удаа дуудаж болно.</p>
+<p>Нөгөө талаас, хамгийн ерөнхий утгаар нь авч үзвэл нэг хувьсагчийн функц гэдэг нь нэг утга өгөхөд хариуд нь нэг утга буцаадаг зүйл юм. Ийм функц ямагт энэ бүлгийн өмнөх жишээнүүдийнх шиг нэг мөрөнд багтах энгийн томьёо байх албагүй. Функц нь гүйцэтгэхэд ихээхэн хугацаа ордог олон мөр кодоос бүтэж болно. Заримдаа бүр бие даасан бүхэл бүтэн программ ч байж болно.</p>
+<p>Энэ хоёр шалтгааны улмаас тоон алгоритмд функцийн утгыг аль болох цөөн удаа бодох шаардлагатай. Энэ талаас нь авч үзвэл <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> дээрх алгоритм нэг дутагдалтай. Итераци бүрд функцийн утгыг хоёр удаа боддог бөгөөд тэдгээрийн нэгийг өмнөх итерацид аль хэдийн бодсон байдаг.</p>
+<div id="fig-5-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-11.png) -->
+<pre class="text"><code>FUNCTION Bisect(xl, xu, es, imax, xr, iter, ea)
+  iter = 0
+  fl = f(xl)
+  DO
+    xrold = xr
+    xr = (xl + xu) / 2
+    fr = f(xr)
+    iter = iter + 1
+    IF xr ≠ 0 THEN
+      ea = ABS((xr − xrold) / xr) * 100
+    END IF
+    test = fl * fr
+    IF test &lt; 0 THEN
+      xu = xr
+    ELSE IF test &gt; 0 THEN
+      xl = xr
+      fl = fr
+    ELSE
+      ea = 0
+    END IF
+    IF ea &lt; es OR iter ≥ imax EXIT
+  END DO
+  Bisect = xr
+END Bisect</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.11: Функцийн утга бодох тоог цөөлсөн таллан хуваах дэд программын псевдокод.
+</figcaption>
+</figure>
+</div>
+<p>Энэ дутагдлыг арилгасан алгоритмыг <a href="#fig-5-11" class="quarto-xref">Зураг&nbsp;<span>5.11</span></a> дээр үзүүлэв. Өмнөх хувилбараас ялгаатай мөрүүдэд <span class="math inline">\(f(x_l)\)</span>, <span class="math inline">\(f(x_r)\)</span>-ийн утгыг хадгалж, үржвэрийг нь шалгаад, шаардлагатай үед <span class="math inline">\(f(x_l)\)</span>-ийн хадгалсан утгыг шинэчилж байна. Ингэснээр итераци бүрд зөвхөн язгуурын шинэ ойролцоололд харгалзах функцийн утгыг бодно. Завсар нарийсахад өмнө бодож хадгалсан утгыг зохих хувьсагчид шилжүүлэн онооход л хангалттай. Иймд <span class="math inline">\(n\)</span> итераци хийхэд функцийн утгыг <span class="math inline">\(2n\)</span> удаа боддог байсан бол одоо <span class="math inline">\(n+1\)</span> удаа бодно.</p>
+</section>
+</section>
+<section id="sec-5-3" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="sec-5-3"><span class="header-section-number">5.3</span> Хуурамч байрлалын арга</h2>
+<p>Завсрыг таллан хуваах нь язгуур олох бүрэн үндэслэлтэй арга боловч завсрыг механикаар хоёр хуваах нь харьцангуй үр ашиг багатай. Графикийг ажиглахад үүнээс өөр нэг боломж харагдана. Энэ бол <em>хуурамч байрлалын арга</em> (false-position method) юм.</p>
+<p>Таллан хуваах аргын нэг дутагдал нь <span class="math inline">\(x_l\)</span>-ээс <span class="math inline">\(x_u\)</span> хүртэлх завсрыг тэнцүү хоёр хэсэгт хуваахдаа <span class="math inline">\(f(x_l)\)</span> ба <span class="math inline">\(f(x_u)\)</span>-ийн утгын хэмжээг огт харгалздаггүйд оршино. Жишээлбэл, <span class="math inline">\(f(x_l)\)</span> нь <span class="math inline">\(f(x_u)\)</span>-ээс тэгт хавьгүй ойр байвал язгуур ч бас <span class="math inline">\(x_l\)</span>-д илүү ойр байх магадлалтай (<a href="#fig-5-12" class="quarto-xref">Зураг&nbsp;<span>5.12</span></a>).</p>
+<p>Энэ ажиглалтыг ашиглахын тулд график дээрх <span class="math inline">\((x_l,f(x_l))\)</span> ба <span class="math inline">\((x_u,f(x_u))\)</span> цэгийг шулуунаар холбоё. Уг шулууны <span class="math inline">\(x\)</span> тэнхлэгтэй огтлолцох цэгээр язгуурыг илүү сайн ойролцоолж болно. Муруйг шулуунаар орлуулахад язгуурын «хуурамч байрлал» гардаг учраас энэ аргыг <em>хуурамч байрлалын арга</em> буюу латинаар <em>regula falsi</em> гэж нэрлэжээ. Үүнийг мөн <em>шугаман интерполяцийн арга</em> гэдэг.</p>
+<div id="fig-5-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-12.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.12: Хуурамч байрлалын аргын график дүрслэл. Аргын томьёог гаргахад ашиглах төсөөтэй гурвалжнуудыг сүүдэрлэн үзүүлэв.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-5-12" class="quarto-xref">Зураг&nbsp;<span>5.12</span></a> дээрх төсөөтэй гурвалжнуудаас шулуун <span class="math inline">\(x\)</span> тэнхлэгийг огтлох цэгийн хувьд дараах хамаарал гарна.</p>
+<p><span id="eq-5-6"><span class="math display">\[
+\frac{f(x_l)}{x_r-x_l}=\frac{f(x_u)}{x_r-x_u}
+\tag{5.6}\]</span></span></p>
+<p>Эндээс <span class="math inline">\(x_r\)</span>-ийг олбол (гаргалгааг Хайрцаг 5.1-ээс үзнэ үү)</p>
+<p><span id="eq-5-7"><span class="math display">\[
+x_r=x_u-\frac{f(x_u)(x_l-x_u)}{f(x_l)-f(x_u)}
+\tag{5.7}\]</span></span></p>
+<p>болно.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Хайрцаг 5.1. Хуурамч байрлалын аргын томьёог гаргах нь
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><a href="#eq-5-6" class="quarto-xref"><span>5.6</span></a> тэгшитгэлийн хоёр талын бутархайг солбицуулан үржүүлбэл</p>
+<p><span class="math display">\[
+f(x_l)(x_r-x_u)=f(x_u)(x_r-x_l).
+\]</span></p>
+<p>Хаалтыг задалж, <span class="math inline">\(x_r\)</span>-тэй гишүүдийг нэгтгэвэл</p>
+<p><span class="math display">\[
+x_r[f(x_l)-f(x_u)]=x_u f(x_l)-x_l f(x_u).
+\]</span></p>
+<p>Хоёр талыг <span class="math inline">\(f(x_l)-f(x_u)\)</span>-д хуваая.</p>
+<p><span class="math display">\[
+x_r=\frac{x_u f(x_l)-x_l f(x_u)}{f(x_l)-f(x_u)}
+\tag{B5.1.1}
+\]</span></p>
+<p>Энэ нь хуурамч байрлалын аргын томьёоны нэг хэлбэр юм. Үүгээр язгуурын ойролцоолол <span class="math inline">\(x_r\)</span>-ийг доод ба дээд хязгаар <span class="math inline">\(x_l\)</span>, <span class="math inline">\(x_u\)</span>-ийн функц болгон тооцож болно. Өөр хэлбэрт шилжүүлэхийн тулд бутархайг хоёр гишүүн болгон задалъя.</p>
+<p><span class="math display">\[
+x_r=\frac{x_u f(x_l)}{f(x_l)-f(x_u)}
+-\frac{x_l f(x_u)}{f(x_l)-f(x_u)}
+\]</span></p>
+<p>Баруун талд <span class="math inline">\(x_u\)</span>-ийг нэмж, бас хасвал</p>
+<p><span class="math display">\[
+x_r=x_u+\frac{x_u f(x_l)}{f(x_l)-f(x_u)}
+-x_u-\frac{x_l f(x_u)}{f(x_l)-f(x_u)}.
+\]</span></p>
+<p>Дунд хоёр гишүүнийг нэгтгэвэл</p>
+<p><span class="math display">\[
+x_r=x_u+\frac{x_u f(x_u)}{f(x_l)-f(x_u)}
+-\frac{x_l f(x_u)}{f(x_l)-f(x_u)}
+\]</span></p>
+<p>буюу</p>
+<p><span class="math display">\[
+x_r=x_u-\frac{f(x_u)(x_l-x_u)}{f(x_l)-f(x_u)}
+\]</span></p>
+<p>гарна. Энэ нь <a href="#eq-5-7" class="quarto-xref"><span>5.7</span></a> томьёотой ижил байна. (B5.1.1) томьёотой харьцуулахад функцийн утгыг нэг удаа цөөн бодож, үржүүлэх үйлдлийг нэгээр цөөлдөг учраас бид энэ хэлбэрийг ашиглана. Түүнчлэн 6-р бүлэгт үзэх огтлогчийн аргатай шууд харьцуулах боломжтой.</p>
+</div>
+</div>
+<p>Ийнхүү <a href="#eq-5-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.7</span></a> нь <em>хуурамч байрлалын томьёо</em> юм. Эхлээд энэ томьёогоор <span class="math inline">\(x_r\)</span>-ийг бодно. Дараа нь <span class="math inline">\(x_l\)</span>, <span class="math inline">\(x_u\)</span> хоёрын алинд нь функцийн утга <span class="math inline">\(f(x_r)\)</span>-тэй ижил тэмдэгтэй байгааг шалгаж, тэр хязгаарыг <span class="math inline">\(x_r\)</span>-ээр солино. Ингэснээр <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> нь жинхэнэ язгуурыг үргэлж хоёр талаас нь хашна. Язгуурыг хангалттай нарийн олтол энэ үйлдлийг давтана. Алгоритмын 2-р алхамд <a href="#eq-5-7" class="quarto-xref"><span>5.7</span></a> томьёог хэрэглэхээс бусдаар таллан хуваах алгоритмтай (<a href="#fig-5-5" class="quarto-xref">Зураг&nbsp;<span>5.5</span></a>) ижил. Тооцоог зогсоохдоо мөн <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёонд үндэслэсэн шалгуурыг хэрэглэнэ.</p>
+<div id="exm-5-5" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 5.5 (Хуурамч байрлалын аргаар язгуур олох нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-5-1" class="quarto-xref">Жишээ&nbsp;<span>5.1</span></a> дээр авч үзсэн (E5.1.1) тэгшитгэлийн язгуурыг хуурамч байрлалын аргаар ол.</p>
+<p><strong>Бодолт.</strong> <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дээрхтэй адил <span class="math inline">\(x_l=12\)</span>, <span class="math inline">\(x_u=16\)</span> гэсэн анхны утгуудаар тооцоог эхэлье.</p>
+<p><strong>Нэгдүгээр итераци</strong></p>
+<p><span class="math display">\[
+\begin{aligned}
+x_l&amp;=12, &amp; f(x_l)&amp;=6.1139,\\
+x_u&amp;=16, &amp; f(x_u)&amp;=-2.2303.
+\end{aligned}
+\]</span></p>
+<p><span class="math display">\[
+x_r=16-\frac{-2.2303(12-16)}{6.1139-(-2.2303)}=14.9309
+\]</span></p>
+<p>Энэ ойролцооллын үнэн харьцангуй алдаа <span class="math inline">\(0.88\%\)</span> байна.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><strong>Хоёрдугаар итераци</strong></p>
+<p><span class="math display">\[
+f(x_l)f(x_r)=-1.5376
+\]</span></p>
+<p>Үржвэр сөрөг тул язгуур эхний дэд завсарт оршино. Иймээс <span class="math inline">\(x_r\)</span> нь дараагийн итерацийн дээд хязгаар болж, <span class="math inline">\(x_u=14.9309\)</span> болно.</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_l&amp;=12, &amp; f(x_l)&amp;=6.1139,\\
+x_u&amp;=14.9309, &amp; f(x_u)&amp;=-0.2515.
+\end{aligned}
+\]</span></p>
+<p><span class="math display">\[
+x_r=14.9309-\frac{-0.2515(12-14.9309)}{6.1139-(-0.2515)}=14.8151
+\]</span></p>
+<p>Үнэн болон ойролцоо харьцангуй алдаа нь харгалзан <span class="math inline">\(0.09\%\)</span> ба <span class="math inline">\(0.78\%\)</span> байна. Итерацийг цааш үргэлжлүүлбэл язгуурыг улам нарийвчлан олж болно.</p>
+</div>
+<p><a href="#exm-5-4" class="quarto-xref">Жишээ&nbsp;<span>5.4</span></a> болон <a href="#exm-5-5" class="quarto-xref">Жишээ&nbsp;<span>5.5</span></a> дахь үнэн харьцангуй алдааг хувиар илэрхийлэн <a href="#fig-5-13" class="quarto-xref">Зураг&nbsp;<span>5.13</span></a> дээр байгууллаа. Эндээс таллан хуваах болон хуурамч байрлалын аргын үр ашгийг харьцуулж болно. Энэ бодлогод хуурамч байрлалын арга язгуурын байршлыг илүү оновчтой тогтоож байгаа тул алдаа нь таллан хуваах аргынхаас хавьгүй хурдан буурч байна.</p>
+<div id="fig-5-13" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-13.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.13: Завсрыг таллан хуваах болон хуурамч байрлалын аргын харьцангуй алдааны харьцуулалт.
+</figcaption>
+</figure>
+</div>
+<p>Таллан хуваах аргаар тооцоо хийхэд <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span>-ийн хоорондох завсар улам нарийсдагийг санаарай. Иймээс эхний итерацид <span class="math inline">\(\Delta x/2=|x_u-x_l|/2\)</span> гэж тодорхойлсон завсрын хагас өргөн нь алдааны хэмжүүр болж байв. Хуурамч байрлалын аргад ийм боломж тэр бүр гарахгүй. Нэг захын утга язгуур руу нийлэхэд нөгөө захын утга тооцооны турш өөрчлөгдөхгүй байж болно. Жишээлбэл, <a href="#exm-5-5" class="quarto-xref">Жишээ&nbsp;<span>5.5</span></a> дээр <span class="math inline">\(x_u\)</span> язгуур руу нийлэхэд доод хязгаар <span class="math inline">\(x_l=12\)</span> хэвээр үлдсэн. Ийм тохиолдолд завсрын өргөн тэг рүү тэмүүлэхгүй, тодорхой тогтмол утгад дөхнө.</p>
+<p><a href="#exm-5-5" class="quarto-xref">Жишээ&nbsp;<span>5.5</span></a> дахь үр дүнгээс харахад <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёогоор алдааг үнэлэх нь нэлээд хатуу шалгуур болж байна. Учир нь энэ жишээнийх шиг хурдан нийлэх үед (итераци тутамд алдаа бараг арав дахин багасаж байхад) одоогийн ойролцоолол <span class="math inline">\(x_r^{\text{шинэ}}\)</span> нь өмнөх <span class="math inline">\(x_r^{\text{хуучин}}\)</span> утгаас жинхэнэ язгуурт хавьгүй ойрхон байдаг. Иймээс <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёоны хүртвэр нь үнэн хэрэгтээ <em>өмнөх</em> итерацийн зөрүүг ойролцоогоор илэрхийлнэ. Энэ нөхцөлд зогсоох шалгуур биелэхэд язгуурыг тогтоосон хүлцлээс ч илүү нарийвчлалтай олсон байна. Харин дараагийн хэсэгт үзэхчлэн хуурамч байрлалын арга удаан нийлэх тохиолдол бий. Тэр үед <a href="#eq-5-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>5.2</span></a> найдваргүй болох тул зогсоох өөр шалгуур боловсруулах хэрэгтэй.</p>
+<section id="sec-5-3-1" class="level3" data-number="5.3.1">
+<h3 data-number="5.3.1" class="anchored" data-anchor-id="sec-5-3-1"><span class="header-section-number">5.3.1</span> Хуурамч байрлалын аргыг хэрэглэхэд гарах хүндрэлүүд</h3>
+<p>Язгуурыг завсраар хаших аргуудаас хуурамч байрлалын аргыг л сонгох нь зүйтэй мэт санагдаж болох юм. Гэвч энэ арга заримдаа үр дүн муутай байдаг. Дараах жишээнд завсрыг таллан хуваах арга илүү сайн үр дүн өгнө.</p>
+<div id="exm-5-6" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 5.6 (Таллан хуваах арга хуурамч байрлалын аргаас давуу байх тохиолдол)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Таллан хуваах болон хуурамч байрлалын аргаар</p>
+<p><span class="math display">\[
+f(x)=x^{10}-1
+\]</span></p>
+<p>функцийн <span class="math inline">\(x=0\)</span> ба <span class="math inline">\(x=1.3\)</span>-ын хооронд орших язгуурыг ол.</p>
+<p><strong>Бодолт.</strong> Завсрыг таллан хуваах аргаар бодсон үр дүнг хүснэгтэд нэгтгэе.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x_l\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_u\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_r\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_a\)</span> (%)</th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">100.0</td>
+<td style="text-align: right;">35</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.975</td>
+<td style="text-align: right;">33.3</td>
+<td style="text-align: right;">2.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.975</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">1.1375</td>
+<td style="text-align: right;">14.3</td>
+<td style="text-align: right;">13.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.975</td>
+<td style="text-align: right;">1.1375</td>
+<td style="text-align: right;">1.05625</td>
+<td style="text-align: right;">7.7</td>
+<td style="text-align: right;">5.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.975</td>
+<td style="text-align: right;">1.05625</td>
+<td style="text-align: right;">1.015625</td>
+<td style="text-align: right;">4.0</td>
+<td style="text-align: right;">1.6</td>
+</tr>
+</tbody>
+</table>
+<p>Ийнхүү таван итерацийн дараа үнэн алдаа <span class="math inline">\(2\%\)</span>-аас бага болов. Хуурамч байрлалын аргаар бодоход огт өөр үр дүн гарна.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 9%">
+<col style="width: 29%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x_l\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_u\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(x_r\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_a\)</span> (%)</th>
+<th style="text-align: right;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.09430</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">90.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.09430</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.18176</td>
+<td style="text-align: right;">48.1</td>
+<td style="text-align: right;">81.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0.18176</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.26287</td>
+<td style="text-align: right;">30.9</td>
+<td style="text-align: right;">73.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0.26287</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.33811</td>
+<td style="text-align: right;">22.3</td>
+<td style="text-align: right;">66.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.33811</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">0.40788</td>
+<td style="text-align: right;">17.1</td>
+<td style="text-align: right;">59.2</td>
+</tr>
+</tbody>
+</table>
+<p>Таван итерацийн дараа үнэн алдаа дөнгөж <span class="math inline">\(59\%\)</span> орчим болж буурчээ. Үүнээс гадна <span class="math inline">\(\varepsilon_a&lt;\varepsilon_t\)</span> байгааг анхаарна уу. Иймээс ойролцоо алдаагаар дүгнэвэл эндүүрэлд орно.</p>
+<p>Үүний учрыг функцийн графикаас харж болно. Хуурамч байрлалын аргын үндэс болсон таамаглалаар <span class="math inline">\(f(x_l)\)</span> нь <span class="math inline">\(f(x_u)\)</span>-ээс тэгт хавьгүй ойр бол язгуур <span class="math inline">\(x_l\)</span>-д илүү ойр байх ёстой (<a href="#fig-5-12" class="quarto-xref">Зураг&nbsp;<span>5.12</span></a>). Гэтэл <a href="#fig-5-14" class="quarto-xref">Зураг&nbsp;<span>5.14</span></a> дээрх муруйн хэлбэрээс болж яг эсрэгээрээ байна.</p>
+<div id="fig-5-14" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-14.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.14: Хуурамч байрлалын арга удаан нийлж байгааг харуулсан <span class="math inline">\(f(x)=x^{10}-1\)</span> функцийн график.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>Энэ жишээнээс үзэхэд язгуур олох аргуудын талаар бүх тохиолдолд тохирох ерөнхий дүгнэлт хийхэд бэрх. Хуурамч байрлалын арга олонтоо таллан хуваах аргаас давуу байдаг ч эсрэг жишээ ямагт олдоно. Иймээс <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёог хэрэглэхийн зэрэгцээ олсон ойролцооллоо анхны тэгшитгэлд орлуулж, функцийн утга тэгт ойрхон байгаа эсэхийг заавал шалгах хэрэгтэй. Язгуур олох бүх программд ийм шалгалт оруулах нь зүйтэй.</p>
+<p>Мөн энэ жишээ хуурамч байрлалын аргын гол сул тал болох <em>нэг талаас ойртох</em> хандлагыг харуулж байна. Итераци үргэлжлэхэд язгуурыг хашиж буй хоёр цэгийн нэг нь байрандаа үлдэх хандлагатай. Ялангуяа графикийн муруйлт их үед үүнээс шалтгаалж нийлэлт удааширна. Уг бэрхшээлийг арилгах нэг аргыг дараагийн хэсэгт үзье.</p>
+</section>
+<section id="sec-5-3-2" class="level3" data-number="5.3.2">
+<h3 data-number="5.3.2" class="anchored" data-anchor-id="sec-5-3-2"><span class="header-section-number">5.3.2</span> Хуурамч байрлалын сайжруулсан арга</h3>
+<p>Хуурамч байрлалын аргын нэг талаас ойртох хандлагыг багасгах нэг арга нь аль нэг хязгаар өөрчлөгдөхгүй байгааг алгоритмаар илрүүлэх явдал юм. Ийм үед өөрчлөгдөөгүй захад харгалзах функцийн утгыг хоёрт хувааж, дараагийн тооцоонд ашиглана. Үүнийг <em>хуурамч байрлалын сайжруулсан арга</em> (modified false-position method) гэдэг.</p>
+<p><a href="#fig-5-15" class="quarto-xref">Зураг&nbsp;<span>5.15</span></a> дээрх алгоритм энэ зарчмыг хэрэгжүүлнэ. Аль нэг хязгаар хоёр итераци дараалан өөрчлөгдөөгүйг тогтоохын тулд тоолуур ашигласныг ажиглаарай. Ийм тохиолдолд тухайн захад хадгалсан функцийн утгыг хоёр дахин багасгана.</p>
+<div id="fig-5-15" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-15.png) -->
+<pre class="text"><code>FUNCTION ModFalsePos(xl, xu, es, imax, xr, iter, ea)
+  iter = 0
+  fl = f(xl)
+  fu = f(xu)
+  DO
+    xrold = xr
+    xr = xu − fu * (xl − xu) / (fl − fu)
+    fr = f(xr)
+    iter = iter + 1
+    IF xr ≠ 0 THEN
+      ea = ABS((xr − xrold) / xr) * 100
+    END IF
+    test = fl * fr
+    IF test &lt; 0 THEN
+      xu = xr
+      fu = f(xu)
+      iu = 0
+      il = il + 1
+      IF il ≥ 2 THEN fl = fl / 2
+    ELSE IF test &gt; 0 THEN
+      xl = xr
+      fl = f(xl)
+      il = 0
+      iu = iu + 1
+      IF iu ≥ 2 THEN fu = fu / 2
+    ELSE
+      ea = 0
+    END IF
+    IF ea &lt; es OR iter ≥ imax THEN EXIT
+  END DO
+  ModFalsePos = xr
+END ModFalsePos</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.15: Хуурамч байрлалын сайжруулсан аргын псевдокод.
+</figcaption>
+</figure>
+</div>
+<p>Энэ алгоритм хэр үр ашигтайг <a href="#exm-5-6" class="quarto-xref">Жишээ&nbsp;<span>5.6</span></a> дахь бодлогод хэрэглэж харуулъя. Зогсоох шалгуурыг <span class="math inline">\(0.01\%\)</span> гэж авбал таллан хуваах арга <span class="math inline">\(14\)</span>, хуурамч байрлалын ердийн арга <span class="math inline">\(39\)</span> итерацийн дараа нийлнэ. Харин хуурамч байрлалын сайжруулсан арга <span class="math inline">\(12\)</span> итерацид нийлнэ. Иймд энэ жишээнд сайжруулсан арга нь таллан хуваах аргаас арай илүү, анхны хувилбараасаа хавьгүй илүү үр ашигтай байна.</p>
+</section>
+</section>
+<section id="sec-5-4" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="sec-5-4"><span class="header-section-number">5.4</span> Алхамт хайлт ба анхны ойролцооллыг сонгох нь</h2>
+<p>Олсон хариу бүрээ шалгахын зэрэгцээ байж болох бүх язгуурыг олсон эсэхээ ч тогтоох хэрэгтэй. Өмнө дурдсанчлан функцийн график энэ ажилд сайн баримжаа өгдөг. Өөр нэг боломж нь программын эхэнд алхамт хайлт оруулах явдал юм. Судалж буй мужийн нэг захаас эхлэн бага алхмаар урагшилж, цэг бүрд функцийн утгыг бодно. Функцийн тэмдэг солигдвол тухайн алхмаар хамарсан завсарт язгуур байна гэж үзнэ. Уг завсрын эхлэл, төгсгөл дэх <span class="math inline">\(x\)</span>-ийн утгуудыг энэ бүлэгт үзсэн хаших аргуудын аль нэгэнд анхны ойролцоолол болгон ашиглаж болно.</p>
+<p>Алхамт хайлтын нэг хүндрэл нь алхмын уртыг сонгоход гарна. Алхам хэт бага бол хайлт их хугацаа шаардана. Хэт их бол хоорондоо ойрхон орших язгууруудыг алгасаж болзошгүй (<a href="#fig-5-16" class="quarto-xref">Зураг&nbsp;<span>5.16</span></a>). Давтагдсан язгуур байж болох нь асуудлыг улам хүндрүүлнэ.</p>
+<div id="fig-5-16" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-5-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-5-16.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-5-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5.16: Хайлтын алхам хэт урт учраас зарим язгуурыг алгасах тохиолдлууд. Хамгийн баруун талын язгуур давтагдсан тул зөвхөн тэмдэг солигдох эсэхийг шалгавал алхмын уртаас үл хамааран түүнийг алдана.
+</figcaption>
+</figure>
+</div>
+<p>Ийм бэрхшээлийг хэсэгчлэн шийдэхийн тулд завсар бүрийн эхлэл, төгсгөлд функцийн нэгдүгээр уламжлал <span class="math inline">\(f'(x)\)</span>-ийг бодож болно. Уламжлалын тэмдэг солигдсон бол тэр завсарт функц минимум эсвэл максимум утга авсан байж болох тул язгуур байгаа эсэхийг нарийвчлан шалгах хэрэгтэй.</p>
+<p>Ийм өөрчлөлт хийх, эсвэл маш бага алхам сонгох замаар бэрхшээлийг багасгаж болно. Гэсэн ч алхамт хайлт шиг бүх цэгийг дараалан шалгах арга ямар ч язгуурыг алгасахгүй гэсэн баталгаа өгөхгүй. Иймд автомат хайлтыг язгуурын байршлын талаар баримжаа өгөх бусад мэдээлэлтэй хослуулах нь зүйтэй. Функцийн графикийг байгуулах, мөн тэгшитгэлийг гаргаж авсан физик бодлогын мөн чанарыг ойлгох замаар ийм мэдээлэл олж болно.</p>
+</section>
+<section id="sec-5-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-5-problems">Бодлогууд</h2>
+<p><strong>5.1</strong> <span class="math inline">\(f(x)=-0.6x^2+2.4x+5.5\)</span> функцийн бодит язгууруудыг дараах аргуудаар ол.</p>
+<ul>
+<li><strong>(a)</strong> Графикийн аргаар.</li>
+<li><strong>(b)</strong> Квадрат тэгшитгэлийн язгуур олох томьёогоор.</li>
+<li><strong>(c)</strong> Их язгуурыг нь олохын тулд завсрыг таллан хуваах аргаар гурван итераци хий. Анхны утгуудыг <span class="math inline">\(x_l=5\)</span>, <span class="math inline">\(x_u=10\)</span> гэж ав. Итераци бүрийн дараа ойролцоо алдаа <span class="math inline">\(\varepsilon_a\)</span> болон үнэн алдаа <span class="math inline">\(\varepsilon_t\)</span>-ийг тооц.</li>
+</ul>
+<p><strong>5.2</strong> <span class="math inline">\(f(x)=4x^3-6x^2+7x-2.3\)</span> функцийн бодит язгуурыг ол.</p>
+<ul>
+<li><strong>(a)</strong> Графикийн аргаар бод.</li>
+<li><strong>(b)</strong> Завсрыг таллан хуваах аргаар бод. <span class="math inline">\(x_l=0\)</span>, <span class="math inline">\(x_u=1\)</span> утгуудаас эхэлж, ойролцоо алдаа <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_s=10\%\)</span>-аас бага болтол итерацийг үргэлжлүүл.</li>
+</ul>
+<p><strong>5.3</strong> Дараах функцийн бодит язгуурыг ол.</p>
+<p><span class="math display">\[
+f(x)=-26+85x-91x^2+44x^3-8x^4+x^5
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Графикийн аргаар бод.</li>
+<li><strong>(b)</strong> <span class="math inline">\(x_l=0.5\)</span>, <span class="math inline">\(x_u=1.0\)</span> гэж авч, таллан хуваах аргаар <span class="math inline">\(\varepsilon_s=10\%\)</span> нарийвчлалтай ол.</li>
+<li><strong>(c)</strong> <strong>(b)</strong> хэсгийн тооцоог хуурамч байрлалын аргаар <span class="math inline">\(\varepsilon_s=0.2\%\)</span> гэж авч давт.</li>
+</ul>
+<p><strong>5.4</strong> <strong>(a)</strong> <span class="math inline">\(f(x)=-13-20x+19x^2-3x^3\)</span> функцийн язгууруудыг графикаар ол. Мөн функцийн эхний язгуурыг <strong>(b)</strong> таллан хуваах, <strong>(c)</strong> хуурамч байрлалын аргаар тодорхойл. <strong>(b)</strong> болон <strong>(c)</strong> хэсэгт анхны утгуудыг <span class="math inline">\(x_l=-1\)</span>, <span class="math inline">\(x_u=0\)</span>, зогсоох шалгуурыг <span class="math inline">\(1\%\)</span> гэж ав.</p>
+<p><strong>5.5</strong> <span class="math inline">\(\sin x=x^3\)</span> тэгшитгэлийн тэгээс ялгаатай эхний язгуурыг ол. Энд <span class="math inline">\(x\)</span>-ийг радианаар илэрхийлнэ. Графикийн арга болон таллан хуваах аргыг хэрэглэж, анхны завсрыг <span class="math inline">\([0.5,1]\)</span> гэж ав. <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_s=2\%\)</span>-аас бага болтол тооцоог үргэлжлүүл. Эцсийн хариугаа анхны тэгшитгэлд орлуулж, алдааг мөн шалга.</p>
+<p><strong>5.6</strong> <span class="math inline">\(\ln(x^4)=0.7\)</span> тэгшитгэлийн эерэг бодит язгуурыг дараах аргуудаар ол.</p>
+<ul>
+<li><strong>(a)</strong> Графикийн аргаар.</li>
+<li><strong>(b)</strong> Анхны утгуудыг <span class="math inline">\(x_l=0.5\)</span>, <span class="math inline">\(x_u=2\)</span> гэж авч, таллан хуваах аргаар гурван итераци хий.</li>
+<li><strong>(c)</strong> <strong>(b)</strong> хэсгийн анхны утгуудыг ашиглан хуурамч байрлалын аргаар гурван итераци хий.</li>
+</ul>
+<p><strong>5.7</strong> <span class="math inline">\(f(x)=(0.8-0.3x)/x\)</span> функцийн бодит язгуурыг ол.</p>
+<ul>
+<li><strong>(a)</strong> Аналитик аргаар.</li>
+<li><strong>(b)</strong> Графикийн аргаар.</li>
+<li><strong>(c)</strong> Анхны утгуудыг <span class="math inline">\(1\)</span> ба <span class="math inline">\(3\)</span> гэж авч, хуурамч байрлалын аргаар гурван итераци хий. Итераци бүрийн дараа ойролцоо алдаа <span class="math inline">\(\varepsilon_a\)</span> болон үнэн алдаа <span class="math inline">\(\varepsilon_t\)</span>-ийг тооц. Гарсан үр дүнд ямар нэг асуудал байна уу?</li>
+</ul>
+<p><strong>5.8</strong> <span class="math inline">\(18\)</span>-ын эерэг квадрат язгуурыг хуурамч байрлалын аргаар <span class="math inline">\(\varepsilon_s=0.5\%\)</span> нарийвчлалтай ол. Анхны утгуудыг <span class="math inline">\(x_l=4\)</span>, <span class="math inline">\(x_u=5\)</span> гэж ав.</p>
+<p><strong>5.9</strong> Дараах тэгшитгэлийн хамгийн бага эерэг язгуурыг хуурамч байрлалын аргаар ол. Энд <span class="math inline">\(x\)</span>-ийг радианаар илэрхийлнэ.</p>
+<p><span class="math display">\[
+x^2\left|\cos\sqrt{x}\right|=5
+\]</span></p>
+<p>Язгуур орших мужийг тогтоохын тулд эхлээд <span class="math inline">\(0\leq x\leq 5\)</span> завсарт график байгуул. <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_s=1\%\)</span>-аас бага болтол тооцоог үргэлжлүүл. Эцсийн хариугаа анхны илэрхийлэлд орлуулж шалга.</p>
+<p><strong>5.10</strong> Дараах функцийн эерэг бодит язгуурыг хуурамч байрлалын аргаар ол.</p>
+<p><span class="math display">\[
+f(x)=x^4-8x^3-35x^2+450x-1001
+\]</span></p>
+<p><span class="math inline">\(x_l=4.5\)</span>, <span class="math inline">\(x_u=6\)</span> утгуудаас эхэлж таван итераци хий. Язгуурын үнэн утга <span class="math inline">\(5.60979\)</span> болохыг ашиглан үнэн болон ойролцоо алдааг тооц. График ашиглан үр дүнгээ тайлбарлаж, тооцоог <span class="math inline">\(\varepsilon_s=1.0\%\)</span> нарийвчлалд хүргэж гүйцэтгэ.</p>
+<p><strong>5.11</strong> <span class="math inline">\(x^{3.5}=80\)</span> тэгшитгэлийн бодит язгуурыг <strong>(a)</strong> аналитик аргаар, <strong>(b)</strong> хуурамч байрлалын аргаар <span class="math inline">\(\varepsilon_s=2.5\%\)</span> нарийвчлалтай ол. Анхны утгуудыг <span class="math inline">\(2.0\)</span> ба <span class="math inline">\(5.0\)</span> гэж ав.</p>
+<p><strong>5.12</strong> Дараах функц өгөгдөв.</p>
+<p><span class="math display">\[
+f(x)=-2x^6-1.6x^4+12x+1
+\]</span></p>
+<p>Завсрыг таллан хуваах аргаар функцийн <em>максимумыг</em> ол. Анхны утгуудыг <span class="math inline">\(x_l=0\)</span>, <span class="math inline">\(x_u=1\)</span> гэж авч, ойролцоо харьцангуй алдаа <span class="math inline">\(5\%\)</span>-аас бага болтол итерацийг үргэлжлүүл.</p>
+<p><strong>5.13</strong> Унаж буй шүхэрчний хурд <span class="math inline">\(v\)</span> дараах хамаарлаар өгөгдөнө.</p>
+<p><span class="math display">\[
+v=\frac{gm}{c}\left(1-e^{-(c/m)t}\right)
+\]</span></p>
+<p>Энд <span class="math inline">\(g=9.81\)</span> м/с². Эсэргүүцлийн коэффициент <span class="math inline">\(c=15\)</span> кг/с бол шүхэрчин <span class="math inline">\(t=9\)</span> с агшинд <span class="math inline">\(v=35\)</span> м/с хурдтай байхын тулд түүний масс <span class="math inline">\(m\)</span> ямар байх ёстой вэ? Хуурамч байрлалын аргаар <span class="math inline">\(m\)</span>-ийг <span class="math inline">\(\varepsilon_s=0.1\%\)</span> нарийвчлалтай ол.</p>
+<p><strong>5.14</strong> <span class="math inline">\(80\)</span> кг масстай шүхэрчин <span class="math inline">\(3.9\)</span> с чөлөөтэй унасны дараа <span class="math inline">\(35\)</span> м/с хурдтай байхын тулд эсэргүүцлийн коэффициент ямар байхыг таллан хуваах аргаар тодорхойл. Хүндийн хүчний хурдатгал <span class="math inline">\(9.81\)</span> м/с². <span class="math inline">\(x_l=3\)</span>, <span class="math inline">\(x_u=5\)</span> утгуудаас эхэлж, ойролцоо харьцангуй алдаа <span class="math inline">\(5\%\)</span>-аас бага болтол итерацийг үргэлжлүүл. Эцсийн хариугаа анхны тэгшитгэлд орлуулж, алдааг мөн шалга.</p>
+<p><strong>5.15</strong> Зураг P5.15-д үзүүлсэн цилиндр савнаас урт хоолойгоор гадагшлах усны хурд <span class="math inline">\(v\)</span>-г (м/с) дараах томьёогоор бодож болно.</p>
+<p><span class="math display">\[
+v=\sqrt{2gH}\tanh\left(\frac{\sqrt{2gH}}{2L}\,t\right)
+\]</span></p>
+<p>Энд <span class="math inline">\(g=9.81\)</span> м/с², <span class="math inline">\(H\)</span> нь анхны түрэлт (м), <span class="math inline">\(L\)</span> нь хоолойн урт (м), <span class="math inline">\(t\)</span> нь өнгөрсөн хугацаа (с).</p>
+<!-- ![](images/fig-p5-15.png) -->
+<p><em>Зураг P5.15. Цилиндр сав дахь усны анхны түрэлт <span class="math inline">\(H\)</span>, хоолойн урт <span class="math inline">\(L\)</span> ба гарах урсгалын хурд <span class="math inline">\(v\)</span>.</em></p>
+<p><span class="math inline">\(5\)</span> м урт хоолойд усны хурд <span class="math inline">\(3\)</span> с-д <span class="math inline">\(v=4\)</span> м/с хүрэхэд шаардагдах түрэлтийг <strong>(a)</strong> графикийн, <strong>(b)</strong> таллан хуваах, <strong>(c)</strong> хуурамч байрлалын аргаар ол. Анхны утгуудыг <span class="math inline">\(x_l=0\)</span>, <span class="math inline">\(x_u=2\)</span> м, зогсоох шалгуурыг <span class="math inline">\(\varepsilon_s=1\%\)</span> гэж ав. Үр дүнгээ шалга.</p>
+<p><strong>5.16</strong> Трапец хэлбэрийн хөндлөн огтлолтой сувгаар <span class="math inline">\(Q=20\)</span> м³/с зарцуулгатай ус урсаж байна. Ийм сувгийн <em>критик гүн</em> <span class="math inline">\(y\)</span> нь дараах тэгшитгэлийг хангана.</p>
+<p><span class="math display">\[
+0=1-\frac{Q^2}{gA_c^3}B
+\]</span></p>
+<p>Энд <span class="math inline">\(g=9.81\)</span> м/с², <span class="math inline">\(A_c\)</span> нь урсгалын хөндлөн огтлолын талбай (м²), <span class="math inline">\(B\)</span> нь усны чөлөөт гадарга дээрх сувгийн өргөн (м). Энэ сувгийн өргөн ба хөндлөн огтлолын талбайг гүн <span class="math inline">\(y\)</span>-ээр илэрхийлбэл</p>
+<p><span class="math display">\[
+B=3+y,\qquad A_c=3y+\frac{y^2}{2}.
+\]</span></p>
+<p>Критик гүнийг <strong>(a)</strong> графикийн, <strong>(b)</strong> таллан хуваах, <strong>(c)</strong> хуурамч байрлалын аргаар ол. <strong>(b)</strong> болон <strong>(c)</strong> хэсэгт <span class="math inline">\(x_l=0.5\)</span>, <span class="math inline">\(x_u=3\)</span> утгуудаас эхэлж, ойролцоо алдаа <span class="math inline">\(1\%\)</span>-аас бага болох эсвэл итерацийн тоо <span class="math inline">\(10\)</span>-аас хэтрэх хүртэл тооцоог үргэлжлүүл. Үр дүнгээ хэлэлц.</p>
+<p><strong>5.17</strong> Та хөгжиж буй оронд нэгэн жижиг тосгоны усыг нөөцлөх бөмбөрцөг хэлбэртэй савны зураг төсөл боловсруулж байна (зураг P5.17). Сав дахь шингэний эзлэхүүнийг дараах томьёогоор тооцож болно.</p>
+<p><span class="math display">\[
+V=\frac{\pi h^2(3R-h)}{3}
+\]</span></p>
+<p>Энд <span class="math inline">\(V\)</span> нь эзлэхүүн (м³), <span class="math inline">\(h\)</span> нь сав дахь усны гүн (м), <span class="math inline">\(R\)</span> нь савны радиус (м).</p>
+<!-- ![](images/fig-p5-17.png) -->
+<p><em>Зураг P5.17. Радиус нь <span class="math inline">\(R\)</span> байх бөмбөрцөг саванд <span class="math inline">\(h\)</span> гүнтэй усны эзлэхүүн <span class="math inline">\(V\)</span>.</em></p>
+<p>Хэрэв <span class="math inline">\(R=4\)</span> м бол саванд <span class="math inline">\(40\)</span> м³ ус нөөцлөхийн тулд усны гүн ямар байх ёстой вэ? Анхны утгуудыг <span class="math inline">\(0\)</span> ба <span class="math inline">\(R\)</span> гэж авч, хуурамч байрлалын аргаар гурван итераци хийж хариуг ол. Итераци бүрийн дараа ойролцоо харьцангуй алдааг тодорхойл.</p>
+<p><strong>5.18</strong> Цэнгэг усан дахь ууссан хүчилтөрөгчийн ханалтын концентрацыг дараах тэгшитгэлээр бодож болно (APHA 1992).</p>
+<p><span class="math display">\[
+\begin{aligned}
+\ln o_{sf}={}&amp;-139.34411
++\frac{1.575701\times10^5}{T_a}
+-\frac{6.642308\times10^7}{T_a^2}\\
+&amp;+\frac{1.243800\times10^{10}}{T_a^3}
+-\frac{8.621949\times10^{11}}{T_a^4}
+\end{aligned}
+\]</span></p>
+<p>Энд <span class="math inline">\(o_{sf}\)</span> нь <span class="math inline">\(1\)</span> атм даралттай үед цэнгэг усанд ууссан хүчилтөрөгчийн ханалтын концентрац (мг/л), <span class="math inline">\(T_a\)</span> нь абсолют температур (К). <span class="math inline">\(T_a=T+273.15\)</span> бөгөөд <span class="math inline">\(T\)</span> нь Цельсийн хэмээр илэрхийлсэн температур (°C) болохыг санаарай.</p>
+<p>Энэ тэгшитгэлээс үзэхэд температур нэмэгдэхэд ханалтын концентрац буурна. Сэрүүн бүсийн байгалийн усанд уг тэгшитгэлийг хэрэглэвэл хүчилтөрөгчийн концентрац <span class="math inline">\(0\)</span> °C-д <span class="math inline">\(14.621\)</span> мг/л, <span class="math inline">\(40\)</span> °C-д <span class="math inline">\(6.413\)</span> мг/л байна. Хүчилтөрөгчийн концентрац өгөгдсөн үед энэ томьёо болон таллан хуваах аргыг ашиглан температурыг Цельсийн хэмээр олж болно.</p>
+<ul>
+<li><strong>(a)</strong> Анхны утгуудыг <span class="math inline">\(0\)</span> ба <span class="math inline">\(40\)</span> °C гэж авбал температурыг <span class="math inline">\(0.05\)</span> °C-ийн абсолют алдаатай тодорхойлоход завсрыг хэдэн удаа таллан хуваах шаардлагатай вэ?</li>
+<li><strong>(b)</strong> Хүчилтөрөгчийн өгсөн концентрацаас хамааруулан <span class="math inline">\(T\)</span>-г таллан хуваах аргаар олох программ зохио. Зөвшөөрөх абсолют алдааг <strong>(a)</strong> хэсгийн адил урьдчилан тогтоо. Анхны утгуудыг <span class="math inline">\(0\)</span> ба <span class="math inline">\(40\)</span> °C, абсолют алдааг <span class="math inline">\(0.05\)</span> °C гэж авч, <span class="math inline">\(o_{sf}=8\)</span>, <span class="math inline">\(10\)</span>, <span class="math inline">\(13\)</span> мг/л байх гурван тохиолдолд программаа турш. Үр дүнгээ шалга.</li>
+</ul>
+<p><strong>5.19</strong> Архимедийн хуулиар биед үйлчлэх хөвүүлэх хүч нь тухайн биеийн шингэнд живсэн хэсгийн түрж гаргасан шингэний жинтэй тэнцүү. Зураг P5.19-д үзүүлсэн бөмбөрцгийн уснаас ил гарсан хэсгийн өндөр <span class="math inline">\(h\)</span>-ийг таллан хуваах аргаар ол. Тооцоонд бөмбөрцгийн радиус <span class="math inline">\(r=1.25\)</span> м, бөмбөрцгийн нягт <span class="math inline">\(\rho_s=250\)</span> кг/м³, усны нягт <span class="math inline">\(\rho_w=1000\)</span> кг/м³ гэж ав. Бөмбөрцгийн уснаас ил гарсан хэсгийн эзлэхүүнийг дараах томьёогоор бодож болно.</p>
+<p><span class="math display">\[
+V=\frac{\pi h^2}{3}(3r-h)
+\]</span></p>
+<!-- ![](images/fig-p5-19.png) -->
+<p><em>Зураг P5.19. Усанд хөвж буй <span class="math inline">\(r\)</span> радиустай бөмбөрцгийн уснаас ил гарсан хэсгийн өндөр <span class="math inline">\(h\)</span>.</em></p>
+<p><strong>5.20</strong> 5.19-р бодлогын тооцоог зураг P5.20-д үзүүлсэн тайрсан конусын хувьд давтаж, уснаас ил гарсан хэсгийн өндөр <span class="math inline">\(h_1\)</span>-ийг ол. Дээд суурийн радиус <span class="math inline">\(r_1=0.4\)</span> м, доод суурийн радиус <span class="math inline">\(r_2=1\)</span> м, нийт өндөр <span class="math inline">\(h=1\)</span> м, тайрсан конусын нягт <span class="math inline">\(\rho_f=250\)</span> кг/м³, усны нягт <span class="math inline">\(\rho_w=1000\)</span> кг/м³ гэж ав. Тайрсан конусын эзлэхүүнийг дараах томьёогоор олно.</p>
+<p><span class="math display">\[
+V=\frac{\pi h}{3}\left(r_1^2+r_2^2+r_1r_2\right)
+\]</span></p>
+<!-- ![](images/fig-p5-20.png) -->
+<p><em>Зураг P5.20. Усанд хөвж буй тайрсан конусын нийт өндөр <span class="math inline">\(h\)</span>, ил гарсан хэсгийн өндөр <span class="math inline">\(h_1\)</span> ба сууриудын радиус <span class="math inline">\(r_1\)</span>, <span class="math inline">\(r_2\)</span>.</em></p>
+<p><span id="prob-5-21"><strong>5.21</strong></span> <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> дээрх алгоритмыг ашиглан завсрыг таллан хуваах аргын бүрэн ажиллагаатай, хэрэглэхэд хялбар дэд программ зохио. Дараах зүйлсийг тусгаарай.</p>
+<ul>
+<li><strong>(a)</strong> Дэд программын хэсэг бүр ямар үүрэгтэйг тайлбарласан мөрүүд оруул.</li>
+<li><strong>(b)</strong> Оролт, гаралтын өгөгдөл бүрийг нэрлэж тэмдэглэ.</li>
+<li><strong>(c)</strong> Язгуурын ойролцоо утгыг анхны функцэд орлуулж, гарсан утга тэгт ойрхон эсэхийг шалгах үйлдэл нэм.</li>
+<li><strong>(d)</strong> <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> болон <a href="#exm-5-4" class="quarto-xref">Жишээ&nbsp;<span>5.4</span></a> дэх тооцоог давтан хийж, дэд программаа турш.</li>
+</ul>
+<p><strong>5.22</strong> <a href="#fig-5-11" class="quarto-xref">Зураг&nbsp;<span>5.11</span></a> дээрх псевдокодод үндэслэн функцийн утгыг аль болох цөөн удаа боддог таллан хуваах дэд программ зохио. Нийт итерацийн тооноос хамааруулан функцийн утгыг хэдэн удаа (<span class="math inline">\(n\)</span>) бодохыг тодорхойл. <a href="#exm-5-6" class="quarto-xref">Жишээ&nbsp;<span>5.6</span></a> дахь тооцоог давтан хийж, программаа турш.</p>
+<p><strong>5.23</strong> Хуурамч байрлалын аргаар язгуур олох, хэрэглэхэд хялбар программ зохио. Программын бүтэц нь <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> дээрх таллан хуваах алгоритмтай төстэй байвал зохино. <a href="#exm-5-5" class="quarto-xref">Жишээ&nbsp;<span>5.5</span></a> дахь тооцоог давтан хийж, программаа турш.</p>
+<p><strong>5.24</strong> <a href="#fig-5-11" class="quarto-xref">Зураг&nbsp;<span>5.11</span></a> дээрхтэй адил зарчмаар функцийн утгыг аль болох цөөн удаа боддог хуурамч байрлалын аргын дэд программ зохио. Нийт итерацийн тооноос хамааруулан функцийн утгыг хэдэн удаа (<span class="math inline">\(n\)</span>) бодохыг тодорхойл. <a href="#exm-5-6" class="quarto-xref">Жишээ&nbsp;<span>5.6</span></a> дахь тооцоог давтан хийж, программаа турш.</p>
+<p><strong>5.25</strong> <a href="#fig-5-15" class="quarto-xref">Зураг&nbsp;<span>5.15</span></a> дээр үндэслэн хуурамч байрлалын сайжруулсан аргыг хэрэгжүүлэх, ашиглахад хялбар дэд программ зохио. <a href="#exm-5-6" class="quarto-xref">Жишээ&nbsp;<span>5.6</span></a> дахь функцийн язгуурыг олж, программаа турш. Үнэн харьцангуй алдаа <span class="math inline">\(0.01\%\)</span>-аас бага болтол программыг хэд хэдэн удаа ажиллуул. Үнэн болон ойролцоо харьцангуй алдааг хувиар илэрхийлж, итерацийн тооноос хамааруулан хагас логарифмын масштабтай цаасан дээр график байгуул. Үр дүнгээ тайлбарла.</p>
+<p><strong>5.26</strong> <a href="#fig-5-10" class="quarto-xref">Зураг&nbsp;<span>5.10</span></a> дээрхтэй төстэй байдлаар завсрыг таллан хуваах функц зохио. Энэ удаад итерацийн тооны дээд хязгаар болон <a href="#eq-5-2" class="quarto-xref"><span>5.2</span></a> томьёог хэрэглэхийн оронд <a href="#eq-5-5" class="quarto-xref"><span>5.5</span></a> томьёог зогсоох шалгуур болгон ашигла. <a href="#eq-5-5" class="quarto-xref"><span>5.5</span></a> томьёогоор гарсан утгыг дээш нь бүхэл тоонд тоймлохоо мартуузай. <span class="math inline">\(E_{a,d}=0.0001\)</span> гэж авч, <a href="#exm-5-3" class="quarto-xref">Жишээ&nbsp;<span>5.3</span></a> дахь бодлогыг бодож функцээ турш.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эхэд <span class="math inline">\(\varepsilon_a\)</span> нь <span class="math inline">\(\varepsilon_t\)</span>-ээс үргэлж их гэж дүгнэсэн. Дээрх баталгаа нь абсолют алдаанд шууд хамаарна. Харьцангуй алдааны хувьд хоёр алдааг ижил утгад харьцуулсан үед энэ хязгаар хүчинтэй. Харин <span class="math inline">\(\varepsilon_t\)</span>-ийг үнэн утгад, <span class="math inline">\(\varepsilon_a\)</span>-г ойролцоо утгад хувааж тооцвол уг тэнцэтгэл биш заавал биелэхгүй.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 137-р хуудсанд эхний итерацийн хариуг <span class="math inline">\(14.309\)</span>, 138-р хуудсанд дараагийн дээд хязгаарыг <span class="math inline">\(14.9113\)</span> гэж хэвлэжээ. Томьёонд анхны өгөгдлийг орлуулахад <span class="math inline">\(14.930869\ldots\)</span> гардаг бөгөөд хоёрдугаар итерацийн тооцоонд мөн <span class="math inline">\(14.9309\)</span>-ийг хэрэглэсэн байна. Иймээс хоёр мөрөнд энэ утгыг авлаа.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./e1.html" class="pagination-link" aria-label="I хэсэг: Төгсгөлийн үг">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">I хэсэг: Төгсгөлийн үг</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./6.html" class="pagination-link" aria-label="Нээлттэй аргууд">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
