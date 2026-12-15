@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>30&nbsp; Төгсгөлөг ялгавар: параболик тэгшитгэл – Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./31.html" rel="next">
+<link href="./29.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p8.html"><strong>VIII хэсэг: Тухайн уламжлалт дифференциал тэгшитгэл</strong></a></li><li class="breadcrumb-item"><a href="./30.html"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Төгсгөлөг ялгавар: параболик тэгшитгэл</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">**I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: **I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">**II хэсэг: Тэгшитгэлийн язгуурууд**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: **II хэсэг: Тэгшитгэлийн язгуурууд**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">**III хэсэг: Шугаман алгебрын тэгшитгэлүүд**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: **III хэсэг: Шугаман алгебрын тэгшитгэлүүд**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Тусгай матрицууд ба Гаусс–Зейделийн арга</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: шугаман алгебрын тэгшитгэлүүд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">**IV хэсэг: Оновчлол**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section: **IV хэсэг: Оновчлол**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: оновчлол</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">**V хэсэг: Муруй тохируулга**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section: **V хэсэг: Муруй тохируулга**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Фурьегийн ойролцоолол</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: муруй тохируулга</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">**VI хэсэг: Тоон дифференциал ба интеграл**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: **VI хэсэг: Тоон дифференциал ба интеграл**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тоон интегралчлал ба дифференциалчлал</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VI хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">**VII хэсэг: Жирийн дифференциал тэгшитгэл**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="true" aria-label="Toggle section: **VII хэсэг: Жирийн дифференциал тэгшитгэл**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./25.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Рунге–Куттагийн аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./26.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Хатуулаг ба олон алхамт аргууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./27.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Хилийн утгын ба хувийн утгын бодлогууд</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./28.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: Жирийн дифференциал тэгшитгэл</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VII хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./p8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">**VIII хэсэг: Тухайн уламжлалт дифференциал тэгшитгэл**</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="true" aria-label="Toggle section: **VIII хэсэг: Тухайн уламжлалт дифференциал тэгшитгэл**">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./29.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Төгсгөлөг ялгавар: эллипс хэлбэрийн тэгшитгэл</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./30.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Төгсгөлөг ялгавар: параболик тэгшитгэл</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./31.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">Төгсгөлөг элементийн арга</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./32.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: Тухайн уламжлалт дифференциал тэгшитгэл</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VIII хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app-a.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Фурьегийн цуваа</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app-b.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">MATLAB-тай танилцах нь</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./app-c.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Mathcad-тай танилцах нь</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./biblio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Ном зүй</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./subject-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Нэр томьёоны индекс</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-30-1" id="toc-sec-30-1" class="nav-link active" data-scroll-target="#sec-30-1"><span class="header-section-number">30.1</span> Дулаан дамжуулалтын тэгшитгэл</a></li>
+  <li><a href="#sec-30-2" id="toc-sec-30-2" class="nav-link" data-scroll-target="#sec-30-2"><span class="header-section-number">30.2</span> Ил аргууд</a>
+  <ul class="collapse">
+  <li><a href="#sec-30-2-1" id="toc-sec-30-2-1" class="nav-link" data-scroll-target="#sec-30-2-1"><span class="header-section-number">30.2.1</span> Нийлэлт ба тогтвортой байдал</a></li>
+  <li><a href="#sec-30-2-2" id="toc-sec-30-2-2" class="nav-link" data-scroll-target="#sec-30-2-2"><span class="header-section-number">30.2.2</span> Уламжлалт хилийн нөхцөл</a></li>
+  <li><a href="#sec-30-2-3" id="toc-sec-30-2-3" class="nav-link" data-scroll-target="#sec-30-2-3"><span class="header-section-number">30.2.3</span> Өндөр эрэмбийн хугацааны ойролцоолол</a></li>
+  </ul></li>
+  <li><a href="#sec-30-3" id="toc-sec-30-3" class="nav-link" data-scroll-target="#sec-30-3"><span class="header-section-number">30.3</span> Энгийн далд арга</a></li>
+  <li><a href="#sec-30-4" id="toc-sec-30-4" class="nav-link" data-scroll-target="#sec-30-4"><span class="header-section-number">30.4</span> Кранк–Николсоны арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-30-4-1" id="toc-sec-30-4-1" class="nav-link" data-scroll-target="#sec-30-4-1"><span class="header-section-number">30.4.1</span> Нэг хэмжээст аргуудын харьцуулалт</a></li>
+  </ul></li>
+  <li><a href="#sec-30-5" id="toc-sec-30-5" class="nav-link" data-scroll-target="#sec-30-5"><span class="header-section-number">30.5</span> Орон зайн хоёр хэмжээст параболик тэгшитгэл</a>
+  <ul class="collapse">
+  <li><a href="#sec-30-5-1" id="toc-sec-30-5-1" class="nav-link" data-scroll-target="#sec-30-5-1"><span class="header-section-number">30.5.1</span> Стандарт ил ба далд схемүүд</a></li>
+  <li><a href="#sec-30-5-2" id="toc-sec-30-5-2" class="nav-link" data-scroll-target="#sec-30-5-2"><span class="header-section-number">30.5.2</span> ADI схем</a></li>
+  </ul></li>
+  <li><a href="#sec-30-problems" id="toc-sec-30-problems" class="nav-link" data-scroll-target="#sec-30-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p8.html"><strong>VIII хэсэг: Тухайн уламжлалт дифференциал тэгшитгэл</strong></a></li><li class="breadcrumb-item"><a href="./30.html"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Төгсгөлөг ялгавар: параболик тэгшитгэл</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch30" class="quarto-section-identifier"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Төгсгөлөг ялгавар: параболик тэгшитгэл</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>29-р бүлэгт тогтвортой төлөвийн ХДТ-ийг авч үзсэн. Одоо бид цаг хугацаанаас хамаарах бодлогыг тодорхойлоход хэрэглэдэг параболик тэгшитгэл рүү шилжинэ. Энэ бүлгийн сүүлийн хэсэгт халсан хавтангийн хувьд үүнийг орон зайн хоёр хэмжээст тохиолдолд хэрхэн хийхийг харуулна. Үүнээс өмнө эхлээд илүү энгийн нэг хэмжээст тохиолдолд хэрхэн хандахыг үзүүлнэ.</p>
+<section id="sec-30-1" class="level2" data-number="30.1">
+<h2 data-number="30.1" class="anchored" data-anchor-id="sec-30-1"><span class="header-section-number">30.1</span> Дулаан дамжуулалтын тэгшитгэл</h2>
+<p>Лапласын тэгшитгэл <a href="29.html#eq-29-6" class="quarto-xref">(&nbsp;<span>29.6</span></a>-ийн гарган авалттай төстэй байдлаар дулааны хадгалалтыг ашиглан <a href="#fig-30-1" class="quarto-xref">Зураг&nbsp;<span>30.1</span></a><span></span>-д үзүүлсэн урт, нимгэн тусгаарлагдсан савааны дифференциал элементийн дулааны балансыг гаргаж болно. Гэвч тогтвортой төлөвийг авч үзэхийн оронд одоогийн баланс нь нэгж хугацаа <span class="math inline">\(\Delta t\)</span>-ийн дотор элемент дотор хуримтлагдах дулааны хэмжээг мөн тооцно. Иймд баланс нь <em>орц − гарц = хуримтлал</em> хэлбэртэй байна, өөрөөр хэлбэл:</p>
+<p><span class="math display">\[
+q(x)\Delta y\,\Delta z\,\Delta t - q(x + \Delta x)\Delta y\,\Delta z\,\Delta t = \Delta x\,\Delta y\,\Delta z\,\rho C\,\Delta T
+\]</span></p>
+<p>Элементийн эзлэхүүн (<span class="math inline">\(= \Delta x\,\Delta y\,\Delta z\)</span>) ба <span class="math inline">\(\Delta t\)</span>-д хуваавал:</p>
+<p><span class="math display">\[
+\frac{q(x) - q(x + \Delta x)}{\Delta x} = \rho C\frac{\Delta T}{\Delta t}
+\]</span></p>
+<p>Хязгаарт шилжүүлбэл:</p>
+<p><span class="math display">\[
+-\frac{\partial q}{\partial x} = \rho C\frac{\partial T}{\partial t}
+\]</span></p>
+<div id="fig-30-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.1: Үзүүрээс бусад бүх цэгээрээ тусгаарлагдсан нимгэн саваа (нэг үзүүр нь халуун, нөгөө нь хүйтэн).
+</figcaption>
+</figure>
+</div>
+<p>Фурьегийн дулаан дамжуулалтын хуулийг <a href="29.html#eq-29-4" class="quarto-xref">(&nbsp;<span>29.4</span></a> орлуулбал:</p>
+<p><span id="eq-30-1"><span class="math display">\[
+k\frac{\partial^2 T}{\partial x^2} = \frac{\partial T}{\partial t}
+\tag{30.1}\]</span></span></p>
+<p>болох бөгөөд энэ нь <em>дулаан дамжуулалтын тэгшитгэл</em> юм.</p>
+<p>Эллипс хэлбэрийн ХДТ-ийн адил параболик тэгшитгэлийг ч тухайн уламжлалуудыг төгсгөлөг ялгаваран хуваалтаар орлуулж болно. Гэвч эллипс хэлбэрийн ХДТ-ээс ялгаатай нь одоо орон зайн мөн адил цаг хугацааны өөрчлөлтийг тооцох ёстой. Эллипс хэлбэрийн тэгшитгэл холбогдох бүх хэмжээсдээ хязгаарлагдсан байсан бол параболик ХДТ нь хугацааны хувьд нээлттэй (<a href="#fig-30-2" class="quarto-xref">Зураг&nbsp;<span>30.2</span></a>). Цаг хугацаанаас хамаарах шинж чанараасаа болж эдгээр тэгшитгэлийн шийд нь хэд хэдэн шинэ асуудал, ялангуяа тогтвортой байдлын асуудлыг дагуулна. Үүнийг болон параболик ХДТ-ийн бусад талыг шийдийн хоёр үндсэн арга болох ил ба далд схемүүдийг танилцуулахдаа дараагийн хэсгүүдэд судална.</p>
+<div id="fig-30-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.2: Дулаан дамжуулалтын тэгшитгэл зэрэг хоёр бие даасан хувьсагчтай параболик ХДТ-ийн төгсгөлөг ялгаврын шийдэд хэрэглэх тор. <a href="29.html#fig-29-3" class="quarto-xref">Зураг&nbsp;<span>29.3</span></a><span></span>-ээс ялгаатай нь энэ тор хугацааны хэмжээсд нээлттэй байгааг анхаар. Зангилаанууд <span class="math inline">\((0, 0)\)</span>-оос <span class="math inline">\((m + 1, 0)\)</span> хүртэл (<span class="math inline">\(x\)</span> тэнхлэг), <span class="math inline">\(t\)</span> тэнхлэгийн дагуу; <span class="math inline">\((i, l)\)</span> зангилааны хөрш <span class="math inline">\((i - 1, l)\)</span>, <span class="math inline">\((i + 1, l)\)</span>, <span class="math inline">\((i, l - 1)\)</span>, <span class="math inline">\((i, l + 1)\)</span>.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-30-2" class="level2" data-number="30.2">
+<h2 data-number="30.2" class="anchored" data-anchor-id="sec-30-2"><span class="header-section-number">30.2</span> Ил аргууд</h2>
+<p>Дулаан дамжуулалтын тэгшитгэл нь орон зайн хоёрдугаар эрэмбийн уламжлал болон хугацааны эхний эрэмбийн уламжлалын ойролцоолол шаарддаг. Эхнийхийг Лапласын тэгшитгэлтэй адил төвийн төгсгөлөг ялгаваран хуваалтаар илэрхийлнэ:</p>
+<p><span id="eq-30-2"><span class="math display">\[
+\frac{\partial^2 T}{\partial x^2} = \frac{T_{i+1}^l - 2T_i^l + T_{i-1}^l}{\Delta x^2}
+\tag{30.2}\]</span></span></p>
+<p>энэ нь <span class="math inline">\(O[(\Delta x)^2]\)</span> алдаатай (23.3-р зургийг санана уу). Хугацааг заах дээд индексийн тэмдэглэгээ бага зэрэг өөрчлөгдсөнийг анхаар. Энэ нь аргыг орон зайн хоёр хэмжээст болгон өргөтгөхөд хоёр дахь орон зайн хэмжээсийг заахад доод индексийг ашиглах боломжтой болгохын тулд хийгдсэн.</p>
+<p>Хугацааны уламжлалыг ойролцоолоход урагш төгсгөлөг ялгаваран хуваалтыг ашиглана:</p>
+<p><span id="eq-30-3"><span class="math display">\[
+\frac{\partial T}{\partial t} = \frac{T_i^{l+1} - T_i^l}{\Delta t}
+\tag{30.3}\]</span></span></p>
+<p>энэ нь <span class="math inline">\(O(\Delta t)\)</span> алдаатай (23.1-р зургийг санана уу).</p>
+<ol class="example" type="1">
+<li>ба (<a href="#eq-30-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.3</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-д орлуулбал:</li>
+</ol>
+<p><span id="eq-30-4"><span class="math display">\[
+k\frac{T_{i+1}^l - 2T_i^l + T_{i-1}^l}{(\Delta x)^2} = \frac{T_i^{l+1} - T_i^l}{\Delta t}
+\tag{30.4}\]</span></span></p>
+<p>гарах бөгөөд үүнийг дараах байдлаар бодож болно:</p>
+<p><span id="eq-30-5"><span class="math display">\[
+T_i^{l+1} = T_i^l + \lambda\left(T_{i+1}^l - 2T_i^l + T_{i-1}^l\right)
+\tag{30.5}\]</span></span></p>
+<p>энд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span>.</p>
+<p>Энэ тэгшитгэлийг савааны бүх дотоод зангилаанд бичиж болно. Тэгшитгэл нь зангилаа болон түүний хөршүүдийн одоогийн утгад үндэслэн ирээдүйн хугацааны зангилаа бүрийн утгыг тооцоолох ил арга өгдөг. Энэ арга нь үнэндээ ЖДТ-ийн системийг бодох Эйлерийн аргын илрэл гэдгийг анхаар. Өөрөөр хэлбэл анхны хугацаанд температурын байрлалаас хамаарах тархалтыг мэдэж байвал (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>)-ын үндсэн дээр ирээдүйн хугацааны тархалтыг тооцоолж болно.</p>
+<p><a href="#fig-30-3" class="quarto-xref">Зураг&nbsp;<span>30.3</span></a><span></span>-д ил аргын тооцооллын молекулыг үзүүлэв. Энэ нь орон зайн болон хугацааны ойролцоололд оролцох зангилаануудыг харуулна. Энэ молекулыг энэ бүлгийн бусадтай харьцуулж аргуудын ялгааг тодруулж болно.</p>
+<div id="fig-30-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.3: Ил хэлбэрийн тооцооллын молекул. Зангилаанууд: хугацааны түвшин <span class="math inline">\(t_l\)</span>-д <span class="math inline">\(x_{i-1}\)</span>, <span class="math inline">\(x_i\)</span>, <span class="math inline">\(x_{i+1}\)</span> ба <span class="math inline">\(t_{l+1}\)</span>-д <span class="math inline">\(x_i\)</span>. Тэмдэглэгээ: хугацааны ялгаварт оролцох торны цэг; орон зайн ялгаварт оролцох торны цэг.
+</figcaption>
+</figure>
+</div>
+<div id="exm-30-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 30.1 (Нэг хэмжээст дулаан дамжуулалтын тэгшитгэлийн ил шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> 10 см урт, урт нимгэн савааны температурын тархалтыг ил аргаар тодорхойл. Утгууд: <span class="math inline">\(k' = 0.49\)</span> кал/(с·см·°C), <span class="math inline">\(\Delta x = 2\)</span> см, <span class="math inline">\(\Delta t = 0.1\)</span> с. <span class="math inline">\(t = 0\)</span> үед савааны температур тэг бөгөөд хилийн нөхцөл бүх хугацаанд <span class="math inline">\(T(0) = 100\)</span> °C ба <span class="math inline">\(T(10) = 50\)</span> °C-д тогтмол. Саваа нь хөнгөн цагаан бөгөөд <span class="math inline">\(C = 0.2174\)</span> кал/(г·°C), <span class="math inline">\(\rho = 2.7\)</span> г/см³ гэдгийг анхаар. Иймд <span class="math inline">\(k = 0.49/(2.7 \times 0.2174) = 0.835\)</span> см²/с, <span class="math inline">\(\lambda = 0.835(0.1)/(2)^2 = 0.020875\)</span>.</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>)-ыг хэрэглэвэл <span class="math inline">\(x = 2\)</span> см дахь зангилааны <span class="math inline">\(t = 0.1\)</span> с үеийн утга:</p>
+<p><span class="math display">\[
+T_1^1 = 0 + 0.020875\left[0 - 2(0) + 100\right] = 2.0875
+\]</span></p>
+<p>Бусад дотоод цэг <span class="math inline">\(x = 4\)</span>, 6, 8 см-д үр дүн нь:</p>
+<p><span class="math display">\[
+T_2^1 = 0 + 0.020875\left[0 - 2(0) + 0\right] = 0
+\]</span></p>
+<p><span class="math display">\[
+T_3^1 = 0 + 0.020875\left[0 - 2(0) + 0\right] = 0
+\]</span></p>
+<p><span class="math display">\[
+T_4^1 = 0 + 0.020875\left[50 - 2(0) + 0\right] = 1.0438
+\]</span></p>
+<p><span class="math inline">\(t = 0.2\)</span> с үед дөрвөн дотоод зангилааны утгыг дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+T_1^2 = 2.0875 + 0.020875\left[0 - 2(2.0875) + 100\right] = 4.0878
+\]</span></p>
+<p><span class="math display">\[
+T_2^2 = 0 + 0.020875\left[0 - 2(0) + 2.0875\right] = 0.043577
+\]</span></p>
+<p><span class="math display">\[
+T_3^2 = 0 + 0.020875\left[1.0438 - 2(0) + 0\right] = 0.021788
+\]</span></p>
+<p><span class="math display">\[
+T_4^2 = 1.0438 + 0.020875\left[50 - 2(1.0438) + 0\right] = 2.0439
+\]</span></p>
+<p>Тооцоог үргэлжлүүлж, үр дүнг 3 с-ийн завсартай <a href="#fig-30-4" class="quarto-xref">Зураг&nbsp;<span>30.4</span></a><span></span>-д үзүүлэв. Хугацааны явцад температур ерөнхийдөө өсч байгаа нь тооцоо хилээс савааны дотогш дулаан дамжих байдлыг зөв илэрхийлж байгааг заана.</p>
+<div id="fig-30-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-4.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.4: 30.2-т тайлбарласан ил аргаар тооцоолсон урт, нимгэн савааны температурын тархалт (<span class="math inline">\(T\)</span> ба <span class="math inline">\(x\)</span>; <span class="math inline">\(x\)</span> нь 0–10, <span class="math inline">\(T\)</span> нь 0–100; <span class="math inline">\(k = 0.835\)</span>, <span class="math inline">\(\Delta t = 0.1\)</span>, <span class="math inline">\(\Delta x = 2\)</span>; <span class="math inline">\(t = 3, 6, 9, 12\)</span> с-ийн муруйнууд).
+</figcaption>
+</figure>
+</div>
+</div>
+<section id="sec-30-2-1" class="level3" data-number="30.2.1">
+<h3 data-number="30.2.1" class="anchored" data-anchor-id="sec-30-2-1"><span class="header-section-number">30.2.1</span> Нийлэлт ба тогтвортой байдал</h3>
+<p><em>Нийлэлт</em> гэдэг нь <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span> тэг рүү ойртох үед төгсгөлөг ялгаврын аргын үр дүн жинхэнэ шийдэд ойртохыг хэлнэ. <em>Тогтвортой байдал</em> гэдэг нь тооцооллын аль ч үе шатны алдаа томорч нэмэгдэхгүй, харин тооцоо үргэлжлэх тусам сулрахыг хэлнэ. Ил арга нь <span class="math inline">\(\lambda \le 1/2\)</span>, өөрөөр хэлбэл:</p>
+<p><span id="eq-30-6"><span class="math display">\[
+\Delta t \le \frac{1}{2}\frac{\Delta x^2}{k}
+\tag{30.6}\]</span></span></p>
+<p>үед нийлдэг ба тогтвортой болохыг батлаж болно <span class="citation" data-cites="carnahan1969">(<a href="biblio.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>. Нэмж хэлэхэд <span class="math inline">\(\lambda \le 1/2\)</span> гэж тогтоосон ч алдаа өсөхгүй боловч хэлбэлзэж болох шийд гарч болохыг анхаар. <span class="math inline">\(\lambda \le 1/4\)</span> гэж тогтоовол шийд хэлбэлзэхгүй байх нь баталгаатай. Мөн <span class="math inline">\(\lambda = 1/6\)</span> үед таслалтын алдаа хамгийн бага болох хандлагатай нь мэдэгдэж байна <span class="citation" data-cites="carnahan1969">(<a href="biblio.html#ref-carnahan1969" role="doc-biblioref">Carnahan et al. 1969</a>)</span>.</p>
+<p><a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span> нь (<a href="#eq-30-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.6</span></a>)-ийг зөрчсөнөөс үүссэн тогтворгүй байдлын жишээ юм. Энэ график Жишээ 30.1-тэй ижил тохиолдлын хувьд, харин <span class="math inline">\(\lambda = 0.735\)</span> үеийн бөгөөд энэ нь 0.5-аас нэлээд их. <a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span>-д харуулснаар шийд улам өсөх хэлбэлзэлтэй болно. Тооцоо үргэлжлэх тусам энэ байдал улам дордоно.</p>
+<div id="fig-30-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-5.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.5: Тогтворгүй байдлын дүрслэл. Жишээ 30.1-ийн шийд, гэхдээ <span class="math inline">\(\lambda = 0.735\)</span> үед. <span class="math inline">\(t = 6, 12, 18, 24, 30\)</span> үеийн температурын тархалт (<span class="math inline">\(T\)</span> ба <span class="math inline">\(x\)</span>; <span class="math inline">\(x\)</span> нь 0–8, <span class="math inline">\(T\)</span> нь 0–100 хуваарьтай).
+</figcaption>
+</figure>
+</div>
+<p>(<a href="#eq-30-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.6</span></a>)-ыг хангах нь <a href="#fig-30-5" class="quarto-xref">Зураг&nbsp;<span>30.5</span></a><span></span>-д илэрсэн төрлийн тогтворгүй байдлыг арилгах боловч ил аргад хүчтэй хязгаарлалт тавьдаг. Жишээлбэл, орон зайн хоёрдугаар эрэмбийн уламжлалын ойролцоллыг сайжруулахын тулд <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгасан гэж үзье. (<a href="#eq-30-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.6</span></a>)-ийн дагуу нийлэлт ба тогтвортой байдлыг хадгалахын тулд хугацааны алхмыг дөрөв дахин багасгах ёстой. Иймд харьцуулж болохуйц тооцоо хийхийн тулд хугацааны алхмын тоог 4 дахин нэмэгдүүлэх хэрэгтэй. Үүнээс гадна <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгах нь тэгшитгэл бичих ёстой зангилааны нийт тоог хоёр дахин нэмэгдүүлдэг тул хугацааны алхам бүрийн тооцоо хоёр дахин удаан болно. Иймд нэг хэмжээст тохиолдолд <span class="math inline">\(\Delta x\)</span>-ийг хоёр дахин багасгах нь тооцооллын тоог найм дахин нэмэгдүүлнэ. Иймд хүлээн зөвшөөрөгдөх нарийвчлалд хүрэхэд тооцооллын ачаалал их болж болно. Удахгүй тайлбарлах ёсоор ийм хатуу хязгаарлалтгүй бусад аргууд байдаг.</p>
+</section>
+<section id="sec-30-2-2" class="level3" data-number="30.2.2">
+<h3 data-number="30.2.2" class="anchored" data-anchor-id="sec-30-2-2"><span class="header-section-number">30.2.2</span> Уламжлалт хилийн нөхцөл</h3>
+<p>Эллипс хэлбэрийн ХДТ-ийн адил (29.3.1-ийг санана уу) уламжлалт хилийн нөхцөлийг параболик тэгшитгэлд хялбархан оруулж болно. Нэг хэмжээст савааны хувьд үүнд төгсгөлийн зангилаануудын дулааны балансыг тодорхойлох хоёр тэгшитгэлийг нэмэх шаардлагатай. Жишээлбэл, зүүн үзүүр (<span class="math inline">\(i = 0\)</span>)-ийн зангилааг дараах байдлаар илэрхийлнэ:</p>
+<p><span class="math display">\[
+T_0^{l+1} = T_0^l + \lambda\left(T_1^l - 2T_0^l + T_{-1}^l\right)
+\]</span></p>
+<p>Иймд <span class="math inline">\(i = -1\)</span> дээр төсөөллийн цэг оруулна (<a href="29.html#fig-29-7" class="quarto-xref">Зураг&nbsp;<span>29.7</span></a><span></span>-ийг санана уу). Гэхдээ эллипс хэлбэрийн тохиолдлын адил энэ цэг нь уламжлалт хилийн нөхцөлийг шинжилгээнд оруулах хэрэгсэл болно. Энэ бүлгийн төгсгөлийн 30.2-р бодлого үүнийг дасгал болгон хийлгэнэ.</p>
+</section>
+<section id="sec-30-2-3" class="level3" data-number="30.2.3">
+<h3 data-number="30.2.3" class="anchored" data-anchor-id="sec-30-2-3"><span class="header-section-number">30.2.3</span> Өндөр эрэмбийн хугацааны ойролцоолол</h3>
+<p>ХДТ-ийг ЖДТ-ийн систем хэлбэрээр дахин илэрхийлэх ерөнхий санааг заримдаа <em>шугамын арга</em> (method of lines) гэнэ. Дээрх Эйлерийн хандлагыг сайжруулах нэг арга нь ЖДТ-ийг бодохдоо илүү нарийвчлалтай интегралчлалын схем хэрэглэх явдал нь ойлгомжтой. Жишээлбэл, хугацааны хоёрдугаар эрэмбийн нарийвчлалд хүрэхийн тулд Хойн аргыг хэрэглэж болно. Энэ хандлагын жишээг МакКормакийн арга гэнэ. Үүнийг болон ил аргын бусад сайжруулсан хувилбарыг өөр газарт хэлэлцдэг <span class="citation" data-cites="hoffman1992">(жишээлбэл, <a href="biblio.html#ref-hoffman1992" role="doc-biblioref">Hoffman 1992</a>)</span>.</p>
+</section>
+</section>
+<section id="sec-30-3" class="level2" data-number="30.3">
+<h2 data-number="30.3" class="anchored" data-anchor-id="sec-30-3"><span class="header-section-number">30.3</span> Энгийн далд арга</h2>
+<p>Өмнө дурдсанчлан төгсгөлөг ялгаврын ил томьёолол тогтвортой байдалтай холбоотой асуудалтай. Нэмж хэлэхэд <a href="#fig-30-6" class="quarto-xref">Зураг&nbsp;<span>30.6</span></a><span></span>-д харуулснаар эдгээр нь шийдэд нөлөөтэй мэдээллийг оруулдаггүй. Далд аргууд нь арай төвөгтэй алгоритмын хохиролтойгоор эдгээр хоёр бэрхшээлийг хоёуланг нь даван туулдаг.</p>
+<div id="fig-30-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-6.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.6: Ил төгсгөлөг ялгаврын схемийг хэрэглэх үед бусад зангилаа <span class="math inline">\((i, l)\)</span> зангилааны төгсгөлөг ялгаврын ойролцоололд хэрхэн нөлөөлөхийн дүрслэл. Сүүдэрлэсэн зангилаанууд <span class="math inline">\((i, l)\)</span>-д нөлөөлж байгаа бол үнэн хэрэгтээ <span class="math inline">\((i, l)\)</span>-д нөлөөлдөг сүүдэргүй зангилаанууд шийдээс хасагдсан байна. Анхны нөхцөл (<span class="math inline">\(x\)</span> тэнхлэгийн дагуу) ба хилийн нөхцөл (<span class="math inline">\(t\)</span> тэнхлэгийн дагуу).
+</figcaption>
+</figure>
+</div>
+<p>Ил ба далд ойролцоололын үндсэн ялгааг <a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a><span></span>-д үзүүлэв. Ил аргад бид орон зайн уламжлалыг <span class="math inline">\(l\)</span> хугацааны түвшинд ойролцоолно (<a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a> (a)). Энэ ойролцоллыг ХДТ-д орлуулахад бид нэг үл мэдэгдэх <span class="math inline">\(T_i^{l+1}\)</span>-тэй ялгаврын тэгшитгэл (30.4)-ийг гаргасныг санаарай. Иймд (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>)-д хийсэн шиг энэ үл мэдэгдэхийг “ил” бодож болно.</p>
+<div id="fig-30-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-7.png) -->
+<ol type="a">
+<li>Ил ба (b) далд аргуудын үндсэн ялгааг харуулсан тооцооллын молекулууд. Тэмдэглэгээ: хугацааны ялгаварт оролцох торны цэг; орон зайн ялгаварт оролцох торны цэг. (a)-д орон зайн ялгаврын цэгүүд <span class="math inline">\(l\)</span> түвшинд (<span class="math inline">\(i - 1\)</span>, <span class="math inline">\(i\)</span>, <span class="math inline">\(i + 1\)</span>), (b)-д <span class="math inline">\(l + 1\)</span> түвшинд.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-30-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.7
+</figcaption>
+</figure>
+</div>
+<p>Далд аргад орон зайн уламжлалыг дараагийн <span class="math inline">\(l + 1\)</span> хугацааны түвшинд ойролцоолно. Жишээлбэл, хоёрдугаар эрэмбийн уламжлалыг дараах байдлаар ойролцоолно (<a href="#fig-30-7" class="quarto-xref">Зураг&nbsp;<span>30.7</span></a> (b)):</p>
+<p><span id="eq-30-7"><span class="math display">\[
+\frac{\partial^2 T}{\partial x^2} \cong \frac{T_{i+1}^{l+1} - 2T_i^{l+1} + T_{i-1}^{l+1}}{(\Delta x)^2}
+\tag{30.7}\]</span></span></p>
+<p>энэ нь хоёрдугаар эрэмбийн нарийвчлалтай. Энэ хамаарлыг анхны ХДТ-д орлуулахад гарсан ялгаврын тэгшитгэл хэд хэдэн үл мэдэгдэх агуулна. Иймд (<a href="#eq-30-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.4</span></a>)-өөс (<a href="#eq-30-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.5</span></a>) рүү шилжихэд хийсэн шиг энгийн алгебрийн зохион байгуулалтаар ил бодох боломжгүй. Үүний оронд тэгшитгэлийн бүх системийг нэгэн зэрэг бодох ёстой. Хилийн нөхцөлтэй хамт далд томьёолол нь ижил тооны үл мэдэгдэхтэй шугаман алгебрийн тэгшитгэлийн систем үүсгэдэг тул энэ нь боломжтой. Иймд арга нь хугацааны цэг бүр дээр зэрэгцээ тэгшитгэлийн системийг бодоход хүрнэ.</p>
+<p>Үүнийг хэрхэн хийхийг харуулахын тулд (<a href="#eq-30-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.3</span></a>) ба (<a href="#eq-30-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.7</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-д орлуулбал:</p>
+<p><span class="math display">\[
+k\frac{T_{i+1}^{l+1} - 2T_i^{l+1} + T_{i-1}^{l+1}}{(\Delta x)^2} = \frac{T_i^{l+1} - T_i^l}{\Delta t}
+\]</span></p>
+<p>гарах бөгөөд үүнийг дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-30-8"><span class="math display">\[
+-\lambda T_{i-1}^{l+1} + (1 + 2\lambda)T_i^{l+1} - \lambda T_{i+1}^{l+1} = T_i^l
+\tag{30.8}\]</span></span></p>
+<p>энд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span>. Энэ тэгшитгэл нь хилийн нөхцөлийг тусгахаар өөрчлөх шаардлагатай эхний ба сүүлийн дотоод зангилаанаас бусад бүх зангилаанд хамаарна. Савааны үзүүрийн температурын түвшин өгөгдсөн тохиолдолд савааны зүүн үзүүр (<span class="math inline">\(i = 0\)</span>)-ийн хилийн нөхцөлийг дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-30-9"><span class="math display">\[
+T_0^{l+1} = f_0\left(t^{l+1}\right)
+\tag{30.9}\]</span></span></p>
+<p>энд <span class="math inline">\(f_0(t^{l+1})\)</span> нь хилийн температур хугацаанд хэрхэн өөрчлөгдөхийг дүрсэлсэн функц. (<a href="#eq-30-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.9</span></a>)-ыг (<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>)-д орлуулбал эхний дотоод зангилаа (<span class="math inline">\(i = 1\)</span>)-ийн ялгаврын тэгшитгэл гарна:</p>
+<p><span id="eq-30-10"><span class="math display">\[
+(1 + 2\lambda)T_1^{l+1} - \lambda T_2^{l+1} = T_1^l + \lambda f_0\left(t^{l+1}\right)
+\tag{30.10}\]</span></span></p>
+<p>Үүнтэй адилаар сүүлийн дотоод зангилаа (<span class="math inline">\(i = m\)</span>)-ийн хувьд:</p>
+<p><span id="eq-30-11"><span class="math display">\[
+-\lambda T_{m-1}^{l+1} + (1 + 2\lambda)T_m^{l+1} = T_m^l + \lambda f_{m+1}\left(t^{l+1}\right)
+\tag{30.11}\]</span></span></p>
+<p>энд <span class="math inline">\(f_{m+1}(t^{l+1})\)</span> нь савааны баруун үзүүр (<span class="math inline">\(i = m + 1\)</span>)-ийн температурын өөрчлөлтийг тодорхойлно.</p>
+<p>(<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>), (<a href="#eq-30-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.10</span></a>) ба (<a href="#eq-30-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.11</span></a>)-ыг бүх дотоод зангилаанд бичихэд <span class="math inline">\(m\)</span> үл мэдэгдэхтэй <span class="math inline">\(m\)</span> шугаман алгебрийн тэгшитгэлийн систем гарна. Нэмж хэлэхэд аргын нэмэлт давуу тал нь систем гурван диагональ байдаг явдал юм. Иймд гурван диагональ системд зориулсан маш үр дүнтэй бодох алгоритмуудыг (11.1.1-ийг санана уу) хэрэглэж болно.</p>
+<div id="exm-30-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 30.2 (Дулаан дамжуулалтын тэгшитгэлийн энгийн далд шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Жишээ 30.1-тэй ижил бодлогыг энгийн далд төгсгөлөг ялгаврын ойролцоллоор бод.</p>
+<p><strong>Бодолт.</strong> Жишээ 30.1-ийн саваанд <span class="math inline">\(\lambda = 0.020875\)</span>. Иймд <span class="math inline">\(t = 0\)</span> үед (<a href="#eq-30-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.10</span></a>)-ыг эхний дотоод зангилаанд бичвэл:</p>
+<p><span class="math display">\[
+1.04175T_1^1 - 0.020875T_2^1 = 0 + 0.020875(100)
+\]</span></p>
+<p>буюу</p>
+<p><span class="math display">\[
+1.04175T_1^1 - 0.020875T_2^1 = 2.0875
+\]</span></p>
+<p>Үүнтэй адил (<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>) ба (<a href="#eq-30-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.11</span></a>)-ыг бусад дотоод зангилаанд хэрэглэнэ. Үр дүнд нь дараах зэрэгцээ тэгшитгэлийн систем гарна:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+1.04175 &amp; -0.020875 &amp; &amp; \\
+-0.020875 &amp; 1.04175 &amp; -0.020875 &amp; \\
+&amp; -0.020875 &amp; 1.04175 &amp; -0.020875\\
+&amp; &amp; -0.020875 &amp; 1.04175
+\end{bmatrix}
+\begin{Bmatrix} T_1^1\\ T_2^1\\ T_3^1\\ T_4^1 \end{Bmatrix}
+=
+\begin{Bmatrix} 2.0875\\ 0\\ 0\\ 1.04375 \end{Bmatrix}
+\]</span></p>
+<p>үүнийг бодвол <span class="math inline">\(t = 0.1\)</span> с үеийн температурууд:</p>
+<p><span class="math display">\[
+T_1^1 = 2.0047 \qquad T_2^1 = 0.0406 \qquad T_3^1 = 0.0209 \qquad T_4^1 = 1.0023
+\]</span></p>
+<p>Жишээ 30.1-ээс ялгаатай нь анхны нөхцөлтэй харьцуулахад бүх цэг эхний хугацааны алхамд өөрчлөгдсөнийг анхаар.</p>
+<p><span class="math inline">\(t = 0.2\)</span> үеийн температурыг бодохын тулд баруун талын векторыг эхний алхмын үр дүнг тооцохоор өөрчлөх ёстой:</p>
+<p><span class="math display">\[
+\begin{Bmatrix} 4.0922\\ 0.04059\\ 0.02090\\ 2.0461 \end{Bmatrix}
+\]</span></p>
+<p>Зэрэгцээ тэгшитгэлүүдийг бодвол <span class="math inline">\(t = 0.2\)</span> с үеийн температурууд:</p>
+<p><span class="math display">\[
+T_1^2 = 3.9305 \qquad T_2^2 = 0.1190 \qquad T_3^2 = 0.0618 \qquad T_4^2 = 1.9653
+\]</span></p>
+<p>Тайлбарласан далд арга тогтвортой бөгөөд нийлдэг боловч хугацааны ялгаврын ойролцоолол нь эхний эрэмбийн нарийвчлалтай, харин орон зайн ялгаврын ойролцоолол нь хоёрдугаар эрэмбийн нарийвчлалтай (<a href="#fig-30-8" class="quarto-xref">Зураг&nbsp;<span>30.8</span></a>) гэсэн дутагдалтай. Дараагийн хэсэгт энэ байдлыг засдаг өөр далд аргыг танилцуулна.</p>
+</div>
+<p>Үргэлжлүүлэхийн өмнө, энгийн далд арга нь болзолгүй тогтвортой хэдий ч хугацааны том алхам хэрэглэхэд нарийвчлалын хязгаар байдгийг дурдах хэрэгтэй. Иймд хугацаанаас хамаарах ихэнх бодлогод энэ нь ил аргаас тийм ч их үр ашигтай биш.</p>
+<p>Харин тогтвортой төлөвийн бодлогод энэ арга онцгой сайн ажилладаг. 29-р бүлгээс Гаусс–Зейделийн хэлбэр (Либманы арга)-ийг эллипс хэлбэрийн тэгшитгэлийн тогтвортой төлөвийн шийдийг олоход хэрэглэж болдгийг санаарай. Өөр нэг арга нь хугацаанаас хамаарах шийдийг тогтвортой төлөвт хүртэл бодох явдал юм. Ийм тохиолдолд завсрын үр дүнгийн нарийвчлал асуудал биш тул далд аргууд хугацааны том алхам хэрэглэх боломж олгож, тогтвортой төлөвийн үр дүнг үр ашигтайгаар гаргаж чадна.</p>
+<div id="fig-30-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-8.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.8: Энгийн далд аргын тооцооллын молекул. Зангилаанууд: <span class="math inline">\(l + 1\)</span> хугацааны түвшинд <span class="math inline">\(x_{i-1}\)</span>, <span class="math inline">\(x_i\)</span>, <span class="math inline">\(x_{i+1}\)</span> ба <span class="math inline">\(l\)</span> түвшинд <span class="math inline">\(x_i\)</span>.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-30-4" class="level2" data-number="30.4">
+<h2 data-number="30.4" class="anchored" data-anchor-id="sec-30-4"><span class="header-section-number">30.4</span> Кранк–Николсоны арга</h2>
+<p>Кранк–Николсоны арга нь орон зай ба хугацаа хоёуланд хоёрдугаар эрэмбийн нарийвчлалтай өөр далд схемийг өгдөг. Ийм нарийвчлал өгөхийн тулд ялгаврын ойролцоолол нь хугацааны өсөлтийн дунд цэгт (<a href="#fig-30-9" class="quarto-xref">Зураг&nbsp;<span>30.9</span></a>) боловсруулагдана. Үүний тулд хугацааны эхний эрэмбийн уламжлалыг <span class="math inline">\(t^{l+1/2}\)</span> цэгт дараах байдлаар ойролцоолж болно:</p>
+<p><span id="eq-30-12"><span class="math display">\[
+\frac{\partial T}{\partial t} \cong \frac{T_i^{l+1} - T_i^l}{\Delta t}
+\tag{30.12}\]</span></span></p>
+<p>Орон зайн хоёрдугаар эрэмбийн уламжлалыг хугацааны өсөлтийн эхлэл (<span class="math inline">\(t^l\)</span>) ба төгсгөл (<span class="math inline">\(t^{l+1}\)</span>) дэх ялгаврын ойролцооллын дунджаар дундаж цэгт тодорхойлж болно:</p>
+<p><span id="eq-30-13"><span class="math display">\[
+\frac{\partial^2 T}{\partial x^2} \cong \frac{1}{2}\left[\frac{T_{i+1}^l - 2T_i^l + T_{i-1}^l}{(\Delta x)^2} + \frac{T_{i+1}^{l+1} - 2T_i^{l+1} + T_{i-1}^{l+1}}{(\Delta x)^2}\right]
+\tag{30.13}\]</span></span></p>
+<div id="fig-30-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-9.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.9: Кранк–Николсоны аргын тооцооллын молекул. Зангилаанууд: <span class="math inline">\(l + 1\)</span> ба <span class="math inline">\(l\)</span> хугацааны түвшинд <span class="math inline">\(x_{i-1}\)</span>, <span class="math inline">\(x_i\)</span>, <span class="math inline">\(x_{i+1}\)</span>; дундаж цэг <span class="math inline">\(t^{l+1/2}\)</span>. Тэмдэглэгээ: хугацааны ялгаварт оролцох торны цэг; орон зайн ялгаварт оролцох торны цэг.
+</figcaption>
+</figure>
+</div>
+<ol start="2" class="example" type="1">
+<li>ба (<a href="#eq-30-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.13</span></a>)-ыг (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-д орлуулж гишүүдийг бүлэглэвэл:</li>
+</ol>
+<p><span id="eq-30-14"><span class="math display">\[
+-\lambda T_{i-1}^{l+1} + 2(1 + \lambda)T_i^{l+1} - \lambda T_{i+1}^{l+1} = \lambda T_{i-1}^l + 2(1 - \lambda)T_i^l + \lambda T_{i+1}^l
+\tag{30.14}\]</span></span></p>
+<p>гарна, энд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span>. Энгийн далд аргын нэгэн адил <span class="math inline">\(T_0^{l+1} = f_0(t^{l+1})\)</span> ба <span class="math inline">\(T_{m+1}^{l+1} = f_{m+1}(t^{l+1})\)</span> хилийн нөхцөлийг өгч, эхний ба сүүлийн дотоод зангилааны (<a href="#eq-30-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.14</span></a>)-ийн хувилбаруудыг гаргаж болно. Эхний дотоод зангилааны хувьд:</p>
+<p><span id="eq-30-15"><span class="math display">\[
+2(1 + \lambda)T_1^{l+1} - \lambda T_2^{l+1} = \lambda f_0\left(t^l\right) + 2(1 - \lambda)T_1^l + \lambda T_2^l + \lambda f_0\left(t^{l+1}\right)
+\tag{30.15}\]</span></span></p>
+<p>ба сүүлийн дотоод зангилааны хувьд:</p>
+<p><span id="eq-30-16"><span class="math display">\[
+-\lambda T_{m-1}^{l+1} + 2(1 + \lambda)T_m^{l+1} = \lambda f_{m+1}\left(t^l\right) + 2(1 - \lambda)T_m^l + \lambda T_{m-1}^l + \lambda f_{m+1}\left(t^{l+1}\right)
+\tag{30.16}\]</span></span></p>
+<p>(<a href="#eq-30-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.14</span></a>)-өөс (<a href="#eq-30-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.16</span></a>) хүртэлх тэгшитгэлүүд (<a href="#eq-30-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.8</span></a>), (<a href="#eq-30-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.10</span></a>), (<a href="#eq-30-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.11</span></a>)-ээс арай төвөгтэй боловч мөн гурван диагональ тул бодоход үр ашигтай.</p>
+<div id="exm-30-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 30.3 (Дулаан дамжуулалтын тэгшитгэлийн Кранк–Николсоны шийд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Жишээ 30.1 ба 30.2-той ижил бодлогыг Кранк–Николсоны аргаар бод.</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-30-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.14</span></a>)-өөс (<a href="#eq-30-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.16</span></a>) хүртэлх тэгшитгэлийг ашиглан дараах гурван диагональ тэгшитгэлийн системийг гаргаж болно:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+2.04175 &amp; -0.020875 &amp; &amp; \\
+-0.020875 &amp; 2.04175 &amp; -0.020875 &amp; \\
+&amp; -0.020875 &amp; 2.04175 &amp; -0.020875\\
+&amp; &amp; -0.020875 &amp; 2.04175
+\end{bmatrix}
+\begin{Bmatrix} T_1^1\\ T_2^1\\ T_3^1\\ T_4^1 \end{Bmatrix}
+=
+\begin{Bmatrix} 4.175\\ 0\\ 0\\ 2.0875 \end{Bmatrix}
+\]</span></p>
+<p>үүнийг бодвол <span class="math inline">\(t = 0.1\)</span> с үеийн температурууд:</p>
+<p><span class="math display">\[
+T_1^1 = 2.0450 \qquad T_2^1 = 0.0210 \qquad T_3^1 = 0.0107 \qquad T_4^1 = 1.0225
+\]</span></p>
+<p><span class="math inline">\(t = 0.2\)</span> үеийн температурыг бодохын тулд баруун талын векторыг дараах байдлаар өөрчлөх ёстой:</p>
+<p><span class="math display">\[
+\begin{Bmatrix} 8.1801\\ 0.0841\\ 0.0427\\ 4.0901 \end{Bmatrix}
+\]</span></p>
+<p>Дараа нь зэрэгцээ тэгшитгэлүүдийг бодвол:</p>
+<p><span class="math display">\[
+T_1^2 = 4.0073 \qquad T_2^2 = 0.0826 \qquad T_3^2 = 0.0422 \qquad T_4^2 = 2.0036
+\]</span></p>
+</div>
+<section id="sec-30-4-1" class="level3" data-number="30.4.1">
+<h3 data-number="30.4.1" class="anchored" data-anchor-id="sec-30-4-1"><span class="header-section-number">30.4.1</span> Нэг хэмжээст аргуудын харьцуулалт</h3>
+<p>(<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-ийг аналитик аргаар бодож болно. Жишээлбэл, савааны температур эхэндээ тэг байх тохиолдолд шийд олддог. <span class="math inline">\(t = 0\)</span> үед <span class="math inline">\(x = L\)</span> дахь хилийн нөхцөлийг агшин зуур <span class="math inline">\(\bar{T}\)</span> тогтмол түвшинд хүртэл нэмэгдүүлж, <span class="math inline">\(T(0)\)</span>-ийг тэгтэй тэнцүү байлгана. Энэ тохиолдолд температурыг дараах байдлаар тооцоолж болно:</p>
+<p><span id="eq-30-17"><span class="math display">\[
+T = \bar{T}\left[\frac{x}{L} + \frac{2}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^n}{n}\sin\left(\frac{n\pi x}{L}\right)\exp\left(-\frac{n^2\pi^2 kt}{L^2}\right)\right]
+\tag{30.17}\]</span></span></p>
+<p>энд <span class="math inline">\(L\)</span> — савааны нийт урт. Энэ тэгшитгэлийг хилийн нөхцөл бүрийн хувьд температурын тархалтын хувьсал тооцоолоход хэрэглэж болно. Дараа нь суперпозиц ашиглан нийт шийдийг тодорхойлж болно.</p>
+<div id="exm-30-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 30.4 (Аналитик ба тоон шийдийн харьцуулалт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-30-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.17</span></a>)-ийн аналитик шийдийг ил арга, энгийн далд арга ба Кранк–Николсоны аргаар гаргасан тоон үр дүнтэй харьцуул. Харьцуулалтыг Жишээ 30.1, 30.2, 30.3-т хэрэглэсэн саваанд гүйцэтгэ.</p>
+<p><strong>Бодолт.</strong> Өмнөх жишээнүүдээс <span class="math inline">\(k = 0.835\)</span> см²/с, <span class="math inline">\(L = 10\)</span> см, <span class="math inline">\(\Delta x = 2\)</span> см гэдгийг санаарай. Энэ тохиолдолд (<a href="#eq-30-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.17</span></a>)-ыг ашиглан <span class="math inline">\(x = 2\)</span> см, <span class="math inline">\(t = 10\)</span> с дахь температур 64.8018 болохыг тооцоолж болно. <a href="#tbl-30-1" class="quarto-xref">Хүснэгт&nbsp;<span>30.1</span></a><span></span>-д <span class="math inline">\(T(2, 10)\)</span>-ийн тоон таамаглалыг үзүүлэв. Хугацааны алхмын хүрээ ашигласныг анхаар. Эдгээр үр дүн тоон аргуудын хэд хэдэн шинж чанарыг харуулж байна. Нэгдүгээрт, ил арга <span class="math inline">\(\lambda\)</span>-ийн өндөр утгад тогтворгүй байгааг харж болно. Энэ тогтворгүй байдал далд аргуудын аль алинд нь илрэхгүй. Хоёрдугаарт, Кранк–Николсоны арга <span class="math inline">\(\lambda\)</span> багасах тусам илүү хурдан нийлж, <span class="math inline">\(\lambda\)</span> харьцангуй өндөр байсан ч дунд зэргийн нарийвчлалтай үр дүн өгдөг. Эдгээр үр дүн нь хүлээгдэж байсан, учир нь Кранк–Николсон нь хоёр бие даасан хувьсагчийн алинд нь ч хоёрдугаар эрэмбийн нарийвчлалтай. Эцэст нь <span class="math inline">\(\lambda\)</span> багасах тусам аргууд аналитик үр дүн 64.80-аас ялгаатай 64.73 утганд нийлж байгаа мэт харагдаж байгааг анхаар. Энэ нь гайхмаар зүйл биш, учир нь <span class="math inline">\(x\)</span> хэмжээсийг тодорхойлоход <span class="math inline">\(\Delta x = 2\)</span> тогтмол утгыг хэрэглэсэн. Хэрэв <span class="math inline">\(\lambda\)</span>-г багасгахдаа <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span> хоёуланг багасгавал (өөрөөр хэлбэл илүү олон орон зайн сегмент хэрэглэвэл) тоон шийд аналитик үр дүнд илүү ойртох байсан.</p>
+<div id="tbl-30-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-30-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;30.1: Параболик ХДТ-ийг бодох гурван аргын харьцуулалт: халсан саваа. Үр дүн нь Жишээ 30.1-ээс 30.3-ын саваа дахь <span class="math inline">\(x = 2\)</span> см цэгийн <span class="math inline">\(t = 10\)</span> с үеийн температур. Аналитик шийд нь <span class="math inline">\(T(2, 10) = 64.8018\)</span> гэдгийг анхаар.
+</figcaption>
+<div aria-describedby="tbl-30-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(\Delta t\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\lambda\)</span></th>
+<th style="text-align: center;">Ил</th>
+<th style="text-align: center;">Далд</th>
+<th style="text-align: center;">Кранк–Николсон</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">2.0875</td>
+<td style="text-align: center;">208.75</td>
+<td style="text-align: center;">53.01</td>
+<td style="text-align: center;">79.77</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">1.04375</td>
+<td style="text-align: center;">−9.13</td>
+<td style="text-align: center;">58.49</td>
+<td style="text-align: center;">64.79</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0.4175</td>
+<td style="text-align: center;">67.12</td>
+<td style="text-align: center;">62.22</td>
+<td style="text-align: center;">64.87</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0.20875</td>
+<td style="text-align: center;">65.91</td>
+<td style="text-align: center;">63.49</td>
+<td style="text-align: center;">64.77</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">0.104375</td>
+<td style="text-align: center;">65.33</td>
+<td style="text-align: center;">64.12</td>
+<td style="text-align: center;">64.74</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">0.04175</td>
+<td style="text-align: center;">64.97</td>
+<td style="text-align: center;">64.49</td>
+<td style="text-align: center;">64.73</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<p>Кранк–Николсоны аргыг орон зайн нэг хэмжээст шугаман параболик ХДТ-ийг бодоход ихэвчлэн хэрэглэдэг. Түүний давуу талууд нь жигд бус торны зэрэг илүү төвөгтэй хэрэглээнд бүр ч тодорно. Шийд нь системийн зарим хэсэгт хурдан өөрчлөгддөг гэдгийг урьдчилан мэдэж байгаа үед ийм жигд бус зай нь ихэвчлэн ашигтай байдаг. Ийм хэрэглээний талаар болон Кранк–Николсоны аргын талаар ерөнхийд нь нэмэлт хэлэлцүүлгийг өөр газраас олж болно <span class="citation" data-cites="ferziger1981 lapidus1981 hoffman1992">(<a href="biblio.html#ref-ferziger1981" role="doc-biblioref">Ferziger 1981</a>; <a href="biblio.html#ref-lapidus1981" role="doc-biblioref">Lapidus and Pinder 1981</a>; <a href="biblio.html#ref-hoffman1992" role="doc-biblioref">Hoffman 1992</a>)</span>.</p>
+</section>
+</section>
+<section id="sec-30-5" class="level2" data-number="30.5">
+<h2 data-number="30.5" class="anchored" data-anchor-id="sec-30-5"><span class="header-section-number">30.5</span> Орон зайн хоёр хэмжээст параболик тэгшитгэл</h2>
+<p>Дулаан дамжуулалтын тэгшитгэлийг нэгээс олон орон зайн хэмжээст хэрэглэж болно. Хоёр хэмжээст тохиолдолд түүний хэлбэр нь:</p>
+<p><span id="eq-30-18"><span class="math display">\[
+\frac{\partial T}{\partial t} = k\left(\frac{\partial^2 T}{\partial x^2} + \frac{\partial^2 T}{\partial y^2}\right)
+\tag{30.18}\]</span></span></p>
+<p>Энэ тэгшитгэлийн нэг хэрэглээ нь халсан хавтангийн нүүрэн дээрх температурын тархалтыг загварчлах явдал юм. Гэвч 29-р бүлэгт хийснээр тогтвортой төлөвийн тархалтыг тодорхойлохын оронд (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>) нь хавтангийн температурын тархалт хугацааны явцад хэрхэн өөрчлөгдөхийг тооцоолох боломж олгоно.</p>
+<section id="sec-30-5-1" class="level3" data-number="30.5.1">
+<h3 data-number="30.5.1" class="anchored" data-anchor-id="sec-30-5-1"><span class="header-section-number">30.5.1</span> Стандарт ил ба далд схемүүд</h3>
+<ol class="example" type="1">
+<li>ба (<a href="#eq-30-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.3</span></a>)-ын хэлбэрийн төгсгөлөг ялгаврын ойролцоллыг (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>)-д орлуулж ил шийдийг гаргаж болно. Гэвч нэг хэмжээст тохиолдлын адил энэ арга нь хатуу тогтвортой байдлын шалгуураар хязгаарлагддаг. Хоёр хэмжээст тохиолдолд шалгуур нь:</li>
+</ol>
+<p><span class="math display">\[
+\Delta t \le \frac{1}{8}\frac{(\Delta x)^2 + (\Delta y)^2}{k}
+\]</span></p>
+<p>Иймд жигд тор (<span class="math inline">\(\Delta x = \Delta y\)</span>)-ийн хувьд <span class="math inline">\(\lambda = k\,\Delta t/(\Delta x)^2\)</span> нь <span class="math inline">\(1/4\)</span>-тэй тэнцүү буюу түүнээс бага байх ёстой. Үүний үр дүнд алхмын хэмжээг хоёр дахин багасгах нь зангилааны тоог дөрөв дахин, тооцооллын хүчин чармайлтыг 16 дахин нэмэгдүүлнэ.</p>
+<p>Нэг хэмжээст системийн адил далд аргууд тогтвортой байдлыг баталгаажуулах хувилбар санал болгодог. Гэвч Кранк–Николсоны арга зэрэг далд аргыг шууд хэрэглэх нь <span class="math inline">\(m \times n\)</span> зэрэгцээ тэгшитгэл бодоход хүргэнэ. Нэмж хэлэхэд орон зайн хоёр буюу гурван хэмжээст тохиолдолд бичихэд эдгээр тэгшитгэл нь гурван диагональ байх үнэт шинж чанараа алддаг. Иймд матрицын хадгалалт ба тооцооллын хугацаа хэт их болж болно. Дараагийн хэсэгт тайлбарлах арга энэ эргэлзээнээс гарах нэг замыг санал болгодог.</p>
+</section>
+<section id="sec-30-5-2" class="level3" data-number="30.5.2">
+<h3 data-number="30.5.2" class="anchored" data-anchor-id="sec-30-5-2"><span class="header-section-number">30.5.2</span> ADI схем</h3>
+<p>Сольж чиглэх далд (alternating-direction implicit, ADI) схем нь гурван диагональ матриц ашиглан орон зайн хоёр хэмжээст параболик тэгшитгэлийг бодох арга замыг өгдөг. Үүний тулд хугацааны өсөлт бүрийг хоёр алхамд гүйцэтгэнэ (<a href="#fig-30-10" class="quarto-xref">Зураг&nbsp;<span>30.10</span></a>). Эхний алхамд (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>)-ыг дараах байдлаар ойролцоолно:</p>
+<p><span id="eq-30-19"><span class="math display">\[
+\frac{T_{i,j}^{l+1/2} - T_{i,j}^l}{\Delta t/2} = k\left[\frac{T_{i+1,j}^l - 2T_{i,j}^l + T_{i-1,j}^l}{(\Delta x)^2} + \frac{T_{i,j+1}^{l+1/2} - 2T_{i,j}^{l+1/2} + T_{i,j-1}^{l+1/2}}{(\Delta y)^2}\right]
+\tag{30.19}\]</span></span></p>
+<p>Иймд <span class="math inline">\(\partial^2 T/\partial x^2\)</span>-ын ойролцоолол нь температурын утгууд мэдэгдэж буй <span class="math inline">\(t^l\)</span> суурь цэгт ил байдлаар бичигдэнэ. Үүний үр дүнд <span class="math inline">\(\partial^2 T/\partial y^2\)</span>-ын ойролцоолол дахь температурын гурван гишүүн л үл мэдэгдэх болно. Дөрвөлжин тор (<span class="math inline">\(\Delta y = \Delta x\)</span>)-ны хувьд энэ тэгшитгэлийг дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-30-20"><span class="math display">\[
+-\lambda T_{i,j-1}^{l+1/2} + 2(1 + \lambda)T_{i,j}^{l+1/2} - \lambda T_{i,j+1}^{l+1/2} = \lambda T_{i-1,j}^l + 2(1 - \lambda)T_{i,j}^l + \lambda T_{i+1,j}^l
+\tag{30.20}\]</span></span></p>
+<p>үүнийг системд бичихэд гурван диагональ зэрэгцээ тэгшитгэлийн систем гарна.</p>
+<div id="fig-30-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-10.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.10: Орон зайн хоёр хэмжээст параболик тэгшитгэлийг бодох сольж чиглэх далд схемд хэрэглэх хоёр хагас алхам. (a) Эхний хагас алхам: <span class="math inline">\(y\)</span> чиглэлд далд (<span class="math inline">\(y_{j-1}\)</span>, <span class="math inline">\(y_j\)</span>, <span class="math inline">\(y_{j+1}\)</span> дээр <span class="math inline">\(t^{l+1/2}\)</span> түвшин), <span class="math inline">\(x\)</span> чиглэлд ил (<span class="math inline">\(x_{i-1}\)</span>, <span class="math inline">\(x_i\)</span>, <span class="math inline">\(x_{i+1}\)</span> дээр <span class="math inline">\(t^l\)</span>). (b) Хоёр дахь хагас алхам: <span class="math inline">\(x\)</span> чиглэлд далд (<span class="math inline">\(t^{l+1}\)</span>), <span class="math inline">\(y\)</span> чиглэлд ил (<span class="math inline">\(t^{l+1/2}\)</span>). Тэмдэглэгээ: ил, далд цэгүүд.
+</figcaption>
+</figure>
+</div>
+<p><span class="math inline">\(t^{l+1/2}\)</span>-аас <span class="math inline">\(t^{l+1}\)</span> хүртэлх хоёр дахь алхамд (<a href="#eq-30-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.18</span></a>)-ыг дараах байдлаар ойролцоолно:</p>
+<p><span id="eq-30-21"><span class="math display">\[
+\frac{T_{i,j}^{l+1} - T_{i,j}^{l+1/2}}{\Delta t/2} = k\left[\frac{T_{i+1,j}^{l+1} - 2T_{i,j}^{l+1} + T_{i-1,j}^{l+1}}{(\Delta x)^2} + \frac{T_{i,j+1}^{l+1/2} - 2T_{i,j}^{l+1/2} + T_{i,j-1}^{l+1/2}}{(\Delta y)^2}\right]
+\tag{30.21}\]</span></span></p>
+<p>(<a href="#eq-30-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.19</span></a>)-өөс ялгаатай нь одоо <span class="math inline">\(\partial^2 T/\partial x^2\)</span>-ын ойролцоолол далд байна. Иймд (<a href="#eq-30-19" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.19</span></a>)-өөс үүссэн хазайлт хэсэгчлэн засагдана. Дөрвөлжин торны хувьд (<a href="#eq-30-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.21</span></a>)-ийг дараах байдлаар бичиж болно:</p>
+<p><span id="eq-30-22"><span class="math display">\[
+-\lambda T_{i-1,j}^{l+1} + 2(1 + \lambda)T_{i,j}^{l+1} - \lambda T_{i+1,j}^{l+1} = \lambda T_{i,j-1}^{l+1/2} + 2(1 - \lambda)T_{i,j}^{l+1/2} + \lambda T_{i,j+1}^{l+1/2}
+\tag{30.22}\]</span></span></p>
+<p>Дахин хоёр хэмжээст торонд бичихэд тэгшитгэл нь гурван диагональ систем үүсгэнэ (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a>). Дараах жишээнд харуулснаар энэ нь үр ашигтай тоон шийдэд хүргэнэ.</p>
+<div id="fig-30-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-11.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.11: ADI арга нь зөвхөн далд чиглэлийн дагуу хэрэглэгдсэн үед л гурван диагональ тэгшитгэл үүсгэнэ. Иймд эхний алхамд (a) <span class="math inline">\(y\)</span> чиглэлийн дагуу, хоёр дахь алхамд (b) <span class="math inline">\(x\)</span> чиглэлийн дагуу хэрэглэнэ. Эдгээр “сольж чиглэх чиглэлүүд” нь аргын нэрний үндэс болсон. ((a) Эхний чиглэл, (b) хоёр дахь чиглэл; <span class="math inline">\(i = 1, 2, 3\)</span> ба <span class="math inline">\(j = 1, 2, 3\)</span> зангилаанууд.)
+</figcaption>
+</figure>
+</div>
+<div id="exm-30-5" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 30.5 (ADI арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Жишээ 29.1 ба 29.2-ын хавтангийн температурыг ADI аргаар ол. <span class="math inline">\(t = 0\)</span> үед хавтангийн температур тэг гэж үзэж, хилийн температурууд <a href="29.html#fig-29-4" class="quarto-xref">Зураг&nbsp;<span>29.4</span></a><span></span>-д үзүүлсэн түвшинд агшин зуур хүрсэн гэж ав. Хугацааны алхам 10 с авна. Жишээ 30.1-ээс хөнгөн цагааны дулаан дамжуулалтын (температур дамжуулалтын) коэффициент <span class="math inline">\(k = 0.835\)</span> см²/с гэдгийг санаарай.</p>
+<p><strong>Бодолт.</strong> Жишээ 29.1 ба 29.2-ын 40 × 40 см хавтанг тодорхойлоход <span class="math inline">\(\Delta x = 10\)</span> см хэрэглэсэн. Иймд <span class="math inline">\(\lambda = 0.835(10)/(10)^2 = 0.0835\)</span>. <span class="math inline">\(t = 5\)</span> хүртэлх эхний алхамд (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a> (a)) (<a href="#eq-30-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.20</span></a>)-ыг (1, 1), (1, 2), (1, 3) зангилаанд хэрэглэвэл дараах гурван диагональ тэгшитгэлүүд гарна:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+2.167 &amp; -0.0835 &amp; 0\\
+-0.0835 &amp; 2.167 &amp; -0.0835\\
+0 &amp; -0.0835 &amp; 2.167
+\end{bmatrix}
+\begin{Bmatrix} T_{1,1}\\ T_{1,2}\\ T_{1,3} \end{Bmatrix}
+=
+\begin{Bmatrix} 6.2625\\ 6.2625\\ 14.6125 \end{Bmatrix}
+\]</span></p>
+<p>үүнийг бодвол:</p>
+<p><span class="math display">\[
+T_{1,1} = 3.01597 \qquad T_{1,2} = 3.2708 \qquad T_{1,3} = 6.8692
+\]</span></p>
+<p>Үүнтэй адил байдлаар гурван диагональ тэгшитгэлүүдийг гаргаж бодвол:</p>
+<p><span class="math display">\[
+T_{2,1} = 0.1274 \qquad T_{2,2} = 0.2900 \qquad T_{2,3} = 4.1291
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+T_{3,1} = 2.0181 \qquad T_{3,2} = 2.2477 \qquad T_{3,3} = 6.0256
+\]</span></p>
+<p><span class="math inline">\(t = 10\)</span> хүртэлх хоёр дахь алхамд (<a href="#fig-30-11" class="quarto-xref">Зураг&nbsp;<span>30.11</span></a> (b)) (<a href="#eq-30-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.22</span></a>)-ыг (1, 1), (2, 1), (3, 1) зангилаанд хэрэглэвэл:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+2.167 &amp; -0.0835 &amp; 0\\
+-0.0835 &amp; 2.167 &amp; -0.0835\\
+0 &amp; -0.0835 &amp; 2.167
+\end{bmatrix}
+\begin{Bmatrix} T_{1,1}\\ T_{2,1}\\ T_{3,1} \end{Bmatrix}
+=
+\begin{Bmatrix} 12.0639\\ 0.2577\\ 8.0619 \end{Bmatrix}
+\]</span></p>
+<p>үүнийг бодвол:</p>
+<p><span class="math display">\[
+T_{1,1} = 5.5855 \qquad T_{2,1} = 0.4782 \qquad T_{3,1} = 3.7388
+\]</span></p>
+<p>Бусад мөрийн хувьд гурван диагональ тэгшитгэлийг гаргаж бодвол:</p>
+<p><span class="math display">\[
+T_{1,2} = 6.1683 \qquad T_{2,2} = 0.8238 \qquad T_{3,2} = 4.2359
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+T_{1,3} = 13.1120 \qquad T_{2,3} = 8.3207 \qquad T_{3,3} = 11.3606
+\]</span></p>
+<p>Тооцоог давтаж, <span class="math inline">\(t = 100\)</span>, 200, 300 с үеийн үр дүнг тус тус <a href="#fig-30-12" class="quarto-xref">Зураг&nbsp;<span>30.12</span></a> (a)-аас (c) хүртэл үзүүлэв. Хүлээж байсанчлан хавтангийн температур өснө. Хангалттай хугацаа өнгөрсний дараа температур <a href="29.html#fig-29-5" class="quarto-xref">Зураг&nbsp;<span>29.5</span></a><span></span>-ийн тогтвортой төлөвийн тархалтад ойртоно.</p>
+<div id="fig-30-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-30-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-30-12.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-30-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;30.12: Жишээ 30.5-ын халсан хавтангийн (a) <span class="math inline">\(t = 100\)</span> с, (b) <span class="math inline">\(t = 200\)</span> с, (c) <span class="math inline">\(t = 300\)</span> с үеийн шийд. Зангилааны температур (дээд мөр <span class="math inline">\(j = 3\)</span>-аас доод мөр <span class="math inline">\(j = 1\)</span> хүртэл, зүүнээс баруун тийш <span class="math inline">\(i = 1, 2, 3\)</span>). (a): 60.76, 52.57, 53.02; 41.09, 27.20, 31.94; 28.56, 14.57, 20.73. (b): 72.82, 68.17, 64.12; 55.26, 45.32, 44.86; 37.40, 25.72, 28.69. (c): 76.54, 73.29, 67.68; 60.30, 52.25, 49.67; 40.82, 30.43, 31.96.
+</figcaption>
+</figure>
+</div>
+</div>
+<p>ADI арга нь <em>хуваах аргууд</em> гэж нэрлэгддэг техникүүдийн бүлгийн нэг юм. Эдгээрийн зарим нь ADI-ийн дутагдлыг тойрч гарах оролдлогыг илэрхийлдэг. Хуваах бусад аргын болон ADI-ийн талаарх нэмэлт мэдээллийг өөр газраас үзэж болно <span class="citation" data-cites="ferziger1981 lapidus1981">(<a href="biblio.html#ref-ferziger1981" role="doc-biblioref">Ferziger 1981</a>; <a href="biblio.html#ref-lapidus1981" role="doc-biblioref">Lapidus and Pinder 1981</a>)</span>.</p>
+</section>
+</section>
+<section id="sec-30-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-30-problems">Бодлогууд</h2>
+<p><strong>30.1</strong> Жишээ 30.1-ийг давт, гэхдээ шийдийг гаргахдаа дунд цэгийн аргыг хэрэглэ.</p>
+<p><strong>30.2</strong> Жишээ 30.1-ийг давт, гэхдээ савааны анхны температур 50 °C, <span class="math inline">\(x = 0\)</span> дахь уламжлал 1-тэй, <span class="math inline">\(x = 10\)</span> дахь уламжлал 0-тэй тэнцүү байх тохиолдолд. Үр дүнгээ тайлбарла.</p>
+<p><strong>30.3</strong> (a) Жишээ 30.1-ийг давт, гэхдээ хугацааны алхам <span class="math inline">\(\Delta t = 0.05\)</span> с авч, <span class="math inline">\(t = 0.2\)</span> хүртэл тооцоол. (b) Түүнчлэн ижил тооцоог Хойн аргаар (залруулагчийг давтахгүйгээр) <span class="math inline">\(\Delta t = 0.001\)</span> с гэсэн хавьгүй бага алхмаар гүйцэтгэ. (b)-ийн үр дүнг жинхэнэ шийдийн хүчинтэй ойролцоолол гэж үзэн Жишээ 30.1-ийн үр дүн болон (a)-ийн үр дүнгийн харьцангуй алдааг хувиар тодорхойл.</p>
+<p><strong>30.4</strong> Жишээ 30.2-ыг давт, гэхдээ <span class="math inline">\(x = 10\)</span> дахь уламжлал тэгтэй тэнцүү байх тохиолдолд.</p>
+<p><strong>30.5</strong> Жишээ 30.3-ыг давт, гэхдээ <span class="math inline">\(\Delta x = 1\)</span> см байх тохиолдолд.</p>
+<p><strong>30.6</strong> Жишээ 30.5-ыг давт, гэхдээ 29.2-р бодлогод тайлбарласан хавтангийн хувьд.</p>
+<p><strong>30.7</strong> Конвекц–диффузын тэгшитгэлийг тэгш өнцөгт химийн реакторын уртын дагуух концентрацийн тархалтыг тооцоолоход хэрэглэдэг (32.1-ийг үз):</p>
+<p><span class="math display">\[
+\frac{\partial c}{\partial t} = D\frac{\partial^2 c}{\partial x^2} - U\frac{\partial c}{\partial x} - kc
+\]</span></p>
+<p>энд <span class="math inline">\(c\)</span> — концентраци (мг/м³), <span class="math inline">\(t\)</span> — хугацаа (мин), <span class="math inline">\(D\)</span> — диффузын коэффициент (м²/мин), <span class="math inline">\(x\)</span> — савны уртын тэнхлэгийн дагуух зай (м) бөгөөд <span class="math inline">\(x = 0\)</span> нь савны оролт, <span class="math inline">\(U\)</span> — <span class="math inline">\(x\)</span> чиглэлийн хурд (м/мин), <span class="math inline">\(k\)</span> — химийн бодис өөр хэлбэрт задрах урвалын хурд (мин⁻¹). Энэ тэгшитгэлийг тоон аргаар бодох ил схем боловсруул. Үүнийг <span class="math inline">\(k = 0.2\)</span>, <span class="math inline">\(D = 75\)</span>, <span class="math inline">\(U = 2.5\)</span>, урт нь 20 м сав дээр турш. <span class="math inline">\(\Delta x = 2\)</span> м ба <span class="math inline">\(\Delta t = 0.005\)</span> хугацааны алхам хэрэглэ. Оролтын концентраци 100, савны анхны концентраци тэг гэж үз. Загварчлалыг <span class="math inline">\(t = 0\)</span>-ээс 100 хүртэл гүйцэтгэж, эцсийн концентрацийг <span class="math inline">\(x\)</span>-ийн эсрэг зур.</p>
+<p><strong>30.8</strong> 30.2-ын энгийн ил аргад зориулсан хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.1-ийг давтан гаргаж программаа турш.</p>
+<p><strong>30.9</strong> 30.8-р бодлогын программыг Дирихле эсвэл уламжлалт хилийн нөхцөлтэй ажиллахаар өөрчил. 30.2-р бодлогыг бодож программаа турш.</p>
+<p><strong>30.10</strong> 30.3-ын энгийн далд схемийг хэрэгжүүлэх хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.2-ыг давтан гаргаж программаа турш.</p>
+<p><strong>30.11</strong> 30.4-ийн Кранк–Николсоны аргыг хэрэгжүүлэх хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.3-ыг давтан гаргаж программаа турш.</p>
+<p><strong>30.12</strong> 30.5-д тайлбарласан ADI аргад зориулсан хэрэглэгчид ээлтэй компьютерийн программ боловсруул. Жишээ 30.5-ыг давтан гаргаж программаа турш.</p>
+<p><strong>30.13</strong> Тусгаарлагдсан савааны түр зуурын дулаан дамжуулалтын (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>) тэгшитгэлийн хэмжээсгүй хэлбэрийг дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+\frac{\partial^2 u}{\partial \bar{x}^2} = \frac{\partial u}{\partial \bar{t}}
+\]</span></p>
+<p>энд хэмжээсгүй орон зай, хугацаа, температурыг дараах байдлаар тодорхойлно:</p>
+<p><span class="math display">\[
+\bar{x} = \frac{x}{L} \qquad \bar{t} = \frac{t}{\rho CL^2/k'} \qquad u = \frac{T - T_0}{T_L - T_0}
+\]</span></p>
+<p>энд <span class="math inline">\(L\)</span> — савааны урт, <span class="math inline">\(k'\)</span> — савааны материалын дулаан дамжуулалтын коэффициент, <span class="math inline">\(\rho\)</span> — нягт, <span class="math inline">\(C\)</span> — дулаан багтаамж, <span class="math inline">\(T_0\)</span> — <span class="math inline">\(x = 0\)</span> дахь температур, <span class="math inline">\(T_L\)</span> — <span class="math inline">\(x = L\)</span> дахь температур. Эндээс дараах хилийн ба анхны нөхцөл гарна:</p>
+<p><span class="math display">\[
+\text{Хилийн нөхцөл:}\quad u(0, \bar{t}) = 0 \qquad u(1, \bar{t}) = 1
+\]</span></p>
+<p><span class="math display">\[
+\text{Анхны нөхцөл:}\quad u(\bar{x}, 0) = 0 \qquad 0 \le \bar{x} \le 1
+\]</span></p>
+<p>Энэ хэмжээсгүй тэгшитгэлийн температурын тархалтыг төгсгөлөг ялгаврын аргаар, хугацааны интегралчлалд хоёрдугаар эрэмбийн нарийвчлалтай Кранк–Николсоны томьёолол хэрэглэн бод. Шийдийг гаргах компьютерийн программ бич. Тогтвортой төлөвийн шийдийг түргэн гаргахын тулд хугацааны алхам бүрд <span class="math inline">\(\Delta t\)</span>-ийн утгыг 10%-иар нэмэгдүүл, мөн сайн нарийвчлалын тулд <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span>-ийн утгыг сонго. Хэмжээсгүй температурыг хэмжээсгүй уртын эсрэг хэмжээсгүй хугацааны янз бүрийн утгад зур.</p>
+<p><strong>30.14</strong> Дугуй савааны радиаль түр зуурын дулаан дамжуулалтын бодлогыг хэмжээсгүй хэлбэрээр дараах байдлаар дүрсэлнэ:</p>
+<p><span class="math display">\[
+\frac{\partial^2 u}{\partial r^2} + \frac{1}{r}\frac{\partial u}{\partial r} = \frac{\partial u}{\partial t}
+\]</span></p>
+<p><span class="math display">\[
+\text{Хилийн нөхцөл:}\quad u(1, t) = 1 \qquad \frac{\partial u}{\partial r}(0, t) = 0
+\]</span></p>
+<p><span class="math display">\[
+\text{Анхны нөхцөл:}\quad u(r, 0) = 0 \qquad 0 \le r \le 1
+\]</span></p>
+<p>Дугуй савааны хэмжээсгүй радиаль түр зуурын дулаан дамжуулалтын тэгшитгэлийг шийдэж, савааны температур тогтвортой төлөвт ойртох үеийн янз бүрийн хугацаанд температурын тархалтыг ол. Уламжлалуудад хоёрдугаар эрэмбийн нарийвчлалтай төгсгөлөг ялгаврын аналогийг Кранк–Николсоны томьёололтойгоор хэрэглэ. Шийдийг гаргах компьютерийн программ бич. Сайн нарийвчлалын тулд <span class="math inline">\(\Delta r\)</span> ба <span class="math inline">\(\Delta t\)</span>-ийн утгыг сонго. Температур <span class="math inline">\(u\)</span>-г радиус <span class="math inline">\(r\)</span>-ийн эсрэг янз бүрийн хугацаа <span class="math inline">\(t\)</span>-ийн хувьд зур.</p>
+<p><strong>30.15</strong> Дараах ХДТ-ийг бод:</p>
+<p><span class="math display">\[
+\frac{\partial^2 u}{\partial x^2} + b\frac{\partial u}{\partial x} = \frac{\partial u}{\partial t}
+\]</span></p>
+<p><span class="math display">\[
+\text{Хилийн нөхцөл:}\quad u(0, t) = 0 \qquad u(1, t) = 1
+\]</span></p>
+<p><span class="math display">\[
+\text{Анхны нөхцөл:}\quad u(x, 0) = 0 \qquad 0 \le x \le 1
+\]</span></p>
+<p>Уламжлалуудад хоёрдугаар эрэмбийн нарийвчлалтай төгсгөлөг ялгаврын аналогийг, хугацаанд интегралчлахад Кранк–Николсоны томьёолол хэрэглэ. Шийдийг гаргах компьютерийн программ бич. Тогтвортой төлөвийн шийдийг түргэн гаргахын тулд хугацааны алхам бүрд <span class="math inline">\(\Delta t\)</span>-ийн утгыг 10%-иар нэмэгдүүл, мөн сайн нарийвчлалын тулд <span class="math inline">\(\Delta x\)</span> ба <span class="math inline">\(\Delta t\)</span>-ийн утгыг сонго. <span class="math inline">\(u\)</span>-г <span class="math inline">\(x\)</span>-ийн эсрэг <span class="math inline">\(t\)</span>-ийн янз бүрийн утгад зур. <span class="math inline">\(b\)</span>-ийн дараах утгуудад бод: 4, 2, 0, <span class="math inline">\(-2\)</span>, <span class="math inline">\(-4\)</span>.</p>
+<p><strong>30.16</strong> Дулаан дамжуулалтын тэгшитгэл (<a href="#eq-30-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>30.1</span></a>)-ээр дүрслэгдэх 1 м урт хэвтээ савааны дагуух температурыг тодорхойл. Баруун хил тусгаарлагдсан, зүүн хил (<span class="math inline">\(x = 0\)</span>) дараах байдлаар илэрхийлэгдэнэ гэж үз:</p>
+<p><span class="math display">\[
+-k'\frac{\partial T}{\partial x}\bigg|_{x=0} = h\left(T_a - T_0\right)
+\]</span></p>
+<p>энд <span class="math inline">\(k'\)</span> — дулаан дамжуулалтын коэффициент (Вт/(м·°C)), <span class="math inline">\(h\)</span> — конвекцийн дулаан шилжилтийн коэффициент (Вт/(м²·°C)), <span class="math inline">\(T_a\)</span> — орчны температур (°C), <span class="math inline">\(T_0\)</span> — <span class="math inline">\(x = 0\)</span> дахь савааны температур (°C). Температурыг хугацааны функцээр орон зайн алхам <span class="math inline">\(\Delta x = 1\)</span> см ба дараах параметрийн утгуудаар бод: <span class="math inline">\(k = 2 \times 10^{-5}\)</span> м²/с, <span class="math inline">\(k' = 10\)</span> Вт/(м·°C), <span class="math inline">\(h = 25\)</span> Вт/(м²·°C), <span class="math inline">\(T_a = 50\)</span> °C. Савааны анхны температур тэг гэж үз.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-carnahan1969" class="csl-entry" role="listitem">
+Carnahan, B., H. A. Luther, and J. O. Wilkes. 1969. <em>Applied Numerical Methods</em>. Wiley.
+</div>
+<div id="ref-ferziger1981" class="csl-entry" role="listitem">
+Ferziger, J. H. 1981. <em>Numerical Methods for Engineering Application</em>. Wiley.
+</div>
+<div id="ref-hoffman1992" class="csl-entry" role="listitem">
+Hoffman, J. 1992. <em>Numerical Methods for Engineers and Scientists</em>. McGraw-Hill.
+</div>
+<div id="ref-lapidus1981" class="csl-entry" role="listitem">
+Lapidus, L., and G. F. Pinder. 1981. <em>Numerical Solution of Partial Differential Equations in Science and Engineering</em>. Wiley.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./29.html" class="pagination-link" aria-label="Төгсгөлөг ялгавар: эллипс хэлбэрийн тэгшитгэл">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Төгсгөлөг ялгавар: эллипс хэлбэрийн тэгшитгэл</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./31.html" class="pagination-link" aria-label="Төгсгөлөг элементийн арга">
+        <span class="nav-page-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">Төгсгөлөг элементийн арга</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
