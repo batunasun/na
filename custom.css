@@ -47,3 +47,7 @@ body.quarto-dark .quarto-cover-image {
   overflow-y: hidden;
   padding: 4px 0;
 }
+
+/* Бодлого ба хэсгийн зургийн тайлбар (Зураг P1.9., Зураг PT1.1.) */
+.prob-figure, .part-figure { margin: 1.2em 0; text-align: center; }
+.prob-figure > p:last-child, .part-figure > p:last-child { font-size: 0.9em; color: #6c757d; }

@@ -1060,14 +1060,10 @@ DISPLAY v</code></pre>
 <p><em>Excel</em> нь Microsoft, Inc.&nbsp;компанийн бүтээсэн хүснэгтэн тооцооллын программ (spreadsheet) юм. Хүснэгтэн тооцооллын программ нь хэрэглэгчид мөр, баганаар өгөгдөл оруулж, тооцоолол хийх боломжийг олгодог тусгай төрлийн математикийн программ хангамж юм. Иймд энэ нь хоорондоо холбоотой томоохон тооцооллуудыг хийж харуулах боломжтой нягтлан бодох бүртгэлийн том ажлын хуудасны компьютержсан хувилбар юм. Хуудсан дээрх аль нэг утгыг өөрчлөхөд бүх тооцоолол автоматаар шинэчлэгддэг тул хүснэгтэн тооцооллын программ нь “хэрэв ингэвэл яах вэ?” (“what if?”) төрлийн шинжилгээ хийхэд маш тохиромжтой.</p>
 <p>Excel нь тэгшитгэл бодох, муруй тааруулах (curve fitting), оновчлол (optimization) зэрэг суурилагдсан тоон боломжуудтай. Мөн тоон тооцоолол хийхэд ашиглаж болох VBA макро хэлийг агуулдаг. Эцэст нь, энэ нь тоон шинжилгээнд үнэтэй нэмэлт хэрэгсэл болох график болон гурван хэмжээст гадаргуугийн зураглал зэрэг хэд хэдэн дүрслэлийн хэрэгсэлтэй. Энэ хэсэгт бид эдгээр боломжуудыг шүхэрчний бодлогыг бодоход хэрхэн ашиглахыг харуулах болно.</p>
 <p>Үүний тулд эхлээд энгийн хүснэгт бэлдье. Доор харуулсанчлан эхний алхам бол хүснэгтийн нүднүүдэд нэршил болон тоонуудыг оруулах явдал юм.</p>
-<div id="fig-excel-2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-excel-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/excel-2-1.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-excel-2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.8: Шүхэрчний бодлогын анхны Excel хүснэгт.
-</figcaption>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/excel-2-1.png" class="img-fluid figure-img"></p>
+<figcaption>Шүхэрчний бодлогын анхны Excel хүснэгт.</figcaption>
 </figure>
 </div>
 <p>Тоон утгыг тооцоолох макро программ бичихээсээ өмнө бид параметрийн утгуудад нэр оноож өгснөөр дараагийн ажлаа хөнгөвчилж чадна. Үүнийг хийхийн тулд <code>A3:B5</code> нүднүүдийг сонгоно (үүнийг хийх хамгийн хялбар арга бол хулганаа A3 дээр аваачаад зүүн товчийг дарсан чигээрээ B5 хүртэл чирэх юм). Дараа нь <strong>Formulas</strong> таб руу орж, <strong>Defined Names</strong> бүлгээс <strong>Create from Selection</strong> дээр дарна. Ингэхэд <strong>Create Names from Selection</strong> харилцах цонх нээгдэх ба <strong>Left column</strong> хайрцаг автоматаар сонгогдсон байх ёстой. Дараа нь <strong>OK</strong> дарж нэрнүүдийг үүсгэнэ. Энэ нь зөв ажилласан эсэхийг шалгахын тулд B3 нүдийг сонгоод нэрийн хайрцагт (цэсний мөрийн яг доор хуудасны зүүн талд байрлах) “m” гэсэн нэршил гарч байгаа эсэхийг шалгаарай.</p>
@@ -1075,8 +1071,8 @@ DISPLAY v</code></pre>
 <pre class="excel"><code>=9.81*m/cd*(1-exp(-cd/m*A8))</code></pre>
 <p>Энэ томьёог оруулахад C8 нүдэнд <code>0</code> гэсэн утга гарч ирэх ёстой. Дараа нь томьёог C9 нүд рүү доош хуулбал <code>16.405</code> м/с гэсэн утга гарна.</p>
 <p>Дээрх бүхэн нь Excel-ийн стандарт хэрэглээний жишээ юм. Жишээлбэл, энэ үед та параметрийн утгуудыг өөрчилж, аналитик шийд хэрхэн өөрчлөгдөхийг харж болно.</p>
-<p>Одоо бид стандарт боломжуудыг өргөжүүлэхэд VBA макрог хэрхэн ашиглахыг харуулъя. <a href="#fig-2-8" class="quarto-xref">Зураг&nbsp;<span>2.9</span></a> зурагт <a href="#sec-2-2" class="quarto-xref"><span>Хэсэг 2.2</span></a> хэсэгт тайлбарласан бүх удирдлагын бүтцүүдийн (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a> – <a href="#fig-2-6" class="quarto-xref">Зураг&nbsp;<span>2.6</span></a>) псевдокодыг Excel/VBA кодын хамт жагсаан харуулав. Нарийн ширийн зүйлс нь ялгаатай боловч псевдокод болон VBA кодын бүтэц нь ижил болохыг анхаарна уу.</p>
-<p>Одоо бид <a href="#fig-2-8" class="quarto-xref">Зураг&nbsp;<span>2.9</span></a> -ийн зарим бүтцийг ашиглан хурдыг тоон аргаар тооцоолох макро функц бичиж болно. Дараах сонголтоор VBA-г нээнэ:<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p>Одоо бид стандарт боломжуудыг өргөжүүлэхэд VBA макрог хэрхэн ашиглахыг харуулъя. <a href="#fig-2-8" class="quarto-xref">Зураг&nbsp;<span>2.8</span></a> зурагт <a href="#sec-2-2" class="quarto-xref"><span>Хэсэг 2.2</span></a> хэсэгт тайлбарласан бүх удирдлагын бүтцүүдийн (<a href="#fig-2-3" class="quarto-xref">Зураг&nbsp;<span>2.3</span></a> – <a href="#fig-2-6" class="quarto-xref">Зураг&nbsp;<span>2.6</span></a>) псевдокодыг Excel/VBA кодын хамт жагсаан харуулав. Нарийн ширийн зүйлс нь ялгаатай боловч псевдокод болон VBA кодын бүтэц нь ижил болохыг анхаарна уу.</p>
+<p>Одоо бид <a href="#fig-2-8" class="quarto-xref">Зураг&nbsp;<span>2.8</span></a> -ийн зарим бүтцийг ашиглан хурдыг тоон аргаар тооцоолох макро функц бичиж болно. Дараах сонголтоор VBA-г нээнэ:<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
 <pre class="text"><code>Tools -&gt; Macro -&gt; Visual Basic Editor</code></pre>
 <p><em>Visual Basic Editor</em> (VBE) дотор орсны дараа</p>
 <pre class="text"><code>Insert -&gt; Module</code></pre>
@@ -1107,7 +1103,7 @@ DISPLAY v</code></pre>
 <img src="images/fig-2-8.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.9: (a) Псевдокод болон (b) Excel/VBA дахь үндсэн удирдлагын бүтцүүд.
+Зураг&nbsp;2.8: (a) Псевдокод болон (b) Excel/VBA дахь үндсэн удирдлагын бүтцүүд.
 </figcaption>
 </figure>
 </div>
@@ -1123,14 +1119,10 @@ DISPLAY v</code></pre>
 <p>Жишээлбэл, одоо та тооцооллоо бэлдчихсэн тул түүнтэй туршилт хийж болно. Шүхэрчин хамаагүй хүнд буюу <span class="math inline">\(m = 100\ \text{кг}\)</span> (ойролцоогоор <span class="math inline">\(220\ \text{фунт}\)</span>) байсан гэж үзье. B3 нүдэнд <code>100</code> гэж оруулахад хүснэгт тэр даруй шинэчлэгдэж B9 нүдэнд <code>17.438</code> гэсэн утгыг харуулна. Массыг буцаагаад <code>68.1</code> кг болгоход өмнөх үр дүн болох <code>16.531</code> нь B9 нүдэнд автоматаар буцаж гарна.</p>
 <p>Одоо хугацааны хэд хэдэн нэмэлт тоо оруулж энэ үйл явцыг нэг алхам урагшлуулъя. A10-аас A16 нүднүүдэд <code>4, 6, ..., 16</code> гэсэн тоонуудыг оруул. Дараа нь B9:C9 нүднүүдийн томьёог 10-аас 16-р мөр рүү доош хуул. VBA программ шинэ мөр бүрийн тоон үр дүнг хэрхэн зөв тооцоолж байгааг анхаарна уу. (Үүнийг шалгахын тулд <code>dt</code>-г <code>2</code> болгож өөрчлөөд <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээн дээр өмнө нь гараар тооцоолсон үр дүнтэй харьцуулаарай.) Нэмэлт гоёл болгон Excel-ийн Chart Wizard ашиглан үр дүнгийн <span class="math inline">\(x\)</span>-<span class="math inline">\(y\)</span> графикийг байгуулж болно.</p>
 <p>Эцсийн хүснэгтийг доор харуулав. Одоо бид бодлого бодох маш сайхан хэрэгсэл бүтээлээ. Та параметр бүрийн утгыг өөрчлөх замаар мэдрэг байдлын шинжилгээ (sensitivity analyses) хийж болно. Шинэ утга оруулах бүрд тооцоолол болон график автоматаар шинэчлэгдэнэ. Чухам энэ интерактив шинж чанар нь Excel-ийг ийм хүчирхэг болгодог. Гэсэн хэдий ч энэ бодлогыг бодох чадвар нь VBA-ээр макро бичиж чадахаас хамаарч байгааг анзаараарай.</p>
-<div id="fig-excel-2-2" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-excel-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/excel-2-2.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-excel-2-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.10: Шүхэрчний бодлогын эцсийн Excel хүснэгт ба график.
-</figcaption>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/excel-2-2.png" class="img-fluid figure-img"></p>
+<figcaption>Шүхэрчний бодлогын эцсийн Excel хүснэгт ба график.</figcaption>
 </figure>
 </div>
 <p>Excel-ийн орчныг VBA программчлалын хэлтэй хослуулсан нь инженерийн бодлого бодох боломжийн бүхэл бүтэн ертөнцийг үнэхээр нээж өгдөг. Ирэх бүлгүүдэд бид үүнийг хэрхэн хэрэгжүүлэхийг харуулах болно.</p>
@@ -1175,14 +1167,14 @@ DISPLAY v</code></pre>
 <p>Дараа нь хэрэглэгч <code>100</code> гэх мэт утга оруулахад үр дүн нь дараах байдлаар гарна:</p>
 <pre class="text"><code>v =
     17.3597</code></pre>
-<p>Одоо бид M-файлаар тоон шийдийг хэрхэн программчлах нь нэлээд тодорхой болсон байх. Үүнийг хийхийн тулд бид эхлээд MATLAB логик болон давталтын бүтцүүдийг хэрхэн зохицуулдгийг ойлгох ёстой. <a href="#fig-2-9" class="quarto-xref">Зураг&nbsp;<span>2.11</span></a> зурагт <a href="#sec-2-2" class="quarto-xref"><span>Хэсэг 2.2</span></a> хэсгийн бүх удирдлагын бүтцүүдийн псевдокодыг MATLAB кодын хамт жагсаан харуулав. Псевдокод болон MATLAB кодын бүтэц маш төстэй боловч анхаарах ёстой хэд хэдэн бага зэргийн ялгаа бий.</p>
+<p>Одоо бид M-файлаар тоон шийдийг хэрхэн программчлах нь нэлээд тодорхой болсон байх. Үүнийг хийхийн тулд бид эхлээд MATLAB логик болон давталтын бүтцүүдийг хэрхэн зохицуулдгийг ойлгох ёстой. <a href="#fig-2-9" class="quarto-xref">Зураг&nbsp;<span>2.9</span></a> зурагт <a href="#sec-2-2" class="quarto-xref"><span>Хэсэг 2.2</span></a> хэсгийн бүх удирдлагын бүтцүүдийн псевдокодыг MATLAB кодын хамт жагсаан харуулав. Псевдокод болон MATLAB кодын бүтэц маш төстэй боловч анхаарах ёстой хэд хэдэн бага зэргийн ялгаа бий.</p>
 <div id="fig-2-9" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-2-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-2-9.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-2-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.11: (a) Псевдокод болон (b) MATLAB программчлалын хэл дэх үндсэн удирдлагын бүтцүүд.
+Зураг&nbsp;2.9: (a) Псевдокод болон (b) MATLAB программчлалын хэл дэх үндсэн удирдлагын бүтцүүд.
 </figcaption>
 </figure>
 </div>
@@ -1255,16 +1247,10 @@ velocity (m/s):
 </section>
 <section id="sec-2-problems" class="level2" data-number="2.8">
 <h2 data-number="2.8" class="anchored" data-anchor-id="sec-2-problems"><span class="header-section-number">2.8</span> Бодлогууд</h2>
-<p><strong>2.1</strong> <a href="#fig-p2-1" class="quarto-xref">Зураг&nbsp;<span>2.12</span></a> зурагт дүрсэлсэн блок-схемийг хэрэгжүүлэх псевдокод бич. Бүтцийг тодорхой харагдуулахын тулд зөв догол мөр (indentation) ашиглаарай.</p>
-<div id="fig-p2-1" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-1.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.12: Бодлого 2.1-ийн блок-схем.
-</figcaption>
-</figure>
+<p><strong>2.1</strong> <a href="#pfig-2-1">Зураг P2.1</a> зурагт дүрсэлсэн блок-схемийг хэрэгжүүлэх псевдокод бич. Бүтцийг тодорхой харагдуулахын тулд зөв догол мөр (indentation) ашиглаарай.</p>
+<div id="pfig-2-1" class="prob-figure">
+<p><img src="images/fig-p2-1.png" class="img-fluid"></p>
+<p><strong>Зураг P2.1.</strong> Бодлого 2.1-ийн блок-схем.</p>
 </div>
 <p><strong>2.2</strong> Дараах псевдокодыг зөв догол мөр ашиглан дахин бич:</p>
 <pre class="text"><code>DO
@@ -1322,18 +1308,12 @@ ENDDO</code></pre>
 x = \frac{x + a/x}{2}
 \]</span></p>
 <ul>
-<li><strong>(a)</strong> <a href="#fig-p2-7" class="quarto-xref">Зураг&nbsp;<span>2.13</span></a> зурагт дүрсэлсэн энэ алгоритмыг хэрэгжүүлэх сайн бүтэцлэгдсэн псевдокод бич. Бүтэц тодорхой байхын тулд зөв догол мөр ашигла.</li>
-<li><strong>(b)</strong> Энэ тэгшитгэлийг хэрэгжүүлэх программыг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр хөгжүүлж, алдааг нь шалгаж, баримтжуул. Кодоо <a href="#fig-p2-7" class="quarto-xref">Зураг&nbsp;<span>2.13</span></a> зургийн дагуу бүтэцлэ.</li>
+<li><strong>(a)</strong> <a href="#pfig-2-7">Зураг P2.7</a> зурагт дүрсэлсэн энэ алгоритмыг хэрэгжүүлэх сайн бүтэцлэгдсэн псевдокод бич. Бүтэц тодорхой байхын тулд зөв догол мөр ашигла.</li>
+<li><strong>(b)</strong> Энэ тэгшитгэлийг хэрэгжүүлэх программыг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр хөгжүүлж, алдааг нь шалгаж, баримтжуул. Кодоо <a href="#pfig-2-7">Зураг P2.7</a> зургийн дагуу бүтэцлэ.</li>
 </ul>
-<div id="fig-p2-7" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-7.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.13: Бодлого 2.7-ийн блок-схем.
-</figcaption>
-</figure>
+<div id="pfig-2-7" class="prob-figure">
+<p><img src="images/fig-p2-7.png" class="img-fluid"></p>
+<p><strong>Зураг P2.7.</strong> Бодлого 2.7-ийн блок-схем.</p>
 </div>
 <p><strong>2.8</strong> <span class="math inline">\(P\)</span> хэмжээний мөнгийг үе бүрийн эцэст хүү нь нийлмэлээр бодогддог дансанд хөрөнгө оруулжээ. <span class="math inline">\(i\)</span> хүүгийн түвшинтэйгээр <span class="math inline">\(n\)</span> үеийн дараа гарах ирээдүйн үнэ цэнэ <span class="math inline">\(F\)</span>-ийг дараах томьёогоор тодорхойлж болно:</p>
 <p><span class="math display">\[
@@ -1351,18 +1331,12 @@ T = T_{\text{mean}} + (T_{\text{peak}} - T_{\text{mean}})\cos(\omega(t - t_{\tex
 \]</span></p>
 <p>үүнд <span class="math inline">\(T_{\text{mean}}\)</span> нь жилийн дундаж температур, <span class="math inline">\(T_{\text{peak}}\)</span> нь оргил температур, <span class="math inline">\(\omega\)</span> нь жилийн хэлбэлзлийн давтамж (<span class="math inline">\(= 2\pi/365\)</span>), <span class="math inline">\(t_{\text{peak}}\)</span> нь оргил температуртай өдөр (<span class="math inline">\(\cong 205\ \text{хоног}\)</span>). Тодорхой хотын хувьд жилийн хоёр өдрийн хоорондох дундаж температурыг тооцоолох программ боловсруул. Үүнийг <strong>(a)</strong> Флорида мужийн Майами хотын 1–2-р сар (<span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(59\)</span>, <span class="math inline">\(T_{\text{mean}} = 22.1^\circ\text{C}\)</span>; <span class="math inline">\(T_{\text{peak}} = 28.3^\circ\text{C}\)</span>) болон <strong>(b)</strong> Массачусетс мужийн Бостон хотын 7–8-р сар (<span class="math inline">\(t = 180\)</span>-аас <span class="math inline">\(242\)</span>, <span class="math inline">\(T_{\text{mean}} = 10.7^\circ\text{C}\)</span>; <span class="math inline">\(T_{\text{peak}} = 22.9^\circ\text{C}\)</span>) дээр шалга.</p>
 <p><strong>2.11</strong> <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээнд дурдсанчлан унаж буй шүхэрчний хурдыг тооцоолох программыг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр хөгжүүлж, алдааг нь шалгаж, турш. Программаа хэрэглэгч эсэргүүцлийн коэффициент болон массын утгыг оруулж болохоор зохион бүтээ. <a href="1.html#exm-1-2" class="quarto-xref">Жишээ&nbsp;<span>1.2</span></a> жишээний үр дүнг давтан гаргах замаар программаа шалга. Тооцооллыг <span class="math inline">\(1\)</span> болон <span class="math inline">\(0.5\ \text{с}\)</span> алхмын хэмжээгээр давтан хий. Үр дүнгээ өмнө нь <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a> жишээн дээр олсон аналитик шийдтэй харьцуул. Илүү бага алхмын хэмжээ үр дүнг сайжруулж байна уу эсвэл муутгаж байна уу? Үр дүнгээ тайлбарла.</p>
-<p><strong>2.12</strong> Хөөсөн эрэмбэлэлт (bubble sort) нь үр ашиг багатай боловч программчлахад хялбар эрэмбэлэх арга юм. Энэ эрэмбэлэлтийн санаа нь массивын дагуу доош гүйж, зэргэлдээ хосуудыг харьцуулан, хэрэв дараалал нь буруу байвал байрыг нь солих явдал юм. Энэ аргаар массивыг бүрэн эрэмбэлэхийн тулд түүнийг олон удаа дамжин өнгөрөх шаардлагатай байж болно. Өсөх дарааллаар эрэмбэлэх гүйлтүүд үргэлжлэхийн хэрээр массив дахь бага элементүүд яг л хөөс шиг дээш хөөрч гардаг. Эцэст нь массивын дагуу явахад ямар ч солилт хийх шаардлагагүй болох үе ирнэ. Тэр үед массив эрэмбэлэгдсэн байна. Эхний гүйлтийн дараа массив дахь хамгийн их утга шууд ёроол руу буудаг. Тиймээс хоёр дахь гүйлт нь зөвхөн сүүлээсээ хоёр дахь утга хүртэл явахад хангалттай гэх мэтээр үргэлжилнэ. 20 санамсаргүй тооноос бүрдэх массив үүсгэж, тэдгээрийг хөөсөн эрэмбэлэлтээр өсөх дарааллаар эрэмбэлэх программ боловсруул (<a href="#fig-p2-12" class="quarto-xref">Зураг&nbsp;<span>2.14</span></a>).</p>
-<div id="fig-p2-12" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-12.png" class="img-fluid figure-img">
+<p><strong>2.12</strong> Хөөсөн эрэмбэлэлт (bubble sort) нь үр ашиг багатай боловч программчлахад хялбар эрэмбэлэх арга юм. Энэ эрэмбэлэлтийн санаа нь массивын дагуу доош гүйж, зэргэлдээ хосуудыг харьцуулан, хэрэв дараалал нь буруу байвал байрыг нь солих явдал юм. Энэ аргаар массивыг бүрэн эрэмбэлэхийн тулд түүнийг олон удаа дамжин өнгөрөх шаардлагатай байж болно. Өсөх дарааллаар эрэмбэлэх гүйлтүүд үргэлжлэхийн хэрээр массив дахь бага элементүүд яг л хөөс шиг дээш хөөрч гардаг. Эцэст нь массивын дагуу явахад ямар ч солилт хийх шаардлагагүй болох үе ирнэ. Тэр үед массив эрэмбэлэгдсэн байна. Эхний гүйлтийн дараа массив дахь хамгийн их утга шууд ёроол руу буудаг. Тиймээс хоёр дахь гүйлт нь зөвхөн сүүлээсээ хоёр дахь утга хүртэл явахад хангалттай гэх мэтээр үргэлжилнэ. 20 санамсаргүй тооноос бүрдэх массив үүсгэж, тэдгээрийг хөөсөн эрэмбэлэлтээр өсөх дарааллаар эрэмбэлэх программ боловсруул (<a href="#pfig-2-12">Зураг P2.12</a>).</p>
+<div id="pfig-2-12" class="prob-figure">
+<p><img src="images/fig-p2-12.png" class="img-fluid"></p>
+<p><strong>Зураг P2.12.</strong> Хөөсөн эрэмбэлэлтийн блок-схем.</p>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.14: Хөөсөн эрэмбэлэлтийн блок-схем.
-</figcaption>
-</figure>
-</div>
-<p><strong>2.13</strong> <a href="#fig-p2-13" class="quarto-xref">Зураг&nbsp;<span>2.15</span></a> зурагт конус ёроолтой цилиндр савыг харуулав. Хэрэв шингэний түвшин конус хэсэгт нэлээд доогуур байвал эзэлхүүн нь зүгээр л конус дахь шингэний эзэлхүүн байна. Хэрэв шингэний түвшин цилиндр хэсгийн дунд байвал нийт шингэний эзэлхүүн нь бүрэн дүүрсэн конус хэсэг болон хагас дүүрсэн цилиндр хэсгийн эзэлхүүнүүдийн нийлбэр болно. Өгөгдсөн <span class="math inline">\(R\)</span> болон <span class="math inline">\(d\)</span>-ийн утгуудын функцээр шингэний эзэлхүүнийг тооцоолох сайн бүтэцлэгдсэн функцийн процедур бич. Шийдвэр гаргалтын удирдлагын бүтцүүдийг (<code>IF/THEN</code>, <code>ELSEIF</code>, <code>ELSE</code>, <code>ENDIF</code> гэх мэт) ашигла. Гүн нь <span class="math inline">\(3R\)</span>-ээс бага бүх тохиолдолд эзэлхүүнийг буцаадаг байхаар функцээ зохион бүтээ. Хэрэв сав хальсан буюу <span class="math inline">\(d &gt; 3R\)</span> бол алдааны мэдэгдэл (“Overtop”) буцаа. Үүнийг дараах өгөгдлөөр шалга:</p>
+<p><strong>2.13</strong> <a href="#pfig-2-13">Зураг P2.13</a> зурагт конус ёроолтой цилиндр савыг харуулав. Хэрэв шингэний түвшин конус хэсэгт нэлээд доогуур байвал эзэлхүүн нь зүгээр л конус дахь шингэний эзэлхүүн байна. Хэрэв шингэний түвшин цилиндр хэсгийн дунд байвал нийт шингэний эзэлхүүн нь бүрэн дүүрсэн конус хэсэг болон хагас дүүрсэн цилиндр хэсгийн эзэлхүүнүүдийн нийлбэр болно. Өгөгдсөн <span class="math inline">\(R\)</span> болон <span class="math inline">\(d\)</span>-ийн утгуудын функцээр шингэний эзэлхүүнийг тооцоолох сайн бүтэцлэгдсэн функцийн процедур бич. Шийдвэр гаргалтын удирдлагын бүтцүүдийг (<code>IF/THEN</code>, <code>ELSEIF</code>, <code>ELSE</code>, <code>ENDIF</code> гэх мэт) ашигла. Гүн нь <span class="math inline">\(3R\)</span>-ээс бага бүх тохиолдолд эзэлхүүнийг буцаадаг байхаар функцээ зохион бүтээ. Хэрэв сав хальсан буюу <span class="math inline">\(d &gt; 3R\)</span> бол алдааны мэдэгдэл (“Overtop”) буцаа. Үүнийг дараах өгөгдлөөр шалга:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1383,30 +1357,18 @@ T = T_{\text{mean}} + (T_{\text{peak}} - T_{\text{mean}})\cos(\omega(t - t_{\tex
 </tr>
 </tbody>
 </table>
-<div id="fig-p2-13" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-13.png" class="img-fluid figure-img">
+<div id="pfig-2-13" class="prob-figure">
+<p><img src="images/fig-p2-13.png" class="img-fluid"></p>
+<p><strong>Зураг P2.13.</strong> Конус ёроолтой цилиндр сав.</p>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.15: Конус ёроолтой цилиндр сав.
-</figcaption>
-</figure>
-</div>
-<p><strong>2.14</strong> Хоёр хэмжээст орон зайд координатын эхтэй харьцуулан цэгийн байрлалыг тодорхойлоход хоёр хэмжигдэхүүн шаардлагатай (<a href="#fig-p2-14" class="quarto-xref">Зураг&nbsp;<span>2.16</span></a>):</p>
+<p><strong>2.14</strong> Хоёр хэмжээст орон зайд координатын эхтэй харьцуулан цэгийн байрлалыг тодорхойлоход хоёр хэмжигдэхүүн шаардлагатай (<a href="#pfig-2-14">Зураг P2.14</a>):</p>
 <ul>
 <li>Декартын координатын хэвтээ ба босоо зай <span class="math inline">\((x, y)\)</span></li>
 <li>Туйлын (радиаль) координатын радиус ба өнцөг <span class="math inline">\((r, \theta)\)</span>.</li>
 </ul>
-<div id="fig-p2-14" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-14.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.16: Декартын болон туйлын координат.
-</figcaption>
-</figure>
+<div id="pfig-2-14" class="prob-figure">
+<p><img src="images/fig-p2-14.png" class="img-fluid"></p>
+<p><strong>Зураг P2.14.</strong> Декартын болон туйлын координат.</p>
 </div>
 <p>Туйлын координат <span class="math inline">\((r, \theta)\)</span> дээр үндэслэн Декартын координат <span class="math inline">\((x, y)\)</span>-ийг тооцоолох нь харьцангуй хялбар. Харин урвуу үйл явц тийм ч энгийн биш. Радиусыг дараах томьёогоор тооцоолж болно:</p>
 <p><span class="math display">\[
@@ -1624,7 +1586,7 @@ U = \frac{\sqrt{S}}{n}\left(\frac{BH}{B + 2H}\right)^{2/3}
 </tbody>
 </table>
 <p>Эдгээр суваг тус бүрийн хурдыг тооцоолох сайн бүтэцлэгдсэн программ бич. Программ нь оролтын өгөгдлийг тооцоолсон хурдын хамт (хурд нь тав дахь багана байхаар) хүснэгт хэлбэрээр харуулдаг байх ёстой. Багануудыг нэрлэх гарчиг оруул.</p>
-<p><strong>2.22</strong> Энгийн тулгууртай дам нуруунд <a href="#fig-p2-22" class="quarto-xref">Зураг&nbsp;<span>2.17</span></a> зурагт үзүүлсэнчлэн ачаалал өгчээ. Сингуляр функцүүдийг ашиглан дам нурууны дагуух шилжилтийг дараах тэгшитгэлээр илэрхийлж болно:</p>
+<p><strong>2.22</strong> Энгийн тулгууртай дам нуруунд <a href="#pfig-2-22">Зураг P2.22</a> зурагт үзүүлсэнчлэн ачаалал өгчээ. Сингуляр функцүүдийг ашиглан дам нурууны дагуух шилжилтийг дараах тэгшитгэлээр илэрхийлж болно:</p>
 <p><span class="math display">\[
 u_y(x) = \frac{-5}{6}\left[\langle x - 0 \rangle^4 - \langle x - 5 \rangle^4\right] + \frac{15}{6}\langle x - 8 \rangle^3 + 75\langle x - 7 \rangle^2 + \frac{57}{6}x^3 - 238.25x
 \]</span></p>
@@ -1636,15 +1598,9 @@ u_y(x) = \frac{-5}{6}\left[\langle x - 0 \rangle^4 - \langle x - 5 \rangle^4\rig
 \end{cases}
 \]</span></p>
 <p>Дам нурууны дагуух зай <span class="math inline">\(x\)</span>-ээс хамаарах шилжилтийн графикийг байгуулах программ боловсруул. Дам нурууны зүүн үзүүрт <span class="math inline">\(x = 0\)</span> болохыг анхаарна уу.</p>
-<div id="fig-p2-22" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-22-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-22.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-22-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.17: Энгийн тулгууртай дам нуруу.
-</figcaption>
-</figure>
+<div id="pfig-2-22" class="prob-figure">
+<p><img src="images/fig-p2-22.png" class="img-fluid"></p>
+<p><strong>Зураг P2.22.</strong> Энгийн тулгууртай дам нуруу.</p>
 </div>
 <p><strong>2.23</strong> <span class="math inline">\(r\)</span> радиустай, <span class="math inline">\(L\)</span> урттай хөндий хэвтээ цилиндр дэх шингэний эзэлхүүн <span class="math inline">\(V\)</span> нь шингэний гүн <span class="math inline">\(h\)</span>-тэй дараах хамаарлаар холбогдоно:</p>
 <p><span class="math display">\[
@@ -1652,16 +1608,10 @@ V = \left[ r^2 \cos^{-1}\left(\frac{r - h}{r}\right) - (r - h)\sqrt{2rh - h^2} \
 \]</span></p>
 <p>Гүнээс хамаарах эзэлхүүний графикийг байгуулах сайн бүтэцлэгдсэн функц боловсруул. Программаа <span class="math inline">\(r = 2.5\ \text{м}\)</span> ба <span class="math inline">\(L = 6\ \text{м}\)</span> үед шалга.</p>
 <p><strong>2.24</strong> Эйлерийн аргыг ашиглан шүхэрчний хурдыг хугацааны функцээр тооцоолох сайн бүтэцлэгдсэн программ боловсруул. Программаа <span class="math inline">\(m = 85\ \text{кг}\)</span> ба <span class="math inline">\(c = 11\ \text{кг/с}\)</span> тохиолдолд шалга. Тооцооллыг <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(20\ \text{с}\)</span> хүртэл <span class="math inline">\(2\ \text{с}\)</span> алхмын хэмжээтэйгээр гүйцэтгэ. <span class="math inline">\(t = 0\)</span> үед шүхэрчин дээш чиглэсэн <span class="math inline">\(25\ \text{м/с}\)</span> хурдтай гэсэн анхны нөхцөлийг ашигла. <span class="math inline">\(t = 10\ \text{с}\)</span> үед шүхэр агшин зуур дэлгэгдэж, эсэргүүцлийн коэффициент <span class="math inline">\(55\ \text{кг/с}\)</span> болж өссөн гэж үз.</p>
-<p><strong>2.25</strong> <a href="#fig-p2-25" class="quarto-xref">Зураг&nbsp;<span>2.18</span></a> зураг дахь псевдокод нь факториалыг тооцоолдог. Энэ алгоритмыг өөрийн сонгосон хэл дээр сайн бүтэцлэгдсэн функц болгон илэрхийл. Үүнийг <span class="math inline">\(0!\)</span> болон <span class="math inline">\(6!\)</span>-ийг тооцоолж шалга. Нэмж дурдахад <span class="math inline">\(-2!\)</span>-ийг бодохыг оролдож алдааны хавхыг шалга.</p>
-<div id="fig-p2-25" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-25-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-25.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-25-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.18: Факториал тооцоолох псевдокод.
-</figcaption>
-</figure>
+<p><strong>2.25</strong> <a href="#pfig-2-25">Зураг P2.25</a> зураг дахь псевдокод нь факториалыг тооцоолдог. Энэ алгоритмыг өөрийн сонгосон хэл дээр сайн бүтэцлэгдсэн функц болгон илэрхийл. Үүнийг <span class="math inline">\(0!\)</span> болон <span class="math inline">\(6!\)</span>-ийг тооцоолж шалга. Нэмж дурдахад <span class="math inline">\(-2!\)</span>-ийг бодохыг оролдож алдааны хавхыг шалга.</p>
+<div id="pfig-2-25" class="prob-figure">
+<p><img src="images/fig-p2-25.png" class="img-fluid"></p>
+<p><strong>Зураг P2.25.</strong> Факториал тооцоолох псевдокод.</p>
 </div>
 <p><strong>2.26</strong> Жижиг пуужингийн өндөр <span class="math inline">\(y\)</span>-ийг хөөрснөөс хойших хугацааны функцээр дараах хэсэгчлэн өгөгдсөн функцээр тооцоолж болно:</p>
 <p><span class="math display">\[
@@ -1672,16 +1622,10 @@ y &amp;= 2900 - 62.468(t - 33) - 16.9274(t - 33)^2 + 0.41796(t - 33)^3 &amp;&amp
 \end{aligned}
 \]</span></p>
 <p><span class="math inline">\(t\)</span>-ийн функцээр <span class="math inline">\(y\)</span>-ийг тооцоолох сайн бүтэцлэгдсэн псевдокод функц боловсруул. Хэрэв хэрэглэгч <span class="math inline">\(t\)</span>-ийн сөрөг утга оруулбал эсвэл пуужин газарт унасан (<span class="math inline">\(y \le 0\)</span>) бол <span class="math inline">\(y\)</span>-ийн утгад тэг буцаах ёстойг анхаарна уу. Мөн уг функцийг дуудагч программ дотор <code>height(t)</code> гэж дууддаг байх ёстой. Алгоритмыг <strong>(a)</strong> псевдокодоор эсвэл <strong>(b)</strong> өөрийн сонгосон дээд түвшний хэл дээр бич.</p>
-<p><strong>2.27</strong> <a href="#fig-p2-27" class="quarto-xref">Зураг&nbsp;<span>2.19</span></a> зурагт дүрсэлсэнчлэн усны сав нь дээрээ огтлогдсон конустай цилиндрээс бүрдэнэ. Савны ёроолоос дээшх усны түвшин <span class="math inline">\(h\)</span> (<span class="math inline">\(\text{м}\)</span>) өгөгдсөн үед эзэлхүүнийг тооцоолох сайн бүтэцлэгдсэн функцийг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр боловсруул. Функцийг сөрөг <span class="math inline">\(h\)</span>-ийн хувьд тэг утга, харин савны хамгийн их гүнээс хэтэрсэн <span class="math inline">\(h\)</span>-ийн хувьд дүүрэн савны хамгийн их эзэлхүүний утгыг буцаадаг байхаар зохион бүтээ. <span class="math inline">\(H_1 = 11\ \text{м}\)</span>, <span class="math inline">\(r_1 = 3.5\ \text{м}\)</span>, <span class="math inline">\(H_2 = 5\ \text{м}\)</span>, ба <span class="math inline">\(r_2 = 6\ \text{м}\)</span> параметрүүд өгөгдсөн үед функцээ ашиглан эзэлхүүнүүдийг тооцоолж, <span class="math inline">\(h = -1\)</span>-ээс <span class="math inline">\(17\ \text{м}\)</span> хүртэлх түвшнээс хамаарах эзэлхүүний графикийг байгуул.</p>
-<div id="fig-p2-27" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-27-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-27.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-27-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.19: Огтлогдсон конусан оройтой цилиндр усны сав.
-</figcaption>
-</figure>
+<p><strong>2.27</strong> <a href="#pfig-2-27">Зураг P2.27</a> зурагт дүрсэлсэнчлэн усны сав нь дээрээ огтлогдсон конустай цилиндрээс бүрдэнэ. Савны ёроолоос дээшх усны түвшин <span class="math inline">\(h\)</span> (<span class="math inline">\(\text{м}\)</span>) өгөгдсөн үед эзэлхүүнийг тооцоолох сайн бүтэцлэгдсэн функцийг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр боловсруул. Функцийг сөрөг <span class="math inline">\(h\)</span>-ийн хувьд тэг утга, харин савны хамгийн их гүнээс хэтэрсэн <span class="math inline">\(h\)</span>-ийн хувьд дүүрэн савны хамгийн их эзэлхүүний утгыг буцаадаг байхаар зохион бүтээ. <span class="math inline">\(H_1 = 11\ \text{м}\)</span>, <span class="math inline">\(r_1 = 3.5\ \text{м}\)</span>, <span class="math inline">\(H_2 = 5\ \text{м}\)</span>, ба <span class="math inline">\(r_2 = 6\ \text{м}\)</span> параметрүүд өгөгдсөн үед функцээ ашиглан эзэлхүүнүүдийг тооцоолж, <span class="math inline">\(h = -1\)</span>-ээс <span class="math inline">\(17\ \text{м}\)</span> хүртэлх түвшнээс хамаарах эзэлхүүний графикийг байгуул.</p>
+<div id="pfig-2-27" class="prob-figure">
+<p><img src="images/fig-p2-27.png" class="img-fluid"></p>
+<p><strong>Зураг P2.27.</strong> Огтлогдсон конусан оройтой цилиндр усны сав.</p>
 </div>
 <p><strong>2.28</strong> Давхарласан тоолуураар удирдагдах (<code>for</code>) давталтуудыг ашиглан <span class="math inline">\(m \times n\)</span> матрицын Фробениусын нормыг тооцоолох <code>Fnorm</code> нэртэй сайн бүтэцлэгдсэн функцийн процедур бич:</p>
 <p><span class="math display">\[
@@ -1867,7 +1811,7 @@ p(h) = p_i + \frac{p_{i+1} - p_i}{h_{i+1} - h_i}(h - h_i)
 </tr>
 </tbody>
 </table>
-<p><strong>2.31</strong> <a href="#fig-p2-31" class="quarto-xref">Зураг&nbsp;<span>2.20</span></a> зурагт дүрсэлсэнчлэн жигд ачаалалтай <span class="math inline">\(w\)</span> (<span class="math inline">\(\text{кг/м}\)</span>) консол дам нурууны доош хазайлтыг <span class="math inline">\(y\)</span> (<span class="math inline">\(\text{м}\)</span>) дараах байдлаар тооцоолж болно:</p>
+<p><strong>2.31</strong> <a href="#pfig-2-31">Зураг P2.31</a> зурагт дүрсэлсэнчлэн жигд ачаалалтай <span class="math inline">\(w\)</span> (<span class="math inline">\(\text{кг/м}\)</span>) консол дам нурууны доош хазайлтыг <span class="math inline">\(y\)</span> (<span class="math inline">\(\text{м}\)</span>) дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
 y = \frac{w}{24EI}(x^4 - 4Lx^3 + 6L^2x^2)
 \]</span></p>
@@ -1876,15 +1820,9 @@ y = \frac{w}{24EI}(x^4 - 4Lx^3 + 6L^2x^2)
 \frac{dy}{dx} = \frac{w}{24EI}(4x^3 - 12Lx^2 + 12L^2x)
 \]</span></p>
 <p>Хэрэв <span class="math inline">\(x = 0\)</span> үед <span class="math inline">\(y = 0\)</span> бол энэ тэгшитгэлийг Эйлерийн аргаар (<span class="math inline">\(\Delta x = 0.125\ \text{м}\)</span>) ашиглан <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(L\)</span> хүртэлх хазайлтыг тооцоол. Үр дүнгээ эхний тэгшитгэлээр тооцоолсон аналитик шийдийн хамт графикаар дүрсэл.</p>
-<div id="fig-p2-31" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-p2-31-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/fig-p2-31.png" class="img-fluid figure-img">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p2-31-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;2.20: Консол дам нуруу.
-</figcaption>
-</figure>
+<div id="pfig-2-31" class="prob-figure">
+<p><img src="images/fig-p2-31.png" class="img-fluid"></p>
+<p><strong>Зураг P2.31.</strong> Консол дам нуруу.</p>
 </div>
 
 
