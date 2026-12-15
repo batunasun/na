@@ -1140,7 +1140,7 @@ ans =
 <pre class="text"><code>&gt;&gt; fzero(g,0.08)
 ans =
     0.02896781017144</code></pre>
-<p>Эцэст нь тогтмол цэгийн энгийн итераци нийлэх эсэхийг шалгая. Хамгийн шууд хувилбар нь (<a href="#eq-8-21" class="quarto-xref"><span>8.21</span></a>) тэгшитгэлийн эхний гишүүн дэх <span class="math inline">\(f\)</span>-ийг ялган бодох явдал юм.</p>
+<p>Эцэст нь үл хөдлөх цэгийн энгийн итераци нийлэх эсэхийг шалгая. Хамгийн шууд хувилбар нь (<a href="#eq-8-21" class="quarto-xref"><span>8.21</span></a>) тэгшитгэлийн эхний гишүүн дэх <span class="math inline">\(f\)</span>-ийг ялган бодох явдал юм.</p>
 <p><span id="eq-8-23"><span class="math display">\[
 f_{i+1}=\frac{0.25}{\left[\log_{10}\left(\frac{\varepsilon}{3.7D}+\frac{2.51}{\mathrm{Re}\sqrt{f_i}}\right)\right]^2}
 \tag{8.23}\]</span></span></p>
@@ -1150,7 +1150,7 @@ f_{i+1}=\frac{0.25}{\left[\log_{10}\left(\frac{\varepsilon}{3.7D}+\frac{2.51}{\m
 <img src="images/fig-8-6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-8-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;8.6: Тогтмол цэгийн итерацийн <span class="math inline">\(y_1=x\)</span> ба <span class="math inline">\(y_2=g(x)\)</span> муруйгаар байгуулсан аалзны торон диаграмм.
+Зураг&nbsp;8.6: Үл хөдлөх цэгийн итерацийн <span class="math inline">\(y_1=x\)</span> ба <span class="math inline">\(y_2=g(x)\)</span> муруйгаар байгуулсан аалзны торон диаграмм.
 </figcaption>
 </figure>
 </div>
@@ -1215,7 +1215,7 @@ V=\left[r^2\cos^{-1}\left(\frac{r-h}{r}\right)-(r-h)\sqrt{2rh-h^2}\right]L.
 \cos^{-1}x=\frac{\pi}{2}-\tan^{-1}\left(\frac{x}{\sqrt{1-x^2}}\right)
 \]</span></p>
 <p><strong>8.9</strong> <span class="math inline">\(r\)</span> радиустай бөмбөрцөг сав дахь шингэний эзлэхүүн <span class="math inline">\(V=\pi h^2(3r-h)/3\)</span>. <span class="math inline">\(r=0.9\)</span> м, <span class="math inline">\(V=0.6\)</span> м³ үед шингэний гүн <span class="math inline">\(h\)</span>-ийг ол.</p>
-<p><strong>8.10</strong> 8.9-р бодлогын саванд дараах хоёр тогтмол цэгийн томьёог гаргаж болно.</p>
+<p><strong>8.10</strong> 8.9-р бодлогын саванд дараах хоёр үл хөдлөх цэгийн томьёог гаргаж болно.</p>
 <p><span class="math display">\[
 h=\sqrt{\frac{h^3+3V/\pi}{3r}},\qquad h=\sqrt[3]{3\left(rh^2-\frac V\pi\right)}
 \]</span></p>
@@ -1318,7 +1318,7 @@ y=\frac{w_0}{120EIL}(-x^5+2L^2x^3-L^4x).\tag{P8.20}
 <p><span class="math display">\[
 Q=\frac{\sqrt S(BH)^{5/3}}{n(B+2H)^{2/3}}.
 \]</span></p>
-<p><span class="math inline">\(Q\)</span> нь зарцуулга (м³/с), <span class="math inline">\(S\)</span> нь налуу (м/м), <span class="math inline">\(B\)</span> нь өргөн (м), <span class="math inline">\(H\)</span> нь гүн (м), <span class="math inline">\(n\)</span> нь Маннингийн барзгаршлын коэффициент. <span class="math inline">\(Q=5\)</span>, <span class="math inline">\(S=0.0002\)</span>, <span class="math inline">\(B=20\)</span>, <span class="math inline">\(n=0.03\)</span> үед <span class="math inline">\(H\)</span>-ийг олох тогтмол цэгийн итерацийн схем зохио. Тэгээс багагүй бүх эхний утгад нийлдэг болохыг батал.</p>
+<p><span class="math inline">\(Q\)</span> нь зарцуулга (м³/с), <span class="math inline">\(S\)</span> нь налуу (м/м), <span class="math inline">\(B\)</span> нь өргөн (м), <span class="math inline">\(H\)</span> нь гүн (м), <span class="math inline">\(n\)</span> нь Маннингийн барзгаршлын коэффициент. <span class="math inline">\(Q=5\)</span>, <span class="math inline">\(S=0.0002\)</span>, <span class="math inline">\(B=20\)</span>, <span class="math inline">\(n=0.03\)</span> үед <span class="math inline">\(H\)</span>-ийг олох үл хөдлөх цэгийн итерацийн схем зохио. Тэгээс багагүй бүх эхний утгад нийлдэг болохыг батал.</p>
 <p><strong>8.23</strong> Далайн инженерчлэлд боомт дотор ойсон зогсонги долгионыг дараах тэгшитгэлээр илэрхийлнэ. <span class="math inline">\(\lambda=16\)</span>, <span class="math inline">\(t=12\)</span>, <span class="math inline">\(v=48\)</span>.</p>
 <p><span class="math display">\[
 h=h_0\left[\sin\left(\frac{2\pi x}{\lambda}\right)\cos\left(\frac{2\pi tv}{\lambda}\right)+e^{-x}\right]
@@ -1582,7 +1582,7 @@ C_D=\frac{24}{\mathrm{Re}}+\frac3{\sqrt{\mathrm{Re}}}+0.34\tag{P8.53.4}
 <li><strong>(a)</strong> (P8.53.2), (P8.53.3), (P8.53.4) хамаарлуудыг нэгтгэж <span class="math inline">\(v\)</span>-г тодорхойлох бодлогыг <span class="math inline">\(f(v)=0\)</span> хэлбэрийн язгуур олох бодлого болгон бич.</li>
 <li><strong>(b)</strong> Усанд тунах бөмбөлөг төмрийн бөөмийн хувьд <span class="math inline">\(d=200\)</span> мкм, <span class="math inline">\(\rho=1\)</span> г/см³, <span class="math inline">\(\rho_s=7.874\)</span> г/см³, <span class="math inline">\(\mu=0.014\)</span> г/(см·с) гэж ав. Огтлогчийн сайжруулсан аргаар <span class="math inline">\(\delta=10^{-3}\)</span>, <span class="math inline">\(\varepsilon_s=0.05\%\)</span> үед <span class="math inline">\(v\)</span>-г ол. Анхны утгыг (P8.53.2)-оор тооц.</li>
 <li><strong>(c)</strong> <strong>(b)</strong> хэсгийн хариугаар Рейнольдсын тоо болон эсэргүүцлийн коэффициентыг бод. Сүүлчийн утгыг ашиглан урсгал ламинар биш болохыг баталгаажуул.</li>
-<li><strong>(d)</strong> <strong>(b)</strong> хэсгийн нөхцөлд тогтмол цэгийн итерацийн шийд боловсруул.</li>
+<li><strong>(d)</strong> <strong>(b)</strong> хэсгийн нөхцөлд үл хөдлөх цэгийн итерацийн шийд боловсруул.</li>
 <li><strong>(e)</strong> <strong>(d)</strong> хэсгийн томьёо дурын эерэг утгаас эхлэхэд нийлэхийг графикаар үзүүл.</li>
 </ul>
 <p><strong>8.54</strong> <span class="math inline">\(xy\)</span> хавтгайд хоёр пуужингийн замыг дараах параметрт тэгшитгэлүүдээр дүрсэлжээ.</p>
