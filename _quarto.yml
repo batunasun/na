@@ -4,8 +4,8 @@ project:
 lang: mn
 
 book:
-  title: "Инженерүүдэд зориулсан тоон аргууд"
-  #subtitle: "Дэд гарчиг"
+  title: "Тоон аргууд"
+  subtitle: "Инженерүүдэд зориулав"
   author: "Steven C. Chapra,Raymond P. Canale"
   cover-image: images/cover.jpeg
   #favicon: images/must-logo.png
@@ -19,10 +19,36 @@ book:
     - 3.qmd
     - 4.qmd
     - e1.qmd
+    - p2.qmd
     - 5.qmd
     - 6.qmd
     - 7.qmd
     - 8.qmd
+    - e2.qmd
+    - p3.qmd
+    - 9.qmd
+    - 10.qmd
+    - 11.qmd
+    - 12.qmd
+    - e3.qmd
+    - p4.qmd
+    - 13.qmd
+    - 14.qmd
+    - 15.qmd
+    - 16.qmd
+    - e4.qmd
+    - p5.qmd
+    - 17.qmd
+    - 18.qmd
+    - 19.qmd
+    - 20.qmd
+    - e5.qmd
+    - p6.qmd
+    - 21.qmd
+    - 22.qmd
+    - 23.qmd
+    - 24.qmd
+    - e6.qmd
 
 format:
   html:
