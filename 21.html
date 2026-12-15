@@ -1,0 +1,2669 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>21&nbsp; Ньютон–Котесын интегралчлалын томьёонууд – Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./22.html" rel="next">
+<link href="./p6.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./21.html"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>II хэсэг: Тэгшитгэлийн язгуурууд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Тусгай матрицууд ба Гаусс–Зейделийн арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: шугаман алгебрын тэгшитгэлүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>IV хэсэг: Оновчлол</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>V хэсэг: Муруй тохируулга</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Фурьегийн ойролцоолол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: муруй тохируулга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>VI хэсэг: Тоон дифференциал ба интеграл</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тоон интегралчлал ба дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VI хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-21-1" id="toc-sec-21-1" class="nav-link active" data-scroll-target="#sec-21-1"><span class="header-section-number">21.1</span> Трапецийн дүрэм</a></li>
+  <li><a href="#хайрцаг-21.1.-трапецийн-дүрмийн-гарган-авалт" id="toc-хайрцаг-21.1.-трапецийн-дүрмийн-гарган-авалт" class="nav-link" data-scroll-target="#хайрцаг-21.1.-трапецийн-дүрмийн-гарган-авалт">Хайрцаг 21.1. Трапецийн дүрмийн гарган авалт</a>
+  <ul class="collapse">
+  <li><a href="#sec-21-1-1" id="toc-sec-21-1-1" class="nav-link" data-scroll-target="#sec-21-1-1"><span class="header-section-number">21.1.1</span> Трапецийн дүрмийн алдаа</a></li>
+  </ul></li>
+  <li><a href="#хайрцаг-21.2.-трапецийн-дүрмийн-гарган-авалт-ба-алдааны-тооцоо" id="toc-хайрцаг-21.2.-трапецийн-дүрмийн-гарган-авалт-ба-алдааны-тооцоо" class="nav-link" data-scroll-target="#хайрцаг-21.2.-трапецийн-дүрмийн-гарган-авалт-ба-алдааны-тооцоо">Хайрцаг 21.2. Трапецийн дүрмийн гарган авалт ба алдааны тооцоо</a>
+  <ul class="collapse">
+  <li><a href="#sec-21-1-2" id="toc-sec-21-1-2" class="nav-link" data-scroll-target="#sec-21-1-2"><span class="header-section-number">21.1.2</span> Олон удаа хэрэглэсэн трапецийн дүрэм</a></li>
+  <li><a href="#sec-21-1-3" id="toc-sec-21-1-3" class="nav-link" data-scroll-target="#sec-21-1-3"><span class="header-section-number">21.1.3</span> Трапецийн дүрмийн компьютерийн алгоритмууд</a></li>
+  </ul></li>
+  <li><a href="#sec-21-2" id="toc-sec-21-2" class="nav-link" data-scroll-target="#sec-21-2"><span class="header-section-number">21.2</span> Симпсоны дүрмүүд</a>
+  <ul class="collapse">
+  <li><a href="#sec-21-2-1" id="toc-sec-21-2-1" class="nav-link" data-scroll-target="#sec-21-2-1"><span class="header-section-number">21.2.1</span> Симпсоны 1/3 дүрэм</a></li>
+  </ul></li>
+  <li><a href="#хайрцаг-21.3.-симпсоны-13-дүрмийн-гарган-авалт-ба-алдааны-тооцоо" id="toc-хайрцаг-21.3.-симпсоны-13-дүрмийн-гарган-авалт-ба-алдааны-тооцоо" class="nav-link" data-scroll-target="#хайрцаг-21.3.-симпсоны-13-дүрмийн-гарган-авалт-ба-алдааны-тооцоо">Хайрцаг 21.3. Симпсоны 1/3 дүрмийн гарган авалт ба алдааны тооцоо</a>
+  <ul class="collapse">
+  <li><a href="#sec-21-2-2" id="toc-sec-21-2-2" class="nav-link" data-scroll-target="#sec-21-2-2"><span class="header-section-number">21.2.2</span> Олон удаа хэрэглэсэн Симпсоны 1/3 дүрэм</a></li>
+  <li><a href="#sec-21-2-3" id="toc-sec-21-2-3" class="nav-link" data-scroll-target="#sec-21-2-3"><span class="header-section-number">21.2.3</span> Симпсоны 3/8 дүрэм</a></li>
+  <li><a href="#sec-21-2-4" id="toc-sec-21-2-4" class="nav-link" data-scroll-target="#sec-21-2-4"><span class="header-section-number">21.2.4</span> Симпсоны дүрмүүдийн компьютерийн алгоритмууд</a></li>
+  <li><a href="#sec-21-2-5" id="toc-sec-21-2-5" class="nav-link" data-scroll-target="#sec-21-2-5"><span class="header-section-number">21.2.5</span> Өндөр эрэмбийн Ньютон–Котесын хаалттай томьёонууд</a></li>
+  </ul></li>
+  <li><a href="#sec-21-3" id="toc-sec-21-3" class="nav-link" data-scroll-target="#sec-21-3"><span class="header-section-number">21.3</span> Тэнцүү биш сегментүүдтэй интегралчлал</a></li>
+  <li><a href="#sec-21-4" id="toc-sec-21-4" class="nav-link" data-scroll-target="#sec-21-4"><span class="header-section-number">21.4</span> Нээлттэй интегралчлалын томьёонууд</a></li>
+  <li><a href="#sec-21-5" id="toc-sec-21-5" class="nav-link" data-scroll-target="#sec-21-5"><span class="header-section-number">21.5</span> Олон интеграл</a></li>
+  <li><a href="#sec-21-problems" id="toc-sec-21-problems" class="nav-link" data-scroll-target="#sec-21-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch21" class="quarto-section-identifier"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Ньютон–Котесын томьёонууд нь тоон интегралчлалын хамгийн түгээмэл схемүүд юм. Тэд нарийн төвөгтэй функц буюу хүснэгтэн өгөгдлийг интегралчлахад хялбар ойролцоолох функцээр солих стратегид тулгуурладаг:</p>
+<p><span id="eq-21-1"><span class="math display">\[
+I = \int_a^b f(x)\,dx \cong \int_a^b f_n(x)\,dx
+\tag{21.1}\]</span></span></p>
+<p>энд <span class="math inline">\(f_n(x)\)</span> нь</p>
+<p><span class="math display">\[
+f_n(x) = a_0 + a_1 x + \cdots + a_{n-1}x^{n-1} + a_n x^n
+\]</span></p>
+<p>хэлбэрийн олон гишүүнт, <span class="math inline">\(n\)</span> нь олон гишүүнтийн эрэмбэ. Жишээлбэл, <a href="#fig-21-1" class="quarto-xref">Зураг&nbsp;<span>21.1</span></a> (a) дээр нэгдүгээр эрэмбийн олон гишүүнт (шулуун шугам)-ийг ойролцоолол болгон хэрэглэсэн. <a href="#fig-21-1" class="quarto-xref">Зураг&nbsp;<span>21.1</span></a> (b) дээр ижил зорилгоор парабол хэрэглэсэн.</p>
+<div id="fig-21-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.1: Интегралыг (a) нэг шулуун шугам ба (b) нэг параболын доорх талбайгаар ойролцоолсон байдал.
+</figcaption>
+</figure>
+</div>
+<p>Интегралыг мөн тогтмол урттай сегментүүд дээр функц буюу өгөгдөлд хэсэгчлэн хэрэглэсэн олон гишүүнтүүдийн цувраагаар ойролцоолж болно. Жишээлбэл, <a href="#fig-21-2" class="quarto-xref">Зураг&nbsp;<span>21.2</span></a> дээр интегралыг ойролцоолоход гурван шулуун шугамт сегментийг хэрэглэсэн. Үүнтэй ижил зорилгоор өндөр эрэмбийн олон гишүүнтийг хэрэглэж болно. Энэ суурь мэдлэгийг үндэслэн <a href="p6.html#fig-pt6-6" class="quarto-xref">Зураг&nbsp;<span>6</span></a> дахь “туузны арга” нь интегралыг ойролцоолоход тэг эрэмбийн олон гишүүнтүүд (өөрөөр хэлбэл тогтмолууд)-ийн цувааг хэрэглэсэн гэдгийг одоо ойлгож болно.</p>
+<div id="fig-21-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.2: Интегралыг гурван шулуун шугамт сегментийн доорх талбайгаар ойролцоолсон байдал.
+</figcaption>
+</figure>
+</div>
+<p>Ньютон–Котесын томьёоны хаалттай ба нээлттэй хэлбэрүүд бий. Хаалттай хэлбэр нь интегралчлалын хязгаарын эхлэл ба төгсгөл дэх өгөгдлийн цэгүүд мэдэгдэж байгаа тохиолдол (<a href="#fig-21-3" class="quarto-xref">Зураг&nbsp;<span>21.3</span></a> (a)). Нээлттэй хэлбэрийн интегралчлалын хязгаар нь өгөгдлийн мужаас цааш үргэлжилнэ (<a href="#fig-21-3" class="quarto-xref">Зураг&nbsp;<span>21.3</span></a> (b)). Энэ утгаараа тэдгээр нь 18.5 хэсэгт хэлэлцсэн экстраполяцтай төстэй. Ньютон–Котесын нээлттэй томьёог тодорхой интегралчлалд ерөнхийдөө хэрэглэдэггүй.</p>
+<div id="fig-21-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-3.png) -->
+<ol type="a">
+<li>Хаалттай ба (b) нээлттэй интегралчлалын томьёоны ялгаа.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-21-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.3
+</figcaption>
+</figure>
+</div>
+<p>Гэвч тэдгээрийг буруу интегралыг бодох болон жирийн дифференциал тэгшитгэлийн шийдэд хэрэглэдэг. Энэ бүлэгт хаалттай хэлбэрт анхаарал хандуулна. Гэвч бүлгийн төгсгөлд Ньютон–Котесын нээлттэй томьёоны материалыг товч танилцуулна.</p>
+<section id="sec-21-1" class="level2" data-number="21.1">
+<h2 data-number="21.1" class="anchored" data-anchor-id="sec-21-1"><span class="header-section-number">21.1</span> Трапецийн дүрэм</h2>
+<p>Трапецийн дүрэм нь Ньютон–Котесын хаалттай интегралчлалын томьёоны эхнийх нь юм. Энэ нь (<a href="#eq-21-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.1</span></a>) дахь олон гишүүнт нэгдүгээр эрэмбийн байх тохиолдолтой тохирно:</p>
+<p><span class="math display">\[
+I = \int_a^b f(x)\,dx \cong \int_a^b f_1(x)\,dx
+\]</span></p>
+<p>18-р бүлгээс шулуун шугамыг <a href="18.html#eq-18-2" class="quarto-xref">(&nbsp;<span>18.2</span></a> дараах байдлаар илэрхийлж болохыг санана уу:</p>
+<p><span id="eq-21-2"><span class="math display">\[
+f_1(x) = f(a) + \frac{f(b) - f(a)}{b - a}(x - a)
+\tag{21.2}\]</span></span></p>
+<p>Энэ шулуун шугамын доорх талбай нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> хязгаарын хоорондох <span class="math inline">\(f(x)\)</span>-ийн интегралын тооцоо юм:</p>
+<p><span class="math display">\[
+I = \int_a^b\left[f(a) + \frac{f(b) - f(a)}{b - a}(x - a)\right]dx
+\]</span></p>
+<p>Интегралчлалын үр дүн (дэлгэрэнгүйг Хайрцаг 21.1-ээс үз) нь:</p>
+<p><span id="eq-21-3"><span class="math display">\[
+I = (b - a)\frac{f(a) + f(b)}{2}
+\tag{21.3}\]</span></span></p>
+<p>бөгөөд үүнийг <em>трапецийн дүрэм</em> гэнэ.</p>
+</section>
+<section id="хайрцаг-21.1.-трапецийн-дүрмийн-гарган-авалт" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хайрцаг-21.1.-трапецийн-дүрмийн-гарган-авалт">Хайрцаг 21.1. Трапецийн дүрмийн гарган авалт</h2>
+<p>Интегралчлахаас өмнө (<a href="#eq-21-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.2</span></a>)-ыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+f_1(x) = \frac{f(b) - f(a)}{b - a}x + f(a) - \frac{af(b) - af(a)}{b - a}
+\]</span></p>
+<p>Сүүлийн хоёр гишүүнийг бүлэглэвэл:</p>
+<p><span class="math display">\[
+f_1(x) = \frac{f(b) - f(a)}{b - a}x + \frac{bf(a) - af(a) - af(b) + af(a)}{b - a}
+\]</span></p>
+<p>буюу</p>
+<p><span class="math display">\[
+f_1(x) = \frac{f(b) - f(a)}{b - a}x + \frac{bf(a) - af(b)}{b - a}
+\]</span></p>
+<p>үүнийг <span class="math inline">\(x = a\)</span>-аас <span class="math inline">\(x = b\)</span> хүртэл интегралчилбал:</p>
+<p><span class="math display">\[
+I = \frac{f(b) - f(a)}{b - a}\frac{x^2}{2} + \frac{bf(a) - af(b)}{b - a}x\Bigg|_a^b
+\]</span></p>
+<p>Энэ үр дүнг бодвол:</p>
+<p><span class="math display">\[
+I = \frac{f(b) - f(a)}{b - a}\frac{b^2 - a^2}{2} + \frac{bf(a) - af(b)}{b - a}(b - a)
+\]</span></p>
+<p><span class="math inline">\(b^2 - a^2 = (b - a)(b + a)\)</span> тул:</p>
+<p><span class="math display">\[
+I = \left[f(b) - f(a)\right]\frac{b + a}{2} + bf(a) - af(b)
+\]</span></p>
+<p>Үржүүлж, гишүүдийг цуглуулбал:</p>
+<p><span class="math display">\[
+I = (b - a)\frac{f(a) + f(b)}{2}
+\]</span></p>
+<p>энэ нь трапецийн дүрмийн томьёо юм.</p>
+<p>Геометрийн хувьд трапецийн дүрэм нь <a href="#fig-21-4" class="quarto-xref">Зураг&nbsp;<span>21.4</span></a> дээрх <span class="math inline">\(f(a)\)</span> ба <span class="math inline">\(f(b)\)</span>-г холбосон шулуун шугамын доорх трапецийн талбайг ойролцоолохтой тэнцүү. Геометрээс трапецийн талбайг тооцоолох томьёо нь өндөр дор суурийн дунджийн үржвэр байдгийг санана уу (<a href="#fig-21-5" class="quarto-xref">Зураг&nbsp;<span>21.5</span></a> (a)). Манай тохиолдолд ойлголт ижил боловч трапец хажуугаараа хэвтсэн байна (<a href="#fig-21-5" class="quarto-xref">Зураг&nbsp;<span>21.5</span></a> (b)). Иймд интегралын тооцоог дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-21-4"><span class="math display">\[
+I \cong \text{өргөн} \times \text{дундаж өндөр}
+\tag{21.4}\]</span></span></p>
+<p>буюу</p>
+<p><span id="eq-21-5"><span class="math display">\[
+I \cong (b - a) \times \text{дундаж өндөр}
+\tag{21.5}\]</span></span></p>
+<p>энд трапецийн дүрмийн хувьд дундаж өндөр нь төгсгөлийн цэгүүд дэх функцийн утгуудын дундаж, өөрөөр хэлбэл <span class="math inline">\([f(a) + f(b)]/2\)</span>.</p>
+<div id="fig-21-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-4.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.4: Трапецийн дүрмийн график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<div id="fig-21-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-5.png) -->
+<ol type="a">
+<li>Трапецийн талбайг тооцоолох томьёо: өндөр дор суурийн дундаж. (b) Трапецийн дүрмийн хувьд ойлголт ижил боловч трапец хажуугаараа хэвтсэн.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-21-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.5
+</figcaption>
+</figure>
+</div>
+<p>Ньютон–Котесын бүх хаалттай томьёог (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын ерөнхий хэлбэрээр илэрхийлж болно. Үнэндээ тэд зөвхөн дундаж өндрийн томьёололоор ялгаатай.</p>
+<section id="sec-21-1-1" class="level3" data-number="21.1.1">
+<h3 data-number="21.1.1" class="anchored" data-anchor-id="sec-21-1-1"><span class="header-section-number">21.1.1</span> Трапецийн дүрмийн алдаа</h3>
+<p>Муруйн доорх интегралыг ойролцоолоход шулуун шугамт сегментийн доорх интегралыг хэрэглэхэд мэдэгдэхүйц их алдаа гарч болно (<a href="#fig-21-6" class="quarto-xref">Зураг&nbsp;<span>21.6</span></a>). Трапецийн дүрмийг нэг удаа хэрэглэсний орон нутгийн таслалтын алдааны тооцоо (Хайрцаг 21.2) нь:</p>
+<p><span id="eq-21-6"><span class="math display">\[
+E_t = -\frac{1}{12}f''(\xi)(b - a)^3
+\tag{21.6}\]</span></span></p>
+<p>энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(a\)</span>-аас <span class="math inline">\(b\)</span> хүртэлх завсарт оршино. (<a href="#eq-21-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.6</span></a>) нь интегралчилж буй функц шугаман бол трапецийн дүрмийн үр дүн яг байхыг заана. Харин хоёрдугаар ба түүнээс дээш эрэмбийн уламжлалтай (өөрөөр хэлбэл муруйлттай) функцийн хувьд зарим алдаа гарч болно.</p>
+<div id="fig-21-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-6.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.6: <span class="math inline">\(f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5\)</span> функцийн <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(0.8\)</span> хүртэлх интегралыг ойролцоолоход трапецийн дүрмийг нэг удаа хэрэглэсэн байдлын график дүрслэл. (Интегралын тооцоо ба алдааг тэмдэглэсэн; <span class="math inline">\(f(x)\)</span>-ийн дээд утга 2.0.)
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="хайрцаг-21.2.-трапецийн-дүрмийн-гарган-авалт-ба-алдааны-тооцоо" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хайрцаг-21.2.-трапецийн-дүрмийн-гарган-авалт-ба-алдааны-тооцоо">Хайрцаг 21.2. Трапецийн дүрмийн гарган авалт ба алдааны тооцоо</h2>
+<p>Урагш чиглэсэн Ньютон–Грегорийн интерполяцийн олон гишүүнтийг интегралчлах замаар трапецийн дүрмийн өөр гарган авалт боломжтой. Алдааны гишүүнтэй нэгдүгээр эрэмбийн хувилбарын хувьд интеграл (Хайрцаг 18.2)</p>
+<p><span class="math display">\[
+I = \int_a^b\left[f(a) + \Delta f(a)\alpha + \frac{f''(\xi)}{2}\alpha(\alpha - 1)h^2\right]dx
+\tag{B21.2.1}
+\]</span></p>
+<p>болохыг санана уу. Шинжилгээг хялбарчлахын тулд <span class="math inline">\(\alpha = (x - a)/h\)</span> тул</p>
+<p><span class="math display">\[
+dx = h\,d\alpha
+\]</span></p>
+<p>гэдгийг анхаарна. <span class="math inline">\(h = b - a\)</span> (нэг сегменттэй трапецийн дүрмийн хувьд) тул интегралчлалын хязгаар <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> нь тус тус 0 ба 1-тэй тохирно. Иймд (B21.2.1)-ыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+I = h\int_0^1\left[f(a) + \Delta f(a)\alpha + \frac{f''(\xi)}{2}\alpha(\alpha - 1)h^2\right]d\alpha
+\]</span></p>
+<p>Жижиг <span class="math inline">\(h\)</span>-ийн хувьд <span class="math inline">\(f''(\xi)\)</span> гишүүнийг ойролцоогоор тогтмол гэж үзвэл энэ тэгшитгэлийг интегралчилж болно:</p>
+<p><span class="math display">\[
+I = h\left[f(a)\alpha + \Delta f(a)\frac{\alpha^2}{2} + \frac{f''(\xi)}{2}\left(\frac{\alpha^3}{3} - \frac{\alpha^2}{2}\right)h^2\right]_0^1
+\]</span></p>
+<p>ба бодвол:</p>
+<p><span class="math display">\[
+I = h\left[f(a) + \frac{\Delta f(a)}{2}\right] - \frac{1}{12}f''(\xi)h^3
+\]</span></p>
+<p><span class="math inline">\(\Delta f(a) = f(b) - f(a)\)</span> тул үр дүнг дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+I = h\frac{f(a) + f(b)}{2} - \frac{1}{12}f''(\xi)h^3
+\]</span></p>
+<p>энд эхний гишүүн нь трапецийн дүрэм, хоёр дахь нь таслалтын алдаа юм. Иймд эхний гишүүн нь трапецийн дүрэм, хоёр дахь нь алдааны ойролцоолол болно.</p>
+<div id="exm-21-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.1 (Трапецийн дүрмийг нэг удаа хэрэглэх)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-21-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.3</span></a>)-ыг ашиглан</p>
+<p><span class="math display">\[
+f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5
+\]</span></p>
+<p>функцийг <span class="math inline">\(a = 0\)</span>-ээс <span class="math inline">\(b = 0.8\)</span> хүртэл тоон аргаар интегралч. PT6.2 хэсгээс интегралын яг утгыг аналитик аргаар 1.640533 гэж олж болохыг санана уу.</p>
+<p><strong>Бодолт.</strong> Функцийн утгууд</p>
+<p><span class="math display">\[
+f(0) = 0.2 \qquad f(0.8) = 0.232
+\]</span></p>
+<p>-ийг (<a href="#eq-21-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.3</span></a>)-д орлуулбал:</p>
+<p><span class="math display">\[
+I \cong 0.8\,\frac{0.2 + 0.232}{2} = 0.1728
+\]</span></p>
+<p>энэ нь дараах алдааг илэрхийлнэ:</p>
+<p><span class="math display">\[
+E_t = 1.640533 - 0.1728 = 1.467733
+\]</span></p>
+<p>буюу харьцангуй алдаа <span class="math inline">\(\varepsilon_t = 89.5\%\)</span>. Ийм их алдаа гарсан шалтгаан нь <a href="#fig-21-6" class="quarto-xref">Зураг&nbsp;<span>21.6</span></a><span></span>-ийн график дүрслэлээс тодорхой. Шулуун шугамын доорх талбай нь шугамаас дээш оршсон интегралын мэдэгдэхүйц хэсгийг орхигдуулж байгааг анхаарна уу.</p>
+<p>Бодит нөхцөлд бид жинхэнэ утгыг урьдчилан мэдэхгүй. Иймд алдааны ойролцоо тооцоо шаардлагатай. Энэ тооцоог гаргахын тулд завсар дахь функцийн хоёрдугаар уламжлалыг анхны функцийг хоёр удаа дифференциалчилж тооцоолж болно:</p>
+<p><span class="math display">\[
+f''(x) = -400 + 4050x - 10{,}800x^2 + 8000x^3
+\]</span></p>
+<p>Хоёрдугаар уламжлалын дундаж утгыг (PT6.4)-ийг ашиглан тооцоолж болно:</p>
+<p><span class="math display">\[
+\bar{f''} = \frac{\displaystyle\int_0^{0.8}\left(-400 + 4050x - 10{,}800x^2 + 8000x^3\right)dx}{0.8 - 0} = -60
+\]</span></p>
+<p>үүнийг (<a href="#eq-21-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.6</span></a>)-д орлуулбал:</p>
+<p><span class="math display">\[
+E_a = -\frac{1}{12}(-60)(0.8)^3 = 2.56
+\]</span></p>
+<p>энэ нь үнэн алдаатай ижил эрэмбийн, ижил тэмдэгтэй байна. Гэвч ийм хэмжээтэй завсарт хоёрдугаар уламжлалын дундаж нь <span class="math inline">\(f''(\xi)\)</span>-ийн нарийн ойролцоолол байх албагүй тул зөрүү бий. Иймд бид алдаа нь ойролцоо гэдгийг <span class="math inline">\(E_t\)</span>-ийн оронд <span class="math inline">\(E_a\)</span> гэсэн тэмдэглэгээгээр заана.</p>
+</div>
+<section id="sec-21-1-2" class="level3" data-number="21.1.2">
+<h3 data-number="21.1.2" class="anchored" data-anchor-id="sec-21-1-2"><span class="header-section-number">21.1.2</span> Олон удаа хэрэглэсэн трапецийн дүрэм</h3>
+<p>Трапецийн дүрмийн нарийвчлалыг сайжруулах нэг арга бол <span class="math inline">\(a\)</span>-аас <span class="math inline">\(b\)</span> хүртэлх интегралчлалын завсрыг хэд хэдэн сегментэд хувааж, аргыг сегмент бүрд хэрэглэх явдал юм (<a href="#fig-21-7" class="quarto-xref">Зураг&nbsp;<span>21.7</span></a>). Дараа нь бие даасан сегментүүдийн талбайг нэмж бүх завсрын интегралыг гаргаж болно. Үр дүнгийн тэгшитгэлүүдийг <em>олон удаа хэрэглэсэн</em> буюу <em>нийлмэл</em> интегралчлалын томьёо гэнэ.</p>
+<div id="fig-21-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-7.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.7: Олон удаа хэрэглэсэн трапецийн дүрмийн дүрслэл. (a) Хоёр сегмент, (b) гурван сегмент, (c) дөрвөн сегмент, (d) таван сегмент.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-21-8" class="quarto-xref">Зураг&nbsp;<span>21.8</span></a> нь олон удаа хэрэглэсэн интегралыг тодорхойлоход хэрэглэх ерөнхий хэлбэр ба тэмдэглэгээг үзүүлнэ. <span class="math inline">\(n + 1\)</span> тэнцүү зайтай суурь цэг (<span class="math inline">\(x_0, x_1, x_2, \dots, x_n\)</span>) байна. Иймд өргөн нь тэнцүү <span class="math inline">\(n\)</span> сегмент байна:</p>
+<p><span id="eq-21-7"><span class="math display">\[
+h = \frac{b - a}{n}
+\tag{21.7}\]</span></span></p>
+<div id="fig-21-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-8.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.8: Олон удаа хэрэглэсэн интегралын ерөнхий хэлбэр ба тэмдэглэгээ. (<span class="math inline">\(x_0 = a\)</span>, <span class="math inline">\(x_n = b\)</span>, <span class="math inline">\(h = (b - a)/n\)</span>.)
+</figcaption>
+</figure>
+</div>
+<p>Хэрэв <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-г тус тус <span class="math inline">\(x_0\)</span> ба <span class="math inline">\(x_n\)</span> гэж тэмдэглэвэл нийт интегралыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+I = \int_{x_0}^{x_1}f(x)\,dx + \int_{x_1}^{x_2}f(x)\,dx + \cdots + \int_{x_{n-1}}^{x_n}f(x)\,dx
+\]</span></p>
+<p>Интеграл бүрд трапецийн дүрмийг орлуулбал:</p>
+<p><span id="eq-21-8"><span class="math display">\[
+I = h\frac{f(x_0) + f(x_1)}{2} + h\frac{f(x_1) + f(x_2)}{2} + \cdots + h\frac{f(x_{n-1}) + f(x_n)}{2}
+\tag{21.8}\]</span></span></p>
+<p>буюу гишүүдийг бүлэглэвэл:</p>
+<p><span id="eq-21-9"><span class="math display">\[
+I = \frac{h}{2}\left[f(x_0) + 2\sum_{i=1}^{n-1}f(x_i) + f(x_n)\right]
+\tag{21.9}\]</span></span></p>
+<p>буюу (<a href="#eq-21-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.7</span></a>)-ыг ашиглан (<a href="#eq-21-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.9</span></a>)-ыг (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын ерөнхий хэлбэрээр илэрхийлбэл:</p>
+<p><span id="eq-21-10"><span class="math display">\[
+I = (b - a)\frac{f(x_0) + 2\displaystyle\sum_{i=1}^{n-1}f(x_i) + f(x_n)}{2n}
+\tag{21.10}\]</span></span></p>
+<p>(өргөн ба дундаж өндөр). Хүртвэр дэх <span class="math inline">\(f(x)\)</span>-ийн коэффициентүүдийн нийлбэрийг <span class="math inline">\(2n\)</span>-д хуваасан нь 1-тэй тэнцүү тул дундаж өндөр нь функцийн утгуудын жигнэсэн дундаж юм. (<a href="#eq-21-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.10</span></a>)-аар дотоод цэгүүд нь <span class="math inline">\(f(x_0)\)</span> ба <span class="math inline">\(f(x_n)\)</span> хоёр төгсгөлийн цэгээс хоёр дахин их жинтэй байна.</p>
+<p>Олон удаа хэрэглэсэн трапецийн дүрмийн алдааг сегмент бүрийн алдааг нэмж гаргаж болно:</p>
+<p><span id="eq-21-11"><span class="math display">\[
+E_t = -\frac{(b - a)^3}{12n^3}\sum_{i=1}^{n}f''(\xi_i)
+\tag{21.11}\]</span></span></p>
+<p>энд <span class="math inline">\(f''(\xi_i)\)</span> нь <span class="math inline">\(i\)</span>-р сегмент дэх <span class="math inline">\(\xi_i\)</span> цэгийн хоёрдугаар уламжлал. Энэ үр дүнг бүх завсрын хоёрдугаар уламжлалын дундаж буюу дундаж утгыг [(PT6.3)]</p>
+<p><span id="eq-21-12"><span class="math display">\[
+\bar{f''} \cong \frac{\sum_{i=1}^{n}f''(\xi_i)}{n}
+\tag{21.12}\]</span></span></p>
+<p>гэж тооцсоноор хялбарчилж болно. Иймд <span class="math inline">\(\sum f''(\xi_i) \cong n\bar{f''}\)</span> тул (<a href="#eq-21-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.11</span></a>)-ыг дахин бичвэл:</p>
+<p><span id="eq-21-13"><span class="math display">\[
+E_a = -\frac{(b - a)^3}{12n^2}\bar{f''}
+\tag{21.13}\]</span></span></p>
+<p>Иймд сегментийн тоог хоёр дахин нэмэгдүүлбэл таслалтын алдаа дөрөвний нэг болно. (<a href="#eq-21-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.12</span></a>)-ын ойролцоо шинж чанараас (<a href="#eq-21-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.13</span></a>) нь ойролцоо алдаа өгдөгийг анхаарна уу.</p>
+<div id="exm-21-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.2 (Олон удаа хэрэглэсэн трапецийн дүрэм)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Хоёр сегменттэй трапецийн дүрмийг ашиглан</p>
+<p><span class="math display">\[
+f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5
+\]</span></p>
+<p>функцийн <span class="math inline">\(a = 0\)</span>-ээс <span class="math inline">\(b = 0.8\)</span> хүртэлх интегралыг ойролцоол. Алдааг тооцоолоход (<a href="#eq-21-13" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.13</span></a>)-ыг хэрэглэ. Интегралын зөв утга 1.640533 гэдгийг санана уу.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(n = 2\)</span> (<span class="math inline">\(h = 0.4\)</span>) үед:</p>
+<p><span class="math display">\[
+f(0) = 0.2 \qquad f(0.4) = 2.456 \qquad f(0.8) = 0.232
+\]</span></p>
+<p><span class="math display">\[
+I = 0.8\,\frac{0.2 + 2(2.456) + 0.232}{4} = 1.0688
+\]</span></p>
+<p><span class="math display">\[
+E_t = 1.640533 - 1.0688 = 0.57173 \qquad \varepsilon_t = 34.9\%
+\]</span></p>
+<p><span class="math display">\[
+E_a = -\frac{0.8^3}{12(2)^2}(-60) = 0.64
+\]</span></p>
+<p>энд <span class="math inline">\(-60\)</span> нь 21.1-р жишээнд өмнө нь тодорхойлсон хоёрдугаар уламжлалын дундаж.</p>
+</div>
+<p>Өмнөх жишээний үр дүнг трапецийн дүрмийн гурваас арван сегменттэй хэрэглээний үр дүнгийн хамт <a href="#tbl-21-1" class="quarto-xref">Хүснэгт&nbsp;<span>21.1</span></a><span></span>-д нэгтгэв. Сегментийн тоо нэмэгдэхэд алдаа буурч байгааг анхаарна уу. Гэвч буурах хурд аажим байгааг анхаарна уу. Учир нь алдаа нь <span class="math inline">\(n\)</span>-ийн квадраттай урвуу пропорциональ <a href="#eq-21-13" class="quarto-xref">(&nbsp;<span>21.13</span></a>. Иймд сегментийн тоог хоёр дахин нэмэгдүүлбэл алдаа дөрөвний нэг болно. Дараагийн хэсгүүдэд бид илүү нарийвчлалтай, сегмент нэмэх тусам жинхэнэ интеграл руу хурдан нийлэх өндөр эрэмбийн томьёог боловсруулна. Гэвч эдгээр томьёог судлахаасаа өмнө трапецийн дүрмийг хэрэгжүүлэх компьютерийн алгоритмуудыг эхлээд хэлэлцэнэ.</p>
+<div id="tbl-21-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-21-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;21.1: <span class="math inline">\(f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5\)</span> функцийн <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(0.8\)</span> хүртэлх интегралыг олон удаа хэрэглэсэн трапецийн дүрмээр ойролцоолсон үр дүн. Яг утга нь 1.640533.
+</figcaption>
+<div aria-describedby="tbl-21-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(n\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(h\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(I\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0.4</td>
+<td style="text-align: center;">1.0688</td>
+<td style="text-align: center;">34.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0.2667</td>
+<td style="text-align: center;">1.3695</td>
+<td style="text-align: center;">16.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">1.4848</td>
+<td style="text-align: center;">9.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">0.16</td>
+<td style="text-align: center;">1.5399</td>
+<td style="text-align: center;">6.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">0.1333</td>
+<td style="text-align: center;">1.5703</td>
+<td style="text-align: center;">4.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">0.1143</td>
+<td style="text-align: center;">1.5887</td>
+<td style="text-align: center;">3.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">0.1</td>
+<td style="text-align: center;">1.6008</td>
+<td style="text-align: center;">2.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">0.0889</td>
+<td style="text-align: center;">1.6091</td>
+<td style="text-align: center;">1.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">0.08</td>
+<td style="text-align: center;">1.6150</td>
+<td style="text-align: center;">1.6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-21-1-3" class="level3" data-number="21.1.3">
+<h3 data-number="21.1.3" class="anchored" data-anchor-id="sec-21-1-3"><span class="header-section-number">21.1.3</span> Трапецийн дүрмийн компьютерийн алгоритмууд</h3>
+<p>Трапецийн дүрмийн хоёр энгийн алгоритмыг <a href="#fig-21-9" class="quarto-xref">Зураг&nbsp;<span>21.9</span></a><span></span>-д жагсаав. Эхнийх (<a href="#fig-21-9" class="quarto-xref">Зураг&nbsp;<span>21.9</span></a> (a)) нь нэг сегментийн хувилбар. Хоёр дахь (<a href="#fig-21-9" class="quarto-xref">Зураг&nbsp;<span>21.9</span></a> (b)) нь тогтмол сегментийн өргөнтэй олон сегментийн хувилбар. Хоёулаа хүснэгт хэлбэрээр өгөгдсөн өгөгдөлд зориулагдсаныг анхаарна уу. Ерөнхий програм нь мэдэгдэж буй функц буюу тэгшитгэлийг тооцоолох чадвартай байх ёстой. Функцийг хэрхэн боловсруулахыг бид 22-р бүлэгт харуулна.</p>
+<div id="fig-21-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>(a) Нэг сегментийн                      (b) Олон сегментийн
+
+FUNCTION Trap(h, f0, f1)                FUNCTION Trapm(h, n, f)
+  Trap = h * (f0 + f1)/2                  sum = f0
+END Trap                                  DOFOR i = 1, n - 1
+                                            sum = sum + 2 * fi
+                                          END DO
+                                          sum = sum + fn
+                                          Trapm = h * sum / 2
+                                        END Trapm</code></pre>
+<ol type="a">
+<li>Нэг сегментийн ба (b) олон сегментийн трапецийн дүрмийн алгоритмууд.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-21-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.9
+</figcaption>
+</figure>
+</div>
+<div id="exm-21-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.3 (Интегралыг компьютерээр бодох)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-21-9" class="quarto-xref">Зураг&nbsp;<span>21.9</span></a> (b) дээр суурилсан программ хангамжийг ашиглан бидний танил шүхэрчний бодлоготой холбоотой бодлого бодъё. 1.1-р жишээнээс санаж байгаачлан шүхэрчний хурд нь хугацааны дараах функцээр өгөгдсөн:</p>
+<p><span class="math display">\[
+v(t) = \frac{gm}{c}\left(1 - e^{-(c/m)t}\right)
+\tag{E21.3.1}
+\]</span></p>
+<p>энд <span class="math inline">\(v\)</span> — хурд (м/с); <span class="math inline">\(g\)</span> — 9.8 м/с²-тэй тэнцүү хүндийн хүчний тогтмол; <span class="math inline">\(m\)</span> — шүхэрчний масс, 68.1 кг; <span class="math inline">\(c\)</span> — чирэлтийн коэффициент, 12.5 кг/с. Загвар нь 1.1-р жишээнд тайлбарласнаар шүхэрчний хурдыг хугацааны функцээр таамагладаг.</p>
+<p>Шүхэрчин тодорхой <span class="math inline">\(t\)</span> хугацааны дараа хэр зам унасныг мэдэхийг хүсье. Энэ зайг [(PT6.5)] дараах байдлаар өгнө:</p>
+<p><span class="math display">\[
+d = \int_0^t v(t)\,dt
+\]</span></p>
+<p>энд <span class="math inline">\(d\)</span> — метрээр зай. (E21.3.1)-ыг орлуулбал:</p>
+<p><span class="math display">\[
+d = \frac{gm}{c}\int_0^t\left(1 - e^{-(c/m)t}\right)dt
+\]</span></p>
+<p>Олон сегментийн трапецийн дүрмээр сегментийн янз бүрийн тоог ашиглан энэ интегралыг тодорхойлох программ хангамжаа хэрэглэ (<span class="math inline">\(t = 10\)</span> с). Интегралчлалыг аналитик аргаар гүйцэтгэж, параметрийн мэдэгдэж буй утгыг орлуулбал яг утга <span class="math inline">\(d = 289.43515\)</span> м гарахыг анхаарна уу.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(n = 10\)</span> сегментийн тохиолдолд тооцоолсон интеграл 288.7491 гарна. Иймд бид интегралыг гурван мэдэгдэхүйц оронгийн нарийвчлалтай тооцоолсон. Сегментийн бусад тооны үр дүнг хялбархан гаргаж болно.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 21%">
+<col style="width: 26%">
+<col style="width: 34%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Сегмент</th>
+<th style="text-align: center;">Сегментийн хэмжээ</th>
+<th style="text-align: center;">Тооцоолсон <span class="math inline">\(d\)</span>, м</th>
+<th style="text-align: center;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">1.0</td>
+<td style="text-align: center;">288.7491</td>
+<td style="text-align: center;">0.237</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">289.2636</td>
+<td style="text-align: center;">0.0593</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">50</td>
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">289.4076</td>
+<td style="text-align: center;"><span class="math inline">\(9.5 \times 10^{-3}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">0.1</td>
+<td style="text-align: center;">289.4282</td>
+<td style="text-align: center;"><span class="math inline">\(2.4 \times 10^{-3}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">200</td>
+<td style="text-align: center;">0.05</td>
+<td style="text-align: center;">289.4336</td>
+<td style="text-align: center;"><span class="math inline">\(5.4 \times 10^{-4}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">500</td>
+<td style="text-align: center;">0.02</td>
+<td style="text-align: center;">289.4348</td>
+<td style="text-align: center;"><span class="math inline">\(1.2 \times 10^{-4}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">1000</td>
+<td style="text-align: center;">0.01</td>
+<td style="text-align: center;">289.4360</td>
+<td style="text-align: center;"><span class="math inline">\(-3.0 \times 10^{-4}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2000</td>
+<td style="text-align: center;">0.005</td>
+<td style="text-align: center;">289.4369</td>
+<td style="text-align: center;"><span class="math inline">\(-5.9 \times 10^{-4}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5000</td>
+<td style="text-align: center;">0.002</td>
+<td style="text-align: center;">289.4337</td>
+<td style="text-align: center;"><span class="math inline">\(5.2 \times 10^{-4}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10,000</td>
+<td style="text-align: center;">0.001</td>
+<td style="text-align: center;">289.4317</td>
+<td style="text-align: center;"><span class="math inline">\(1.2 \times 10^{-3}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>500 орчим сегмент хүртэл олон удаа хэрэглэсэн трапецийн дүрэм маш сайн нарийвчлалд хүрнэ. Гэвч 500 сегментээс хойш алдаа тэмдэг солигдож, абсолют утгаараа өсч эхэлж байгааг анхаарна уу. 10,000 сегментийн тохиолдол нь үнэндээ жинхэнэ утгаас холдож байгаа мэт харагдана. Энэ нь ийм олон сегментийн хувьд тооцооллын тоо маш их тул бөөрөнхийлөлтийн алдаа орж ирснээс болно. Иймд нарийвчлалын түвшин хязгаарлагдмал бөгөөд бид аналитик аргаар гарсан 289.4351 гэсэн яг үр дүнд хэзээ ч хүрэхгүй. Энэ хязгаарлалт ба түүнийг даван туулах аргуудыг 22-р бүлэгт илүү дэлгэрэнгүй хэлэлцэнэ.</p>
+</div>
+<p>21.3-р жишээнээс гурван үндсэн дүгнэлт гаргаж болно:</p>
+<ul>
+<li>Сайн ааштай функцүүдийн бие даасан хэрэглээнд инженерчлэлийн олон хэрэглээнд шаардлагатай нарийвчлалыг хангахад олон сегментийн трапецийн дүрэм хангалттай.</li>
+<li>Хэрэв өндөр нарийвчлал шаардлагатай бол олон сегментийн трапецийн дүрэм тооцооллын ихээхэн хүчин чармайлт шаарддаг. Энэ хүчин чармайлт нэг хэрэглээнд үл тоомсорлохоор бага байж болох ч (a) олон интеграл тооцоолж байгаа эсвэл (b) функц өөрөө тооцоолоход цаг их шаарддаг тохиолдолд маш чухал байж болно. Ийм тохиолдолд (энэ бүлгийн үлдсэн хэсэг ба дараагийн бүлгийн) илүү үр ашигтай аргууд шаардлагатай байж болно.</li>
+<li>Эцэст нь бөөрөнхийлөлтийн алдаа нь интегралыг тодорхойлох чадварыг хязгаарлаж болно. Энэ нь машины нарийвчлал, мөн олон сегментийн трапецийн дүрэм зэрэг энгийн аргуудад оролцдог олон тооцооллоос шалтгаална.</li>
+</ul>
+<p>Бид одоо үр ашгийг сайжруулах нэг аргад шилжинэ: интегралыг ойролцоолоход өндөр эрэмбийн олон гишүүнт ашиглах.</p>
+</section>
+</section>
+<section id="sec-21-2" class="level2" data-number="21.2">
+<h2 data-number="21.2" class="anchored" data-anchor-id="sec-21-2"><span class="header-section-number">21.2</span> Симпсоны дүрмүүд</h2>
+<p>Трапецийн дүрмийг нарийн сегментчилэлтэйгээр хэрэглэхээс гадна интегралын илүү нарийвчлалтай тооцоо гаргах өөр нэг арга бол цэгүүдийг холбоход өндөр эрэмбийн олон гишүүнт хэрэглэх явдал юм. Жишээлбэл, <span class="math inline">\(f(a)\)</span> ба <span class="math inline">\(f(b)\)</span>-ийн хооронд нэмэлт дунд цэг байвал гурван цэгийг параболоор холбож болно (<a href="#fig-21-10" class="quarto-xref">Зураг&nbsp;<span>21.10</span></a> (a)). Хэрэв <span class="math inline">\(f(a)\)</span> ба <span class="math inline">\(f(b)\)</span>-ийн хооронд тэнцүү зайтай хоёр цэг байвал дөрвөн цэгийг гуравдугаар эрэмбийн олон гишүүнтээр холбож болно (<a href="#fig-21-10" class="quarto-xref">Зураг&nbsp;<span>21.10</span></a> (b)). Эдгээр олон гишүүнтийн доорх интегралыг авахад гарсан томьёог <em>Симпсоны дүрэм</em> гэнэ.</p>
+<div id="fig-21-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-10.png) -->
+<ol type="a">
+<li>Симпсоны 1/3 дүрмийн график дүрслэл: гурван цэгийг холбосон параболын доорх талбайг авна. (b) Симпсоны 3/8 дүрмийн график дүрслэл: дөрвөн цэгийг холбосон куб тэгшитгэлийн доорх талбайг авна.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-21-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.10
+</figcaption>
+</figure>
+</div>
+<section id="sec-21-2-1" class="level3" data-number="21.2.1">
+<h3 data-number="21.2.1" class="anchored" data-anchor-id="sec-21-2-1"><span class="header-section-number">21.2.1</span> Симпсоны 1/3 дүрэм</h3>
+<p>Симпсоны 1/3 дүрэм нь хоёрдугаар эрэмбийн интерполяцийн олон гишүүнтийг (<a href="#eq-21-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.1</span></a>)-д орлуулахад гарна:</p>
+<p><span class="math display">\[
+I = \int_a^b f(x)\,dx \cong \int_a^b f_2(x)\,dx
+\]</span></p>
+<p>Хэрэв <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-г <span class="math inline">\(x_0\)</span> ба <span class="math inline">\(x_2\)</span> гэж тэмдэглэж, <span class="math inline">\(f_2(x)\)</span>-ийг хоёрдугаар эрэмбийн Лагранжийн олон гишүүнтээр <a href="18.html#eq-18-23" class="quarto-xref">(&nbsp;<span>18.20</span></a> илэрхийлбэл интеграл нь:</p>
+<p><span class="math display">\[
+I = \int_{x_0}^{x_2}\left[\frac{(x - x_1)(x - x_2)}{(x_0 - x_1)(x_0 - x_2)}f(x_0) + \frac{(x - x_0)(x - x_2)}{(x_1 - x_0)(x_1 - x_2)}f(x_1) + \frac{(x - x_0)(x - x_1)}{(x_2 - x_0)(x_2 - x_1)}f(x_2)\right]dx
+\]</span></p>
+<p>Интегралчилж, алгебрийн хувиргалт хийсний дараа дараах томьёо гарна:</p>
+<p><span id="eq-21-14"><span class="math display">\[
+I \cong \frac{h}{3}\left[f(x_0) + 4f(x_1) + f(x_2)\right]
+\tag{21.14}\]</span></span></p>
+<p>энд энэ тохиолдолд <span class="math inline">\(h = (b - a)/2\)</span>. Энэ тэгшитгэлийг <em>Симпсоны 1/3 дүрэм</em> гэнэ. Энэ нь Ньютон–Котесын хаалттай интегралчлалын хоёр дахь томьёо юм. “1/3” гэсэн шошго нь (<a href="#eq-21-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.14</span></a>)-д <span class="math inline">\(h\)</span>-г 3-т хуваадагаас үүснэ. Хайрцаг 21.3-т Ньютон–Грегорийн олон гишүүнтийг интегралчилж ижил томьёог гаргах өөр гарган авалтыг үзүүлсэн.</p>
+<p>Симпсоны 1/3 дүрмийг (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын хэлбэрээр бас илэрхийлж болно:</p>
+<p><span id="eq-21-15"><span class="math display">\[
+I \cong (b - a)\,\frac{f(x_0) + 4f(x_1) + f(x_2)}{6}
+\tag{21.15}\]</span></span></p>
+<p>(өргөн ба дундаж өндөр) энд <span class="math inline">\(a = x_0\)</span>, <span class="math inline">\(b = x_2\)</span>, <span class="math inline">\(x_1\)</span> нь <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-ийн яг дунд цэг бөгөөд <span class="math inline">\((b + a)/2\)</span>-той тэнцүү. (<a href="#eq-21-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.15</span></a>)-аар дунд цэг нь <span class="math inline">\(2/3\)</span>, хоёр төгсгөлийн цэг нь тус бүр <span class="math inline">\(1/6\)</span> жинтэй байгааг анхаарна уу.</p>
+</section>
+</section>
+<section id="хайрцаг-21.3.-симпсоны-13-дүрмийн-гарган-авалт-ба-алдааны-тооцоо" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хайрцаг-21.3.-симпсоны-13-дүрмийн-гарган-авалт-ба-алдааны-тооцоо">Хайрцаг 21.3. Симпсоны 1/3 дүрмийн гарган авалт ба алдааны тооцоо</h2>
+<p>Хайрцаг 21.2-т трапецийн дүрмийн хувьд хийсэнтэй адил Симпсоны 1/3 дүрмийг урагш чиглэсэн Ньютон–Грегорийн интерполяцийн олон гишүүнт (Хайрцаг 18.2)-ийг интегралчилж гаргаж болно:</p>
+<p><span class="math display">\[
+I = \int_{x_0}^{x_2}\Big[f(x_0) + \Delta f(x_0)\alpha + \frac{\Delta^2 f(x_0)}{2}\alpha(\alpha - 1) + \frac{\Delta^3 f(x_0)}{6}\alpha(\alpha - 1)(\alpha - 2) + \frac{f^{(4)}(\xi)}{24}\alpha(\alpha - 1)(\alpha - 2)(\alpha - 3)h^4\Big]dx
+\]</span></p>
+<p>Бид олон гишүүнтийг хүлээгдэж байсан гуравдугаар эрэмбийн гишүүний оронд дөрөвдүгээр эрэмбийн гишүүн хүртэл бичсэнийг анхаарна уу. Шалтгаан нь удахгүй тодорхой болно. Мөн интегралчлалын хязгаар <span class="math inline">\(x_0\)</span>-ээс <span class="math inline">\(x_2\)</span> байгааг анхаарна уу. Иймд хялбарчилсан орлуулгыг хийх үед (Хайрцаг 21.2-ыг санана уу) интеграл нь <span class="math inline">\(\alpha = 0\)</span>-ээс <span class="math inline">\(2\)</span> хүртэл болно:</p>
+<p><span class="math display">\[
+I = h\int_0^2\Big[f(x_0) + \Delta f(x_0)\alpha + \frac{\Delta^2 f(x_0)}{2}\alpha(\alpha - 1) + \frac{\Delta^3 f(x_0)}{6}\alpha(\alpha - 1)(\alpha - 2) + \frac{f^{(4)}(\xi)}{24}\alpha(\alpha - 1)(\alpha - 2)(\alpha - 3)h^4\Big]d\alpha
+\]</span></p>
+<p>үүнийг интегралчилбал:</p>
+<p><span class="math display">\[
+\begin{aligned}
+I = h\Big[&amp;\alpha f(x_0) + \frac{\alpha^2}{2}\Delta f(x_0) + \left(\frac{\alpha^3}{6} - \frac{\alpha^2}{4}\right)\Delta^2 f(x_0) \\
+&amp;+ \left(\frac{\alpha^4}{24} - \frac{\alpha^3}{6} + \frac{\alpha^2}{6}\right)\Delta^3 f(x_0) \\
+&amp;+ \left(\frac{\alpha^5}{120} - \frac{\alpha^4}{16} + \frac{11\alpha^3}{72} - \frac{\alpha^2}{8}\right)f^{(4)}(\xi)h^4\Big]_0^2
+\end{aligned}
+\]</span></p>
+<p>ба хязгаарт бодвол:</p>
+<p><span class="math display">\[
+I = h\left[2f(x_0) + 2\Delta f(x_0) + \frac{\Delta^2 f(x_0)}{3} + (0)\Delta^3 f(x_0) - \frac{1}{90}f^{(4)}(\xi)h^4\right]
+\tag{B21.3.1}
+\]</span></p>
+<p>Гуравдугаар хуваасан ялгаврын коэффициент тэгтэй тэнцүү байгаа чухал үр дүнг анхаарна уу. <span class="math inline">\(\Delta f(x_0) = f(x_1) - f(x_0)\)</span> ба <span class="math inline">\(\Delta^2 f(x_0) = f(x_2) - 2f(x_1) + f(x_0)\)</span> тул (B21.3.1)-ийг дахин бичвэл:</p>
+<p><span class="math display">\[
+I = \underbrace{\frac{h}{3}\left[f(x_0) + 4f(x_1) + f(x_2)\right]}_{\text{Симпсоны 1/3}} - \underbrace{\frac{1}{90}f^{(4)}(\xi)h^5}_{\text{Таслалтын алдаа}}
+\]</span></p>
+<p>Иймд эхний гишүүн нь Симпсоны 1/3 дүрэм, хоёр дахь нь таслалтын алдаа юм. Гуравдугаар хуваасан ялгавар гараад алга болсон тул томьёо нь гуравдугаар эрэмбийн нарийвчлалтай гэсэн чухал үр дүн гарна.</p>
+<p>Нэг сегменттэй Симпсоны 1/3 дүрмийн таслалтын алдаа (Хайрцаг 21.3) нь:</p>
+<p><span class="math display">\[
+E_t = -\frac{1}{90}h^5 f^{(4)}(\xi)
+\]</span></p>
+<p>буюу <span class="math inline">\(h = (b - a)/2\)</span> тул</p>
+<p><span id="eq-21-16"><span class="math display">\[
+E_t = -\frac{(b - a)^5}{2880}f^{(4)}(\xi)
+\tag{21.16}\]</span></span></p>
+<p>энд <span class="math inline">\(\xi\)</span> нь <span class="math inline">\(a\)</span>-аас <span class="math inline">\(b\)</span> хүртэлх завсарт оршино. Иймд Симпсоны 1/3 дүрэм нь трапецийн дүрмээс илүү нарийвчлалтай. Гэвч (<a href="#eq-21-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.6</span></a>)-тай харьцуулахад хүлээснээс ч илүү нарийвчлалтай байна. Алдаа нь гуравдугаар уламжлалтай биш, дөрөвдүгээр уламжлалтай пропорциональ байна. Энэ нь Хайрцаг 21.3-т үзүүлснээр интерполяцийн олон гишүүнтийг интегралчлах явцад гуравдугаар эрэмбийн гишүүний коэффициент тэг болдогтой холбоотой. Иймд Симпсоны 1/3 дүрэм нь зөвхөн гурван цэг дээр суурилдаг боловч гуравдугаар эрэмбийн нарийвчлалтай. Өөрөөр хэлбэл параболаас гарган авсан боловч куб олон гишүүнтийн хувьд яг үр дүн өгдөг!</p>
+<div id="exm-21-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.4 (Симпсоны 1/3 дүрмийг нэг удаа хэрэглэх)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-21-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.15</span></a>)-ыг ашиглан</p>
+<p><span class="math display">\[
+f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5
+\]</span></p>
+<p>функцийг <span class="math inline">\(a = 0\)</span>-ээс <span class="math inline">\(b = 0.8\)</span> хүртэл интегралч. Яг утга нь 1.640533 гэдгийг санана уу.</p>
+<p><strong>Бодолт.</strong></p>
+<p><span class="math display">\[
+f(0) = 0.2 \qquad f(0.4) = 2.456 \qquad f(0.8) = 0.232
+\]</span></p>
+<p>Иймд (<a href="#eq-21-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.15</span></a>)-аар тооцоолж болно:</p>
+<p><span class="math display">\[
+I \cong 0.8\,\frac{0.2 + 4(2.456) + 0.232}{6} = 1.367467
+\]</span></p>
+<p>энэ нь дараах яг алдааг илэрхийлнэ:</p>
+<p><span class="math display">\[
+E_t = 1.640533 - 1.367467 = 0.2730667 \qquad \varepsilon_t = 16.6\%
+\]</span></p>
+<p>энэ нь трапецийн дүрмийг нэг удаа хэрэглэсэн (21.1-р жишээ) үр дүнгээс ойролцоогоор таван дахин нарийвчлалтай.</p>
+<p>Алдааны тооцоо <a href="#eq-21-16" class="quarto-xref">(&nbsp;<span>21.16</span></a> нь:</p>
+<p><span class="math display">\[
+E_a = -\frac{(0.8)^5}{2880}(-2400) = 0.2730667
+\]</span></p>
+<p>энд <span class="math inline">\(-2400\)</span> нь (PT6.4)-ийг ашиглан гаргасан завсрын дөрөвдүгээр уламжлалын дундаж. 21.1-р жишээний нэгэн адил дөрөвдүгээр уламжлалын дундаж нь <span class="math inline">\(f^{(4)}(\xi)\)</span>-ийн яг тооцоо биш тул алдаа ойролцоо (<span class="math inline">\(E_a\)</span>) юм. Гэвч энэ тохиолдолд тавдугаар эрэмбийн олон гишүүнттэй ажиллаж байгаа тул үр дүн таарч байна.</p>
+</div>
+<section id="sec-21-2-2" class="level3" data-number="21.2.2">
+<h3 data-number="21.2.2" class="anchored" data-anchor-id="sec-21-2-2"><span class="header-section-number">21.2.2</span> Олон удаа хэрэглэсэн Симпсоны 1/3 дүрэм</h3>
+<p>Трапецийн дүрмийн нэгэн адил интегралчлалын завсрыг тэнцүү өргөнтэй хэд хэдэн сегментэд хуваан Симпсоны дүрмийг сайжруулж болно (<a href="#fig-21-11" class="quarto-xref">Зураг&nbsp;<span>21.11</span></a>):</p>
+<p><span id="eq-21-17"><span class="math display">\[
+h = \frac{b - a}{n}
+\tag{21.17}\]</span></span></p>
+<p>Нийт интегралыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+I = \int_{x_0}^{x_2}f(x)\,dx + \int_{x_2}^{x_4}f(x)\,dx + \cdots + \int_{x_{n-2}}^{x_n}f(x)\,dx
+\]</span></p>
+<p>Бие даасан интеграл бүрд Симпсоны 1/3 дүрмийг орлуулбал:</p>
+<p><span class="math display">\[
+\begin{aligned}
+I \cong\ &amp; 2h\frac{f(x_0) + 4f(x_1) + f(x_2)}{6} + 2h\frac{f(x_2) + 4f(x_3) + f(x_4)}{6} \\
+&amp; + \cdots + 2h\frac{f(x_{n-2}) + 4f(x_{n-1}) + f(x_n)}{6}
+\end{aligned}
+\]</span></p>
+<p>буюу гишүүдийг нэгтгэж (<a href="#eq-21-17" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.17</span></a>)-ыг ашиглавал:</p>
+<p><span id="eq-21-18"><span class="math display">\[
+I \cong (b - a)\frac{f(x_0) + 4\displaystyle\sum_{i=1,3,5}^{n-1}f(x_i) + 2\displaystyle\sum_{j=2,4,6}^{n-2}f(x_j) + f(x_n)}{3n}
+\tag{21.18}\]</span></span></p>
+<p>(өргөн ба дундаж өндөр).</p>
+<div id="fig-21-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-11.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.11: Симпсоны 1/3 дүрмийг олон удаа хэрэглэсний график дүрслэл. Сегментийн тоо тэгш байх үед л энэ аргыг хэрэглэж болохыг анхаарна уу.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-21-11" class="quarto-xref">Зураг&nbsp;<span>21.11</span></a> дээр дүрсэлснээр аргыг хэрэгжүүлэхэд тэгш тооны сегмент ашиглах ёстойг анхаарна уу. Нэмж хэлэхэд (<a href="#eq-21-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.18</span></a>) дахь 4 ба 2 коэффициентүүд эхлээд хачин санагдаж болох юм. Гэвч тэд Симпсоны 1/3 дүрмээс өөрөө гарна. Сондгой цэгүүд нь хэрэглээ бүрийн дунд гишүүнийг илэрхийлдэг тул (<a href="#eq-21-15" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.15</span></a>)-аас 4 жинтэй. Тэгш цэгүүд нь зэргэлдээ хэрэглээнд нийтлэг тул хоёр удаа тоологдоно.</p>
+<p>Олон удаа хэрэглэсэн Симпсоны дүрмийн алдааны тооцоог трапецийн дүрмийн нэгэн адил сегментүүдийн бие даасан алдааг нэмж, уламжлалыг дундажлан гаргана:</p>
+<p><span id="eq-21-19"><span class="math display">\[
+E_a = -\frac{(b - a)^5}{180n^4}\bar{f^{(4)}}
+\tag{21.19}\]</span></span></p>
+<p>энд <span class="math inline">\(\bar{f^{(4)}}\)</span> нь завсрын дөрөвдүгээр уламжлалын дундаж.</p>
+<div id="exm-21-5" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.5 (Симпсоны 1/3 дүрмийн олон удаа хэрэглэсэн хувилбар)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> (<a href="#eq-21-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.18</span></a>)-ыг <span class="math inline">\(n = 4\)</span>-ээр ашиглан</p>
+<p><span class="math display">\[
+f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5
+\]</span></p>
+<p>функцийн <span class="math inline">\(a = 0\)</span>-ээс <span class="math inline">\(b = 0.8\)</span> хүртэлх интегралыг ойролцоол. Яг утга нь 1.640533 гэдгийг санана уу.</p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(n = 4\)</span> (<span class="math inline">\(h = 0.2\)</span>) үед:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f(0) &amp;= 0.2 &amp; f(0.2) &amp;= 1.288 \\
+f(0.4) &amp;= 2.456 &amp; f(0.6) &amp;= 3.464 \\
+f(0.8) &amp;= 0.232
+\end{aligned}
+\]</span></p>
+<p>(<a href="#eq-21-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.18</span></a>)-аас:</p>
+<p><span class="math display">\[
+I = 0.8\,\frac{0.2 + 4(1.288 + 3.464) + 2(2.456) + 0.232}{12} = 1.623467
+\]</span></p>
+<p><span class="math display">\[
+E_t = 1.640533 - 1.623467 = 0.017067 \qquad \varepsilon_t = 1.04\%
+\]</span></p>
+<p>Алдааны тооцоо <a href="#eq-21-19" class="quarto-xref">(&nbsp;<span>21.19</span></a> нь:</p>
+<p><span class="math display">\[
+E_a = -\frac{(0.8)^5}{180(4)^4}(-2400) = 0.017067
+\]</span></p>
+</div>
+<p>Өмнөх жишээ нь Симпсоны 1/3 дүрмийн олон удаа хэрэглэсэн хувилбар маш нарийвчлалтай үр дүн өгдөгийг харуулж байна. Иймд ихэнх хэрэглээнд үүнийг трапецийн дүрмээс илүү гэж үздэг. Гэвч өмнө дурдсанаар энэ нь утгууд тэнцүү зайтай тохиолдолд л хязгаарлагдана. Түүнчлэн сегментийн тоо тэгш, цэгийн тоо сондгой байх нөхцөлд хязгаарлагдана. Иймд дараагийн хэсэгт хэлэлцэх Симпсоны 3/8 дүрэм гэгддэг сондгой сегмент, тэгш цэгийн томьёог 1/3 дүрэмтэй хослуулан сегментийн тэгш болон сондгой тоог хоёуланг нь бодоход ашиглана.</p>
+</section>
+<section id="sec-21-2-3" class="level3" data-number="21.2.3">
+<h3 data-number="21.2.3" class="anchored" data-anchor-id="sec-21-2-3"><span class="header-section-number">21.2.3</span> Симпсоны 3/8 дүрэм</h3>
+<p>Трапец ба Симпсоны 1/3 дүрмийн гарган авалттай төстэй байдлаар гуравдугаар эрэмбийн Лагранжийн олон гишүүнтийг дөрвөн цэгт тохируулж интегралчилж болно:</p>
+<p><span class="math display">\[
+I = \int_a^b f(x)\,dx \cong \int_a^b f_3(x)\,dx
+\]</span></p>
+<p>үүнээс дараах томьёо гарна:</p>
+<p><span class="math display">\[
+I \cong \frac{3h}{8}\left[f(x_0) + 3f(x_1) + 3f(x_2) + f(x_3)\right]
+\]</span></p>
+<p>энд <span class="math inline">\(h = (b - a)/3\)</span>. Энэ тэгшитгэлийг <span class="math inline">\(h\)</span>-г 3/8-аар үржүүлдэгээс Симпсоны 3/8 дүрэм гэнэ. Энэ нь Ньютон–Котесын хаалттай интегралчлалын гурав дахь томьёо юм. 3/8 дүрмийг (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын хэлбэрээр бас илэрхийлж болно:</p>
+<p><span id="eq-21-20"><span class="math display">\[
+I \cong (b - a)\,\frac{f(x_0) + 3f(x_1) + 3f(x_2) + f(x_3)}{8}
+\tag{21.20}\]</span></span></p>
+<p>(өргөн ба дундаж өндөр). Иймд хоёр дотоод цэг нь 3/8, төгсгөлийн цэгүүд нь 1/8 жинтэй. Симпсоны 3/8 дүрмийн алдаа нь:</p>
+<p><span class="math display">\[
+E_t = -\frac{3}{80}h^5 f^{(4)}(\xi)
+\]</span></p>
+<p>буюу <span class="math inline">\(h = (b - a)/3\)</span> тул</p>
+<p><span id="eq-21-21"><span class="math display">\[
+E_t = -\frac{(b - a)^5}{6480}f^{(4)}(\xi)
+\tag{21.21}\]</span></span></p>
+<p>(<a href="#eq-21-21" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.21</span></a>)-ийн хуваагч нь (<a href="#eq-21-16" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.16</span></a>)-ийнхээс их тул 3/8 дүрэм нь 1/3 дүрмээс арай нарийвчлалтай.</p>
+<p>Симпсоны 1/3 дүрэм нь дөрвөн цэгийн оронд гурван цэгээр гуравдугаар эрэмбийн нарийвчлалд хүрдэг тул ихэвчлэн илүүд үздэг арга юм. Харин 3/8 дүрэм нь сегментийн тоо сондгой үед хэрэгтэй. Жишээлбэл, 21.5-р жишээнд бид өгөгдсөн функцийг дөрвөн сегментээр Симпсоны дүрмээр интегралчилсан. Танд таван сегментийн тооцоо хэрэгтэй гэж бодъё. Нэг сонголт нь 21.2 ба 21.3-р жишээнд хийсэн шиг олон удаа хэрэглэсэн трапецийн дүрмийг хэрэглэх явдал юм. Гэвч энэ аргын таслалтын алдаа том тул үүнийг зөвлөдөггүй. Өөр нэг сонголт нь эхний хоёр сегментэд Симпсоны 1/3 дүрмийг, сүүлийн гурван сегментэд Симпсоны 3/8 дүрмийг хэрэглэх явдал юм (<a href="#fig-21-12" class="quarto-xref">Зураг&nbsp;<span>21.12</span></a>). Ингэснээр бүх завсарт гуравдугаар эрэмбийн нарийвчлалтай тооцоо гаргаж болно.</p>
+<div id="fig-21-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-12.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.12: Сегментийн тоо сондгой үед олон удаа хэрэглэхэд Симпсоны 1/3 ба 3/8 дүрмийг хамт хэрхэн хэрэглэхийн дүрслэл. (Эхний хоёр сегментэд 1/3 дүрэм, сүүлийн гурван сегментэд 3/8 дүрэм; <span class="math inline">\(x\)</span> нь 0–0.8.)
+</figcaption>
+</figure>
+</div>
+<div id="exm-21-6" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.6 (Симпсоны 3/8 дүрэм)</strong></span> <strong>Бодлогын өгүүлбэр.</strong></p>
+<ul>
+<li><strong>(a)</strong> Симпсоны 3/8 дүрмийг ашиглан <span class="math inline">\(f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5\)</span> функцийг <span class="math inline">\(a = 0\)</span>-ээс <span class="math inline">\(b = 0.8\)</span> хүртэл интегралч.</li>
+<li><strong>(b)</strong> Үүнийг Симпсоны 1/3 дүрэмтэй хамт ашиглан ижил функцийг таван сегментээр интегралч.</li>
+</ul>
+<p><strong>Бодолт.</strong></p>
+<p><strong>(a)</strong> Симпсоны 3/8 дүрмийг нэг удаа хэрэглэхэд тэнцүү зайтай дөрвөн цэг шаардлагатай:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f(0) &amp;= 0.2 &amp; f(0.2667) &amp;= 1.432724 \\
+f(0.5333) &amp;= 3.487177 &amp; f(0.8) &amp;= 0.232
+\end{aligned}
+\]</span></p>
+<p>(<a href="#eq-21-20" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.20</span></a>)-ыг ашиглан:</p>
+<p><span class="math display">\[
+I \cong 0.8\,\frac{0.2 + 3(1.432724 + 3.487177) + 0.232}{8} = 1.519170
+\]</span></p>
+<p><span class="math display">\[
+E_t = 1.640533 - 1.519170 = 0.1213630 \qquad \varepsilon_t = 7.4\%
+\]</span></p>
+<p><span class="math display">\[
+E_a = -\frac{(0.8)^5}{6480}(-2400) = 0.1213630
+\]</span></p>
+<p><strong>(b)</strong> Таван сегментийн хэрэглээнд (<span class="math inline">\(h = 0.16\)</span>) шаардлагатай өгөгдөл:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f(0) &amp;= 0.2 &amp; f(0.16) &amp;= 1.296919 \\
+f(0.32) &amp;= 1.743393 &amp; f(0.48) &amp;= 3.186015 \\
+f(0.64) &amp;= 3.181929 &amp; f(0.80) &amp;= 0.232
+\end{aligned}
+\]</span></p>
+<p>Эхний хоёр сегментийн интегралыг Симпсоны 1/3 дүрмээр гаргана:</p>
+<p><span class="math display">\[
+I \cong 0.32\,\frac{0.2 + 4(1.296919) + 1.743393}{6} = 0.3803237
+\]</span></p>
+<p>Сүүлийн гурван сегментэд 3/8 дүрмийг ашиглан:</p>
+<p><span class="math display">\[
+I \cong 0.48\,\frac{1.743393 + 3(3.186015 + 3.181929) + 0.232}{8} = 1.264754
+\]</span></p>
+<p>Нийт интегралыг хоёр үр дүнг нэмж тооцоолно:</p>
+<p><span class="math display">\[
+I = 0.3803237 + 1.264753 = 1.645077 \qquad \varepsilon_t = -0.28\%
+\]</span></p>
+<p><span class="math display">\[
+E_t = 1.640533 - 1.645077 = -0.00454383
+\]</span></p>
+</div>
+</section>
+<section id="sec-21-2-4" class="level3" data-number="21.2.4">
+<h3 data-number="21.2.4" class="anchored" data-anchor-id="sec-21-2-4"><span class="header-section-number">21.2.4</span> Симпсоны дүрмүүдийн компьютерийн алгоритмууд</h3>
+<p>Симпсоны дүрмийн хэд хэдэн хэлбэрийн псевдокодыг <a href="#fig-21-13" class="quarto-xref">Зураг&nbsp;<span>21.13</span></a> дээр тоймлов. Бүгд хүснэгт хэлбэрээр өгөгдсөн өгөгдөлд зориулагдсаныг анхаарна уу. Ерөнхий програм нь мэдэгдэж буй функц буюу тэгшитгэлийг тооцоолох чадвартай байх ёстой. Функцийг хэрхэн боловсруулахыг бид 22-р бүлэгт харуулна.</p>
+<p><a href="#fig-21-13" class="quarto-xref">Зураг&nbsp;<span>21.13</span></a> (d) дахь програм нь сегментийн тэгш эсвэл сондгой тоог ашиглахаар зохион байгуулагдсаныг анхаарна уу. Тэгш тохиолдолд Симпсоны 1/3 дүрмийг хос сегмент бүрд хэрэглэж, үр дүнг нэмж нийт интегралыг тооцоолно. Сондгой тохиолдолд Симпсоны 3/8 дүрмийг сүүлийн гурван сегментэд, 1/3 дүрмийг өмнөх бүх сегментэд хэрэглэнэ.</p>
+<div id="fig-21-13" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>(a)
+FUNCTION Simp13(h, f0, f1, f2)
+  Simp13 = 2*h*(f0 + 4*f1 + f2)/6
+END Simp13
+
+(b)
+FUNCTION Simp38(h, f0, f1, f2, f3)
+  Simp38 = 3*h*(f0 + 3*(f1 + f2) + f3)/8
+END Simp38
+
+(c)
+FUNCTION Simp13m(h, n, f)
+  sum = f0
+  DOFOR i = 1, n - 2, 2
+    sum = sum + 4*fi + 2*fi+1
+  END DO
+  sum = sum + 4*fn-1 + fn
+  Simp13m = h*sum/3
+END Simp13m
+
+(d)
+FUNCTION SimpInt(a, b, n, f)
+  h = (b - a)/n
+  IF n = 1 THEN
+    sum = Trap(h, fn-1, fn)
+  ELSE
+    m = n
+    odd = n/2 - INT(n/2)
+    IF odd &gt; 0 AND n &gt; 1 THEN
+      sum = sum + Simp38(h, fn-3, fn-2, fn-1, fn)
+      m = n - 3
+    END IF
+    IF m &gt; 1 THEN
+      sum = sum + Simp13m(h, m, f)
+    END IF
+  END IF
+  SimpInt = sum
+END SimpInt</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.13: Симпсоны дүрмийн псевдокод. (a) Симпсоны 1/3 дүрмийг нэг удаа хэрэглэсэн, (b) Симпсоны 3/8 дүрмийг нэг удаа хэрэглэсэн, (c) Симпсоны 1/3 дүрмийг олон удаа хэрэглэсэн, (d) сегментийн сондгой ба тэгш тооны аль алинд зориулсан Симпсоны дүрмийг олон удаа хэрэглэсэн. Бүх тохиолдолд <span class="math inline">\(n \ge 1\)</span> байх ёстойг анхаарна уу.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-21-2-5" class="level3" data-number="21.2.5">
+<h3 data-number="21.2.5" class="anchored" data-anchor-id="sec-21-2-5"><span class="header-section-number">21.2.5</span> Өндөр эрэмбийн Ньютон–Котесын хаалттай томьёонууд</h3>
+<p>Өмнө дурдсанаар трапецийн дүрэм ба Симпсоны хоёр дүрэм нь Ньютон–Котесын хаалттай интегралчлалын томьёо гэж нэрлэгддэг интегралчлалын тэгшитгэлийн бүлэгт хамаарна. Зарим томьёог тэдгээрийн таслалтын алдааны тооцооны хамт <a href="#tbl-21-2" class="quarto-xref">Хүснэгт&nbsp;<span>21.2</span></a><span></span>-т нэгтгэв.</p>
+<div id="tbl-21-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-21-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;21.2: Ньютон–Котесын хаалттай интегралчлалын томьёонууд. Томьёонуудыг дундаж өндрийг үнэлэхэд өгөгдлийн цэгүүдийн жин илт харагдахаар (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын хэлбэрээр үзүүлсэн. Алхамын хэмжээ <span class="math inline">\(h = (b - a)/n\)</span>.
+</figcaption>
+<div aria-describedby="tbl-21-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 5%">
+<col style="width: 5%">
+<col style="width: 18%">
+<col style="width: 52%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Сегмент (<span class="math inline">\(n\)</span>)</th>
+<th style="text-align: center;">Цэг</th>
+<th style="text-align: left;">Нэр</th>
+<th style="text-align: left;">Томьёо</th>
+<th style="text-align: left;">Таслалтын алдаа</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">Трапецийн дүрэм</td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{f(x_0) + f(x_1)}{2}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(-\dfrac{1}{12}h^3 f''(\xi)\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Симпсоны 1/3 дүрэм</td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{f(x_0) + 4f(x_1) + f(x_2)}{6}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(-\dfrac{1}{90}h^5 f^{(4)}(\xi)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Симпсоны 3/8 дүрэм</td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{f(x_0) + 3f(x_1) + 3f(x_2) + f(x_3)}{8}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(-\dfrac{3}{80}h^5 f^{(4)}(\xi)\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Булийн дүрэм</td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{7f(x_0) + 32f(x_1) + 12f(x_2) + 32f(x_3) + 7f(x_4)}{90}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(-\dfrac{8}{945}h^7 f^{(6)}(\xi)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{19f(x_0) + 75f(x_1) + 50f(x_2) + 50f(x_3) + 75f(x_4) + 19f(x_5)}{288}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(-\dfrac{275}{12{,}096}h^7 f^{(6)}(\xi)\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Симпсоны 1/3 ба 3/8 дүрмийн нэгэн адил таван ба зургаан цэгийн томьёонууд ижил эрэмбийн алдаатай байгааг анхаарна уу. Энэ ерөнхий шинж чанар нь өндөр цэгийн томьёонд мөн хүчинтэй бөгөөд тэгш сегмент, сондгой цэгтэй томьёонууд (жишээлбэл 1/3 дүрэм ба Булийн дүрэм) ихэвчлэн илүүд үздэг аргууд болохыг харуулна.</p>
+<p>Гэвч инженерийн практикт өндөр эрэмбийн (өөрөөр хэлбэл дөрвөөс олон цэгтэй) томьёог ховор хэрэглэдгийг онцлох ёстой. Ихэнх хэрэглээнд Симпсоны дүрмүүд хангалттай. Олон удаа хэрэглэсэн хувилбарыг ашиглан нарийвчлалыг сайжруулж болно. Түүнчлэн функц мэдэгдэж байгаа, өндөр нарийвчлал шаардлагатай үед 22-р бүлэгт тайлбарласан Ромбергийн интегралчлал буюу Гауссын квадратур зэрэг аргууд боломжит, сонирхолтой өөр хувилбар болдог.</p>
+</section>
+</section>
+<section id="sec-21-3" class="level2" data-number="21.3">
+<h2 data-number="21.3" class="anchored" data-anchor-id="sec-21-3"><span class="header-section-number">21.3</span> Тэнцүү биш сегментүүдтэй интегралчлал</h2>
+<p>Одоог хүртэл тоон интегралчлалын бүх томьёо тэнцүү зайтай өгөгдлийн цэгүүд дээр үндэслэсэн. Практикт энэ таамаглал биелэхгүй, тэнцүү биш хэмжээтэй сегменттэй ажиллах ёстой олон тохиолдол бий. Жишээлбэл, туршилтаар гарган авсан өгөгдөл ихэвчлэн ийм төрлийнх байдаг. Ийм тохиолдолд нэг арга нь трапецийн дүрмийг сегмент бүрд хэрэглэж, үр дүнг нэмэх явдал юм:</p>
+<p><span id="eq-21-22"><span class="math display">\[
+I = h_1\frac{f(x_0) + f(x_1)}{2} + h_2\frac{f(x_1) + f(x_2)}{2} + \cdots + h_n\frac{f(x_{n-1}) + f(x_n)}{2}
+\tag{21.22}\]</span></span></p>
+<p>энд <span class="math inline">\(h_i\)</span> нь <span class="math inline">\(i\)</span>-р сегментийн өргөн. Энэ нь олон удаа хэрэглэсэн трапецийн дүрэмд хэрэглэсэн арга гэдгийг анхаарна уу. (<a href="#eq-21-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.8</span></a>) ба (<a href="#eq-21-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.22</span></a>)-ын цорын ганц ялгаа нь өмнөхөд <span class="math inline">\(h\)</span>-ууд тогтмол байдаг. Иймд (<a href="#eq-21-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.8</span></a>)-ыг гишүүдийг бүлэглэж (<a href="#eq-21-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.9</span></a>) болгон хялбарчилж болсон. Харин (<a href="#eq-21-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.22</span></a>)-д энэ хялбарчлалыг хэрэглэж болохгүй ч тэнцүү биш хэмжээтэй сегментүүдэд тохирсон компьютер програмыг хялбархан боловсруулж болно. Ийм алгоритмыг тайлбарлахаас өмнө (<a href="#eq-21-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.22</span></a>)-ыг интегралыг тооцоолоход хэрхэн хэрэглэхийг дараах жишээнд үзүүлье.</p>
+<div id="exm-21-7" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.7 (Тэнцүү биш сегментүүдтэй трапецийн дүрэм)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#tbl-21-3" class="quarto-xref">Хүснэгт&nbsp;<span>21.3</span></a><span></span>-т байгаа мэдээллийг 21.1-р жишээнд хэрэглэсэн олон гишүүнтээр үүсгэсэн. Эдгээр өгөгдлийн интегралыг (<a href="#eq-21-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.22</span></a>)-ыг ашиглан тодорхойл. Зөв хариу 1.640533 гэдгийг санана уу.</p>
+<div id="tbl-21-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-21-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;21.3: <span class="math inline">\(x\)</span>-ийн тэнцүү биш зайтай утгуудтай <span class="math inline">\(f(x) = 0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5\)</span> функцийн өгөгдөл.
+</figcaption>
+<div aria-describedby="tbl-21-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(x)\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(f(x)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.0</td>
+<td style="text-align: center;">0.200000</td>
+<td style="text-align: center;">0.44</td>
+<td style="text-align: center;">2.842985</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.12</td>
+<td style="text-align: center;">1.309729</td>
+<td style="text-align: center;">0.54</td>
+<td style="text-align: center;">3.507297</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.22</td>
+<td style="text-align: center;">1.305241</td>
+<td style="text-align: center;">0.64</td>
+<td style="text-align: center;">3.181929</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.32</td>
+<td style="text-align: center;">1.743393</td>
+<td style="text-align: center;">0.70</td>
+<td style="text-align: center;">2.363000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">0.36</td>
+<td style="text-align: center;">2.074903</td>
+<td style="text-align: center;">0.80</td>
+<td style="text-align: center;">0.232000</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0.40</td>
+<td style="text-align: center;">2.456000</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Бодолт.</strong> (<a href="#eq-21-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.22</span></a>)-ыг <a href="#tbl-21-3" class="quarto-xref">Хүснэгт&nbsp;<span>21.3</span></a> дахь өгөгдөлд хэрэглэвэл:</p>
+<p><span class="math display">\[
+\begin{aligned}
+I &amp;= 0.12\,\frac{1.309729 + 0.2}{2} + 0.10\,\frac{1.305241 + 1.309729}{2} + \cdots + 0.10\,\frac{0.232 + 2.363}{2} \\
+&amp;= 0.090584 + 0.130749 + \cdots + 0.12975 = 1.594801
+\end{aligned}
+\]</span></p>
+<p>энэ нь абсолют харьцангуй алдаа <span class="math inline">\(\varepsilon_t = 2.8\%\)</span>-ийг илэрхийлнэ.</p>
+</div>
+<p>21.7-р жишээний өгөгдлийг <a href="#fig-21-14" class="quarto-xref">Зураг&nbsp;<span>21.14</span></a> дээр дүрслэв. Зарим зэргэлдээ сегментүүд тэнцүү өргөнтэй тул Симпсоны дүрмээр бодож болох байсныг анхаарна уу. Энэ нь ихэвчлэн дараах жишээнд үзүүлснээр илүү нарийвчлалтай үр дүнд хүргэнэ.</p>
+<div id="fig-21-14" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-14.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.14: Тэнцүү бус зайтай өгөгдлийн интегралыг тодорхойлоход трапецийн дүрмийг хэрэглэсэн байдал. Сүүдэрлэсэн сегментүүдийг илүү нарийвчлалтай болгохын тулд Симпсоны дүрмээр бодож болохыг анхаарна уу. (Эхний 1/3 дүрэм, 3/8 дүрэм, сүүлийн 1/3 дүрэм; <span class="math inline">\(x\)</span> нь 0–0.8.)
+</figcaption>
+</figure>
+</div>
+<div id="exm-21-8" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.8 (Тэнцүү биш өгөгдлийн бодолтод Симпсоны дүрмийг оруулах)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#tbl-21-3" class="quarto-xref">Хүснэгт&nbsp;<span>21.3</span></a> дахь өгөгдлийн интегралыг дахин бод, гэхдээ тохиромжтой сегментүүдэд Симпсоны дүрмийг хэрэглэ.</p>
+<p><strong>Бодолт.</strong> Эхний сегментийг трапецийн дүрмээр бодно:</p>
+<p><span class="math display">\[
+I = 0.12\,\frac{1.309729 + 0.2}{2} = 0.09058376
+\]</span></p>
+<p><span class="math inline">\(x = 0.12\)</span>-аас <span class="math inline">\(0.32\)</span> хүртэлх дараагийн хоёр сегмент тэнцүү урттай тул тэдгээрийн интегралыг Симпсоны 1/3 дүрмээр тооцоолж болно:</p>
+<p><span class="math display">\[
+I = 0.2\,\frac{1.743393 + 4(1.305241) + 1.309729}{6} = 0.2758029
+\]</span></p>
+<p>Дараагийн гурван сегмент мөн тэнцүү тул 3/8 дүрмээр бодож <span class="math inline">\(I = 0.2726863\)</span> гаргана. Үүнтэй адил <span class="math inline">\(x = 0.44\)</span>-өөс <span class="math inline">\(0.64\)</span> хүртэлх хоёр сегментэд 1/3 дүрмийг хэрэглэж <span class="math inline">\(I = 0.6684701\)</span> гаргана. Эцэст нь тэнцүү биш урттай сүүлийн хоёр сегментийг трапецийн дүрмээр бодож тус бүр 0.1663479 ба 0.1297500 гарна. Эдгээр бие даасан сегментүүдийн талбайг нэмж нийт интеграл 1.603641 гарна. Энэ нь <span class="math inline">\(\varepsilon_t = 2.2\%\)</span> алдааг илэрхийлэх бөгөөд 21.7-р жишээний трапецийн дүрмийн үр дүнгээс илүү сайн.</p>
+</div>
+<p><strong>Тэнцүү биш зайтай өгөгдөлд зориулсан компьютер програм.</strong> (<a href="#eq-21-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.22</span></a>)-ыг программчлах нь нэлээд энгийн. Ийм алгоритмыг <a href="#fig-21-15" class="quarto-xref">Зураг&nbsp;<span>21.15</span></a> (a) дээр жагсаав.</p>
+<p>Гэвч 21.8-р жишээнд харуулснаар Симпсоны дүрмийг аль болох хэрэгжүүлбэл арга сайжирна. Иймд бид энэ боломжийг агуулсан хоёр дахь алгоритмыг боловсруулсан. <a href="#fig-21-15" class="quarto-xref">Зураг&nbsp;<span>21.15</span></a> (b) дээр дүрсэлснээр алгоритм зэргэлдээ сегментүүдийн уртыг шалгана. Хэрэв хоёр дараалсан сегмент тэнцүү урттай бол Симпсоны 1/3 дүрмийг хэрэглэнэ. Хэрэв гурав тэнцүү бол 3/8 дүрмийг хэрэглэнэ. Зэргэлдээ сегментүүд тэнцүү биш урттай бол трапецийн дүрмийг хэрэглэнэ.</p>
+<div id="fig-21-15" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>(a)                                      (b)
+FUNCTION Trapun(x, y, n)                 FUNCTION Uneven(n, x, f)
+  LOCAL i, sum                             h = x1 - x0
+  sum = 0                                  k = 1
+  DOFOR i = 1, n                           sum = 0.
+    sum = sum + (xi - xi-1)*(yi-1 + yi)/2  DOFOR j = 1, n
+  END DO                                     hf = xj+1 - xj
+  Trapun = sum                               IF ABS(h - hf) &lt; .000001 THEN
+END Trapun                                     IF k = 3 THEN
+                                                 sum = sum + Simp13(h, fj-3, fj-2, fj-1)
+                                                 k = k - 1
+                                               ELSE
+                                                 k = k + 1
+                                               END IF
+                                             ELSE
+                                               IF k = 1 THEN
+                                                 sum = sum + Trap(h, fj-1, fj)
+                                               ELSE
+                                                 IF k = 2 THEN
+                                                   sum = sum + Simp13(h, fj-2, fj-1, fj)
+                                                 ELSE
+                                                   sum = sum + Simp38(h, fj-3, fj-2, fj-1, fj)
+                                                 END IF
+                                                 k = 1
+                                               END IF
+                                             END IF
+                                             h = hf
+                                           END DO
+                                           Uneven = sum
+                                         END Uneven</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.15: Тэнцүү биш зайтай өгөгдлийг интегралчлах псевдокод. (a) Трапецийн дүрэм ба (b) Симпсоны болон трапецийн дүрмийн хослол.
+</figcaption>
+</figure>
+</div>
+<p>Иймд энэ нь тэнцүү биш зайтай өгөгдлийг бодохыг зөвшөөрөхөөс гадна тэнцүү зайтай мэдээлэл ашиглавал Симпсоны дүрмүүдийг хэрэглэхэд шилжинэ. Иймд энэ нь хүснэгтэн өгөгдлийн интегралыг тодорхойлох үндсэн, олон зориулалтат алгоритм болно.</p>
+</section>
+<section id="sec-21-4" class="level2" data-number="21.4">
+<h2 data-number="21.4" class="anchored" data-anchor-id="sec-21-4"><span class="header-section-number">21.4</span> Нээлттэй интегралчлалын томьёонууд</h2>
+<p><a href="#fig-21-3" class="quarto-xref">Зураг&nbsp;<span>21.3</span></a> (b)-ээс нээлттэй интегралчлалын томьёоны хязгаар өгөгдлийн мужаас цааш үргэлжилдгийг санана уу. <a href="#tbl-21-4" class="quarto-xref">Хүснэгт&nbsp;<span>21.4</span></a> нь Ньютон–Котесын нээлттэй интегралчлалын томьёоны хураангуй юм. Томьёонуудыг жингийн коэффициентүүд илт харагдахаар (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын хэлбэрээр илэрхийлсэн. Хаалттай хувилбаруудын адил томьёоны дараалсан хосууд ижил эрэмбийн алдаатай. Тэгш сегмент, сондгой цэгтэй томьёонууд нь сондгой сегмент, тэгш цэгтэй томьёонуудтай ижил нарийвчлалд хүрэхэд цөөн цэг шаарддаг тул ихэвчлэн илүүд үздэг.</p>
+<p>Нээлттэй томьёог тодорхой интегралчлалд ховор хэрэглэдэг. Гэвч 22-р бүлэгт хэлэлцэх ёсоор буруу интегралыг шинжлэхэд хэрэгтэй. Нэмж хэлэхэд тэд 26-р бүлэгт жирийн дифференциал тэгшитгэл бодох олон алхамт аргуудын хэлэлцүүлэгт хамааралтай болно.</p>
+<div id="tbl-21-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-21-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;21.4: Ньютон–Котесын нээлттэй интегралчлалын томьёонууд. Томьёонуудыг дундаж өндрийг үнэлэхэд өгөгдлийн цэгүүдийн жин илт харагдахаар (<a href="#eq-21-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.5</span></a>)-ын хэлбэрээр үзүүлсэн. Алхамын хэмжээ <span class="math inline">\(h = (b - a)/n\)</span>.
+</figcaption>
+<div aria-describedby="tbl-21-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 17%">
+<col style="width: 51%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Сегмент (<span class="math inline">\(n\)</span>)</th>
+<th style="text-align: center;">Цэг</th>
+<th style="text-align: left;">Нэр</th>
+<th style="text-align: left;">Томьёо</th>
+<th style="text-align: left;">Таслалтын алдаа</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Дунд цэгийн арга</td>
+<td style="text-align: left;"><span class="math inline">\((b - a)f(x_1)\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\dfrac{1}{3}h^3 f''(\xi)\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{f(x_1) + f(x_2)}{2}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\dfrac{3}{4}h^3 f''(\xi)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{2f(x_1) - f(x_2) + 2f(x_3)}{3}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\dfrac{14}{45}h^5 f^{(4)}(\xi)\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{11f(x_1) + f(x_2) + f(x_3) + 11f(x_4)}{24}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\dfrac{95}{144}h^5 f^{(4)}(\xi)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><span class="math inline">\((b - a)\dfrac{11f(x_1) - 14f(x_2) + 26f(x_3) - 14f(x_4) + 11f(x_5)}{20}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\dfrac{41}{140}h^7 f^{(6)}(\xi)\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-21-5" class="level2" data-number="21.5">
+<h2 data-number="21.5" class="anchored" data-anchor-id="sec-21-5"><span class="header-section-number">21.5</span> Олон интеграл</h2>
+<p>Олон интегралыг инженерчлэлд өргөн хэрэглэдэг. Жишээлбэл, хоёр хэмжээст функцийн дундажийг тооцоолох ерөнхий тэгшитгэлийг [(PT6.4)-ийг санана уу] дараах байдлаар бичиж болно:</p>
+<p><span id="eq-21-23"><span class="math display">\[
+\bar{f} = \frac{\displaystyle\int_c^d\left(\int_a^b f(x, y)\,dx\right)dy}{(d - c)(b - a)}
+\tag{21.23}\]</span></span></p>
+<p>Хүртвэрийг <em>давхар интеграл</em> гэнэ.</p>
+<div id="fig-21-16" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-16.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-16-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.16: Функцийн гадаргуугийн доорх талбай болох давхар интеграл.
+</figcaption>
+</figure>
+</div>
+<p>Энэ бүлэгт (мөн дараагийн бүлэгт) хэлэлцсэн аргуудыг олон интегралыг бодоход хялбархан ашиглаж болно. Энгийн жишээ нь тэгш өнцөгт талбайн дээрх функцийн давхар интегралыг авах явдал (<a href="#fig-21-16" class="quarto-xref">Зураг&nbsp;<span>21.16</span></a>).</p>
+<p>Математик анализаас ийм интегралуудыг давтагдсан интеграл хэлбэрээр бодож болохыг санана уу:</p>
+<p><span id="eq-21-24"><span class="math display">\[
+\int_c^d\left(\int_a^b f(x, y)\,dx\right)dy = \int_a^b\left(\int_c^d f(x, y)\,dy\right)dx
+\tag{21.24}\]</span></span></p>
+<p>Иймд эхлээд нэг хэмжээсийн дагуу интегралыг бодно. Энэ эхний интегралчлалын үр дүнг хоёр дахь хэмжээсийн дагуу интегралчилна. (<a href="#eq-21-24" class="quarto-xref">Тэгшитгэл&nbsp;<span>21.24</span></a>) нь интегралчлалын дарааллыг сонгох нь чухал биш гэдгийг заана.</p>
+<p>Тоон давхар интеграл нь ижил санаан дээр суурилна. Эхлээд олон сегментийн трапец буюу Симпсоны дүрэм зэрэг аргыг хоёр дахь хэмжээсийн утга бүрийг тогтмол барьж эхний хэмжээст хэрэглэнэ. Дараа нь аргыг хоёр дахь хэмжээсийг интегралчлахад хэрэглэнэ. Энэ арга дараах жишээнд дүрслэгдсэн.</p>
+<div id="exm-21-9" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 21.9 (Давхар интегралыг дундаж температур тодорхойлоход хэрэглэх)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Тэгш өнцөгт халаасан хавтангийн температурыг дараах функцээр тодорхойлсон гэж үзье:</p>
+<p><span class="math display">\[
+T(x, y) = 2xy + 2x - x^2 - 2y^2 + 72
+\]</span></p>
+<p>Хэрэв хавтан 8 м урт (<span class="math inline">\(x\)</span> хэмжээс), 6 м өргөнтэй (<span class="math inline">\(y\)</span> хэмжээс) бол дундаж температурыг тооцоол.</p>
+<p><strong>Бодолт.</strong> Эхлээд хэмжээс бүрт трапецийн дүрмийг хоёр сегменттэйгээр хэрэглэе. Шаардлагатай <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> утгууд дахь температурыг <a href="#fig-21-17" class="quarto-xref">Зураг&nbsp;<span>21.17</span></a> дээр дүрслэв. Эдгээр утгын энгийн дундаж 47.33 гэдгийг анхаарна уу. Функцийг мөн аналитик аргаар бодож 58.66667 үр дүн гаргаж болно.</p>
+<div id="fig-21-17" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-21-17-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-21-17.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-21-17-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.17: Хоёр сегменттэй трапецийн дүрмээр давхар интегралыг тоон аргаар бодсон байдал. (<span class="math inline">\(y = 6\)</span>: <span class="math inline">\(T = 0, 40, 48\)</span> ба <span class="math inline">\(x\)</span> дагуу <span class="math inline">\((8 - 0)\frac{0 + 2(40) + 48}{4} = 256\)</span>; <span class="math inline">\(y = 3\)</span>: <span class="math inline">\(T = 54, 70, 54\)</span> ба <span class="math inline">\((8 - 0)\frac{54 + 2(70) + 54}{4} = 496\)</span>; <span class="math inline">\(y = 0\)</span>: <span class="math inline">\(T = 72, 64, 24\)</span> ба <span class="math inline">\((8 - 0)\frac{72 + 2(64) + 24}{4} = 448\)</span>; <span class="math inline">\(y\)</span> дагуу <span class="math inline">\((6 - 0)\frac{256 + 2(496) + 448}{4} = 2544\)</span>.)
+</figcaption>
+</figure>
+</div>
+<p>Ижил үнэлгээг тоон аргаар хийхийн тулд трапецийн дүрмийг эхлээд <span class="math inline">\(y\)</span>-ийн утга бүрд <span class="math inline">\(x\)</span> хэмжээсийн дагуу хэрэгжүүлнэ. Дараа нь эдгээр утгыг <span class="math inline">\(y\)</span> хэмжээсийн дагуу интегралчилж эцсийн үр дүн 2544-ийг гаргана. Үүнийг талбайд хуваавал дундаж температур <span class="math inline">\(2544/(6 \times 8) = 53\)</span> болно.</p>
+<p>Одоо ижил байдлаар Симпсоны 1/3 дүрмийг нэг сегменттэй хэрэглэж болно. Энэ нь интегралын утга 2816, дундаж 58.66667 гаргах бөгөөд энэ нь яг утга. Энэ яагаад тохиолддог вэ? Симпсоны 1/3 дүрэм куб олон гишүүнтийн хувьд төгс үр дүн өгдөгийг санана уу. Функцийн хамгийн өндөр эрэмбийн гишүүн нь хоёрдугаар эрэмбийнх тул одоогийн тохиолдолд ижил яг үр дүн гарна.</p>
+</div>
+<p>Өндөр эрэмбийн алгебрийн функц, мөн трансцендент функцүүдийн хувьд нарийвчлалтай интегралын тооцоо гаргахын тулд олон сегментийн хэрэглээ хэрэглэх шаардлагатай. Нэмж хэлэхэд 22-р бүлэг нь өгөгдсөн функцүүдийн интегралыг бодоход Ньютон–Котесын томьёоноос илүү үр ашигтай аргуудыг танилцуулна. Эдгээр нь олон интегралыг тоон аргаар бодохдоо ихэвчлэн илүү сайн хэрэгсэл болдог.</p>
+</section>
+<section id="sec-21-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-21-problems">Бодлогууд</h2>
+<p><strong>21.1</strong> Дараах интегралыг бод:</p>
+<p><span class="math display">\[
+\int_0^{\pi/2}(8 + 4\cos x)\,dx
+\]</span></p>
+<p><strong>(a)</strong> аналитик аргаар, дараа нь <strong>(b)</strong> трапецийн дүрмийг нэг удаа хэрэглэж; <strong>(c)</strong> <span class="math inline">\(n = 2\)</span> ба <span class="math inline">\(4\)</span>-тэй олон удаа хэрэглэсэн трапецийн дүрмээр; <strong>(d)</strong> Симпсоны 1/3 дүрмийг нэг удаа хэрэглэж; <strong>(e)</strong> <span class="math inline">\(n = 4\)</span>-тэй олон удаа хэрэглэсэн Симпсоны 1/3 дүрмээр; <strong>(f)</strong> Симпсоны 3/8 дүрмийг нэг удаа хэрэглэж; <strong>(g)</strong> <span class="math inline">\(n = 5\)</span>-тэй олон удаа хэрэглэсэн Симпсоны дүрмээр. (b)-ээс (g) хүртэлх тоон тооцоо бүрийн хувьд (a)-д үндэслэн харьцангуй алдааг хувиар тодорхойл.</p>
+<p><strong>21.2</strong> Дараах интегралыг бод:</p>
+<p><span class="math display">\[
+\int_0^3\left(1 - e^{-x}\right)dx
+\]</span></p>
+<p><strong>(a)</strong> аналитик аргаар, дараа нь <strong>(b)</strong> трапецийн дүрмийг нэг удаа хэрэглэж; <strong>(c)</strong> <span class="math inline">\(n = 2\)</span> ба <span class="math inline">\(4\)</span>-тэй олон удаа хэрэглэсэн трапецийн дүрмээр; <strong>(d)</strong> Симпсоны 1/3 дүрмийг нэг удаа хэрэглэж; <strong>(e)</strong> <span class="math inline">\(n = 4\)</span>-тэй олон удаа хэрэглэсэн Симпсоны 1/3 дүрмээр; <strong>(f)</strong> Симпсоны 3/8 дүрмийг нэг удаа хэрэглэж; <strong>(g)</strong> <span class="math inline">\(n = 5\)</span>-тэй олон удаа хэрэглэсэн Симпсоны дүрмээр. (b)-ээс (g) хүртэлх тоон тооцоо бүрийн хувьд (a)-д үндэслэн харьцангуй алдааг хувиар тодорхойл.</p>
+<p><strong>21.3</strong> Дараах интегралыг бод:</p>
+<p><span class="math display">\[
+\int_{-2}^{4}\left(1 - x - 4x^3 + 2x^5\right)dx
+\]</span></p>
+<p><strong>(a)</strong> аналитик аргаар, дараа нь <strong>(b)</strong> трапецийн дүрмийг нэг удаа хэрэглэж; <strong>(c)</strong> <span class="math inline">\(n = 2\)</span> ба <span class="math inline">\(4\)</span>-тэй нийлмэл трапецийн дүрмээр; <strong>(d)</strong> Симпсоны 1/3 дүрмийг нэг удаа хэрэглэж; <strong>(e)</strong> Симпсоны 3/8 дүрмээр; <strong>(f)</strong> Булийн дүрмээр. (b)-ээс (f) хүртэлх тоон тооцоо бүрийн хувьд (a)-д үндэслэн харьцангуй алдааг хувиар тодорхойл.</p>
+<p><strong>21.4</strong> Дараах функцийг аналитик аргаар болон <span class="math inline">\(n = 1, 2, 3, 4\)</span>-тэй трапецийн дүрмээр интегралч:</p>
+<p><span class="math display">\[
+\int_1^2\left(x + \frac{1}{x}\right)^2dx
+\]</span></p>
+<p>Аналитик шийдийг ашиглан жинхэнэ харьцангуй алдааг тооцож трапецийн ойролцооллын нарийвчлалыг үнэл.</p>
+<p><strong>21.5</strong> Дараах функцийг аналитик аргаар болон <span class="math inline">\(n = 4\)</span> ба <span class="math inline">\(5\)</span>-тэй Симпсоны дүрмүүдээр интегралч. Үр дүнг хэлэлц.</p>
+<p><span class="math display">\[
+\int_{-3}^{5}(4x - 3)^3\,dx
+\]</span></p>
+<p><strong>21.6</strong> Дараах функцийг аналитик болон тоон аргаар интегралч. Функцийг тоон аргаар интегралчлахад трапец ба Симпсоны 1/3 дүрмийг хоёуланг нь хэрэглэ. Хоёр тохиолдолд <span class="math inline">\(n = 4\)</span>-тэй олон удаа хэрэглэсэн хувилбарыг ашигла. Тоон үр дүнгийн харьцангуй алдааг хувиар тооц.</p>
+<p><span class="math display">\[
+\int_0^3 x^2 e^x\,dx
+\]</span></p>
+<p><strong>21.7</strong> Дараах функцийг аналитик болон тоон аргаар интегралч. Тоон бодолтод <strong>(a)</strong> трапецийн дүрмийг нэг удаа хэрэглэж, <strong>(b)</strong> Симпсоны 1/3 дүрмээр, <strong>(c)</strong> Симпсоны 3/8 дүрмээр, <strong>(d)</strong> Булийн дүрмээр, <strong>(e)</strong> дунд цэгийн аргаар, <strong>(f)</strong> 3 сегмент-2 цэгийн нээлттэй интегралчлалын томьёогоор, <strong>(g)</strong> 4 сегмент-3 цэгийн нээлттэй интегралчлалын томьёогоор бод. Тоон үр дүнгийн харьцангуй алдааг хувиар тооц.</p>
+<p><span class="math display">\[
+\int_0^1 15^{2x}\,dx
+\]</span></p>
+<p><strong>21.8</strong> Дараах функцийг аналитик болон тоон аргаар интегралч. Тоон бодолтод <strong>(a)</strong> трапецийн дүрмийг нэг удаа хэрэглэж; <strong>(b)</strong> Симпсоны 1/3 дүрмээр; <strong>(c)</strong> Симпсоны 3/8 дүрмээр; <strong>(d)</strong> <span class="math inline">\(n = 5\)</span>-тэй Симпсоны дүрмүүдийг олон удаа хэрэглэж; <strong>(e)</strong> Булийн дүрмээр; <strong>(f)</strong> дунд цэгийн аргаар; <strong>(g)</strong> 3 сегмент-2 цэгийн нээлттэй интегралчлалын томьёогоор; <strong>(h)</strong> 4 сегмент-3 цэгийн нээлттэй интегралчлалын томьёогоор бод.</p>
+<p><span class="math display">\[
+\int_0^{3\pi/2}(5 + 3\cos x)\,dx
+\]</span></p>
+<p>Тоон үр дүнгийн харьцангуй алдааг хувиар тооц.</p>
+<p><strong>21.9</strong> Унаж буй объектод үйлчлэх агаарын эсэргүүцлийн дээш чиглэсэн хүч хурдны квадраттай пропорциональ гэж үзье. Энэ тохиолдолд хурдыг дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+v(t) = \sqrt{\frac{gm}{c_d}}\tanh\left(\sqrt{\frac{gc_d}{m}}\,t\right)
+\]</span></p>
+<p>энд <span class="math inline">\(c_d\)</span> — хоёрдугаар эрэмбийн чирэлтийн коэффициент. <strong>(a)</strong> Хэрэв <span class="math inline">\(g = 9.81\)</span> м/с², <span class="math inline">\(m = 68.1\)</span> кг, <span class="math inline">\(c_d = 0.25\)</span> кг/м бол аналитик интегралчлал ашиглан объект 10 секундэд хэр зам унахыг тодорхойл. <strong>(b)</strong> Ижил үнэлгээг хий, гэхдээ интегралыг олон сегментийн трапецийн дүрмээр бод. Гурван мэдэгдэхүйц оронгийн нарийвчлал гарахуйц хангалттай өндөр <span class="math inline">\(n\)</span> ашигла.</p>
+<p><strong>21.10</strong> Дараах хүснэгтэн өгөгдлийн интегралыг <strong>(a)</strong> трапецийн дүрмээр ба <strong>(b)</strong> Симпсоны дүрмүүдээр бод:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">0.1</th>
+<th style="text-align: center;">0.2</th>
+<th style="text-align: center;">0.3</th>
+<th style="text-align: center;">0.4</th>
+<th style="text-align: center;">0.5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(f(x)\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">3.5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>21.11</strong> Дараах хүснэгтэн өгөгдлийн интегралыг <strong>(a)</strong> трапецийн дүрмээр ба <strong>(b)</strong> Симпсоны дүрмүүдээр бод:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;">−2</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(f(x)\)</span></td>
+<td style="text-align: center;">35</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">−10</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">20</td>
+</tr>
+</tbody>
+</table>
+<p><strong>21.12</strong> <span class="math inline">\(f(x) = -46 + 45x - 13.8x^2 + 1.71x^3 - 0.0729x^4\)</span> функцийн <span class="math inline">\(x = 2\)</span>-оос <span class="math inline">\(10\)</span> хүртэлх дундаж утгыг <strong>(a)</strong> функцийг зурж, дундаж утгыг нүдээр үнэлэх, <strong>(b)</strong> (PT6.4) ба интегралын аналитик бодолтыг ашиглах, <strong>(c)</strong> (PT6.4) ба интегралыг үнэлэхэд Симпсоны дүрмийн таван сегментийн хувилбарыг ашиглах замаар тодорхойл. Харьцангуй алдааг хувиар тооц.</p>
+<p><strong>21.13</strong> <span class="math inline">\(f(x) = 2e^{-1.5x}\)</span> функцээр тэнцүү биш зайтай өгөгдлийн дараах хүснэгтийг үүсгэж болно:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">0.05</th>
+<th style="text-align: center;">0.15</th>
+<th style="text-align: center;">0.25</th>
+<th style="text-align: center;">0.35</th>
+<th style="text-align: center;">0.475</th>
+<th style="text-align: center;">0.6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(f(x)\)</span></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.8555</td>
+<td style="text-align: center;">1.5970</td>
+<td style="text-align: center;">1.3746</td>
+<td style="text-align: center;">1.1831</td>
+<td style="text-align: center;">0.9808</td>
+<td style="text-align: center;">0.8131</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\(a = 0\)</span>-ээс <span class="math inline">\(b = 0.6\)</span> хүртэлх интегралыг <strong>(a)</strong> аналитик аргаар, <strong>(b)</strong> трапецийн дүрмээр, <strong>(c)</strong> трапец ба Симпсоны дүрмүүдийн хослолоор бод; хамгийн өндөр нарийвчлалд хүрэхийн тулд боломжтой бүх газар Симпсоны дүрмүүдийг хэрэглэ. (b) ба (c)-ийн хувьд харьцангуй алдаа (<span class="math inline">\(\varepsilon_t\)</span>)-г тооц.</p>
+<p><strong>21.14</strong> Дараах давхар интегралыг бод:</p>
+<p><span class="math display">\[
+\int_{-2}^{2}\int_0^4\left(x^2 - 3y^2 + xy^3\right)dx\,dy
+\]</span></p>
+<p><strong>(a)</strong> аналитик аргаар; <strong>(b)</strong> <span class="math inline">\(n = 2\)</span>-той олон удаа хэрэглэсэн трапецийн дүрмээр; <strong>(c)</strong> Симпсоны 1/3 дүрмийг нэг удаа хэрэглэж. (b) ба (c)-ийн хувьд харьцангуй алдаа (<span class="math inline">\(\varepsilon_t\)</span>)-г тооц.</p>
+<p><strong>21.15</strong> Дараах гурвалсан интегралыг <strong>(a)</strong> аналитик аргаар ба <strong>(b)</strong> Симпсоны 1/3 дүрмийг нэг удаа хэрэглэж бод. (b)-ийн хувьд харьцангуй алдаа (<span class="math inline">\(\varepsilon_t\)</span>)-г тооц.</p>
+<p><span class="math display">\[
+\int_{-4}^{4}\int_0^6\int_{-1}^{3}\left(x^3 - 2yz\right)dx\,dy\,dz
+\]</span></p>
+<p><strong>21.16</strong> <a href="#fig-21-9" class="quarto-xref">Зураг&nbsp;<span>21.9</span></a> дээр суурилан олон удаа хэрэглэсэн трапецийн дүрмийн хэрэглэгчид ээлтэй компьютер програм боловсруул. Програмаа 21.2-р жишээний тооцоог давтаж гаргаж шалга.</p>
+<p><strong>21.17</strong> <a href="#fig-21-13" class="quarto-xref">Зураг&nbsp;<span>21.13</span></a> (c) дээр суурилан Симпсоны дүрмийн олон удаа хэрэглэсэн хувилбарын хэрэглэгчид ээлтэй компьютер програм боловсруул. Програмаа 21.5-р жишээний тооцоог давтаж гаргаж шалга.</p>
+<p><strong>21.18</strong> <a href="#fig-21-15" class="quarto-xref">Зураг&nbsp;<span>21.15</span></a> (b) дээр суурилан тэнцүү биш зайтай өгөгдлийг интегралчлах хэрэглэгчид ээлтэй компьютер програм боловсруул. Програмаа 21.8-р жишээний тооцоог давтаж гаргаж шалга.</p>
+<p><strong>21.19</strong> Голын хөндлөн огтлолын дараах өгөгдлийг цуглуулсан (<span class="math inline">\(y\)</span> — эрэг хүртэлх зай, <span class="math inline">\(H\)</span> — гүн, <span class="math inline">\(U\)</span> — хурд):</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(y\)</span>, м</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(H\)</span>, м</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3.5</td>
+<td style="text-align: center;">3.2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(U\)</span>, м/с</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.1</td>
+<td style="text-align: center;">0.12</td>
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">0.25</td>
+<td style="text-align: center;">0.3</td>
+<td style="text-align: center;">0.15</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+<p>Тоон интегралчлалыг ашиглан <strong>(a)</strong> дундаж гүн, <strong>(b)</strong> хөндлөн огтлолын талбай, <strong>(c)</strong> дундаж хурд, <strong>(d)</strong> урсгалын хурдыг тооцоол. Хөндлөн огтлолын талбай (<span class="math inline">\(A_c\)</span>) ба урсгалын хурд (<span class="math inline">\(Q\)</span>)-ыг дараах байдлаар тооцоолж болохыг анхаарна уу:</p>
+<p><span class="math display">\[
+A_c = \int_0^y H(y)\,dy \qquad Q = \int_0^y H(y)U(y)\,dy
+\]</span></p>
+<p><strong>21.20</strong> Реакторын гаралтын концентрацийг 24 цагийн туршид хэд хэдэн цагт хэмжсэн:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(t\)</span>, цаг</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">5.5</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">14</th>
+<th style="text-align: center;">16</th>
+<th style="text-align: center;">18</th>
+<th style="text-align: center;">20</th>
+<th style="text-align: center;">24</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(c\)</span>, мг/л</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">2.3</td>
+<td style="text-align: center;">2.1</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">5.5</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1.2</td>
+</tr>
+</tbody>
+</table>
+<p>Гаралтын урсгалын хурдыг (м³/с) дараах тэгшитгэлээр тооцоолж болно:</p>
+<p><span class="math display">\[
+Q(t) = 20 + 10\sin\left[\frac{2\pi}{24}(t - 10)\right]
+\]</span></p>
+<p>Хамгийн сайн тоон интегралчлалын аргыг ашиглан 24 цагийн турш реактороос гарах урсгалаар жигнэсэн дундаж концентрацийг тодорхойл:</p>
+<p><span class="math display">\[
+\bar{c} = \frac{\displaystyle\int_0^t Q(t)c(t)\,dt}{\displaystyle\int_0^t Q(t)\,dt}
+\]</span></p>
+<p><strong>21.21</strong> 11 м урт дам нурууд ачаалал үйлчилж байгаа бөгөөд хүчний шилжилтийг дараах тэгшитгэлээр өгнө:</p>
+<p><span class="math display">\[
+V(x) = 5 + 0.25x^2
+\]</span></p>
+<p>энд <span class="math inline">\(V\)</span> — хөндлөн хүч, <span class="math inline">\(x\)</span> — дам нуруугийн дагуух зай. <span class="math inline">\(V = dM/dx\)</span>, энд <span class="math inline">\(M\)</span> — гулзайлтын момент гэдгийг бид мэднэ. Интегралчлал нь дараах хамаарлыг өгнө:</p>
+<p><span class="math display">\[
+M = M_0 + \int_0^x V\,dx
+\]</span></p>
+<p>Хэрэв <span class="math inline">\(M_0\)</span> нь тэг, <span class="math inline">\(x = 11\)</span> бол <span class="math inline">\(M\)</span>-ийг <strong>(a)</strong> аналитик интегралчлалаар, <strong>(b)</strong> олон удаа хэрэглэсэн трапецийн дүрмээр, <strong>(c)</strong> олон удаа хэрэглэсэн Симпсоны дүрмүүдээр тооцоол. (b) ба (c)-ийн хувьд 1 м-ийн алхам ашигла.</p>
+<p><strong>21.22</strong> Тогтмол температуртай даралт–эзэлхүүний термодинамик процессийн гүйцэтгэсэн ажлыг дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+W = \int p\,dV
+\]</span></p>
+<p>энд <span class="math inline">\(W\)</span> — ажил, <span class="math inline">\(p\)</span> — даралт, <span class="math inline">\(V\)</span> — эзэлхүүн. Трапецийн дүрэм, Симпсоны 1/3 дүрэм ба Симпсоны 3/8 дүрмийн хослолыг ашиглан дараах өгөгдлөөр кЖ-оор ажлыг тооцоол (кЖ = кН·м):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Даралт (кПа)</th>
+<th style="text-align: center;">336</th>
+<th style="text-align: center;">294.4</th>
+<th style="text-align: center;">266.4</th>
+<th style="text-align: center;">260.8</th>
+<th style="text-align: center;">260.5</th>
+<th style="text-align: center;">249.6</th>
+<th style="text-align: center;">193.6</th>
+<th style="text-align: center;">165.6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Эзэлхүүн (м³)</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">11</td>
+</tr>
+</tbody>
+</table>
+<p><strong>21.23</strong> Дараах өгөгдлөөр туулсан замыг тодорхойл:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(t\)</span>, мин</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3.25</th>
+<th style="text-align: center;">4.5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">9.5</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(v\)</span>, м/с</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">5.5</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">8.5</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">5</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(a)</strong> Трапецийн дүрмийг ашигла, <strong>(b)</strong> трапец ба Симпсоны дүрмүүдийн хамгийн сайн хослолыг ашигла, <strong>(c)</strong> регрессээр тодорхойлсон хоёрдугаар ба гуравдугаар эрэмбийн олон гишүүнтийг аналитик аргаар интегралч.</p>
+<p><strong>21.24</strong> Нягт нь хувьсах бариулын нийт массыг дараах байдлаар өгнө:</p>
+<p><span class="math display">\[
+m = \int_0^L \rho(x)A_c(x)\,dx
+\]</span></p>
+<p>энд <span class="math inline">\(m\)</span> — масс, <span class="math inline">\(\rho(x)\)</span> — нягт, <span class="math inline">\(A_c(x)\)</span> — хөндлөн огтлолын талбай, <span class="math inline">\(x\)</span> — бариулын дагуух зай, <span class="math inline">\(L\)</span> — бариулын нийт урт. 10 м урттай бариулын дараах өгөгдлийг хэмжсэн. Массыг хамгийн сайн боломжит нарийвчлалтайгаар килограммаар тодорхойл.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(x\)</span>, м</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\rho\)</span>, г/см³</td>
+<td style="text-align: center;">4.00</td>
+<td style="text-align: center;">3.95</td>
+<td style="text-align: center;">3.89</td>
+<td style="text-align: center;">3.80</td>
+<td style="text-align: center;">3.60</td>
+<td style="text-align: center;">3.41</td>
+<td style="text-align: center;">3.30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(A_c\)</span>, см²</td>
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">103</td>
+<td style="text-align: center;">106</td>
+<td style="text-align: center;">110</td>
+<td style="text-align: center;">120</td>
+<td style="text-align: center;">133</td>
+<td style="text-align: center;">150</td>
+</tr>
+</tbody>
+</table>
+<p><strong>21.25</strong> Тээврийн инженерчлэлийн судалгаа нь өглөөний ачааллын цагаар уулзвараар өнгөрөх машины тоог тодорхойлохыг шаарддаг. Та замын хажууд зогсож, хэд хэдэн цагт 4 минут тутамд өнгөрөх машины тоог тоолсон. Үр дүнг доор хүснэгтэд үзүүлэв. Хамгийн сайн тоон аргыг ашиглан <strong>(a)</strong> 7:30-аас 9:15 хүртэл өнгөрөх машины нийт тоо, <strong>(b)</strong> уулзвараар минутанд өнгөрөх машины хурдыг тодорхойл. (Санамж: нэгжийг анхаар.)</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Цаг</th>
+<th style="text-align: center;">7:30</th>
+<th style="text-align: center;">7:45</th>
+<th style="text-align: center;">8:00</th>
+<th style="text-align: center;">8:15</th>
+<th style="text-align: center;">8:45</th>
+<th style="text-align: center;">9:15</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Хурд (машин/4 мин)</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">9</td>
+</tr>
+</tbody>
+</table>
+<p><strong>21.26</strong> <a href="#fig-p21-26" class="quarto-xref">Зураг&nbsp;<span>21.18</span></a> дахь өгөгдлийн дундаж утгыг тодорхойл. Дундажид шаардлагатай интегралыг дараах тэгшитгэлд үзүүлсэн дарааллаар гүйцэтгэ:</p>
+<p><span class="math display">\[
+I = \int_{x_0}^{x_n}\left[\int_{y_0}^{y_m}f(x, y)\,dy\right]dx
+\]</span></p>
+<div id="fig-p21-26" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p21-26-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-p21-26.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p21-26-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;21.18: <span class="math inline">\(f(x, y)\)</span>-ийн утгуудыг өгсөн торны дүрслэл. (<span class="math inline">\(x\)</span> тэнхлэг 0, 4, 8, 12; <span class="math inline">\(y\)</span> тэнхлэг зураг дээрх шиг.)
+</figcaption>
+</figure>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./p6.html" class="pagination-link" aria-label="**VI хэсэг: Тоон дифференциал ба интеграл**">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><strong>VI хэсэг: Тоон дифференциал ба интеграл</strong></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./22.html" class="pagination-link" aria-label="Тэгшитгэлийн интегралчлал">
+        <span class="nav-page-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

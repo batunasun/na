@@ -1,0 +1,2920 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9&nbsp; Гауссын арилгах арга – Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./10.html" rel="next">
+<link href="./p3.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./9.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>II хэсэг: Тэгшитгэлийн язгуурууд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Тусгай матрицууд ба Гаусс–Зейделийн арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: шугаман алгебрын тэгшитгэлүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>IV хэсэг: Оновчлол</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>V хэсэг: Муруй тохируулга</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Фурьегийн ойролцоолол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: муруй тохируулга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>VI хэсэг: Тоон дифференциал ба интеграл</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тоон интегралчлал ба дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VI хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-9-1" id="toc-sec-9-1" class="nav-link active" data-scroll-target="#sec-9-1"><span class="header-section-number">9.1</span> Цөөн тооны тэгшитгэлийг бодох нь</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-1-1" id="toc-sec-9-1-1" class="nav-link" data-scroll-target="#sec-9-1-1"><span class="header-section-number">9.1.1</span> Графикийн арга</a></li>
+  <li><a href="#sec-9-1-2" id="toc-sec-9-1-2" class="nav-link" data-scroll-target="#sec-9-1-2"><span class="header-section-number">9.1.2</span> Тодорхойлогч ба Крамерын дүрэм</a></li>
+  <li><a href="#sec-9-1-3" id="toc-sec-9-1-3" class="nav-link" data-scroll-target="#sec-9-1-3"><span class="header-section-number">9.1.3</span> Үл мэдэгдлийг арилгах арга</a></li>
+  </ul></li>
+  <li><a href="#sec-9-2" id="toc-sec-9-2" class="nav-link" data-scroll-target="#sec-9-2"><span class="header-section-number">9.2</span> Энгийн Гауссын арилгах арга</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-2-1" id="toc-sec-9-2-1" class="nav-link" data-scroll-target="#sec-9-2-1"><span class="header-section-number">9.2.1</span> Үйлдлийн тоо</a></li>
+  </ul></li>
+  <li><a href="#sec-9-3" id="toc-sec-9-3" class="nav-link" data-scroll-target="#sec-9-3"><span class="header-section-number">9.3</span> Арилгах аргуудын бэрхшээлүүд</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-3-1" id="toc-sec-9-3-1" class="nav-link" data-scroll-target="#sec-9-3-1"><span class="header-section-number">9.3.1</span> Тэгт хуваах</a></li>
+  <li><a href="#sec-9-3-2" id="toc-sec-9-3-2" class="nav-link" data-scroll-target="#sec-9-3-2"><span class="header-section-number">9.3.2</span> Тоймлолтын алдаа</a></li>
+  <li><a href="#sec-9-3-3" id="toc-sec-9-3-3" class="nav-link" data-scroll-target="#sec-9-3-3"><span class="header-section-number">9.3.3</span> Муу нөхцөлтэй системүүд</a></li>
+  </ul></li>
+  <li><a href="#хайрцаг-9.1.-гауссын-арилгах-аргаар-тодорхойлогчийг-тооцох-нь" id="toc-хайрцаг-9.1.-гауссын-арилгах-аргаар-тодорхойлогчийг-тооцох-нь" class="nav-link" data-scroll-target="#хайрцаг-9.1.-гауссын-арилгах-аргаар-тодорхойлогчийг-тооцох-нь">Хайрцаг 9.1. Гауссын арилгах аргаар тодорхойлогчийг тооцох нь</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-3-4" id="toc-sec-9-3-4" class="nav-link" data-scroll-target="#sec-9-3-4"><span class="header-section-number">9.3.4</span> Сингуляр системүүд</a></li>
+  </ul></li>
+  <li><a href="#sec-9-4" id="toc-sec-9-4" class="nav-link" data-scroll-target="#sec-9-4"><span class="header-section-number">9.4</span> Шийдийг сайжруулах арга техникүүд</a>
+  <ul class="collapse">
+  <li><a href="#sec-9-4-1" id="toc-sec-9-4-1" class="nav-link" data-scroll-target="#sec-9-4-1"><span class="header-section-number">9.4.1</span> Илүү олон утгатай цифр ашиглах</a></li>
+  <li><a href="#sec-9-4-2" id="toc-sec-9-4-2" class="nav-link" data-scroll-target="#sec-9-4-2"><span class="header-section-number">9.4.2</span> Тэргүүлэх элемент сонгох</a></li>
+  <li><a href="#sec-9-4-3" id="toc-sec-9-4-3" class="nav-link" data-scroll-target="#sec-9-4-3"><span class="header-section-number">9.4.3</span> Масштабчлал</a></li>
+  <li><a href="#sec-9-4-4" id="toc-sec-9-4-4" class="nav-link" data-scroll-target="#sec-9-4-4"><span class="header-section-number">9.4.4</span> Гауссын арилгах аргын компьютерийн алгоритм</a></li>
+  </ul></li>
+  <li><a href="#sec-9-5" id="toc-sec-9-5" class="nav-link" data-scroll-target="#sec-9-5"><span class="header-section-number">9.5</span> Комплекс системүүд</a></li>
+  <li><a href="#sec-9-6" id="toc-sec-9-6" class="nav-link" data-scroll-target="#sec-9-6"><span class="header-section-number">9.6</span> Шугаман бус тэгшитгэлийн системүүд</a></li>
+  <li><a href="#sec-9-7" id="toc-sec-9-7" class="nav-link" data-scroll-target="#sec-9-7"><span class="header-section-number">9.7</span> Гаусс–Жордан</a></li>
+  <li><a href="#sec-9-8" id="toc-sec-9-8" class="nav-link" data-scroll-target="#sec-9-8"><span class="header-section-number">9.8</span> Дүгнэлт</a></li>
+  <li><a href="#sec-9-problems" id="toc-sec-9-problems" class="nav-link" data-scroll-target="#sec-9-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch9" class="quarto-section-identifier"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Энэ бүлэгт дараах ерөнхий хэлбэрээр илэрхийлж болох зэрэг шугаман алгебрын тэгшитгэлүүдийг авч үзнэ.</p>
+<p><span id="eq-9-1"><span class="math display">\[
+\begin{aligned}
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n &amp;= b_1 \\
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n &amp;= b_2 \\
+&amp;\ \ \vdots \\
+a_{n1}x_1 + a_{n2}x_2 + \cdots + a_{nn}x_n &amp;= b_n
+\end{aligned}
+\tag{9.1}\]</span></span></p>
+<p>Энд <span class="math inline">\(a\)</span>-ууд нь тогтмол коэффициентүүд, <span class="math inline">\(b\)</span>-үүд нь тогтмолууд юм.</p>
+<p>Энэ бүлэгт тайлбарлах арга техник нь үл мэдэгдлийг арилгахын тулд тэгшитгэлүүдийг хослуулдаг тул <em>Гауссын арилгах арга</em> (Gauss elimination) гэж нэрлэгддэг. Энэ нь зэрэг тэгшитгэл бодох хамгийн эртний аргуудын нэг боловч өнөөдөр ч хэрэглэгдэж буй хамгийн чухал алгоритмуудын нэг хэвээр байгаа бөгөөд олон түгээмэл программ хангамжийн багцад шугаман тэгшитгэл бодох суурь болдог.</p>
+<section id="sec-9-1" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="sec-9-1"><span class="header-section-number">9.1</span> Цөөн тооны тэгшитгэлийг бодох нь</h2>
+<p>Компьютерийн аргууд руу шилжихээсээ өмнө цөөн тооны (<span class="math inline">\(n \le 3\)</span>) зэрэг тэгшитгэлийг бодоход тохиромжтой, компьютер шаардахгүй хэд хэдэн аргыг тайлбарлая. Эдгээр нь графикийн арга, Крамерын дүрэм, үл мэдэгдлийг арилгах арга юм.</p>
+<section id="sec-9-1-1" class="level3" data-number="9.1.1">
+<h3 data-number="9.1.1" class="anchored" data-anchor-id="sec-9-1-1"><span class="header-section-number">9.1.1</span> Графикийн арга</h3>
+<p>Хоёр тэгшитгэлийн хувьд тэдгээрийг Декартын координатын системд зурж, нэг тэнхлэгийг <span class="math inline">\(x_1\)</span>-д, нөгөөг нь <span class="math inline">\(x_2\)</span>-т харгалзуулан графикийн шийд олж болно. Бид шугаман системтэй ажиллаж байгаа тул тэгшитгэл бүр шулуун шугам болно. Үүнийг дараах ерөнхий тэгшитгэлүүдээр амархан харуулж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+a_{11}x_1 + a_{12}x_2 &amp;= b_1 \\
+a_{21}x_1 + a_{22}x_2 &amp;= b_2
+\end{aligned}
+\]</span></p>
+<p>Хоёр тэгшитгэлийг <span class="math inline">\(x_2\)</span>-ийн хувьд бодвол:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_2 &amp;= -\frac{a_{11}}{a_{12}}x_1 + \frac{b_1}{a_{12}} \\
+x_2 &amp;= -\frac{a_{21}}{a_{22}}x_1 + \frac{b_2}{a_{22}}
+\end{aligned}
+\]</span></p>
+<p>Ингэснээр тэгшитгэлүүд шулууны хэлбэртэй болсон, өөрөөр хэлбэл <span class="math inline">\(x_2 = (\text{налалт})\,x_1 + \text{огтлолт}\)</span>. Эдгээр шулууныг <span class="math inline">\(x_2\)</span>-ийг ординат, <span class="math inline">\(x_1\)</span>-ийг абсцисс болгон Декартын координатад зурж болно. Шулуунуудын огтлолцлын цэг дэх <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span>-ийн утгууд нь шийд болно.</p>
+<div id="exm-9-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.1 (Хоёр тэгшитгэлийг графикийн аргаар бодох нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах системийг графикийн аргаар бод.</p>
+<p><span class="math display">\[
+3x_1 + 2x_2 = 18 \tag{E9.1.1}
+\]</span></p>
+<p><span class="math display">\[
+-x_1 + 2x_2 = 2 \tag{E9.1.2}
+\]</span></p>
+<p><strong>Бодолт.</strong> <span class="math inline">\(x_1\)</span>-ийг абсцисс болгоё. (E9.1.1) тэгшитгэлийг <span class="math inline">\(x_2\)</span>-ийн хувьд бодвол:</p>
+<p><span class="math display">\[
+x_2 = -\frac{3}{2}x_1 + 9
+\]</span></p>
+<p>Үүнийг <a href="#fig-9-1" class="quarto-xref">Зураг&nbsp;<span>9.1</span></a> дээр зурвал огтлолт нь 9, налалт нь <span class="math inline">\(-3/2\)</span> байх шулуун болно.</p>
+<div id="fig-9-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-9-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.1: Зэрэг хоёр шугаман алгебрын тэгшитгэлийн системийн графикийн шийд. Шулуунуудын огтлолцол нь шийдийг илэрхийлнэ. Шийд: <span class="math inline">\(x_1 = 4\)</span>; <span class="math inline">\(x_2 = 3\)</span>.
+</figcaption>
+</figure>
+</div>
+<p>(E9.1.2) тэгшитгэлийг мөн <span class="math inline">\(x_2\)</span>-ийн хувьд бодож болно:</p>
+<p><span class="math display">\[
+x_2 = \frac{1}{2}x_1 + 1
+\]</span></p>
+<p>Үүнийг мөн <a href="#fig-9-1" class="quarto-xref">Зураг&nbsp;<span>9.1</span></a> дээр зурсан. Шийд нь хоёр шулууны огтлолцол болох <span class="math inline">\(x_1 = 4\)</span>, <span class="math inline">\(x_2 = 3\)</span> цэг юм. Эдгээр утгыг анхны тэгшитгэлүүдэд орлуулж шалгавал:</p>
+<p><span class="math display">\[
+3(4) + 2(3) = 18
+\]</span></p>
+<p><span class="math display">\[
+-(4) + 2(3) = 2
+\]</span></p>
+<p>Эдгээр үр дүн нь анхны тэгшитгэлүүдийн баруун талтай тэнцүү байна.</p>
+</div>
+<p>Гурван зэрэг тэгшитгэлийн хувьд тэгшитгэл бүр гурван хэмжээст координатын системд хавтгайгаар илэрхийлэгдэнэ. Гурван хавтгайн огтлолцох цэг нь шийдийг төлөөлнө. Гурваас олон тэгшитгэлийн үед графикийн арга үр дүнгүй болох тул зэрэг тэгшитгэл бодоход практик ач холбогдол багатай. Гэсэн хэдий ч шийдийн шинж чанарыг дүрслэн харуулахад заримдаа тустай. Жишээлбэл, <a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> зурагт шугаман тэгшитгэлийн олонлогийг бодоход бэрхшээл үүсгэж болох гурван тохиолдлыг дүрсэлсэн. <a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> a зурагт хоёр тэгшитгэл параллель шулуунуудыг илэрхийлж буй тохиолдлыг үзүүлэв. Ийм үед шулуунууд хэзээ ч огтлолцохгүй тул шийд байхгүй. <a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> b зурагт хоёр шулуун давхцсан тохиолдлыг дүрсэлсэн. Ийм үед шийд хязгааргүй олон байна. Хоёр төрлийн систем хоёулаа <em>сингуляр</em> (singular) гэж нэрлэгдэнэ. Түүнчлэн сингуляр байдалд маш ойр системүүд (<a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> c) ч бэрхшээл учруулж болно. Ийм системийг <em>муу нөхцөлтэй</em> (ill-conditioned) гэнэ. Графикийн хувьд энэ нь шулуунууд яг хаана огтлолцохыг тодорхойлоход хэцүү байгаатай тохирно. Муу нөхцөлтэй системүүд шугаман тэгшитгэлийг тоон аргаар бодох үед ч бэрхшээл учруулна. Учир нь тэдгээр нь тоймлолтын алдаанд туйлын мэдрэмтгий байдаг (4.2.3 хэсгийг санаарай).</p>
+<div id="fig-9-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-9-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.2: Сингуляр ба муу нөхцөлтэй системүүдийн графикийн дүрслэл: <strong>(a)</strong> шийдгүй, <strong>(b)</strong> хязгааргүй олон шийдтэй, <strong>(c)</strong> налалтууд нь маш ойр тул огтлолцлын цэгийг нүдээр илрүүлэхэд хэцүү муу нөхцөлтэй систем.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-9-1-2" class="level3" data-number="9.1.2">
+<h3 data-number="9.1.2" class="anchored" data-anchor-id="sec-9-1-2"><span class="header-section-number">9.1.2</span> Тодорхойлогч ба Крамерын дүрэм</h3>
+<p>Крамерын дүрэм нь цөөн тооны тэгшитгэлд хамгийн тохиромжтой өөр нэг аргачлал юм. Энэ аргыг тайлбарлахын өмнө Крамерын дүрмийг хэрэгжүүлэхэд ашиглагддаг тодорхойлогчийн ойлголтыг товч танилцуулъя. Түүнчлэн тодорхойлогч нь матрицын муу нөхцөлийг үнэлэхэд хамааралтай.</p>
+<p><strong>Тодорхойлогч.</strong> Тодорхойлогчийг гурван тэгшитгэлийн олонлогоор тайлбарлаж болно:</p>
+<p><span class="math display">\[
+[A]\{X\} = \{B\}
+\]</span></p>
+<p>Энд <span class="math inline">\([A]\)</span> нь коэффициентүүдийн матриц:</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} \\
+a_{21} &amp; a_{22} &amp; a_{23} \\
+a_{31} &amp; a_{32} &amp; a_{33}
+\end{bmatrix}
+\]</span></p>
+<p>Энэ системийн тодорхойлогч <span class="math inline">\(D\)</span>-г тэгшитгэлүүдийн коэффициентээс дараах байдлаар бүрдүүлнэ:</p>
+<p><span id="eq-9-2"><span class="math display">\[
+D =
+\begin{vmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} \\
+a_{21} &amp; a_{22} &amp; a_{23} \\
+a_{31} &amp; a_{32} &amp; a_{33}
+\end{vmatrix}
+\tag{9.2}\]</span></span></p>
+<p>Тодорхойлогч <span class="math inline">\(D\)</span> ба коэффициентүүдийн матриц <span class="math inline">\([A]\)</span> нь ижил элементүүдээс бүрдэх боловч огт өөр математик ойлголтууд юм. Тийм учраас тэдгээрийг матрицыг дөрвөлжин хаалтаар, тодорхойлогчийг шулуун зураасаар хүрээлж нүдээр ялгадаг. Матрицаас ялгаатай нь тодорхойлогч нь ганц тоо юм. Жишээлбэл, хоёрдугаар эрэмбийн тодорхойлогч</p>
+<p><span class="math display">\[
+D =
+\begin{vmatrix}
+a_{11} &amp; a_{12} \\
+a_{21} &amp; a_{22}
+\end{vmatrix}
+\]</span></p>
+<p>-ийн утгыг дараах байдлаар тооцоолно:</p>
+<p><span id="eq-9-3"><span class="math display">\[
+D = a_{11}a_{22} - a_{12}a_{21}
+\tag{9.3}\]</span></span></p>
+<p>Гуравдугаар эрэмбийн тохиолдолд <a href="#eq-9-2" class="quarto-xref">(&nbsp;<span>9.2</span></a> тодорхойлогчийн тоон утгыг дараах байдлаар тооцоолж болно:</p>
+<p><span id="eq-9-4"><span class="math display">\[
+D = a_{11}\begin{vmatrix} a_{22} &amp; a_{23} \\ a_{32} &amp; a_{33} \end{vmatrix}
+- a_{12}\begin{vmatrix} a_{21} &amp; a_{23} \\ a_{31} &amp; a_{33} \end{vmatrix}
++ a_{13}\begin{vmatrix} a_{21} &amp; a_{22} \\ a_{31} &amp; a_{32} \end{vmatrix}
+\tag{9.4}\]</span></span></p>
+<p>Энд 2 × 2 тодорхойлогчуудыг <em>минор</em> (minor) гэнэ.</p>
+<div id="exm-9-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.2 (Тодорхойлогч)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-9-1" class="quarto-xref">Зураг&nbsp;<span>9.1</span></a> ба <a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> дахь системүүдийн тодорхойлогчийн утгыг тооцоол.</p>
+<p><strong>Бодолт.</strong> <a href="#fig-9-1" class="quarto-xref">Зураг&nbsp;<span>9.1</span></a><span></span>-ийн хувьд:</p>
+<p><span class="math display">\[
+D = \begin{vmatrix} 3 &amp; 2 \\ -1 &amp; 2 \end{vmatrix} = 3(2) - 2(-1) = 8
+\]</span></p>
+<p><a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> a-ийн хувьд:</p>
+<p><span class="math display">\[
+D = \begin{vmatrix} -\tfrac12 &amp; 1 \\ -\tfrac12 &amp; 1 \end{vmatrix} = -\tfrac12(1) - 1\left(-\tfrac12\right) = 0
+\]</span></p>
+<p><a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> b-ийн хувьд:</p>
+<p><span class="math display">\[
+D = \begin{vmatrix} -\tfrac12 &amp; 1 \\ -1 &amp; 2 \end{vmatrix} = -\tfrac12(2) - 1(-1) = 0
+\]</span></p>
+<p><a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> c-ийн хувьд:</p>
+<p><span class="math display">\[
+D = \begin{vmatrix} -\tfrac12 &amp; 1 \\ -\tfrac{2.3}{5} &amp; 1 \end{vmatrix} = -\tfrac12(1) - 1\left(-\tfrac{2.3}{5}\right) = -0.04
+\]</span></p>
+</div>
+<p>Дээрх жишээнд сингуляр системүүдийн тодорхойлогч тэг байлаа. Түүнчлэн сингуляр байдалд бараг ойр систем (<a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> c) нь тэгтэй ойр тодорхойлогчтой байгааг үр дүн харуулж байна. Эдгээр санааг муу нөхцөлийн дараагийн хэлэлцүүлэгт (9.3.3 хэсэг) цаашид авч үзнэ.</p>
+<p><strong>Крамерын дүрэм.</strong> Энэ дүрэм нь шугаман алгебрын тэгшитгэлийн системийн үл мэдэгдэл бүрийг хоёр тодорхойлогчийн харьцаагаар илэрхийлж болохыг заадаг. Хуваарь нь <span class="math inline">\(D\)</span>, хүртвэр нь <span class="math inline">\(D\)</span>-ээс тухайн үл мэдэгдлийн коэффициентүүдийн баганыг <span class="math inline">\(b_1, b_2, \dots, b_n\)</span> тогтмолуудаар сольж гаргасан тодорхойлогч байна. Жишээлбэл, <span class="math inline">\(x_1\)</span>-ийг дараах байдлаар тооцоолно:</p>
+<p><span id="eq-9-5"><span class="math display">\[
+x_1 = \frac{\begin{vmatrix} b_1 &amp; a_{12} &amp; a_{13} \\ b_2 &amp; a_{22} &amp; a_{23} \\ b_3 &amp; a_{32} &amp; a_{33} \end{vmatrix}}{D}
+\tag{9.5}\]</span></span></p>
+<div id="exm-9-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.3 (Крамерын дүрэм)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Крамерын дүрмийг ашиглан дараах системийг бод.</p>
+<p><span class="math display">\[
+\begin{aligned}
+0.3x_1 + 0.52x_2 + x_3 &amp;= -0.01 \\
+0.5x_1 + x_2 + 1.9x_3 &amp;= 0.67 \\
+0.1x_1 + 0.3x_2 + 0.5x_3 &amp;= -0.44
+\end{aligned}
+\]</span></p>
+<p><strong>Бодолт.</strong> Тодорхойлогч <span class="math inline">\(D\)</span>-г <a href="#eq-9-2" class="quarto-xref">(&nbsp;<span>9.2</span></a> дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+D = \begin{vmatrix} 0.3 &amp; 0.52 &amp; 1 \\ 0.5 &amp; 1 &amp; 1.9 \\ 0.1 &amp; 0.3 &amp; 0.5 \end{vmatrix}
+\]</span></p>
+<p>Минорууд нь <a href="#eq-9-3" class="quarto-xref">(&nbsp;<span>9.3</span></a>:</p>
+<p><span class="math display">\[
+A_1 = \begin{vmatrix} 1 &amp; 1.9 \\ 0.3 &amp; 0.5 \end{vmatrix} = 1(0.5) - 1.9(0.3) = -0.07
+\]</span></p>
+<p><span class="math display">\[
+A_2 = \begin{vmatrix} 0.5 &amp; 1.9 \\ 0.1 &amp; 0.5 \end{vmatrix} = 0.5(0.5) - 1.9(0.1) = 0.06
+\]</span></p>
+<p><span class="math display">\[
+A_3 = \begin{vmatrix} 0.5 &amp; 1 \\ 0.1 &amp; 0.3 \end{vmatrix} = 0.5(0.3) - 1(0.1) = 0.05
+\]</span></p>
+<p>Эдгээрийг ашиглан тодорхойлогчийг тооцоолж болно <a href="#eq-9-4" class="quarto-xref">(&nbsp;<span>9.4</span></a>:</p>
+<p><span class="math display">\[
+D = 0.3(-0.07) - 0.52(0.06) + 1(0.05) = -0.0022
+\]</span></p>
+<ol class="example" type="1">
+<li>тэгшитгэлийг хэрэглэвэл шийд нь:</li>
+</ol>
+<p><span class="math display">\[
+x_1 = \frac{\begin{vmatrix} -0.01 &amp; 0.52 &amp; 1 \\ 0.67 &amp; 1 &amp; 1.9 \\ -0.44 &amp; 0.3 &amp; 0.5 \end{vmatrix}}{-0.0022} = \frac{0.03278}{-0.0022} = -14.9
+\]</span></p>
+<p><span class="math display">\[
+x_2 = \frac{\begin{vmatrix} 0.3 &amp; -0.01 &amp; 1 \\ 0.5 &amp; 0.67 &amp; 1.9 \\ 0.1 &amp; -0.44 &amp; 0.5 \end{vmatrix}}{-0.0022} = \frac{0.0649}{-0.0022} = -29.5
+\]</span></p>
+<p><span class="math display">\[
+x_3 = \frac{\begin{vmatrix} 0.3 &amp; 0.52 &amp; -0.01 \\ 0.5 &amp; 1 &amp; 0.67 \\ 0.1 &amp; 0.3 &amp; -0.44 \end{vmatrix}}{-0.0022} = \frac{-0.04356}{-0.0022} = 19.8
+\]</span></p>
+</div>
+<p>Гурваас олон тэгшитгэлийн хувьд Крамерын дүрэм практикт хэрэгжих боломжгүй болдог. Учир нь тэгшитгэлийн тоо нэмэгдэх тусам тодорхойлогчийг гараар (эсвэл компьютерээр) бодоход их цаг зарцуулагддаг. Иймээс илүү үр ашигтай хувилбаруудыг ашигладаг. Эдгээр хувилбарын зарим нь дараагийн хэсэгт авч үзэх, компьютерийн бус сүүлчийн бодолтын арга болох үл мэдэгдлийг арилгах аргад суурилдаг.</p>
+</section>
+<section id="sec-9-1-3" class="level3" data-number="9.1.3">
+<h3 data-number="9.1.3" class="anchored" data-anchor-id="sec-9-1-3"><span class="header-section-number">9.1.3</span> Үл мэдэгдлийг арилгах арга</h3>
+<p>Тэгшитгэлүүдийг хослуулан үл мэдэгдлийг арилгах нь алгебрийн арга бөгөөд хоёр тэгшитгэлийн олонлогоор тайлбарлаж болно:</p>
+<p><span id="eq-9-6"><span class="math display">\[
+a_{11}x_1 + a_{12}x_2 = b_1
+\tag{9.6}\]</span></span></p>
+<p><span id="eq-9-7"><span class="math display">\[
+a_{21}x_1 + a_{22}x_2 = b_2
+\tag{9.7}\]</span></span></p>
+<p>Үндсэн стратеги нь тэгшитгэлүүдийг тогтмолоор үржүүлж, хоёр тэгшитгэлийг хослуулахад үл мэдэгдлийн нэг нь арилахаар болгох явдал юм. Үр дүнд үлдсэн үл мэдэгдлийн хувьд бодож болох ганц тэгшитгэл гарна. Дараа нь энэ утгыг анхны тэгшитгэлийн аль нэгд орлуулж нөгөө хувьсагчийг тооцоолж болно.</p>
+<p>Жишээлбэл, (<a href="#eq-9-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.6</span></a>) тэгшитгэлийг <span class="math inline">\(a_{21}\)</span>-ээр, (<a href="#eq-9-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.7</span></a>) тэгшитгэлийг <span class="math inline">\(a_{11}\)</span>-ээр үржүүлбэл:</p>
+<p><span id="eq-9-8"><span class="math display">\[
+a_{11}a_{21}x_1 + a_{12}a_{21}x_2 = b_1a_{21}
+\tag{9.8}\]</span></span></p>
+<p><span id="eq-9-9"><span class="math display">\[
+a_{21}a_{11}x_1 + a_{22}a_{11}x_2 = b_2a_{11}
+\tag{9.9}\]</span></span></p>
+<ol start="2" class="example" type="1">
+<li>тэгшитгэлээс (<a href="#eq-9-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.8</span></a>) тэгшитгэлийг хасвал тэгшитгэлүүдээс <span class="math inline">\(x_1\)</span> гишүүн арилна:</li>
+</ol>
+<p><span class="math display">\[
+a_{22}a_{11}x_2 - a_{12}a_{21}x_2 = b_2a_{11} - b_1a_{21}
+\]</span></p>
+<p>Үүнийг бодвол:</p>
+<p><span id="eq-9-10"><span class="math display">\[
+x_2 = \frac{a_{11}b_2 - a_{21}b_1}{a_{11}a_{22} - a_{12}a_{21}}
+\tag{9.10}\]</span></span></p>
+<ol start="3" class="example" type="1">
+<li>тэгшитгэлийг (<a href="#eq-9-6" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.6</span></a>) тэгшитгэлд орлуулж бодвол:</li>
+</ol>
+<p><span id="eq-9-11"><span class="math display">\[
+x_1 = \frac{a_{22}b_1 - a_{12}b_2}{a_{11}a_{22} - a_{12}a_{21}}
+\tag{9.11}\]</span></span></p>
+<ol start="3" class="example" type="1">
+<li>ба (<a href="#eq-9-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.11</span></a>) тэгшитгэлүүд нь Крамерын дүрмээс шууд гарч байгааг анхаараарай:</li>
+</ol>
+<p><span class="math display">\[
+x_1 = \frac{\begin{vmatrix} b_1 &amp; a_{12} \\ b_2 &amp; a_{22} \end{vmatrix}}{\begin{vmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{vmatrix}} = \frac{b_1a_{22} - a_{12}b_2}{a_{11}a_{22} - a_{12}a_{21}}
+\]</span></p>
+<p><span class="math display">\[
+x_2 = \frac{\begin{vmatrix} a_{11} &amp; b_1 \\ a_{21} &amp; b_2 \end{vmatrix}}{\begin{vmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{vmatrix}} = \frac{a_{11}b_2 - b_1a_{21}}{a_{11}a_{22} - a_{12}a_{21}}
+\]</span></p>
+<div id="exm-9-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.4 (Үл мэдэгдлийг арилгах арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Үл мэдэгдлийг арилгах аргыг ашиглан дараах системийг бод (<a href="#exm-9-1" class="quarto-xref">Жишээ&nbsp;<span>9.1</span></a><span></span>-ийг санаарай).</p>
+<p><span class="math display">\[
+3x_1 + 2x_2 = 18
+\]</span></p>
+<p><span class="math display">\[
+-x_1 + 2x_2 = 2
+\]</span></p>
+<p><strong>Бодолт.</strong> (<a href="#eq-9-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.11</span></a>) ба (3) тэгшитгэлүүдийг хэрэглэвэл:</p>
+<p><span class="math display">\[
+x_1 = \frac{2(18) - 2(2)}{3(2) - 2(-1)} = 4
+\]</span></p>
+<p><span class="math display">\[
+x_2 = \frac{3(2) - (-1)18}{3(2) - 2(-1)} = 3
+\]</span></p>
+<p>Энэ нь бидний графикийн шийдтэй (<a href="#fig-9-1" class="quarto-xref">Зураг&nbsp;<span>9.1</span></a>) нийцэж байна.</p>
+</div>
+<p>Үл мэдэгдлийг арилгах аргыг гурваас олон тэгшитгэлтэй системд өргөтгөж болно. Гэвч том системийн хувьд шаардагдах олон тооцоо нь аргыг гараар хэрэгжүүлэхэд туйлын уйтгартай болгодог. Гэсэн хэдий ч дараагийн хэсэгт тайлбарласнаар энэ арга техникийг албажуулж, компьютер дээр амархан программчилж болно.</p>
+</section>
+</section>
+<section id="sec-9-2" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="sec-9-2"><span class="header-section-number">9.2</span> Энгийн Гауссын арилгах арга</h2>
+<p>Өмнөх хэсэгт үл мэдэгдлийг арилгах аргыг хоёр зэрэг тэгшитгэлийг бодоход ашигласан. Уг процедур хоёр алхамаас бүрдсэн:</p>
+<ol type="1">
+<li>Тэгшитгэлүүдийг хувиргаж, үл мэдэгдлийн нэгийг арилгасан. Энэ арилгах алхмын үр дүнд нэг үл мэдэгдэлтэй нэг тэгшитгэл гарсан.</li>
+<li>Иймд энэ тэгшитгэлийг шууд бодож, үр дүнг анхны тэгшитгэлийн аль нэгд буцааж орлуулан үлдсэн үл мэдэгдлийг бодсон.</li>
+</ol>
+<p>Үл мэдэгдлийг арилгах болон буцааж орлуулах системтэй схем буюу алгоритм боловсруулснаар энэ үндсэн хандлагыг олон тэгшитгэлтэй системд өргөтгөж болно. Гауссын арилгах арга нь эдгээр схемүүдийн хамгийн үндсэн нь юм.</p>
+<p>Энэ хэсэгт Гауссын арилгах аргыг бүрдүүлдэг урагш арилгалт ба хойш орлуулалтын системтэй арга техникийг оруулсан. Эдгээр арга техник нь компьютер дээр хэрэгжүүлэхэд төгс тохирох боловч найдвартай алгоритм гаргахын тулд зарим өөрчлөлт хийх шаардлагатай. Ялангуяа компьютерийн программ тэгт хуваахаас зайлсхийх ёстой. Дараах аргыг “энгийн” (naive) Гауссын арилгах арга гэж нэрлэдэг нь энэ асуудлаас зайлсхийдэггүйтэй холбоотой. Үр дүнтэй компьютерийн программд шаардлагатай нэмэлт шинж чанаруудыг дараагийн хэсгүүдэд авч үзнэ.</p>
+<p>Энэ хандлага нь <span class="math inline">\(n\)</span> тэгшитгэлийн ерөнхий олонлогийг бодоход зориулагдсан:</p>
+<p><span class="math display">\[
+a_{11}x_1 + a_{12}x_2 + a_{13}x_3 + \cdots + a_{1n}x_n = b_1
+\tag{9.12a}
+\]</span></p>
+<p><span class="math display">\[
+a_{21}x_1 + a_{22}x_2 + a_{23}x_3 + \cdots + a_{2n}x_n = b_2
+\tag{9.12b}
+\]</span></p>
+<p><span class="math display">\[
+\vdots
+\]</span></p>
+<p><span class="math display">\[
+a_{n1}x_1 + a_{n2}x_2 + a_{n3}x_3 + \cdots + a_{nn}x_n = b_n
+\tag{9.12c}
+\]</span></p>
+<p>Хоёр тэгшитгэлийг бодсон тохиолдлын адил <span class="math inline">\(n\)</span> тэгшитгэлийн арга техник нь үл мэдэгдлийг арилгах, хойш орлуулалтаар шийд олох гэсэн хоёр үе шаттай.</p>
+<p><strong>Үл мэдэгдлийн урагш арилгалт.</strong> Эхний үе шат нь тэгшитгэлийн олонлогийг дээд гурвалжин систем болгон хураах зорилготой (<a href="#fig-9-3" class="quarto-xref">Зураг&nbsp;<span>9.3</span></a>). Эхний алхам нь хоёрдугаараас <span class="math inline">\(n\)</span>-р тэгшитгэл хүртэлх тэгшитгэлүүдээс эхний үл мэдэгдэл <span class="math inline">\(x_1\)</span>-ийг арилгах явдал юм. Үүний тулд (9.12a) тэгшитгэлийг <span class="math inline">\(a_{21}/a_{11}\)</span>-ээр үржүүлнэ:</p>
+<p><span class="math display">\[
+a_{21}x_1 + \frac{a_{21}}{a_{11}}a_{12}x_2 + \cdots + \frac{a_{21}}{a_{11}}a_{1n}x_n = \frac{a_{21}}{a_{11}}b_1
+\tag{9.13}
+\]</span></p>
+<p>Одоо энэ тэгшитгэлийг (9.12b) тэгшитгэлээс хасвал:</p>
+<p><span class="math display">\[
+\left(a_{22} - \frac{a_{21}}{a_{11}}a_{12}\right)x_2 + \cdots + \left(a_{2n} - \frac{a_{21}}{a_{11}}a_{1n}\right)x_n = b_2 - \frac{a_{21}}{a_{11}}b_1
+\]</span></p>
+<p>эсвэл</p>
+<p><span class="math display">\[
+a'_{22}x_2 + \cdots + a'_{2n}x_n = b'_2
+\]</span></p>
+<p>Энд дээд талын цэг нь элементүүд анхны утгаасаа өөрчлөгдсөнийг заана.</p>
+<p>Дараа нь үлдсэн тэгшитгэлүүдэд энэ процедурыг давтана. Жишээлбэл, (9.12a) тэгшитгэлийг <span class="math inline">\(a_{31}/a_{11}\)</span>-ээр үржүүлж, үр дүнг гуравдугаар тэгшитгэлээс хасна. Үлдсэн тэгшитгэлүүдэд үүнийг давтснаар өөрчлөгдсөн дараах систем гарна:</p>
+<p><span class="math display">\[
+a_{11}x_1 + a_{12}x_2 + a_{13}x_3 + \cdots + a_{1n}x_n = b_1
+\tag{9.14a}
+\]</span></p>
+<p><span class="math display">\[
+a'_{22}x_2 + a'_{23}x_3 + \cdots + a'_{2n}x_n = b'_2
+\tag{9.14b}
+\]</span></p>
+<p><span class="math display">\[
+a'_{32}x_2 + a'_{33}x_3 + \cdots + a'_{3n}x_n = b'_3
+\tag{9.14c}
+\]</span></p>
+<p><span class="math display">\[
+\vdots
+\tag{9.14d}
+\]</span></p>
+<p><span class="math display">\[
+a'_{n2}x_2 + a'_{n3}x_3 + \cdots + a'_{nn}x_n = b'_n
+\]</span></p>
+<div id="fig-9-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-9-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.3: Гауссын арилгах аргын хоёр үе шат: урагш арилгалт ба хойш орлуулалт. Дээд талын цэгүүд нь коэффициент ба тогтмолуудыг хэдэн удаа өөрчилснийг заана. Урагш арилгалтаар өргөтгөсөн матрицыг дээд гурвалжин хэлбэрт шилжүүлж, хойш орлуулалтаар <span class="math inline">\(x_3 = b_3''/a_{33}''\)</span>, <span class="math inline">\(x_2 = (b'_2 - a'_{23}x_3)/a'_{22}\)</span>, <span class="math inline">\(x_1 = (b_1 - a_{12}x_2 - a_{13}x_3)/a_{11}\)</span> гэж бодно.
+</figcaption>
+</figure>
+</div>
+<p>Дээрх алхмуудад (9.12a) тэгшитгэлийг <em>тэргүүлэх тэгшитгэл</em> (pivot equation), <span class="math inline">\(a_{11}\)</span>-ийг <em>тэргүүлэх коэффициент</em> буюу элемент (pivot coefficient) гэнэ. Эхний мөрийг <span class="math inline">\(a_{21}/a_{11}\)</span>-ээр үржүүлэх нь түүнийг <span class="math inline">\(a_{11}\)</span>-д хувааж, <span class="math inline">\(a_{21}\)</span>-ээр үржүүлэхтэй тэнцэхийг анхаараарай. Заримдаа хуваах үйлдлийг <em>нормчлол</em> (normalization) гэж нэрлэдэг. Бид үүнийг ялгаж байгаа нь тэг тэргүүлэх элемент нь тэгт хуваах алдаа үүсгэж нормчлолд саад болдогтой холбоотой. Энгийн Гауссын арилгах аргын тайлбараа дуусгасны дараа энэ чухал асуудал руу эргэн орно.</p>
+<p>Одоо (9.14c)-аас (9.14d) хүртэлх тэгшитгэлээс хоёр дахь үл мэдэгдлийг арилгахын тулд дээрхийг давтъя. Үүний тулд (9.14b) тэгшитгэлийг <span class="math inline">\(a'_{32}/a'_{22}\)</span>-оор үржүүлж, үр дүнг (9.14c) тэгшитгэлээс хасна. Үлдсэн тэгшитгэлүүдэд үүнтэй төстэй арилгалтыг хийвэл:</p>
+<p><span class="math display">\[
+\begin{aligned}
+a_{11}x_1 + a_{12}x_2 + a_{13}x_3 + \cdots + a_{1n}x_n &amp;= b_1 \\
+a'_{22}x_2 + a'_{23}x_3 + \cdots + a'_{2n}x_n &amp;= b'_2 \\
+a''_{33}x_3 + \cdots + a''_{3n}x_n &amp;= b''_3 \\
+&amp;\ \ \vdots \\
+a''_{n3}x_3 + \cdots + a''_{nn}x_n &amp;= b''_n
+\end{aligned}
+\]</span></p>
+<p>Энд хоёр дахь цэг нь элементүүд хоёр удаа өөрчлөгдсөнийг заана.</p>
+<p>Процедурыг үлдсэн тэргүүлэх тэгшитгэлүүдээр үргэлжлүүлж болно. Дарааллын сүүлчийн үйлдэл бол <span class="math inline">\(x_{n-1}\)</span> гишүүнийг <span class="math inline">\(n\)</span>-р тэгшитгэлээс арилгахын тулд <span class="math inline">\((n-1)\)</span>-р тэгшитгэлийг ашиглах явдал юм. Энэ үед систем дээд гурвалжин системд шилжсэн байна (Хайрцаг PT3.1-ийг санаарай):</p>
+<p><span class="math display">\[
+a_{11}x_1 + a_{12}x_2 + a_{13}x_3 + \cdots + a_{1n}x_n = b_1
+\tag{9.15a}
+\]</span></p>
+<p><span class="math display">\[
+a'_{22}x_2 + a'_{23}x_3 + \cdots + a'_{2n}x_n = b'_2
+\tag{9.15b}
+\]</span></p>
+<p><span class="math display">\[
+a''_{33}x_3 + \cdots + a''_{3n}x_n = b''_3
+\tag{9.15c}
+\]</span></p>
+<p><span class="math display">\[
+\vdots
+\]</span></p>
+<p><span class="math display">\[
+a_{nn}^{(n-1)}x_n = b_n^{(n-1)}
+\tag{9.15d}
+\]</span></p>
+<p>Урагш арилгалтыг хэрэгжүүлэх псевдокодыг <a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a> a-д үзүүлэв. Гурван давхар давталт нь үйл явцыг товч илэрхийлж байгааг анхаараарай. Гаднах давталт нь матрицын дагуу нэг тэргүүлэх мөрөөс дараагийнх руу доош хөдөлнө. Дундах давталт нь тэргүүлэх мөрөөс доош арилгалт хийх дараагийн мөр бүр рүү хөдөлнө. Эцэст нь дотоод давталт нь тодорхой мөрийн элементүүдийг арилгах эсвэл хувиргахын тулд баганаар урагшилна.</p>
+<p><strong>Хойш орлуулалт.</strong> Одоо (9.15d) тэгшитгэлийг <span class="math inline">\(x_n\)</span>-ийн хувьд бодож болно:</p>
+<p><span class="math display">\[
+x_n = \frac{b_n^{(n-1)}}{a_{nn}^{(n-1)}}
+\tag{9.16}
+\]</span></p>
+<p>Энэ үр дүнг <span class="math inline">\((n-1)\)</span>-р тэгшитгэлд буцааж орлуулан <span class="math inline">\(x_{n-1}\)</span>-ийг бодож болно. Үлдсэн <span class="math inline">\(x\)</span>-үүдийг тооцоолохын тулд давтагдах энэ процедурыг дараах томьёогоор илэрхийлж болно:</p>
+<p><span class="math display">\[
+x_i = \frac{b_i^{(i-1)} - \displaystyle\sum_{j=i+1}^{n} a_{ij}^{(i-1)}x_j}{a_{ii}^{(i-1)}}
+\qquad i = n-1,\, n-2,\, \dots,\, 1
+\tag{9.17}
+\]</span></p>
+<div id="fig-9-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>(a) Урагш арилгалт
+
+DOFOR k = 1, n - 1
+  DOFOR i = k + 1, n
+    factor = a(i,k) / a(k,k)
+    DOFOR j = k + 1 TO n
+      a(i,j) = a(i,j) - factor * a(k,j)
+    END DO
+    b(i) = b(i) - factor * b(k)
+  END DO
+END DO
+
+(b) Хойш орлуулалт
+
+x(n) = b(n) / a(n,n)
+DOFOR i = n - 1, 1, -1
+  sum = b(i)
+  DOFOR j = i + 1, n
+    sum = sum - a(i,j) * x(j)
+  END DO
+  x(i) = sum / a(i,i)
+END DO</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.4: <strong>(a)</strong> Урагш арилгалт болон <strong>(b)</strong> хойш орлуулалтыг гүйцэтгэх псевдокод.
+</figcaption>
+</figure>
+</div>
+<p>(9.16) ба (9.17) тэгшитгэлүүдийг хэрэгжүүлэх псевдокодыг <a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a> b-д үзүүлэв. Энэ псевдокод нь матриц үржүүлэх PT3.4 зураг дахь псевдокодтой төстэй болохыг анхаараарай. PT3.4 зурагтай адил (9.17) тэгшитгэлийн нийлбэрийг цуглуулахын тулд <code>sum</code> түр хувьсагч ашигласан. Энэ нь нийлбэрийг <span class="math inline">\(b_i\)</span>-д цуглуулсанаас арай хурдан гүйцэтгэгдэнэ. Хамгийн гол нь <code>sum</code> хувьсагчийг давхар нягтралтай зарласнаар нарийвчлалыг үр ашигтайгаар сайжруулах боломжийг олгодог.</p>
+<div id="exm-9-5" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.5 (Энгийн Гауссын арилгах арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Гауссын арилгах аргыг ашиглан дараах системийг бод.</p>
+<p><span class="math display">\[
+3x_1 - 0.1x_2 - 0.2x_3 = 7.85 \tag{E9.5.1}
+\]</span></p>
+<p><span class="math display">\[
+0.1x_1 + 7x_2 - 0.3x_3 = -19.3 \tag{E9.5.2}
+\]</span></p>
+<p><span class="math display">\[
+0.3x_1 - 0.2x_2 + 10x_3 = 71.4 \tag{E9.5.3}
+\]</span></p>
+<p>Тооцооллын явцад зургаан утгатай цифр хадгал.</p>
+<p><strong>Бодолт.</strong> Процедурын эхний хэсэг нь урагш арилгалт юм. (E9.5.1) тэгшитгэлийг <span class="math inline">\(0.1/3\)</span>-аар үржүүлж, үр дүнг (E9.5.2) тэгшитгэлээс хасвал:</p>
+<p><span class="math display">\[
+7.00333x_2 - 0.293333x_3 = -19.5617
+\]</span></p>
+<p>Дараа нь (E9.5.1) тэгшитгэлийг <span class="math inline">\(0.3/3\)</span>-аар үржүүлж, <span class="math inline">\(x_1\)</span>-ийг арилгахын тулд (E9.5.3) тэгшитгэлээс хас. Эдгээр үйлдлийн дараа тэгшитгэлийн олонлог нь:</p>
+<p><span class="math display">\[
+3x_1 - 0.1x_2 - 0.2x_3 = 7.85 \tag{E9.5.4}
+\]</span></p>
+<p><span class="math display">\[
+7.00333x_2 - 0.293333x_3 = -19.5617 \tag{E9.5.5}
+\]</span></p>
+<p><span class="math display">\[
+-0.190000x_2 + 10.0200x_3 = 70.6150 \tag{E9.5.6}
+\]</span></p>
+<p>Урагш арилгалтыг дуусгахын тулд (E9.5.6) тэгшитгэлээс <span class="math inline">\(x_2\)</span>-ийг арилгах ёстой. Үүний тулд (E9.5.5) тэгшитгэлийг <span class="math inline">\(-0.190000/7.00333\)</span>-аар үржүүлж, үр дүнг (E9.5.6) тэгшитгэлээс хас. Энэ нь гурав дахь тэгшитгэлээс <span class="math inline">\(x_2\)</span>-ийг арилгаж, системийг дараах дээд гурвалжин хэлбэрт шилжүүлнэ:</p>
+<p><span class="math display">\[
+3x_1 - 0.1x_2 - 0.2x_3 = 7.85 \tag{E9.5.7}
+\]</span></p>
+<p><span class="math display">\[
+7.00333x_2 - 0.293333x_3 = -19.5617 \tag{E9.5.8}
+\]</span></p>
+<p><span class="math display">\[
+10.0120x_3 = 70.0843 \tag{E9.5.9}
+\]</span></p>
+<p>Одоо эдгээр тэгшитгэлийг хойш орлуулалтаар бодож болно. Эхлээд (E9.5.9) тэгшитгэлийг бодвол:</p>
+<p><span class="math display">\[
+x_3 = \frac{70.0843}{10.0120} = 7.0000 \tag{E9.5.10}
+\]</span></p>
+<p>Энэ үр дүнг (E9.5.8) тэгшитгэлд буцааж орлуулна:</p>
+<p><span class="math display">\[
+7.00333x_2 - 0.293333(7.0000) = -19.5617
+\]</span></p>
+<p>Үүнийг бодвол:</p>
+<p><span class="math display">\[
+x_2 = \frac{-19.5617 + 0.293333(7.0000)}{7.00333} = -2.50000 \tag{E9.5.11}
+\]</span></p>
+<p>Эцэст нь (E9.5.10) ба (E9.5.11) тэгшитгэлүүдийг (E9.5.4) тэгшитгэлд орлуулна:</p>
+<p><span class="math display">\[
+3x_1 - 0.1(-2.50000) - 0.2(7.0000) = 7.85
+\]</span></p>
+<p>Үүнийг бодвол:</p>
+<p><span class="math display">\[
+x_1 = \frac{7.85 + 0.1(-2.50000) + 0.2(7.0000)}{3} = 3.00000
+\]</span></p>
+<p>Үр дүн нь <span class="math inline">\(x_1 = 3\)</span>, <span class="math inline">\(x_2 = -2.5\)</span>, <span class="math inline">\(x_3 = 7\)</span> гэсэн яг шийдтэй ижил байна. Үүнийг үр дүнг анхны тэгшитгэлийн олонлогт орлуулж шалгаж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+3(3) - 0.1(-2.5) - 0.2(7) &amp;= 7.85 \\
+0.1(3) + 7(-2.5) - 0.3(7) &amp;= -19.3 \\
+0.3(3) - 0.2(-2.5) + 10(7) &amp;= 71.4
+\end{aligned}
+\]</span></p>
+</div>
+<section id="sec-9-2-1" class="level3" data-number="9.2.1">
+<h3 data-number="9.2.1" class="anchored" data-anchor-id="sec-9-2-1"><span class="header-section-number">9.2.1</span> Үйлдлийн тоо</h3>
+<p>Гауссын арилгах аргын гүйцэтгэлийн хугацаа нь алгоритмд оролцох хөвөгч таслалтай үйлдлийн (floating-point operations буюу flops) хэмжээнээс хамаарна. Математик копроцессор ашигладаг орчин үеийн компьютерт нэмэх/хасах болон үржих/хуваах үйлдэлд зарцуулагдах хугацаа ойролцоогоор ижил байдаг. Иймд эдгээр үйлдлийг нийлбэрлэх нь алгоритмын аль хэсэг хамгийн их цаг зарцуулдаг, мөн систем томрох тусам тооцооллын хугацаа хэрхэн өсөхийг ойлгоход тусална.</p>
+<p>Энгийн Гауссын арилгах аргыг шинжлэхийн өмнө үйлдлийн тоог тоолоход хялбар болгох зарим хэмжигдэхүүнийг тодорхойлъё:</p>
+<p><span class="math display">\[
+\sum_{i=1}^{m} c f(i) = c\sum_{i=1}^{m} f(i)
+\qquad
+\sum_{i=1}^{m} \big[f(i) + g(i)\big] = \sum_{i=1}^{m} f(i) + \sum_{i=1}^{m} g(i)
+\tag{9.18a,b}
+\]</span></p>
+<p><span class="math display">\[
+\sum_{i=k}^{m} 1 = 1 + 1 + 1 + \cdots + 1 = m - k + 1
+\tag{9.18c,d}
+\]</span></p>
+<p><span class="math display">\[
+\sum_{i=1}^{m} i = 1 + 2 + 3 + \cdots + m = \frac{m(m+1)}{2} = \frac{m^2}{2} + O(m)
+\tag{9.18e}
+\]</span></p>
+<p><span class="math display">\[
+\sum_{i=1}^{m} i^2 = 1^2 + 2^2 + 3^2 + \cdots + m^2 = \frac{m(m+1)(2m+1)}{6} = \frac{m^3}{3} + O(m^2)
+\tag{9.18f}
+\]</span></p>
+<p>Энд <span class="math inline">\(O(m^n)\)</span> нь “<span class="math inline">\(m^n\)</span> ба түүнээс бага эрэмбийн гишүүд” гэсэн утгатай.</p>
+<p>Одоо энгийн Гауссын арилгах алгоритмыг (<a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a> a) нарийвчлан авч үзье. Эхлээд арилгах шатны flops-ийг тоолно. Гаднах давталтын эхний гүйлтэд <span class="math inline">\(k = 1\)</span>. Иймд дундах давталтын хязгаар нь <span class="math inline">\(i = 2\)</span>-оос <span class="math inline">\(n\)</span> хүртэл байна. (9.18d)-ийн дагуу дундах давталтын итерацийн тоо нь:</p>
+<p><span class="math display">\[
+\sum_{i=2}^{n} 1 = n - 2 + 1 = n - 1
+\tag{9.19}
+\]</span></p>
+<p>Эдгээр итераци бүрд хүчин зүйлийг тодорхойлох нэг хуваалт бий. Дараа нь дотоод давталт <span class="math inline">\(j = 2\)</span>-оос <span class="math inline">\(n\)</span> хүртэл итераци бүрд нэг үржвэр, нэг хасах үйлдэл гүйцэтгэнэ. Эцэст нь баруун талын утгад нэмэлт нэг үржвэр, нэг хасах үйлдэл бий.</p>
+<p>Иймд дундах давталтын итераци бүрийн үржвэрийн тоо:</p>
+<p><span class="math display">\[
+1 + [n - 2 + 1] + 1 = 1 + n
+\tag{9.20}
+\]</span></p>
+<p>Иймд гаднах давталтын эхний гүйлтийн нийт үржвэрийг (9.19)-ийг (9.20)-оор үржүүлж <span class="math inline">\([n-1](1+n)\)</span> гэж гаргана. Үүнтэй адил хасах үйлдлийн тоо <span class="math inline">\([n-1](n)\)</span> гэж тооцогдоно.</p>
+<p>Гаднах давталтын дараагийн итерацийн flops-ийг үнэлэхэд үүнтэй төстэй үндэслэл хэрэглэж болно. Үүнийг дараах байдлаар нэгтгэж болно:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Гаднах давталт <span class="math inline">\(k\)</span></th>
+<th style="text-align: center;">Дундах давталт <span class="math inline">\(i\)</span></th>
+<th style="text-align: center;">Нэмэх/хасах flops</th>
+<th style="text-align: center;">Үржих/хуваах flops</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2, <span class="math inline">\(n\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((n-1)(n)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((n-1)(n+1)\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3, <span class="math inline">\(n\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((n-2)(n-1)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((n-2)(n)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(k\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(k+1\)</span>, <span class="math inline">\(n\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((n-k)(n+1-k)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((n-k)(n+2-k)\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\vdots\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(n-1\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(n\)</span>, <span class="math inline">\(n\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((1)(2)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((1)(3)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Иймд арилгах шатны нэмэх/хасах flops-ийн нийт тоог дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+\sum_{k=1}^{n-1}(n-k)(n+1-k) = \sum_{k=1}^{n-1}\left[n(n+1) - k(2n+1) + k^2\right]
+\]</span></p>
+<p>эсвэл</p>
+<p><span class="math display">\[
+n(n+1)\sum_{k=1}^{n-1}1 - (2n+1)\sum_{k=1}^{n-1}k + \sum_{k=1}^{n-1}k^2
+\]</span></p>
+<p>(9.18) хамаарлуудын заримыг хэрэглэвэл:</p>
+<p><span class="math display">\[
+\left[n^3 + O(n)\right] - \left[n^3 + O(n^2)\right] + \left[\frac{1}{3}n^3 + O(n^2)\right] = \frac{n^3}{3} + O(n)
+\tag{9.21}
+\]</span></p>
+<p>Үржих/хуваах flops-ийн хувьд ижил төстэй шинжилгээ хийвэл:</p>
+<p><span class="math display">\[
+\left[n^3 + O(n^2)\right] - \left[n^3 + O(n)\right] + \left[\frac{1}{3}n^3 + O(n^2)\right] = \frac{n^3}{3} + O(n^2)
+\tag{9.22}
+\]</span></p>
+<p>Эдгээр үр дүнг нэгтгэвэл:</p>
+<p><span class="math display">\[
+\frac{2n^3}{3} + O(n^2)
+\]</span></p>
+<p>Иймд flops-ийн нийт тоо нь <span class="math inline">\(2n^3/3\)</span> дээр <span class="math inline">\(n^2\)</span> ба түүнээс бага эрэмбийн гишүүдтэй пропорциональ нэмэлт хэсгийг нэмсэнтэй тэнцүү. Үр дүнг ийм байдлаар бичсэн шалтгаан нь <span class="math inline">\(n\)</span> томрох тусам <span class="math inline">\(O(n^2)\)</span> ба түүнээс бага эрэмбийн гишүүд үл тоомсорлох хэмжээнд хүрдэгтэй холбоотой. Иймд <span class="math inline">\(n\)</span> том үед урагш арилгалтад шаардагдах хүчин чармайлт <span class="math inline">\(2n^3/3\)</span> руу нийлнэ гэж дүгнэх үндэстэй.</p>
+<p>Зөвхөн нэг давталт ашигладаг учраас хойш орлуулалтыг үнэлэх нь хавьгүй хялбар. Нэмэх/хасах flops-ийн тоо нь <span class="math inline">\(n(n-1)/2\)</span>-той тэнцүү. Давталтын өмнөх нэмэлт хуваалтын улмаас үржих/хуваах flops-ийн тоо <span class="math inline">\(n(n+1)/2\)</span> байна. Эдгээрийг нэмж нийт</p>
+<p><span class="math display">\[
+n^2 + O(n)
+\]</span></p>
+<p>гэж гаргана.</p>
+<p>Иймд энгийн Гауссын арилгах аргын нийт хүчин чармайлтыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\underbrace{\frac{2n^3}{3} + O(n^2)}_{\text{Урагш арилгалт}} + \underbrace{n^2 + O(n)}_{\text{Хойш орлуулалт}} \xrightarrow{\;n\text{ өсөхөд}\;} \frac{2n^3}{3} + O(n^2)
+\tag{9.23}
+\]</span></p>
+<p>Энэ шинжилгээнээс хоёр ашигтай ерөнхий дүгнэлт хийж болно:</p>
+<ol type="1">
+<li>Систем томрох тусам тооцооллын хугацаа эрс нэмэгддэг. <a href="#tbl-9-1" class="quarto-xref">Хүснэгт&nbsp;<span>9.1</span></a> хүснэгтэд үзүүлснээр хэмжээс нэг эрэмбээр нэмэгдэхэд flops-ийн тоо бараг гурван эрэмбээр өснө.</li>
+<li>Хүчин чармайлтын дийлэнх хэсэг арилгах алхамд гардаг. Иймд аргыг илүү үр ашигтай болгох хүчин чармайлт ихэвчлэн энэ алхамд төвлөрөх ёстой.</li>
+</ol>
+<div id="tbl-9-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-9-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;9.1: Гауссын арилгах аргын flops-ийн тоо.
+</figcaption>
+<div aria-describedby="tbl-9-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;"><span class="math inline">\(n\)</span></th>
+<th style="text-align: right;">Арилгалт</th>
+<th style="text-align: right;">Хойш орлуулалт</th>
+<th style="text-align: right;">Нийт flops</th>
+<th style="text-align: right;"><span class="math inline">\(2n^3/3\)</span></th>
+<th style="text-align: right;">Арилгалтаас үүсэх хувь</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">705</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">805</td>
+<td style="text-align: right;">667</td>
+<td style="text-align: right;">87.58%</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">671 550</td>
+<td style="text-align: right;">10 000</td>
+<td style="text-align: right;">681 550</td>
+<td style="text-align: right;">666 667</td>
+<td style="text-align: right;">98.53%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;"><span class="math inline">\(6.67 \times 10^{8}\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(1 \times 10^{6}\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(6.68 \times 10^{8}\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(6.67 \times 10^{8}\)</span></td>
+<td style="text-align: right;">99.85%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-9-3" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="sec-9-3"><span class="header-section-number">9.3</span> Арилгах аргуудын бэрхшээлүүд</h2>
+<p>Энгийн Гауссын арилгах аргаар бодож болох тэгшитгэлийн систем олон байдаг ч аргыг хэрэгжүүлэх ерөнхий компьютерийн программ бичихээс өмнө судлах ёстой зарим бэрхшээл бий. Дараах материал нь энгийн Гауссын арилгах аргатай шууд холбоотой боловч бусад арилгах аргад ч хамаарна.</p>
+<section id="sec-9-3-1" class="level3" data-number="9.3.1">
+<h3 data-number="9.3.1" class="anchored" data-anchor-id="sec-9-3-1"><span class="header-section-number">9.3.1</span> Тэгт хуваах</h3>
+<p>Дээрх арга техникийг “энгийн” гэж нэрлэх гол шалтгаан нь арилгах болон хойш орлуулах үе шат хоёрт тэгт хуваах боломжтой байдагт оршино. Жишээлбэл, дараах системийг энгийн Гауссын арилгах аргаар бодвол</p>
+<p><span class="math display">\[
+\begin{aligned}
+2x_2 + 3x_3 &amp;= 8 \\
+4x_1 + 6x_2 + 7x_3 &amp;= -3 \\
+2x_1 + x_2 + 6x_3 &amp;= 5
+\end{aligned}
+\]</span></p>
+<p>эхний мөрийг нормчлоход <span class="math inline">\(a_{11} = 0\)</span>-д хуваах шаардлагатай болно. Коэффициент тэгтэй маш ойр байх үед ч бэрхшээл гарч болно. Эдгээр бэрхшээлийг хэсэгчлэн зайлсхийхийн тулд тэргүүлэх элемент сонгох (pivoting) арга техникийг боловсруулсан. Үүнийг 9.4.2 хэсэгт тайлбарлана.</p>
+</section>
+<section id="sec-9-3-2" class="level3" data-number="9.3.2">
+<h3 data-number="9.3.2" class="anchored" data-anchor-id="sec-9-3-2"><span class="header-section-number">9.3.2</span> Тоймлолтын алдаа</h3>
+<p><a href="#exm-9-5" class="quarto-xref">Жишээ&nbsp;<span>9.5</span></a> дахь шийд жинхэнэ хариутай ойрхон байсан ч <span class="math inline">\(x_3\)</span>-ийн үр дүнд [(E9.5.10) тэгшитгэл] бага зэрэг зөрүү байсан. Харьцангуй алдаагаар <span class="math inline">\(-0.00043\%\)</span> болсон энэ зөрүү нь тооцооллын явцад зургаан утгатай цифр ашигласнаас үүссэн. Хэрэв бид илүү олон утгатай цифр ашигласан бол үр дүнгийн алдаа цаашид багасах байсан. Хэрэв бид аравтын бутархайн оронд энгийн бутархай ашигласан бол (улмаар тоймлолтыг бүрэн тойрсон бол) хариу яг байх байсан. Гэвч компьютер зөвхөн хязгаарлагдмал тооны утгатай цифр хадгалдаг (3.4.1 хэсгийг санаарай) тул тоймлолтын алдаа гарч болох бөгөөд үр дүнг үнэлэхэд үүнийг харгалзан үзэх ёстой.</p>
+<p>Тоймлолтын алдааны асуудал олон тэгшитгэл бодох үед онцгой чухал болж болно. Учир нь үр дүн бүр өмнөх үр дүнгээс хамаардаг. Иймд эхний алхмуудад гарсан алдаа тархах хандлагатай, өөрөөр хэлбэл дараагийн алхмуудад алдаа үүсгэнэ.</p>
+<p>Компьютерийн төрөл болон тэгшитгэлийн шинж чанар нь тодорхойлогч хүчин зүйл тул тоймлолтын алдаа мэдэгдэхүйц болох системийн хэмжээг тодорхойлоход төвөгтэй. Бүдүүвч дүрмээр 100 ба түүнээс олон тэгшитгэлтэй ажиллахад тоймлолтын алдаа чухал болж болно. Ямар ч тохиолдолд мэдэгдэхүйц алдаа гарсан эсэхийг шалгахын тулд хариугаа анхны тэгшитгэлүүдэд үргэлж орлуулж шалгах хэрэгтэй. Гэсэн хэдий ч доор хэлэлцэх шиг коэффициентүүдийн хэмжээ өөрөө ийм алдааны шалгалт найдвартай үр дүнг баталгаажуулах эсэхэд нөлөөлж болно.</p>
+</section>
+<section id="sec-9-3-3" class="level3" data-number="9.3.3">
+<h3 data-number="9.3.3" class="anchored" data-anchor-id="sec-9-3-3"><span class="header-section-number">9.3.3</span> Муу нөхцөлтэй системүүд</h3>
+<p>Шийдийн хангалттай байдал нь системийн нөхцөлөөс хамаарна. 9.1.1 хэсэгт системийн нөхцөлийн графикийн дүрслэлийг гаргасан. 4.2.3 хэсэгт хэлэлцсэнээр сайн нөхцөлтэй систем гэдэг нь нэг буюу хэд хэдэн коэффициентийн бага өөрчлөлт шийдэд мөн адил бага өөрчлөлт үүсгэдэг систем юм. Муу нөхцөлтэй системд коэффициентийн бага өөрчлөлт шийдэд их өөрчлөлт үүсгэнэ. Муу нөхцөлийн өөр нэг тайлбар нь хариултуудын өргөн мужийн утгууд тэгшитгэлийг ойролцоогоор хангаж болохыг хэлнэ. Тоймлолтын алдаа коэффициентүүдэд бага өөрчлөлт оруулж болох тул эдгээр хиймэл өөрчлөлт нь дараах жишээнд харуулснаар муу нөхцөлтэй системд шийдийн их алдаа үүсгэж болно.</p>
+<div id="exm-9-6" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.6 (Муу нөхцөлтэй системүүд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах системийг бод:</p>
+<p><span class="math display">\[
+x_1 + 2x_2 = 10 \tag{E9.6.1}
+\]</span></p>
+<p><span class="math display">\[
+1.1x_1 + 2x_2 = 10.4 \tag{E9.6.2}
+\]</span></p>
+<p>Дараа нь хоёр дахь тэгшитгэл дэх <span class="math inline">\(x_1\)</span>-ийн коэффициентийг <span class="math inline">\(1.05\)</span> болгон бага зэрэг өөрчлөөд дахин бод.</p>
+<p><strong>Бодолт.</strong> (3) ба (<a href="#eq-9-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>9.11</span></a>) тэгшитгэлүүдийг ашиглавал шийд нь:</p>
+<p><span class="math display">\[
+x_1 = \frac{2(10) - 2(10.4)}{1(2) - 2(1.1)} = 4
+\]</span></p>
+<p><span class="math display">\[
+x_2 = \frac{1(10.4) - 1.1(10)}{1(2) - 2(1.1)} = 3
+\]</span></p>
+<p>Гэвч <span class="math inline">\(a_{21}\)</span> коэффициентийг <span class="math inline">\(1.1\)</span>-ээс <span class="math inline">\(1.05\)</span> болгон бага зэрэг өөрчлөхөд үр дүн эрс өөрчлөгдөж:</p>
+<p><span class="math display">\[
+x_1 = \frac{2(10) - 2(10.4)}{1(2) - 2(1.05)} = 8
+\]</span></p>
+<p><span class="math display">\[
+x_2 = \frac{1(10.4) - 1.05(10)}{1(2) - 2(1.05)} = 1
+\]</span></p>
+<p>болно.</p>
+<p>Хоёр үр дүнгийн зөрүүний гол шалтгаан нь хуваарь нь бараг тэнцүү хоёр тооны зөрүү болдогт оршиж байгааг анхаараарай. 3.4.2 хэсэгт өмнө нь харуулсанчлан ийм зөрүү нь тооцоолж буй тоонуудын бага хэлбэлзэлд туйлын мэдрэмтгий байдаг.</p>
+<p>Энэ үед үр дүнг анхны тэгшитгэлд орлуулбал асуудлыг анхааруулна гэж та санал болгож магадгүй. Харамсалтай нь муу нөхцөлтэй системд ихэнхдээ ингэж болдоггүй. Алдаатай <span class="math inline">\(x_1 = 8\)</span>, <span class="math inline">\(x_2 = 1\)</span> утгуудыг (E9.6.1) ба (E9.6.2) тэгшитгэлд орлуулбал:</p>
+<p><span class="math display">\[
+8 + 2(1) = 10 = 10
+\]</span></p>
+<p><span class="math display">\[
+1.1(8) + 2(1) = 10.8 \ne 10.4
+\]</span></p>
+<p>Иймд <span class="math inline">\(x_1 = 8\)</span> ба <span class="math inline">\(x_2 = 1\)</span> нь анхны бодлогын жинхэнэ шийд биш боловч алдааны шалгалт нь таны шийдийг хангалттай гэж буруу итгүүлэхэд хүргэхүйц ойр байна.</p>
+</div>
+<p>Графикийн аргын хэсэгт өмнө хийснээр (E9.6.1) ба (E9.6.2) тэгшитгэлүүдийг зурж муу нөхцөлийн нүдэнд харагдах дүрслэлийг гаргаж болно (<a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a><span></span>-ийг санаарай). Шулуунуудын налалт бараг тэнцүү тул тэдгээр яг хаана огтлолцохыг нүдээр харахад хэцүү. Энэ нүдээр харах хүндрэл нь <a href="#exm-9-6" class="quarto-xref">Жишээ&nbsp;<span>9.6</span></a><span></span>-ийн тодорхой бус үр дүнд тоон хэлбэрээр тусгагдсан. Энэ нөхцөл байдлыг хоёр тэгшитгэлийг ерөнхий хэлбэрээр бичиж математикаар тодорхойлж болно:</p>
+<p><span class="math display">\[
+a_{11}x_1 + a_{12}x_2 = b_1
+\tag{9.24}
+\]</span></p>
+<p><span class="math display">\[
+a_{21}x_1 + a_{22}x_2 = b_2
+\tag{9.25}
+\]</span></p>
+<p>(9.24) тэгшитгэлийг <span class="math inline">\(a_{12}\)</span>-д, (9.25) тэгшитгэлийг <span class="math inline">\(a_{22}\)</span>-д хувааж шулууны хэлбэртэй [<span class="math inline">\(x_2 = (\text{налалт})\,x_1 + \text{огтлолт}\)</span>] хувилбаруудыг гаргавал:</p>
+<p><span class="math display">\[
+x_2 = -\frac{a_{11}}{a_{12}}x_1 + \frac{b_1}{a_{12}}
+\]</span></p>
+<p><span class="math display">\[
+x_2 = -\frac{a_{21}}{a_{22}}x_1 + \frac{b_2}{a_{22}}
+\]</span></p>
+<p>Иймд налалтууд бараг тэнцүү бол</p>
+<p><span class="math display">\[
+\frac{a_{11}}{a_{12}} \approx \frac{a_{21}}{a_{22}}
+\]</span></p>
+<p>эсвэл хөндлөн үржүүлбэл</p>
+<p><span class="math display">\[
+a_{11}a_{22} \approx a_{12}a_{21}
+\]</span></p>
+<p>үүнийг мөн дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+a_{11}a_{22} - a_{12}a_{21} \approx 0
+\tag{9.26}
+\]</span></p>
+<p><span class="math inline">\(a_{11}a_{22} - a_{12}a_{21}\)</span> нь хоёр хэмжээст системийн тодорхойлогч гэдгийг санавал <a href="#eq-9-3" class="quarto-xref">(&nbsp;<span>9.3</span></a> муу нөхцөлтэй систем нь тэгтэй ойр тодорхойлогчтой систем гэсэн ерөнхий дүгнэлтэд хүрнэ. Үнэндээ тодорхойлогч яг тэгтэй тэнцүү бол хоёр налалт ижил болох бөгөөд энэ нь <a href="#fig-9-2" class="quarto-xref">Зураг&nbsp;<span>9.2</span></a> a ба b-д дүрсэлсэн сингуляр системийн нэгэн адил шийдгүй эсвэл хязгааргүй олон шийдтэй гэсэн утгатай.</p>
+<p>Муу нөхцөлийг заахын тулд тодорхойлогч тэгээс хэр ойр байх ёстойг тодорхойлоход хэцүү. Тэгшитгэлүүдийн нэг буюу хэд хэдэн тэгшитгэлийг шийдэд нөлөөлөхгүйгээр масштабын хүчин зүйлээр үржүүлснээр тодорхойлогч өөрчлөгдөж болдог нь асуудлыг төвөгтэй болгодог. Иймээс тодорхойлогч нь коэффициентүүдийн хэмжээнээс нөлөөлөгддөг харьцангуй утга юм.</p>
+<div id="exm-9-7" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.7 (Масштабын тодорхойлогчид үзүүлэх нөлөө)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах системүүдийн тодорхойлогчийг тооцоол:</p>
+<p><strong>(a)</strong> <a href="#exm-9-1" class="quarto-xref">Жишээ&nbsp;<span>9.1</span></a><span></span>-ээс:</p>
+<p><span class="math display">\[
+3x_1 + 2x_2 = 18 \tag{E9.7.1}
+\]</span></p>
+<p><span class="math display">\[
+-x_1 + 2x_2 = 2 \tag{E9.7.2}
+\]</span></p>
+<p><strong>(b)</strong> <a href="#exm-9-6" class="quarto-xref">Жишээ&nbsp;<span>9.6</span></a><span></span>-аас:</p>
+<p><span class="math display">\[
+x_1 + 2x_2 = 10 \tag{E9.7.3}
+\]</span></p>
+<p><span class="math display">\[
+1.1x_1 + 2x_2 = 10.4 \tag{E9.7.4}
+\]</span></p>
+<p><strong>(c)</strong> <strong>(b)</strong>-г тэгшитгэлүүдийг 10-аар үржүүлээд давт.</p>
+<p><strong>Бодолт.</strong></p>
+<p><strong>(a)</strong> Сайн нөхцөлтэй (E9.7.1) ба (E9.7.2) тэгшитгэлүүдийн тодорхойлогч нь:</p>
+<p><span class="math display">\[
+D = 3(2) - 2(-1) = 8
+\]</span></p>
+<p><strong>(b)</strong> Муу нөхцөлтэй (E9.7.3) ба (E9.7.4) тэгшитгэлүүдийн тодорхойлогч нь:</p>
+<p><span class="math display">\[
+D = 1(2) - 2(1.1) = -0.2
+\]</span></p>
+<p><strong>(c)</strong> <strong>(a)</strong> ба <strong>(b)</strong>-ийн үр дүн нь муу нөхцөлтэй системүүд тэгтэй ойр тодорхойлогчтой гэсэн мэдэгдлийг батлах бололтой. Гэвч <strong>(b)</strong> дэх муу нөхцөлтэй системийг 10-аар үржүүлж дараах системийг гаргая:</p>
+<p><span class="math display">\[
+10x_1 + 20x_2 = 100
+\]</span></p>
+<p><span class="math display">\[
+11x_1 + 20x_2 = 104
+\]</span></p>
+<p>Тэгшитгэлийг тогтмолоор үржүүлэх нь түүний шийдэд нөлөөлөхгүй. Түүнчлэн энэ нь муу нөхцөлтэй хэвээр байна. Үүнийг тогтмолоор үржүүлэх нь графикийн шийдэд нөлөөлөхгүй гэдгээр баталж болно. Гэвч тодорхойлогч эрс өөрчлөгддөг:</p>
+<p><span class="math display">\[
+D = 10(20) - 20(11) = -20
+\]</span></p>
+<p>Энэ нь хоёр эрэмбээр өссөн төдийгүй сайн нөхцөлтэй <strong>(a)</strong> системийн тодорхойлогчоос хоёр дахин илүү том болсон байна.</p>
+</div>
+<p>Өмнөх жишээнд үзүүлснээр коэффициентүүдийн хэмжээ нь системийн нөхцөл ба тодорхойлогчийн хэмжээний хоорондын хамаарлыг төвөгтэй болгодог масштабын нөлөөг оруулна. Энэ хүндрэлийг хэсэгчлэн тойрох нэг арга бол аль ч мөрийн хамгийн их элемент 1-тэй тэнцүү байхаар тэгшитгэлүүдийг масштабчлах явдал юм.</p>
+<div id="exm-9-8" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.8 (Масштабчлал)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-9-7" class="quarto-xref">Жишээ&nbsp;<span>9.7</span></a> дахь тэгшитгэлийн системүүдийг хамгийн их утга нь 1 байхаар масштабчилж, тодорхойлогчийг дахин тооцоол.</p>
+<p><strong>Бодолт.</strong></p>
+<p><strong>(a)</strong> Сайн нөхцөлтэй системийг масштабчлавал:</p>
+<p><span class="math display">\[
+x_1 + 0.667x_2 = 6
+\]</span></p>
+<p><span class="math display">\[
+-0.5x_1 + x_2 = 1
+\]</span></p>
+<p>болох ба тодорхойлогч нь:</p>
+<p><span class="math display">\[
+D = 1(1) - 0.667(-0.5) = 1.333
+\]</span></p>
+<p><strong>(b)</strong> Муу нөхцөлтэй системийг масштабчлавал:</p>
+<p><span class="math display">\[
+0.5x_1 + x_2 = 5
+\]</span></p>
+<p><span class="math display">\[
+0.55x_1 + x_2 = 5.2
+\]</span></p>
+<p>болох ба тодорхойлогч нь:</p>
+<p><span class="math display">\[
+D = 0.5(1) - 1(0.55) = -0.05
+\]</span></p>
+<p><strong>(c)</strong> Сүүлийн тохиолдолд масштабчлал нь системийг <strong>(b)</strong>-тэй ижил хэлбэрт шилжүүлэх бөгөөд тодорхойлогч нь мөн <span class="math inline">\(-0.05\)</span> байна. Иймд масштабын нөлөө арилсан байна.</p>
+</div>
+<p>Өмнөх хэсэгт (9.1.2 хэсэг) бид гурваас олон зэрэг тэгшитгэлийн тодорхойлогчийг тооцоолоход хэцүү гэж санал болгосон. Иймд энэ нь системийн нөхцөлийг үнэлэх практик арга болохгүй мэт санагдаж болно. Гэвч Хайрцаг 9.1-д тайлбарласнаар Гауссын арилгах аргаас гарах, тодорхойлогчийг үнэлэхэд ашиглаж болох энгийн алгоритм бий.</p>
+<p>Өмнөх жишээнд хэрэглэсэн аргаас гадна системийн нөхцөлийг үнэлэх өөр олон арга бий. Жишээлбэл, элементүүдийг нормчлох өөр аргууд байдаг (Stark 1970-г үзнэ үү). Түүнчлэн дараагийн бүлэгт (10.3 хэсэг) тайлбарласнаар системийн нөхцөлийг үнэлэхэд урвуу матриц болон матрицын нормыг ашиглаж болно. Эцэст нь энгийн (гэхдээ цаг их зарцуулдаг) шалгалт бол коэффициентүүдийг бага зэрэг өөрчилж, шийдийг давтан олох явдал юм. Хэрэв ийм өөрчлөлт эрс өөр үр дүнд хүргэвэл систем муу нөхцөлтэй байж магадгүй.</p>
+</section>
+</section>
+<section id="хайрцаг-9.1.-гауссын-арилгах-аргаар-тодорхойлогчийг-тооцох-нь" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="хайрцаг-9.1.-гауссын-арилгах-аргаар-тодорхойлогчийг-тооцох-нь">Хайрцаг 9.1. Гауссын арилгах аргаар тодорхойлогчийг тооцох нь</h2>
+<p>9.1.2 хэсэгт бид минорын задаргаагаар тодорхойлогчийг тооцох нь олон тэгшитгэлийн хувьд практик биш гэж хэлсэн. Иймд Крамерын дүрэм зөвхөн жижиг системд хэрэглэгдэх боломжтой гэж дүгнэсэн. Гэвч 9.3.3 хэсэгт дурдсанчлан тодорхойлогч нь системийн нөхцөлийг үнэлэхэд ач холбогдолтой. Иймд энэ хэмжигдэхүүнийг тооцоолох практик арга байвал ашигтай.</p>
+<p>Аз болоход Гауссын арилгах арга үүнийг хийх энгийн аргыг өгдөг. Энэ арга нь гурвалжин матрицын тодорхойлогчийг диагональ элементүүдийн үржвэрээр энгийнээр тооцоолж болдогт тулгуурладаг:</p>
+<p><span class="math display">\[
+D = a_{11}a_{22}a_{33}\cdots a_{nn}
+\tag{B9.1.1}
+\]</span></p>
+<p>Энэ томьёоны үнэн зөвийг 3 × 3 системээр харуулж болно:</p>
+<p><span class="math display">\[
+D =
+\begin{vmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} \\
+0 &amp; a_{22} &amp; a_{23} \\
+0 &amp; 0 &amp; a_{33}
+\end{vmatrix}
+\]</span></p>
+<p>Тодорхойлогчийг <a href="#eq-9-4" class="quarto-xref">(&nbsp;<span>9.4</span></a> дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+D = a_{11}\begin{vmatrix} a_{22} &amp; a_{23} \\ 0 &amp; a_{33} \end{vmatrix}
+- a_{12}\begin{vmatrix} 0 &amp; a_{23} \\ 0 &amp; a_{33} \end{vmatrix}
++ a_{13}\begin{vmatrix} 0 &amp; a_{22} \\ 0 &amp; 0 \end{vmatrix}
+\]</span></p>
+<p>эсвэл минорууд (өөрөөр хэлбэл 2 × 2 тодорхойлогчууд)-ыг бодвол:</p>
+<p><span class="math display">\[
+D = a_{11}a_{22}a_{33} - a_{12}(0) + a_{13}(0) = a_{11}a_{22}a_{33}
+\]</span></p>
+<p>Гауссын арилгах аргын урагш арилгах алхам нь дээд гурвалжин системд хүргэдгийг санаарай. Урагш арилгах процессоор тодорхойлогчийн утга өөрчлөгддөггүй тул тодорхойлогчийг энэ алхмын төгсгөлд дараах байдлаар энгийнээр тооцоолж болно:</p>
+<p><span class="math display">\[
+D = a_{11}a'_{22}a''_{33}\cdots a_{nn}^{(n-1)}
+\tag{B9.1.2}
+\]</span></p>
+<p>Энд дээд индекс нь арилгах процессоор элементүүдийг хэдэн удаа өөрчилснийг заана. Иймээс системийг гурвалжин хэлбэрт хураахад аль хэдийн гаргасан хүчин чармайлтаа ашиглаж, тодорхойлогчийн энгийн үнэлгээг нэмэлтээр олж болно.</p>
+<p>Программ хэсэгчилсэн тэргүүлэх элемент сонголт ашигладаг үед дээрх аргад бага зэрэг өөрчлөлт хийнэ (9.4.2 хэсэг). Энэ тохиолдолд мөр сэлгэх бүрд тодорхойлогчийн тэмдэг солигдоно. Үүнийг илэрхийлэх нэг арга бол (B9.1.2) тэгшитгэлийг өөрчлөх явдал юм:</p>
+<p><span class="math display">\[
+D = a_{11}a'_{22}a''_{33}\cdots a_{nn}^{(n-1)}(-1)^p
+\tag{B9.1.3}
+\]</span></p>
+<p>Энд <span class="math inline">\(p\)</span> нь мөрүүдийг хэдэн удаа сэлгэснийг илэрхийлнэ. Энэ өөрчлөлтийг программд амархан оруулж болно; тооцооллын явцад гарсан сэлгэлтийн тоог тоолж, дараа нь (B9.1.3) тэгшитгэлээр тодорхойлогчийг тооцоолно.</p>
+<section id="sec-9-3-4" class="level3" data-number="9.3.4">
+<h3 data-number="9.3.4" class="anchored" data-anchor-id="sec-9-3-4"><span class="header-section-number">9.3.4</span> Сингуляр системүүд</h3>
+<p>Өмнөх хэсэгт бид тэгшитгэлийн систем муу нөхцөлтэй байх нэг арга нь хоёр ба түүнээс олон тэгшитгэл бараг ижил байх явдал гэдгийг мэдсэн. Тэгшитгэлүүд яг ижил байвал улам дор нь мэдээж. Ийм тохиолдолд бид нэг эрх чөлөөний зэргээ алдаж, <span class="math inline">\(n\)</span> үл мэдэгдэлтэй <span class="math inline">\(n - 1\)</span> тэгшитгэлтэй боломжгүй тохиолдолтой тулгарна. Ялангуяа том тэгшитгэлийн олонлогтой ажиллахад ийм тохиолдол танд тодорхой харагдахгүй байж болно. Иймд сингуляр байдлыг автоматаар илрүүлэх ямар нэг арга байвал сайн.</p>
+<p>Энэ асуудлын хариултыг сингуляр системийн тодорхойлогч тэг байдаг гэдэг баримт энгийнээр өгнө. Энэ санааг арилгах алхмын дараа тодорхойлогчийг диагональ элементүүдийн үржвэрээр тооцоолж болдгийг (Хайрцаг 9.1-ийг санаарай) ухаарснаар Гауссын арилгах аргатай холбож болно. Иймд компьютерийн алгоритм арилгах шатанд тэг диагональ элемент үүссэн эсэхийг шалгаж болно. Хэрэв олдвол тооцоог шууд зогсоож, хэрэглэгчид анхааруулах мэдэгдэл харуулж болно. Үүнийг хэрхэн хийхийг бид энэ бүлгийн дараа хэсэгт Гауссын арилгах аргын бүрэн алгоритмыг танилцуулахдаа дэлгэрүүлэн үзүүлнэ.</p>
+</section>
+</section>
+<section id="sec-9-4" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="sec-9-4"><span class="header-section-number">9.4</span> Шийдийг сайжруулах арга техникүүд</h2>
+<p>Өмнөх хэсэгт хэлэлцсэн зарим бэрхшээлийг тойрохын тулд дараах арга техникүүдийг энгийн Гауссын арилгах алгоритмд оруулж болно.</p>
+<section id="sec-9-4-1" class="level3" data-number="9.4.1">
+<h3 data-number="9.4.1" class="anchored" data-anchor-id="sec-9-4-1"><span class="header-section-number">9.4.1</span> Илүү олон утгатай цифр ашиглах</h3>
+<p>Муу нөхцөлийн хамгийн энгийн засал бол тооцоололд илүү олон утгатай цифр ашиглах явдал юм. Хэрэв таны хэрэглээг үгийн урт ихтэй болгон өргөтгөх боломжтой бол ийм шинж чанар асуудлыг эрс багасгана. Гэвч өргөтгөсөн нягтрал ашиглахтай холбоотой тооцоолол, санах ойн нэмэлт зардлыг төлөх хэрэгтэй (3.4.1 хэсгийг санаарай).</p>
+</section>
+<section id="sec-9-4-2" class="level3" data-number="9.4.2">
+<h3 data-number="9.4.2" class="anchored" data-anchor-id="sec-9-4-2"><span class="header-section-number">9.4.2</span> Тэргүүлэх элемент сонгох</h3>
+<p>9.3 хэсгийн эхэнд дурдсанчлан тэргүүлэх элемент тэг үед нормчлолын алхам тэгт хуваахад хүргэдэг тул илт бэрхшээл гарна. Тэргүүлэх элемент нь яг тэг биш харин тэгтэй ойр үед ч бэрхшээл үүсч болно. Учир нь тэргүүлэх элементийн хэмжээ бусад элементтэй харьцуулахад бага бол тоймлолтын алдаа орж ирж болно.</p>
+<p>Иймд мөр бүрийг нормчлохоос өмнө тэргүүлэх элементээс доош баганад байгаа хамгийн том коэффициентийг тодорхойлох нь ашигтай. Дараа нь хамгийн том элемент тэргүүлэх элемент болохоор мөрүүдийг сэлгэж болно. Үүнийг <em>хэсэгчилсэн тэргүүлэх элемент сонголт</em> (partial pivoting) гэнэ. Хэрэв хамгийн том элементийг мөр төдийгүй баганаас хайж, дараа нь сэлгэвэл ийм процедурыг <em>бүрэн тэргүүлэх элемент сонголт</em> (complete pivoting) гэнэ. Баганыг сэлгэх нь <span class="math inline">\(x\)</span>-үүдийн дарааллыг өөрчилдөг тул компьютерийн программд ихээхэн бөгөөд ихэвчлэн үндэслэлгүй төвөгтэй байдал нэмдэг учраас бүрэн сонголтыг ховор хэрэглэдэг. Дараах жишээ нь хэсэгчилсэн тэргүүлэх элемент сонголтын давуу талыг харуулна. Тэгт хуваахаас зайлсхийхээс гадна тэргүүлэх элемент сонголт нь тоймлолтын алдааг мөн багасгадаг. Иймээс энэ нь муу нөхцөлийн хэсэгчилсэн засал болдог.</p>
+<div id="exm-9-9" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.9 (Хэсэгчилсэн тэргүүлэх элемент сонголт)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Гауссын арилгах аргыг ашиглан дараах системийг бод:</p>
+<p><span class="math display">\[
+0.0003x_1 + 3.0000x_2 = 2.0001
+\]</span></p>
+<p><span class="math display">\[
+1.0000x_1 + 1.0000x_2 = 1.0000
+\]</span></p>
+<p>Энэ хэлбэрт эхний тэргүүлэх элемент <span class="math inline">\(a_{11} = 0.0003\)</span> нь тэгтэй маш ойр байгааг анхаараарай. Дараа нь тэгшитгэлүүдийн дарааллыг сольж хэсэгчилсэн тэргүүлэх элемент сонгон тооцоог давт. Яг шийд нь <span class="math inline">\(x_1 = 1/3\)</span> ба <span class="math inline">\(x_2 = 2/3\)</span>.</p>
+<p><strong>Бодолт.</strong> Эхний тэгшитгэлийг <span class="math inline">\(1/0.0003\)</span>-аар үржүүлбэл:</p>
+<p><span class="math display">\[
+x_1 + 10{,}000x_2 = 6667
+\]</span></p>
+<p>Үүнийг ашиглан хоёр дахь тэгшитгэлээс <span class="math inline">\(x_1\)</span>-ийг арилгаж болно:</p>
+<p><span class="math display">\[
+-9999x_2 = -6666
+\]</span></p>
+<p>Үүнийг бодвол:</p>
+<p><span class="math display">\[
+x_2 = \frac{2}{3}
+\]</span></p>
+<p>Энэ үр дүнг эхний тэгшитгэлд буцааж орлуулан <span class="math inline">\(x_1\)</span>-ийг тооцоолж болно:</p>
+<p><span class="math display">\[
+x_1 = \frac{2.0001 - 3\left(\tfrac{2}{3}\right)}{0.0003}
+\tag{E9.9.1}
+\]</span></p>
+<p>Гэвч хасах үйлдлийн усталтаас болж үр дүн нь тооцоололд хадгалсан утгатай цифрийн тооноос ихээхэн хамаарна:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Утгатай цифр</th>
+<th style="text-align: center;"><span class="math inline">\(x_2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span>-ийн харьцангуй алдааны хувийн абсолют утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0.667</td>
+<td style="text-align: center;">−3.33</td>
+<td style="text-align: center;">1099</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">0.6667</td>
+<td style="text-align: center;">0.0000</td>
+<td style="text-align: center;">100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">0.66667</td>
+<td style="text-align: center;">0.30000</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">0.666667</td>
+<td style="text-align: center;">0.330000</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">0.6666667</td>
+<td style="text-align: center;">0.3330000</td>
+<td style="text-align: center;">0.1</td>
+</tr>
+</tbody>
+</table>
+<p><span class="math inline">\(x_1\)</span>-ийн шийд утгатай цифрийн тооноос ихээхэн хамааралтай байгааг анхаараарай. Энэ нь (E9.9.1) тэгшитгэлд бид бараг тэнцүү хоёр тоог хасаж байгаатай холбоотой. Нөгөө талаас, хэрэв тэгшитгэлүүдийг урвуу дарааллаар бодвол тэргүүлэх элемент нь илүү том мөр нормчлогдоно. Тэгшитгэлүүд нь:</p>
+<p><span class="math display">\[
+1.0000x_1 + 1.0000x_2 = 1.0000
+\]</span></p>
+<p><span class="math display">\[
+0.0003x_1 + 3.0000x_2 = 2.0001
+\]</span></p>
+<p>Арилгалт ба орлуулалтаар <span class="math inline">\(x_2 = 2/3\)</span> гарна. Утгатай цифрийн өөр өөр тооны хувьд <span class="math inline">\(x_1\)</span>-ийг эхний тэгшитгэлээс дараах байдлаар тооцоолж болно:</p>
+<p><span class="math display">\[
+x_1 = \frac{1 - \left(\tfrac{2}{3}\right)}{1}
+\tag{E9.9.2}
+\]</span></p>
+<p>Энэ тохиолдол тооцоололд ашигласан утгатай цифрийн тооноос хавьгүй бага хамаарна:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Утгатай цифр</th>
+<th style="text-align: center;"><span class="math inline">\(x_2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span>-ийн харьцангуй алдааны хувийн абсолют утга</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0.667</td>
+<td style="text-align: center;">0.333</td>
+<td style="text-align: center;">0.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">0.6667</td>
+<td style="text-align: center;">0.3333</td>
+<td style="text-align: center;">0.01</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">0.66667</td>
+<td style="text-align: center;">0.33333</td>
+<td style="text-align: center;">0.001</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">0.666667</td>
+<td style="text-align: center;">0.333333</td>
+<td style="text-align: center;">0.0001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">0.6666667</td>
+<td style="text-align: center;">0.3333333</td>
+<td style="text-align: center;">0.00001</td>
+</tr>
+</tbody>
+</table>
+<p>Иймд тэргүүлэх элемент сонгох стратеги нь хавьгүй илүү хангалттай байна.</p>
+</div>
+<p>Ерөнхий зориулалттай компьютерийн программд тэргүүлэх элемент сонгох стратеги заавал орсон байх ёстой. <a href="#fig-9-5" class="quarto-xref">Зураг&nbsp;<span>9.5</span></a> зурагт ийм стратегийг хэрэгжүүлэх энгийн алгоритмыг үзүүлэв. Алгоритм нь хоёр үндсэн давталтаас бүрдэж байгааг анхаараарай. Одоогийн тэргүүлэх элемент болон түүний мөрийн дугаарыг <code>big</code> ба <code>p</code> хувьсагчид хадгалсны дараа эхний давталт тэргүүлэх элементийг түүнээс доош байгаа элементүүдтэй харьцуулж, тэдгээрийн аль нэг нь тэргүүлэх элементээс том эсэхийг шалгана. Хэрэв том бол шинэ хамгийн том элемент болон түүний мөрийн дугаарыг <code>big</code>, <code>p</code>-д хадгална. Дараа нь хоёр дахь давталт анхны тэргүүлэх мөрийг хамгийн том элементтэй мөртэй сольж, сүүлийнх нь шинэ тэргүүлэх мөр болно. Энэ псевдокодыг <a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a><span></span>-д тоймлосон Гауссын арилгах аргын бусад элементүүд дээр суурилсан программд нэгтгэж болно. Үүнийг хийх хамгийн сайн арга нь модульчилсан хандлага ашиглаж, <a href="#fig-9-5" class="quarto-xref">Зураг&nbsp;<span>9.5</span></a><span></span>-ийг <a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a> a дахь эхний давталтын эхлэлийн дараа шууд дуудагдах дэд программ (эсвэл процедур) болгон бичих явдал юм.</p>
+<div id="fig-9-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>p = k
+big = ABS(a(k,k))
+DOFOR ii = k + 1, n
+  dummy = ABS(a(ii,k))
+  IF (dummy &gt; big)
+    big = dummy
+    p = ii
+  END IF
+END DO
+IF (p ≠ k)
+  DOFOR jj = k, n
+    dummy = a(p,jj)
+    a(p,jj) = a(k,jj)
+    a(k,jj) = dummy
+  END DO
+  dummy = b(p)
+  b(p) = b(k)
+  b(k) = dummy
+END IF</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.5: Хэсэгчилсэн тэргүүлэх элемент сонголтыг хэрэгжүүлэх псевдокод.
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-9-5" class="quarto-xref">Зураг&nbsp;<span>9.5</span></a> дахь хоёр дахь IF/THEN бүтэц мөрүүдийг бодитоор солилцдогийг анхаараарай. Том матрицын хувьд энэ нь нэлээд их цаг зарцуулж болно. Иймд ихэнх код мөрүүдийг бодитоор солилцдоггүй харин зохих индексүүдийг вектор дотор хадгалж тэргүүлэх мөрүүдийг хянадаг. Дараа нь энэ вектор нь урагш арилгалт болон хойш орлуулалтын үйлдлийн үед зөв мөрийн дарааллыг тодорхойлох үндэс болно. Иймд үйлдлүүдийг газар дээр нь (in place) хэрэгжүүлсэн гэж хэлдэг.</p>
+</section>
+<section id="sec-9-4-3" class="level3" data-number="9.4.3">
+<h3 data-number="9.4.3" class="anchored" data-anchor-id="sec-9-4-3"><span class="header-section-number">9.4.3</span> Масштабчлал</h3>
+<p>9.3.3 хэсэгт бид масштабчлал нь тодорхойлогчийн хэмжээг стандартчилахад үнэ цэнэтэй гэж санал болгосон. Үүнээс гадна системийн зарим тэгшитгэл бусдаасаа хамаагүй том коэффициенттэй тохиолдолд тоймлолтын алдааг багасгахад ашигтай. Зэрэг тэгшитгэл боловсруулахдаа хэмжилтийн нэгжүүд эрс өөр байх үед инженерийн практикт ийм нөхцөл байнга тохиолддог. Жишээлбэл, цахилгаан хэлхээний бодлогод үл мэдэгдэх хүчдэлийг микровольтоос киловольт хүртэлх нэгжээр илэрхийлж болно. Үүнтэй төстэй жишээ инженерийн бүх салбарт гарч болно. Тэгшитгэл бүр нийцтэй байх л бол систем техникийн хувьд зөв бөгөөд бодогдох боломжтой. Гэвч эрс ялгаатай нэгж ашиглах нь хэмжээ нь эрс ялгаатай коэффициент үүсгэж болно. Энэ нь дараах жишээнд харуулснаар тэргүүлэх элемент сонголтод нөлөөлөх замаар тоймлолтын алдаанд нөлөөлж болно.</p>
+<div id="exm-9-10" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.10 (Масштабчлал нь тэргүүлэх элемент сонголт ба тоймлолтын алдаанд үзүүлэх нөлөө)</strong></span> <strong>Бодлогын өгүүлбэр.</strong></p>
+<p><strong>(a)</strong> Дараах тэгшитгэлийн олонлогийг Гауссын арилгах арга болон тэргүүлэх элемент сонгох стратегиор бод:</p>
+<p><span class="math display">\[
+2x_1 + 100{,}000x_2 = 100{,}000
+\]</span></p>
+<p><span class="math display">\[
+x_1 + x_2 = 2
+\]</span></p>
+<p><strong>(b)</strong> Мөр бүрийн хамгийн их коэффициент 1 байхаар тэгшитгэлүүдийг масштабчлаад бодлогыг давтан бод.</p>
+<p><strong>(c)</strong> Эцэст нь масштабчилсан коэффициентүүдийг ашиглан тэргүүлэх элемент сонгох шаардлагатай эсэхийг тодорхойл. Гэхдээ тэгшитгэлүүдийг анхны коэффициентийн утгаар бодож гүйцэтгэ. Бүх тохиолдолд зөвхөн гурван утгатай цифр хадгал. Зөв хариу нь <span class="math inline">\(x_1 = 1.00002\)</span> ба <span class="math inline">\(x_2 = 0.99998\)</span>, эсвэл гурван утгатай цифрээр <span class="math inline">\(x_1 = x_2 = 1.00\)</span> гэдгийг анхаараарай.</p>
+<p><strong>Бодолт.</strong></p>
+<p><strong>(a)</strong> Масштабчлалгүйгээр урагш арилгалт хийвэл:</p>
+<p><span class="math display">\[
+2x_1 + 100{,}000x_2 = 100{,}000
+\]</span></p>
+<p><span class="math display">\[
+-50{,}000x_2 = -50{,}000
+\]</span></p>
+<p>болох ба хойш орлуулалтаар бодвол:</p>
+<p><span class="math display">\[
+x_2 = 1.00, \qquad x_1 = 0.00
+\]</span></p>
+<p><span class="math inline">\(x_2\)</span> зөв боловч тоймлолтын улмаас <span class="math inline">\(x_1\)</span> нь 100% алдаатай байна.</p>
+<p><strong>(b)</strong> Масштабчлал нь анхны тэгшитгэлүүдийг дараах хэлбэрт шилжүүлнэ:</p>
+<p><span class="math display">\[
+0.00002x_1 + x_2 = 1
+\]</span></p>
+<p><span class="math display">\[
+x_1 + x_2 = 2
+\]</span></p>
+<p>Иймд хамгийн их утгыг диагональ дээр байрлуулахын тулд мөрүүдийг сэлгэх ёстой:</p>
+<p><span class="math display">\[
+x_1 + x_2 = 2
+\]</span></p>
+<p><span class="math display">\[
+0.00002x_1 + x_2 = 1
+\]</span></p>
+<p>Урагш арилгалт нь:</p>
+<p><span class="math display">\[
+x_1 + x_2 = 2
+\]</span></p>
+<p><span class="math display">\[
+x_2 = 1.00
+\]</span></p>
+<p>болох ба үүнийг бодвол</p>
+<p><span class="math display">\[
+x_1 = x_2 = 1
+\]</span></p>
+<p>Иймд масштабчлал нь зөв хариуд хүргэнэ.</p>
+<p><strong>(c)</strong> Масштабчилсан коэффициентүүд нь тэргүүлэх элемент сонгох шаардлагатайг заана. Иймд бид мөр сэлгэх боловч анхны коэффициентүүдийг хадгалж дараах системийг гаргана:</p>
+<p><span class="math display">\[
+x_1 + x_2 = 2
+\]</span></p>
+<p><span class="math display">\[
+2x_1 + 100{,}000x_2 = 100{,}000
+\]</span></p>
+<p>Урагш арилгалт нь:</p>
+<p><span class="math display">\[
+x_1 + x_2 = 2
+\]</span></p>
+<p><span class="math display">\[
+100{,}000x_2 = 100{,}000
+\]</span></p>
+<p>болох ба үүнийг бодвол зөв хариу <span class="math inline">\(x_1 = x_2 = 1\)</span> гарна. Иймд масштабчлал нь тэргүүлэх элемент сонгох шаардлагатай эсэхийг тодорхойлоход тустай байсан ч зөв үр дүнд хүрэхэд тэгшитгэлүүдийг өөрсдийг нь масштабчлах шаардлагагүй байв.</p>
+</div>
+<p>Өмнөх жишээний адил масштабчлал нь тоймлолтыг багасгахад ашигтай. Гэсэн хэдий ч масштабчлал өөрөө мөн тоймлолтод хүргэдгийг анхаарах хэрэгтэй. Жишээлбэл, дараах тэгшитгэл өгөгдөв:</p>
+<p><span class="math display">\[
+2x_1 + 300{,}000x_2 = 1
+\]</span></p>
+<p>гурван утгатай цифр ашиглан масштабчлавал:</p>
+<p><span class="math display">\[
+0.00000667x_1 + x_2 = 0.00000333
+\]</span></p>
+<p>болно. Иймд масштабчлал нь эхний коэффициент болон баруун талын тогтмолд тоймлолтын алдаа оруулна. Ийм шалтгаанаар масштабчлалыг зөвхөн өмнөх жишээний <strong>(c)</strong> хэсгийн адил ашиглахыг заримдаа санал болгодог. Өөрөөр хэлбэл, коэффициентүүдийн масштабчилсан утгыг зөвхөн тэргүүлэх элемент сонгох шалгуур болгон тооцоолж, харин арилгалт ба орлуулалтын жинхэнэ тооцоонд анхны коэффициентийн утгуудыг хадгална. Хэрэв программ тодорхойлогчийг тооцоолдог бол энэ нь харилцан буултыг агуулна. Өөрөөр хэлбэл, гарсан тодорхойлогч нь масштабчлагдаагүй байна. Гэвч Гауссын арилгах аргын олон хэрэглээнд тодорхойлогчийг үнэлэх шаардлагагүй тул энэ нь хамгийн түгээмэл арга бөгөөд дараагийн хэсгийн алгоритмд ашиглагдана.</p>
+</section>
+<section id="sec-9-4-4" class="level3" data-number="9.4.4">
+<h3 data-number="9.4.4" class="anchored" data-anchor-id="sec-9-4-4"><span class="header-section-number">9.4.4</span> Гауссын арилгах аргын компьютерийн алгоритм</h3>
+<p><a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a> ба <a href="#fig-9-5" class="quarto-xref">Зураг&nbsp;<span>9.5</span></a> дахь алгоритмуудыг нэгтгэн Гауссын арилгах аргыг бүхэлд нь хэрэгжүүлэх илүү том алгоритм болгож болно. <a href="#fig-9-6" class="quarto-xref">Зураг&nbsp;<span>9.6</span></a> зурагт Гауссын арилгах аргыг хэрэгжүүлэх ерөнхий дэд программын алгоритмыг үзүүлэв.</p>
+<p>Программ нь Гауссын арилгах алгоритмын гурван үндсэн үйлдэл болох урагш арилгалт, хойш орлуулалт, тэргүүлэх элемент сонголтын модулиудыг агуулж байгааг анхаараарай. Түүнчлэн кодын хэд хэдэн тал нь <a href="#fig-9-4" class="quarto-xref">Зураг&nbsp;<span>9.4</span></a> ба <a href="#fig-9-5" class="quarto-xref">Зураг&nbsp;<span>9.5</span></a> дахь псевдокодоос ялгаатай бөгөөд сайжруулалтыг илэрхийлнэ. Үүнд:</p>
+<ul>
+<li>Тэгшитгэлүүдийг масштабчлахгүй боловч тэргүүлэх элемент сонгох эсэхийг шийдэхэд элементүүдийн масштабчилсан утгыг ашиглана.</li>
+<li>Сингуляр системийг тэмдэглэхийн тулд тэргүүлэх элемент сонголтын шатанд диагональ гишүүнийг хянаж, тэгтэй ойр тохиолдлыг илрүүлнэ. Хэрэв <code>er = -1</code> утга буцаавал сингуляр матриц илэрсэн тул тооцоог зогсоох ёстой. Тэгтэй ойр тохиолдлыг илрүүлэхийн тулд <code>tol</code> параметрийг хэрэглэгч жижиг тоо болгон тохируулна.</li>
+</ul>
+<div id="fig-9-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>SUB Gauss(a, b, n, x, tol, er)
+  DIMENSION s(n)
+  er = 0
+  DOFOR i = 1, n
+    s(i) = ABS(a(i,1))
+    DOFOR j = 2, n
+      IF ABS(a(i,j)) &gt; s(i) THEN s(i) = ABS(a(i,j))
+    END DO
+  END DO
+  CALL Eliminate(a, s, n, b, tol, er)
+  IF er ≠ -1 THEN
+    CALL Substitute(a, n, b, x)
+  END IF
+END Gauss
+
+SUB Eliminate(a, s, n, b, tol, er)
+  DOFOR k = 1, n - 1
+    CALL Pivot(a, b, s, n, k)
+    IF ABS(a(k,k) / s(k)) &lt; tol THEN
+      er = -1
+      EXIT DO
+    END IF
+    DOFOR i = k + 1, n
+      factor = a(i,k) / a(k,k)
+      DOFOR j = k + 1, n
+        a(i,j) = a(i,j) - factor * a(k,j)
+      END DO
+      b(i) = b(i) - factor * b(k)
+    END DO
+  END DO
+  IF ABS(a(n,n) / s(n)) &lt; tol THEN er = -1
+END Eliminate
+
+SUB Pivot(a, b, s, n, k)
+  p = k
+  big = ABS(a(k,k) / s(k))
+  DOFOR ii = k + 1, n
+    dummy = ABS(a(ii,k) / s(ii))
+    IF dummy &gt; big THEN
+      big = dummy
+      p = ii
+    END IF
+  END DO
+  IF p ≠ k THEN
+    DOFOR jj = k, n
+      dummy = a(p,jj)
+      a(p,jj) = a(k,jj)
+      a(k,jj) = dummy
+    END DO
+    dummy = b(p)
+    b(p) = b(k)
+    b(k) = dummy
+    dummy = s(p)
+    s(p) = s(k)
+    s(k) = dummy
+  END IF
+END Pivot
+
+SUB Substitute(a, n, b, x)
+  x(n) = b(n) / a(n,n)
+  DOFOR i = n - 1, 1, -1
+    sum = 0
+    DOFOR j = i + 1, n
+      sum = sum + a(i,j) * x(j)
+    END DO
+    x(i) = (b(i) - sum) / a(i,i)
+  END DO
+END Substitute</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.6: Хэсэгчилсэн тэргүүлэх элемент сонголттой Гауссын арилгах аргыг хэрэгжүүлэх псевдокод.
+</figcaption>
+</figure>
+</div>
+<div id="exm-9-11" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.11 (Шугаман алгебрын тэгшитгэлийг компьютер ашиглан бодох нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-9-6" class="quarto-xref">Зураг&nbsp;<span>9.6</span></a> дээр суурилсан шугаман алгебрын тэгшитгэл бодох компьютерийн программыг 1-р бүлэгт авч үзсэн унаж буй шүхэрчний жишээтэй холбоотой бодлого бодоход ашиглаж болно. Гурван шүхэрчний баг жингүй бүсээр холбогдож, 5 м/с хурдтайгаар чөлөөтэй унаж байна гэж үзье (<a href="#fig-9-7" class="quarto-xref">Зураг&nbsp;<span>9.7</span></a>).</p>
+<div id="fig-9-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-9-7.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.7: Жингүй бүсээр холбогдсон гурван шүхэрчин чөлөөтэй унаж байгаа байдал.
+</figcaption>
+</figure>
+</div>
+<p>Дараах өгөгдлөөр бүсний хэсэг бүр дэх таталтын хүч болон багийн хурдатгалыг тооцоол:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Шүхэрчин</th>
+<th style="text-align: center;">Масс, кг</th>
+<th style="text-align: center;">Эсэргүүцлийн коэффициент, кг/с</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">14</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">17</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Бодолт.</strong> Унаж буй гурван шүхэрчин тус бүрийн чөлөөт биеийн диаграммыг <a href="#fig-9-8" class="quarto-xref">Зураг&nbsp;<span>9.8</span></a> дээр дүрсэлсэн. Босоо чиглэлд хүчийг нэмж, Ньютоны хоёрдугаар хуулийг хэрэглэвэл гурван зэрэг шугаман тэгшитгэлийн олонлог гарна:</p>
+<p><span class="math display">\[
+\begin{aligned}
+m_1 g - T - c_1 v &amp;= m_1 a \\
+m_2 g + T - c_2 v - R &amp;= m_2 a \\
+m_3 g - c_3 v + R &amp;= m_3 a
+\end{aligned}
+\]</span></p>
+<div id="fig-9-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-9-8.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.8: Унаж буй гурван шүхэрчин тус бүрийн чөлөөт биеийн диаграмм.
+</figcaption>
+</figure>
+</div>
+<p>Эдгээр тэгшитгэл нь <span class="math inline">\(a\)</span>, <span class="math inline">\(T\)</span>, <span class="math inline">\(R\)</span> гэсэн гурван үл мэдэгдэлтэй. Мэдэгдэж буй утгуудыг орлуулсны дараа тэгшитгэлүүдийг (<span class="math inline">\(g = 9.81\)</span> м/с²) матриц хэлбэрээр илэрхийлж болно:</p>
+<p><span class="math display">\[
+\begin{bmatrix}
+70 &amp; 1 &amp; 0 \\
+60 &amp; -1 &amp; 1 \\
+40 &amp; 0 &amp; -1
+\end{bmatrix}
+\begin{Bmatrix} a \\ T \\ R \end{Bmatrix}
+=
+\begin{Bmatrix} 636.7 \\ 518.6 \\ 307.4 \end{Bmatrix}
+\]</span></p>
+<p>Энэ системийг өөрийн программ хангамжаар бодож болно. Үр дүн нь <span class="math inline">\(a = 8.6041\)</span> м/с²; <span class="math inline">\(T = 34.4118\)</span> Н; <span class="math inline">\(R = 36.7647\)</span> Н болно.</p>
+</div>
+</section>
+</section>
+<section id="sec-9-5" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="sec-9-5"><span class="header-section-number">9.5</span> Комплекс системүүд</h2>
+<p>Зарим бодлогод дараах хэлбэрийн комплекс тэгшитгэлийн систем гарч болно:</p>
+<p><span class="math display">\[
+[C]\{Z\} = \{W\}
+\tag{9.27}
+\]</span></p>
+<p>энд</p>
+<p><span class="math display">\[
+\begin{aligned}
+[C] &amp;= [A] + i[B] \\
+\{Z\} &amp;= \{X\} + i\{Y\} \\
+\{W\} &amp;= \{U\} + i\{V\}
+\end{aligned}
+\tag{9.28}
+\]</span></p>
+<p>ба <span class="math inline">\(i = \sqrt{-1}\)</span>.</p>
+<p>Ийм системийг бодох хамгийн шулуун арга бол энэ номын энэ хэсэгт тайлбарласан алгоритмуудын аль нэгийг ашиглаж, бүх бодит үйлдлийг комплекс үйлдлээр сольж хэрэглэх явдал юм. Мэдээж энэ нь Fortran зэрэг комплекс хувьсагч зарлахыг зөвшөөрдөг хэлнүүдэд л боломжтой.</p>
+<p>Комплекс хувьсагч зарлахыг зөвшөөрдөггүй хэлнүүдэд бодит үйлдлийг комплекс үйлдэл болгон хөрвүүлэх код бичиж болно. Гэвч энэ нь энгийн ажил биш. Өөр нэг арга бол комплекс системийг бодит хувьсагчтай тэнцүү систем болгон хувиргах явдал юм. Үүнийг (9.28)-г (9.27)-д орлуулж, гарсан тэгшитгэлийн бодит ба комплекс хэсгүүдийг тэнцүүлэх замаар хийж болно:</p>
+<p><span class="math display">\[
+[A]\{X\} - [B]\{Y\} = \{U\}
+\tag{9.29}
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+[B]\{X\} + [A]\{Y\} = \{V\}
+\tag{9.30}
+\]</span></p>
+<p>Иймд <span class="math inline">\(n\)</span> комплекс тэгшитгэлийн систем <span class="math inline">\(2n\)</span> бодит тэгшитгэлийн олонлог болж хувирна. Энэ нь санах ой болон гүйцэтгэлийн хугацаа мэдэгдэхүйц өснө гэсэн үг. Иймд энэ сонголтод харилцан буулт бий. Хэрэв та комплекс системийг ховорхон бодож байвал тохиромжтой тул (9.29) ба (9.30) тэгшитгэлийг хэрэглэх нь дээр. Гэвч ихэвчлэн хэрэглэж, комплекс өгөгдлийн төрлийг зөвшөөрдөггүй хэл ашиглахыг хүсвэл бодит үйлдлийг комплекс үйлдэл болгон хөрвүүлдэг өөрийн тусгай тэгшитгэл бодогч бичих урьдчилсан программчлалын хүчин чармайлт зүйтэй байж магадгүй.</p>
+</section>
+<section id="sec-9-6" class="level2" data-number="9.6">
+<h2 data-number="9.6" class="anchored" data-anchor-id="sec-9-6"><span class="header-section-number">9.6</span> Шугаман бус тэгшитгэлийн системүүд</h2>
+<p>6-р бүлгийн төгсгөлд бид хоёр үл мэдэгдэлтэй хоёр шугаман бус тэгшитгэлийг бодох аргыг танилцуулсныг санаарай. Энэ аргыг <span class="math inline">\(n\)</span> зэрэг шугаман бус тэгшитгэл бодох ерөнхий тохиолдолд өргөтгөж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f_1(x_1, x_2, \dots, x_n) &amp;= 0 \\
+f_2(x_1, x_2, \dots, x_n) &amp;= 0 \\
+&amp;\ \ \vdots \\
+f_n(x_1, x_2, \dots, x_n) &amp;= 0
+\end{aligned}
+\tag{9.31}
+\]</span></p>
+<p>Энэ системийн шийд нь бүх тэгшитгэлийг зэрэг тэгтэй тэнцүүлэх <span class="math inline">\(x\)</span>-ийн утгуудын олонлогоос бүрдэнэ.</p>
+<p>6.6.2 хэсэгт тайлбарласнаар ийм системийг бодох нэг арга нь Ньютон–Рафсоны аргын олон тэгшитгэлийн хувилбарт тулгуурладаг. Иймд тэгшитгэл бүрт Тейлорын цувааны задаргааг бичнэ. Жишээлбэл, <span class="math inline">\(k\)</span>-р тэгшитгэлийн хувьд:</p>
+<p><span class="math display">\[
+f_{k,i+1} = f_{k,i} + (x_{1,i+1} - x_{1,i})\frac{\partial f_{k,i}}{\partial x_1} + (x_{2,i+1} - x_{2,i})\frac{\partial f_{k,i}}{\partial x_2} + \cdots + (x_{n,i+1} - x_{n,i})\frac{\partial f_{k,i}}{\partial x_n}
+\tag{9.32}
+\]</span></p>
+<p>Энд эхний индекс <span class="math inline">\(k\)</span> нь тэгшитгэл буюу үл мэдэгдлийг, хоёр дахь индекс нь асуудал болж буй утга эсвэл функц одоогийн утга (<span class="math inline">\(i\)</span>) дээр байна уу, эсвэл дараагийн утга (<span class="math inline">\(i+1\)</span>) дээр байна уу гэдгийг заана.</p>
+<p>(9.32) хэлбэрийн тэгшитгэлийг анхны шугаман бус тэгшитгэл бүрд бичнэ. Дараа нь (6.20)-оос (6.21)-ийг гаргасантай адил, язгуур дээр байх ёстой шиг бүх <span class="math inline">\(f_{k,i+1}\)</span> гишүүнийг тэгтэй тэнцүүлбэл (9.32) тэгшитгэлийг дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+-f_{k,i} + x_{1,i}\frac{\partial f_{k,i}}{\partial x_1} + x_{2,i}\frac{\partial f_{k,i}}{\partial x_2} + \cdots + x_{n,i}\frac{\partial f_{k,i}}{\partial x_n}
+= x_{1,i+1}\frac{\partial f_{k,i}}{\partial x_1} + x_{2,i+1}\frac{\partial f_{k,i}}{\partial x_2} + \cdots + x_{n,i+1}\frac{\partial f_{k,i}}{\partial x_n}
+\tag{9.33}
+\]</span></p>
+<p>(9.33) тэгшитгэлд цорын ганц үл мэдэгдэл нь баруун талын <span class="math inline">\(x_{k,i+1}\)</span> гишүүд байгааг анхаараарай. Бусад бүх хэмжигдэхүүн одоогийн утга (<span class="math inline">\(i\)</span>) дээр байрладаг тул итераци бүрд мэдэгдэж байна. Иймд ерөнхийдөө (9.33) тэгшитгэлээр илэрхийлэгдэх тэгшитгэлүүдийн олонлог (<span class="math inline">\(k = 1, 2, \dots, n\)</span>) нь энэ номын энэ хэсэгт дэлгэрүүлсэн аргуудаар бодож болох зэрэг шугаман тэгшитгэлийн олонлог болно.</p>
+<p>(9.33) тэгшитгэлийг товч илэрхийлэхэд матрицын тэмдэглэгээг ашиглаж болно. Хэсэгчилсэн уламжлалуудыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+[Z] =
+\begin{bmatrix}
+\dfrac{\partial f_{1,i}}{\partial x_1} &amp; \dfrac{\partial f_{1,i}}{\partial x_2} &amp; \cdots &amp; \dfrac{\partial f_{1,i}}{\partial x_n} \\[2ex]
+\dfrac{\partial f_{2,i}}{\partial x_1} &amp; \dfrac{\partial f_{2,i}}{\partial x_2} &amp; \cdots &amp; \dfrac{\partial f_{2,i}}{\partial x_n} \\[1ex]
+\vdots &amp; \vdots &amp; &amp; \vdots \\[1ex]
+\dfrac{\partial f_{n,i}}{\partial x_1} &amp; \dfrac{\partial f_{n,i}}{\partial x_2} &amp; \cdots &amp; \dfrac{\partial f_{n,i}}{\partial x_n}
+\end{bmatrix}
+\tag{9.34}
+\]</span></p>
+<p>Анхны болон эцсийн утгуудыг вектор хэлбэрээр дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\{X_i\}^T = \lfloor\, x_{1,i} \ \ x_{2,i} \ \ \cdots \ \ x_{n,i} \,\rfloor
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+\{X_{i+1}\}^T = \lfloor\, x_{1,i+1} \ \ x_{2,i+1} \ \ \cdots \ \ x_{n,i+1} \,\rfloor
+\]</span></p>
+<p>Эцэст нь <span class="math inline">\(i\)</span> дэх функцийн утгуудыг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\{F_i\}^T = \lfloor\, f_{1,i} \ \ f_{2,i} \ \ \cdots \ \ f_{n,i} \,\rfloor
+\]</span></p>
+<p>Эдгээр хамаарлыг ашиглан (9.33) тэгшитгэлийг товч илэрхийлж болно:</p>
+<p><span class="math display">\[
+[Z]\{X_{i+1}\} = -\{F_i\} + [Z]\{X_i\}
+\tag{9.35}
+\]</span></p>
+<p>(9.35) тэгшитгэлийг Гауссын арилгах арга зэрэг аргаар бодож болно. 6.6.2 хэсэгт авч үзсэн хоёр тэгшитгэлийн тохиолдолтой төстэй байдлаар нарийвчилсан үнэлгээ гаргахын тулд энэ үйл явцыг итерацаар давтаж болно.</p>
+<p>Дээрх аргад хоёр гол дутагдал байгааг анхаарах хэрэгтэй. Нэгдүгээрт, (9.34) тэгшитгэлийг үнэлэх нь ихэвчлэн эвгүй. Иймд энэ бэрхшээлийг тойрохын тулд Ньютон–Рафсоны аргын хувилбаруудыг боловсруулсан. Хүлээж байснаар ихэнх нь <span class="math inline">\([Z]\)</span>-ийг бүрдүүлэгч хэсэгчилсэн уламжлалуудад төгсгөлөг ялгаврын ойролцоолол ашиглахад суурилдаг.</p>
+<p>Олон тэгшитгэлийн Ньютон–Рафсоны аргын хоёр дахь дутагдал нь нийлэлтийг хангахын тулд ихэвчлэн маш сайн анхны таамаг шаарддаг явдал юм. Эдгээрийг гаргахад хэцүү байдаг тул Ньютон–Рафсоноос удаан боловч нийлэлтийн шинж чанар нь илүү сайн өөр хандлагуудыг боловсруулсан. Нэг түгээмэл арга нь шугаман бус системийг ганц функц болгон дахин томьёолох явдал юм:</p>
+<p><span class="math display">\[
+F(\mathbf{x}) = \sum_{i=1}^{n}\left[f_i(x_1, x_2, \dots, x_n)\right]^2
+\tag{9.36}
+\]</span></p>
+<p>Энд <span class="math inline">\(f_i(x_1, x_2, \dots, x_n)\)</span> нь (9.31) тэгшитгэлийн анхны системийн <span class="math inline">\(i\)</span>-р гишүүн юм. Энэ функцийг минимумчилдаг <span class="math inline">\(x\)</span>-ийн утгууд мөн шугаман бус системийн шийд болдог. 17-р бүлэгт үзэх ёсоор энэ дахин томьёолол нь шугаман бус регресс гэх бодлогын ангилалд хэрэглэгддэг. Иймээс үүнд энэ номын дараагийн хэсэгт (IV хэсэг, тухайлбал 14-р бүлэг) тайлбарласан зэрэг оновчлолын олон арга техникээр хандаж болно.</p>
+</section>
+<section id="sec-9-7" class="level2" data-number="9.7">
+<h2 data-number="9.7" class="anchored" data-anchor-id="sec-9-7"><span class="header-section-number">9.7</span> Гаусс–Жордан</h2>
+<p>Гаусс–Жорданы арга нь Гауссын арилгах аргын нэг хувилбар юм. Гол ялгаа нь Гаусс–Жорданы аргад үл мэдэгдлийг арилгахдаа зөвхөн дараагийн тэгшитгэлүүдээс бус бусад бүх тэгшитгэлээс арилгадагт оршино. Түүнчлэн бүх мөрийг тэргүүлэх элементүүдэд нь хувааж нормчилдог. Иймд арилгах алхам нь гурвалжин матриц биш нэгж матриц үүсгэнэ (<a href="#fig-9-9" class="quarto-xref">Зураг&nbsp;<span>9.9</span></a>). Иймээс шийдийг олохын тулд хойш орлуулалт ашиглах шаардлагагүй. Аргыг жишээгээр хамгийн сайн тайлбарлаж болно.</p>
+<div id="fig-9-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-9-9.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.9: Гаусс–Жорданы аргын графикийн дүрслэл. Энэ арга техник Гауссын арилгах аргаас юугаараа ялгаатайг ойлгохын тулд <a href="#fig-9-3" class="quarto-xref">Зураг&nbsp;<span>9.3</span></a><span></span>-тай харьцуул. Дээд индекс <span class="math inline">\((n)\)</span> нь баруун талын векторын элементүүдийг <span class="math inline">\(n\)</span> удаа өөрчилснийг заана (энэ тохиолдолд <span class="math inline">\(n = 3\)</span>). Өргөтгөсөн матриц нэгж матриц болж хувирах ба <span class="math inline">\(x_1 = b_1^{(n)}\)</span>, <span class="math inline">\(x_2 = b_2^{(n)}\)</span>, <span class="math inline">\(x_3 = b_3^{(n)}\)</span> болно.
+</figcaption>
+</figure>
+</div>
+<div id="exm-9-12" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 9.12 (Гаусс–Жорданы арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Гаусс–Жорданы аргыг ашиглан <a href="#exm-9-5" class="quarto-xref">Жишээ&nbsp;<span>9.5</span></a><span></span>-тай ижил системийг бод:</p>
+<p><span class="math display">\[
+\begin{aligned}
+3x_1 - 0.1x_2 - 0.2x_3 &amp;= 7.85 \\
+0.1x_1 + 7x_2 - 0.3x_3 &amp;= -19.3 \\
+0.3x_1 - 0.2x_2 + 10x_3 &amp;= 71.4
+\end{aligned}
+\]</span></p>
+<p><strong>Бодолт.</strong> Эхлээд коэффициентүүд болон баруун талын тогтмолуудыг өргөтгөсөн матриц хэлбэрээр илэрхийл:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+3 &amp; -0.1 &amp; -0.2 &amp; 7.85 \\
+0.1 &amp; 7 &amp; -0.3 &amp; -19.3 \\
+0.3 &amp; -0.2 &amp; 10 &amp; 71.4
+\end{array}\right]
+\]</span></p>
+<p>Дараа нь эхний мөрийг тэргүүлэх элемент 3-д хувааж нормчил:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+1 &amp; -0.0333333 &amp; -0.066667 &amp; 2.61667 \\
+0.1 &amp; 7 &amp; -0.3 &amp; -19.3 \\
+0.3 &amp; -0.2 &amp; 10 &amp; 71.4
+\end{array}\right]
+\]</span></p>
+<p><span class="math inline">\(x_1\)</span> гишүүнийг хоёр дахь мөрөөс эхний мөрийн <span class="math inline">\(0.1\)</span> дахин хасаж арилгана. Үүнтэй адил гурав дахь мөрөөс эхний мөрийн <span class="math inline">\(0.3\)</span> дахин хасвал гурав дахь мөрөөс <span class="math inline">\(x_1\)</span> гишүүн арилна:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+1 &amp; -0.0333333 &amp; -0.066667 &amp; 2.61667 \\
+0 &amp; 7.00333 &amp; -0.293333 &amp; -19.5617 \\
+0 &amp; -0.190000 &amp; 10.0200 &amp; 70.6150
+\end{array}\right]
+\]</span></p>
+<p>Дараа нь хоёр дахь мөрийг <span class="math inline">\(7.00333\)</span>-д хувааж нормчил:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+1 &amp; -0.0333333 &amp; -0.066667 &amp; 2.61667 \\
+0 &amp; 1 &amp; -0.0418848 &amp; -2.79320 \\
+0 &amp; -0.190000 &amp; 10.0200 &amp; 70.6150
+\end{array}\right]
+\]</span></p>
+<p>Эхний ба гурав дахь тэгшитгэлээс <span class="math inline">\(x_2\)</span> гишүүдийг арилгавал:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+1 &amp; 0 &amp; -0.0680629 &amp; 2.52356 \\
+0 &amp; 1 &amp; -0.0418848 &amp; -2.79320 \\
+0 &amp; 0 &amp; 10.01200 &amp; 70.0843
+\end{array}\right]
+\]</span></p>
+<p>Гурав дахь мөрийг <span class="math inline">\(10.0120\)</span>-д хувааж нормчил:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+1 &amp; 0 &amp; -0.0680629 &amp; 2.52356 \\
+0 &amp; 1 &amp; -0.0418848 &amp; -2.79320 \\
+0 &amp; 0 &amp; 1 &amp; 7.0000
+\end{array}\right]
+\]</span></p>
+<p>Эцэст нь эхний болон хоёр дахь тэгшитгэлээс <span class="math inline">\(x_3\)</span> гишүүдийг арилгавал:</p>
+<p><span class="math display">\[
+\left[\begin{array}{ccc|c}
+1 &amp; 0 &amp; 0 &amp; 3.0000 \\
+0 &amp; 1 &amp; 0 &amp; -2.5000 \\
+0 &amp; 0 &amp; 1 &amp; 7.0000
+\end{array}\right]
+\]</span></p>
+<p>Иймд <a href="#fig-9-9" class="quarto-xref">Зураг&nbsp;<span>9.9</span></a><span></span>-д дүрсэлснээр коэффициентүүдийн матриц нэгж матриц болж хувирсан бөгөөд шийд нь баруун талын векторт гарсан байна. Шийдийг олоход хойш орлуулалт шаардлагагүй байсныг анхаараарай.</p>
+</div>
+<p>Энэ бүлэгт Гауссын арилгах аргын бэрхшээл, сайжруулалтын талаар дурдсан бүх материал Гаусс–Жорданы аргад мөн хамаарна. Жишээлбэл, тэгт хуваахаас зайлсхийх, тоймлолтын алдааг багасгахад ижил төстэй тэргүүлэх элемент сонгох стратеги ашиглаж болно.</p>
+<p>Хэсэгчилсэн тэргүүлэх элемент сонголтгүйгээр өргөтгөсөн матрицад (өөрөөр хэлбэл баруун талын тогтмолуудыг коэффициентийн матрицад нэмэлт багана болгон залгасан) зориулсан Гаусс–Жорданы алгоритмыг <a href="#fig-9-10" class="quarto-xref">Зураг&nbsp;<span>9.10</span></a><span></span>-д үзүүлэв. Гаусс–Жорданы арга техник болон Гауссын арилгах арга бараг ижил мэт харагдаж болох ч эхнийх нь илүү их ажил шаарддаг. 9.2.1 хэсэгтэй төстэй арга ашиглан энгийн Гаусс–Жорданы flops-ийн тоог тодорхойлж болно:</p>
+<p><span class="math display">\[
+n^3 + 3n^2 - 2n \xrightarrow{\;n\text{ өсөхөд}\;} n^3 + O(n^2)
+\tag{9.37}
+\]</span></p>
+<p>Иймд Гаусс–Жордан нь Гауссын арилгах аргаас ойролцоогоор 50 хувиар илүү үйлдэл шаарддаг [(9.23)-тай харьцуул]. Тиймээс шугаман алгебрын тэгшитгэлийн шийд олоход Гауссын арилгах арга нь илүүд үздэг энгийн арилгах арга юм. Гэсэн хэдий ч бид Гаусс–Жорданыг танилцуулсан гол шалтгааны нэг нь түүнийг инженерчлэлд болон зарим тоон алгоритмд одоо ч хэрэглэдэгтэй холбоотой.</p>
+<div id="fig-9-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-9-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>SUB GaussJordan(aug, m, n, x)
+  DOFOR k = 1, m
+    d = aug(k, k)
+    DOFOR j = 1, n
+      aug(k, j) = aug(k, j) / d
+    END DO
+    DOFOR i = 1, m
+      IF i ≠ k THEN
+        d = aug(i, k)
+        DOFOR j = k, n
+          aug(i, j) = aug(i, j) - d * aug(k, j)
+        END DO
+      END IF
+    END DO
+  END DO
+  DOFOR k = 1, m
+    x(k) = aug(k, n)
+  END DO
+END GaussJordan</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-9-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.10: Хэсэгчилсэн тэргүүлэх элемент сонголтгүй Гаусс–Жорданы алгоритмыг хэрэгжүүлэх псевдокод.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-9-8" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="sec-9-8"><span class="header-section-number">9.8</span> Дүгнэлт</h2>
+<p>Дүгнэж хэлбэл, бид энэ бүлгийн ихэнх хэсгийг зэрэг шугаман алгебрын тэгшитгэл бодох хамгийн үндсэн арга болох Гауссын арилгах аргад зориулсан. Энэ нь тус зорилгоор боловсруулсан хамгийн эртний арга техникүүдийн нэг боловч инженерийн олон бодлогын шийдийг гаргахад туйлын үр дүнтэй алгоритм хэвээр байна. Энэ практик хэрэглээнээс гадна энэ аргад анхаарлаа төвлөрүүлсэн нь тоймлолт, масштабчлал, нөхцөл зэрэг ерөнхий асуудлын хэлэлцүүлгийн хүрээг бүрдүүлсэн. Нэмж хэлэхэд бид Гаусс–Жорданы арга, мөн комплекс болон шугаман бус системийн талаарх материалыг товч танилцуулсан.</p>
+<p>Гауссын арилгах аргаар гаргасан хариуг анхны тэгшитгэлд орлуулж шалгаж болно. Гэвч энэ нь муу нөхцөлтэй системд үргэлж найдвартай шалгалт болдоггүй. Иймд тоймлолтын алдаа сэжиглэгдэж байвал масштабчилсан системийн тодорхойлогч зэрэг системийн нөхцөлийн ямар нэг хэмжүүрийг тооцоолох хэрэгтэй. Хэсэгчилсэн тэргүүлэх элемент сонгох болон тооцоололд илүү олон утгатай цифр ашиглах нь тоймлолтын алдааг бууруулах хоёр сонголт юм. Дараагийн бүлэгт бид урвуу матрицын талаар хэлэлцэхдээ системийн нөхцөлийн сэдэв рүү эргэн орно.</p>
+</section>
+<section id="sec-9-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-9-problems">Бодлогууд</h2>
+<p><strong>9.1</strong></p>
+<ul>
+<li><strong>(a)</strong> Дараах тэгшитгэлийн олонлогийг матриц хэлбэрээр бич:</li>
+</ul>
+<p><span class="math display">\[
+\begin{aligned}
+40 &amp;= 5x_3 + 2x_1 \\
+10 - x_2 &amp;= x_3 \\
+4x_2 + 8x_1 &amp;= 21
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(b)</strong> Коэффициентүүдийн матрицыг өөрийнх нь хөрвүүлсэн матрицаар үржүүл, өөрөөр хэлбэл <span class="math inline">\([A][A]^T\)</span>.</li>
+</ul>
+<p><strong>9.2</strong> Хэд хэдэн матрицыг дараах байдлаар тодорхойлов:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} 4 &amp; 5 \\ 1 &amp; 2 \\ 5 &amp; 6 \end{bmatrix}
+\qquad
+[B] = \begin{bmatrix} 4 &amp; 3 &amp; 7 \\ 1 &amp; 2 &amp; 6 \\ 2 &amp; 0 &amp; 4 \end{bmatrix}
+\qquad
+\{C\} = \begin{Bmatrix} 3 \\ 5 \\ 1 \end{Bmatrix}
+\]</span></p>
+<p><span class="math display">\[
+[D] = \begin{bmatrix} 9 &amp; 4 &amp; 3 &amp; -6 \\ 2 &amp; -1 &amp; 6 &amp; 5 \end{bmatrix}
+\qquad
+[E] = \begin{bmatrix} 1 &amp; 5 &amp; 9 \\ 7 &amp; 2 &amp; 3 \\ 4 &amp; 0 &amp; 6 \end{bmatrix}
+\]</span></p>
+<p><span class="math display">\[
+[F] = \begin{bmatrix} 3 &amp; 0 &amp; 1 \\ 1 &amp; 7 &amp; 2 \end{bmatrix}
+\qquad
+\lfloor G \rfloor = \lfloor\, 7 \ \ 5 \ \ 4 \,\rfloor
+\]</span></p>
+<p>Эдгээр матрицтай холбоотой дараах асуултуудад хариул:</p>
+<ul>
+<li><strong>(a)</strong> Матриц бүрийн хэмжээс хэд вэ?</li>
+<li><strong>(b)</strong> Квадрат, багана, мөр матрицуудыг тодорхойл.</li>
+<li><strong>(c)</strong> <span class="math inline">\(a_{12}\)</span>, <span class="math inline">\(b_{23}\)</span>, <span class="math inline">\(d_{32}\)</span>, <span class="math inline">\(e_{22}\)</span>, <span class="math inline">\(f_{12}\)</span>, <span class="math inline">\(g_{12}\)</span> элементүүдийн утга хэд вэ?</li>
+<li><strong>(d)</strong> Дараах үйлдлүүдийг гүйцэтгэ:</li>
+</ul>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(1) <span class="math inline">\([E] + [B]\)</span></td>
+<td style="text-align: left;">(5) <span class="math inline">\([A] \times [B]\)</span></td>
+<td style="text-align: left;">(9) <span class="math inline">\([A] \times \{C\}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">(2) <span class="math inline">\([A] \times [F]\)</span></td>
+<td style="text-align: left;">(6) <span class="math inline">\(\{C\}^T\)</span></td>
+<td style="text-align: left;">(10) <span class="math inline">\([I] \times [B]\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">(3) <span class="math inline">\([B] - [E]\)</span></td>
+<td style="text-align: left;">(7) <span class="math inline">\([B] \times [A]\)</span></td>
+<td style="text-align: left;">(11) <span class="math inline">\([E]^T[E]\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">(4) <span class="math inline">\(8 \times [B]\)</span></td>
+<td style="text-align: left;">(8) <span class="math inline">\([D]^T\)</span></td>
+<td style="text-align: left;">(12) <span class="math inline">\(\{C\}^T\{C\}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>9.3</strong> Гурван матрицыг дараах байдлаар тодорхойлов:</p>
+<p><span class="math display">\[
+[A] = \begin{bmatrix} 1 &amp; 5 \\ -4 &amp; 3 \\ 3 &amp; 10 \end{bmatrix}
+\qquad
+[B] = \begin{bmatrix} 4 &amp; 3 \\ 0.5 &amp; 2 \end{bmatrix}
+\qquad
+[C] = \begin{bmatrix} 2 &amp; -2 \\ -3 &amp; 5 \end{bmatrix}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Эдгээр матрицын хос хооронд гүйцэтгэх боломжтой бүх үржвэрийг гүйцэтгэ.</li>
+<li><strong>(b)</strong> Үлдсэн хосуудыг яагаад үржүүлж болохгүйг Хайрцаг PT3.2-ын аргаар үндэслэ.</li>
+<li><strong>(c)</strong> <strong>(a)</strong>-ийн үр дүнг ашиглан үржүүлэх дараалал яагаад чухал болохыг харуул.</li>
+</ul>
+<p><strong>9.4</strong> Дараах системийг графикийн аргаар бод:</p>
+<p><span class="math display">\[
+\begin{aligned}
+2x_1 - 6x_2 &amp;= -18 \\
+-x_1 + 8x_2 &amp;= 40
+\end{aligned}
+\]</span></p>
+<p>Үр дүнгээ тэгшитгэлд буцаан орлуулж шалга.</p>
+<p><strong>9.5</strong> Дараах тэгшитгэлийн систем өгөгдөв:</p>
+<p><span class="math display">\[
+\begin{aligned}
+0.77x_1 + x_2 &amp;= 14.25 \\
+1.2x_1 + 1.7x_2 &amp;= 20
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Графикаар бод. Үр дүнгээ тэгшитгэлд буцаан орлуулж шалга.</li>
+<li><strong>(b)</strong> Графикийн шийдэд үндэслэн системийн нөхцөлийн талаар юу хүлээх вэ?</li>
+<li><strong>(c)</strong> Тодорхойлогчийг тооцоол.</li>
+<li><strong>(d)</strong> Үл мэдэгдлийг арилгах аргаар бод.</li>
+</ul>
+<p><strong>9.6</strong> Дараах тэгшитгэлийн олонлогийн хувьд:</p>
+<p><span class="math display">\[
+\begin{aligned}
+2x_2 + 5x_3 &amp;= 1 \\
+2x_1 + x_2 + x_3 &amp;= 1 \\
+3x_1 + x_2 &amp;= 2
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Тодорхойлогчийг тооцоол.</li>
+<li><strong>(b)</strong> Крамерын дүрмээр <span class="math inline">\(x\)</span>-үүдийг бод.</li>
+<li><strong>(c)</strong> Үр дүнгээ анхны тэгшитгэлд орлуулж шалга.</li>
+</ul>
+<p><strong>9.7</strong> Дараах тэгшитгэлүүд өгөгдөв:</p>
+<p><span class="math display">\[
+\begin{aligned}
+0.5x_1 - x_2 &amp;= -9.5 \\
+1.02x_1 - 2x_2 &amp;= -18.8
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Графикаар бод.</li>
+<li><strong>(b)</strong> Тодорхойлогчийг тооцоол.</li>
+<li><strong>(c)</strong> <strong>(a)</strong> ба <strong>(b)</strong>-д үндэслэн системийн нөхцөлийн талаар юу хүлээх вэ?</li>
+<li><strong>(d)</strong> Үл мэдэгдлийг арилгах аргаар бод.</li>
+<li><strong>(e)</strong> <span class="math inline">\(a_{11}\)</span>-ийг <span class="math inline">\(0.52\)</span> болгон бага зэрэг өөрчилж дахин бод. Үр дүнгээ тайлбарла.</li>
+</ul>
+<p><strong>9.8</strong> Дараах тэгшитгэлүүд өгөгдөв:</p>
+<p><span class="math display">\[
+\begin{aligned}
+10x_1 + 2x_2 - x_3 &amp;= 27 \\
+-3x_1 - 6x_2 + 2x_3 &amp;= -61.5 \\
+x_1 + x_2 + 5x_3 &amp;= -21.5
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Энгийн Гауссын арилгах аргаар бод. Тооцооллын бүх алхмыг харуул.</li>
+<li><strong>(b)</strong> Үр дүнгээ анхны тэгшитгэлд орлуулж шалга.</li>
+</ul>
+<p><strong>9.9</strong> Гауссын арилгах аргаар бод:</p>
+<p><span class="math display">\[
+\begin{aligned}
+8x_1 + 2x_2 - 2x_3 &amp;= 8 \\
+10x_1 + 2x_2 + 4x_3 &amp;= 16 \\
+12x_1 + 2x_2 + 2x_3 &amp;= 16
+\end{aligned}
+\]</span></p>
+<p>Хэсэгчилсэн тэргүүлэх элемент сонголт ашигла, мөн хариугаа анхны тэгшитгэлд орлуулж шалга.</p>
+<p><strong>9.10</strong> Дараах тэгшитгэлийн систем өгөгдөв:</p>
+<p><span class="math display">\[
+\begin{aligned}
+-3x_2 + 7x_3 &amp;= 2 \\
+x_1 + 2x_2 - x_3 &amp;= 3 \\
+5x_1 - 2x_2 &amp;= 2
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Тодорхойлогчийг тооцоол.</li>
+<li><strong>(b)</strong> Крамерын дүрмээр <span class="math inline">\(x\)</span>-үүдийг бод.</li>
+<li><strong>(c)</strong> Хэсэгчилсэн тэргүүлэх элемент сонголттой Гауссын арилгах аргаар <span class="math inline">\(x\)</span>-үүдийг бод.</li>
+<li><strong>(d)</strong> Үр дүнгээ анхны тэгшитгэлд буцаан орлуулж шийдээ шалга.</li>
+</ul>
+<p><strong>9.11</strong> Дараах тэгшитгэлүүд өгөгдөв:</p>
+<p><span class="math display">\[
+\begin{aligned}
+2x_1 - 6x_2 - x_3 &amp;= -38 \\
+-3x_1 - x_2 + 7x_3 &amp;= -34 \\
+-8x_1 + x_2 - 2x_3 &amp;= -20
+\end{aligned}
+\]</span></p>
+<ul>
+<li><strong>(a)</strong> Хэсэгчилсэн тэргүүлэх элемент сонголттой Гауссын арилгах аргаар бод. Тооцооллын бүх алхмыг харуул.</li>
+<li><strong>(b)</strong> Үр дүнгээ анхны тэгшитгэлд орлуулж шалга.</li>
+</ul>
+<p><strong>9.12</strong> Гаусс–Жорданы арилгах аргаар бод:</p>
+<p><span class="math display">\[
+\begin{aligned}
+2x_1 + x_2 - x_3 &amp;= 2 \\
+5x_1 + 2x_2 + 2x_3 &amp;= 9 \\
+3x_1 + x_2 + x_3 &amp;= 5
+\end{aligned}
+\]</span></p>
+<p>Тэргүүлэх элемент сонголт бүү ашигла. Хариугаа анхны тэгшитгэлд орлуулж шалга.</p>
+<p><strong>9.13</strong> Дараах системийг:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_1 + x_2 - x_3 &amp;= -3 \\
+6x_1 + 2x_2 + 2x_3 &amp;= 2 \\
+-3x_1 + 4x_2 + x_3 &amp;= 1
+\end{aligned}
+\]</span></p>
+<p><strong>(a)</strong> энгийн Гауссын арилгах аргаар, <strong>(b)</strong> хэсэгчилсэн тэргүүлэх элемент сонголттой Гауссын арилгах аргаар, <strong>(c)</strong> хэсэгчилсэн тэргүүлэх элемент сонголтгүй Гаусс–Жорданы аргаар бод.</p>
+<p><strong>9.14</strong> <a href="#exm-9-11" class="quarto-xref">Жишээ&nbsp;<span>9.11</span></a><span></span>-тэй ижил тооцоог дараах шинж чанартай таван шүхэрчинтэй хийж гүйцэтгэ:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Шүхэрчин</th>
+<th style="text-align: center;">Масс, кг</th>
+<th style="text-align: center;">Эсэргүүцлийн коэффициент, кг/с</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">60</td>
+<td style="text-align: center;">15</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">75</td>
+<td style="text-align: center;">16</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">90</td>
+<td style="text-align: center;">10</td>
+</tr>
+</tbody>
+</table>
+<p>Шүхэрчид 9 м/с хурдтай байна.</p>
+<p><strong>9.15</strong> Бод:</p>
+<p><span class="math display">\[
+\begin{bmatrix} 3 + 2i &amp; 4 \\ -i &amp; 1 \end{bmatrix}
+\begin{Bmatrix} z_1 \\ z_2 \end{Bmatrix}
+=
+\begin{Bmatrix} 2 + i \\ 3 \end{Bmatrix}
+\]</span></p>
+<p><strong>9.16</strong> Өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр хоёр матрицыг үржүүлэх программ боловсруул, алдааг нь шалгаж, туршиж үз. Өөрөөр хэлбэл <span class="math inline">\([X] = [Y][Z]\)</span>, энд <span class="math inline">\([Y]\)</span> нь <span class="math inline">\(m \times n\)</span>, <span class="math inline">\([Z]\)</span> нь <span class="math inline">\(n \times p\)</span> хэмжээстэй. Программаа 9.3-р бодлогын матрицуудаар туршиж үз.</p>
+<p><strong>9.17</strong> Өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр матрицын хөрвүүлсэн матрицыг гаргах программ боловсруул, алдааг нь шалгаж, туршиж үз. Үүнийг 9.3-р бодлогын матрицууд дээр туршиж үз.</p>
+<p><strong>9.18</strong> Өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр хэсэгчилсэн тэргүүлэх элемент сонголттой Гауссын арилгах аргаар тэгшитгэлийн системийг бодох программ боловсруул, алдааг нь шалгаж, туршиж үз. Программаа <a href="#fig-9-6" class="quarto-xref">Зураг&nbsp;<span>9.6</span></a> дахь псевдокод дээр үндэслэ. Программаа дараах системээр (хариу нь <span class="math inline">\(x_1 = x_2 = x_3 = 2\)</span>) туршиж үз:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x_1 + 2x_2 - x_3 &amp;= 4 \\
+5x_1 + 2x_2 + 2x_3 &amp;= 18 \\
+-3x_1 + 5x_2 - x_3 &amp;= 2
+\end{aligned}
+\]</span></p>
+<p><strong>9.19</strong> Гурван массыг ижил пүрш цуваагаар босоо дүүжилсэн бөгөөд 1-р масс хамгийн дээр, 3-р масс хамгийн доор байна (<a href="#fig-p9-19" class="quarto-xref">Зураг&nbsp;<span>9.11</span></a>).</p>
+<div id="fig-p9-19" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p9-19-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-p9-19.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p9-19-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;9.11: Пүршээр дүүжилсэн гурван масс.
+</figcaption>
+</figure>
+</div>
+<p>Хэрэв <span class="math inline">\(g = 9.81\)</span> м/с², <span class="math inline">\(m_1 = 2\)</span> кг, <span class="math inline">\(m_2 = 3\)</span> кг, <span class="math inline">\(m_3 = 2.5\)</span> кг, бүх <span class="math inline">\(k = 10\)</span> кг/с² бол шилжилт <span class="math inline">\(x\)</span>-үүдийг бод.</p>
+<p><strong>9.20</strong> 9.6 хэсэгт үндэслэн <span class="math inline">\(n\)</span> зэрэг шугаман бус тэгшитгэлийн системийг бодох программыг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр боловсруул, алдааг нь шалгаж, туршиж үз. Программаа 7.13-р бодлогыг бодож туршиж үз.</p>
+<p><strong>9.21</strong> 8.2 хэсгээс агаар мандлын <span class="math inline">\(\text{CO}_2\)</span>-д өртсөн усны химийн найрлагыг таван үл мэдэгдэлтэй таван шугаман бус тэгшитгэлийг (8.6–8.10 тэгшитгэл) бодож тодорхойлж болохыг санаарай. Үл мэдэгдлүүд нь <span class="math inline">\(c_T\)</span>, <span class="math inline">\([\text{HCO}_3^-]\)</span>, <span class="math inline">\([\text{CO}_3^{2-}]\)</span>, <span class="math inline">\([\text{H}^+]\)</span> ба <span class="math inline">\([\text{OH}^-]\)</span>. 8.2 хэсгийн параметрүүд болон 9.20-р бодлогод боловсруулсан программыг ашиглан <span class="math inline">\(\text{CO}_2\)</span>-ийн парциал даралт 315 ppm байсан 1958 оны нөхцөлд энэ системийг бод. Үр дүнгээ ашиглан pH-ийг тооцоол.</p>
+<p><strong>9.22</strong> Өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр хэсэгчилсэн тэргүүлэх элемент сонголтгүй Гаусс–Жорданы арилгах аргаар тэгшитгэлийн системийг бодох программ боловсруул, алдааг нь шалгаж, туршиж үз. Программаа <a href="#fig-9-10" class="quarto-xref">Зураг&nbsp;<span>9.10</span></a> дахь псевдокод дээр үндэслэ. Программаа 9.18-р бодлогын системээр туршиж үз. (9.37) тэгшитгэлийг шалгахын тулд алгоритмдаа flops-ийн нийт тоог тооц.</p>
+<p><strong>9.23</strong> Скалярээр үржүүлсэн хэд хэдэн векторыг нэмэхийг хүсэж байна гэж үзье. Жишээлбэл:</p>
+<p><span class="math display">\[
+\begin{Bmatrix} y_1 \\ y_2 \\ y_3 \end{Bmatrix}
+= 2\begin{Bmatrix} 6 \\ -1 \\ -8 \end{Bmatrix}
++ 7\begin{Bmatrix} -3 \\ 5 \\ 2 \end{Bmatrix}
+- 6\begin{Bmatrix} 4 \\ 1 \\ 2 \end{Bmatrix}
++ 3\begin{Bmatrix} -2 \\ 9 \\ -8 \end{Bmatrix}
+\]</span></p>
+<p>эсвэл <span class="math inline">\(m\)</span> ширхэг нэмэгдэхүүнтэй, векторууд нь дурын <span class="math inline">\(n\)</span> урттай байж болох ерөнхий тохиолдолд:</p>
+<p><span class="math display">\[
+\{y\} = c_1\{x\}_1 + c_2\{x\}_2 + \cdots + c_m\{x\}_m
+\]</span></p>
+<p>Давхар давталт болон индекстэй хувьсагч ашиглан энэ тооцоог гүйцэтгэх программыг өөрийн сонгосон дээд түвшний хэл эсвэл макро хэл дээр боловсруул, алдааг нь шалгаж, туршиж үз. Программаа дээрх эхний тэгшитгэлээр туршиж үз. <span class="math inline">\(m\)</span> ба <span class="math inline">\(n\)</span>-ээс хамаарсан flops-ийн тоог тооцох энгийн томьёог гарга.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./p3.html" class="pagination-link" aria-label="**III хэсэг: Шугаман алгебрын тэгшитгэлүүд**">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./10.html" class="pagination-link" aria-label="LU задаргаа ба матрицын урвуулалт">
+        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

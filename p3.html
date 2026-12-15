@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>III хэсэг: Шугаман алгебрын тэгшитгэлүүд – Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./9.html" rel="next">
+<link href="./e2.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./p3.html"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>II хэсэг: Тэгшитгэлийн язгуурууд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p3.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Тусгай матрицууд ба Гаусс–Зейделийн арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: шугаман алгебрын тэгшитгэлүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>IV хэсэг: Оновчлол</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>V хэсэг: Муруй тохируулга</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Фурьегийн ойролцоолол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: муруй тохируулга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>VI хэсэг: Тоон дифференциал ба интеграл</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тоон интегралчлал ба дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VI хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-pt3-1" id="toc-sec-pt3-1" class="nav-link active" data-scroll-target="#sec-pt3-1">PT3.1 Сэдэл</a>
+  <ul class="collapse">
+  <li><a href="#sec-pt3-1-1" id="toc-sec-pt3-1-1" class="nav-link" data-scroll-target="#sec-pt3-1-1">PT3.1.1 Тэгшитгэлийн системийг бодох компьютерийн бус аргууд</a></li>
+  <li><a href="#sec-pt3-1-2" id="toc-sec-pt3-1-2" class="nav-link" data-scroll-target="#sec-pt3-1-2">PT3.1.2 Шугаман алгебрын тэгшитгэл ба инженерийн практик</a></li>
+  </ul></li>
+  <li><a href="#sec-pt3-2" id="toc-sec-pt3-2" class="nav-link" data-scroll-target="#sec-pt3-2">PT3.2 Математикийн суурь мэдлэг</a>
+  <ul class="collapse">
+  <li><a href="#sec-pt3-2-1" id="toc-sec-pt3-2-1" class="nav-link" data-scroll-target="#sec-pt3-2-1">PT3.2.1 Матрицын тэмдэглэгээ</a></li>
+  <li><a href="#sec-pt3-2-2" id="toc-sec-pt3-2-2" class="nav-link" data-scroll-target="#sec-pt3-2-2">PT3.2.2 Матрицын үйлдлийн дүрмүүд</a></li>
+  <li><a href="#sec-pt3-2-3" id="toc-sec-pt3-2-3" class="nav-link" data-scroll-target="#sec-pt3-2-3">PT3.2.3 Шугаман алгебрын тэгшитгэлийг матриц хэлбэрээр илэрхийлэх</a></li>
+  </ul></li>
+  <li><a href="#sec-pt3-3" id="toc-sec-pt3-3" class="nav-link" data-scroll-target="#sec-pt3-3">PT3.3 Чиглүүлэг</a>
+  <ul class="collapse">
+  <li><a href="#sec-pt3-3-1" id="toc-sec-pt3-3-1" class="nav-link" data-scroll-target="#sec-pt3-3-1">PT3.3.1 Хамрах хүрээ ба урьдчилсан тойм</a></li>
+  <li><a href="#sec-pt3-3-2" id="toc-sec-pt3-3-2" class="nav-link" data-scroll-target="#sec-pt3-3-2">PT3.3.2 Зорилго ба зорилтууд</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-pt3" class="quarto-section-identifier"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-pt3-1" class="level2">
+<h2 class="anchored" data-anchor-id="sec-pt3-1">PT3.1 Сэдэл</h2>
+<p>II хэсэгт бид нэг тэгшитгэл <span class="math inline">\(f(x) = 0\)</span>-ийг хангах <span class="math inline">\(x\)</span>-ийн утгыг тодорхойлсон. Одоо бид дараах тэгшитгэлүүдийн олонлогийг зэрэг хангах <span class="math inline">\(x_1, x_2, \dots, x_n\)</span> утгуудыг тодорхойлох тохиолдлыг авч үзнэ:</p>
+<p><span class="math display">\[
+\begin{aligned}
+f_1(x_1, x_2, \dots, x_n) &amp;= 0 \\
+f_2(x_1, x_2, \dots, x_n) &amp;= 0 \\
+&amp;\ \ \vdots \\
+f_n(x_1, x_2, \dots, x_n) &amp;= 0
+\end{aligned}
+\]</span></p>
+<p>Ийм системүүд шугаман эсвэл шугаман бус байж болно. III хэсэгт бид дараах ерөнхий хэлбэртэй шугаман алгебрын тэгшитгэлүүдийг авч үзнэ:</p>
+<p><span class="math display">\[
+\begin{aligned}
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n &amp;= b_1 \\
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n &amp;= b_2 \\
+&amp;\ \ \vdots \\
+a_{n1}x_1 + a_{n2}x_2 + \cdots + a_{nn}x_n &amp;= b_n
+\end{aligned}
+\tag{PT3.1}
+\]</span></p>
+<p>Энд <span class="math inline">\(a\)</span>-ууд нь тогтмол коэффициентүүд, <span class="math inline">\(b\)</span>-үүд нь тогтмолууд, <span class="math inline">\(n\)</span> нь тэгшитгэлийн тоо юм. Бусад бүх тэгшитгэл шугаман бус байна. Шугаман бус системийг 6-р бүлэгт авч үзсэн бөгөөд 9-р бүлэгт дахин товч авч үзнэ.</p>
+<section id="sec-pt3-1-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-1-1">PT3.1.1 Тэгшитгэлийн системийг бодох компьютерийн бус аргууд</h3>
+<p>Цөөн тооны тэгшитгэлийн (<span class="math inline">\(n \le 3\)</span>) хувьд шугаман (заримдаа шугаман бус) тэгшитгэлийг энгийн арга техникээр амархан бодож болно. Эдгээр аргын заримыг 9-р бүлгийн эхэнд эргэн үзнэ. Гэвч дөрөв ба түүнээс олон тэгшитгэлийн хувьд бодолт хүнд болж, компьютер ашиглах шаардлагатай болдог. Түүхэнд хамгийн жижиг системээс бусдыг гараар бодох боломжгүй байсан нь инженерийн олон хэрэглээнд авч үзэх бодлогын хүрээг хязгаарласан.</p>
+<p>Компьютер бий болохын өмнө шугаман алгебрын тэгшитгэлийг бодох арга техникүүд цаг хугацаа их шаарддаг, эвгүй байв. Эдгээр арга нь хэрэгжүүлэх, ойлгоход хэцүү байсан тул бүтээлч сэтгэлгээнд хязгаарлалт болдог байлаа. Улмаар бодлогыг томьёолох, үр дүнг тайлбарлах зэрэг бодлого бодох үйл явцын бусад талыг умартаж, эдгээр аргад хэт их ач холбогдол өгөх тохиолдол заримдаа гардаг байв (PT1.1 зураг болон түүнтэй холбоотой хэлэлцүүлгийг санаарай).</p>
+<p>Компьютерийн хүртээмжтэй байдал нь олон тооны шугаман алгебрын тэгшитгэлийн системийг зэрэг бодох боломжийг олгож, үүнийг практик болгосон. Иймээс та илүү нарийн төвөгтэй, бодит жишээ болон бодлогод хандаж чадна. Түүнчлэн бодлогыг томьёолох, шийдийг тайлбарлахад илүү их анхаарал хандуулах боломжтой болох тул бүтээлч ур чадвараа шалгахад илүү их цаг гарна.</p>
+</section>
+<section id="sec-pt3-1-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-1-2">PT3.1.2 Шугаман алгебрын тэгшитгэл ба инженерийн практик</h3>
+<p>Инженерийн олон үндсэн тэгшитгэл хадгалагдах хуулиудад суурилдаг (1.1 хүснэгтийг санаарай). Эдгээр хуульд захирагддаг танил хэмжигдэхүүнд масс, энерги, импульс орно. Математикийн хэлээр эдгээр зарчим нь загварчилж буй хэмжигдэхүүний түвшин буюу хариу үйлдлээр илэрхийлэгдэх системийн зан төлөвийг системийн шинж чанар, мөн системд үйлчилж буй гадаад өдөөлт буюу үйлчлэх функцүүдтэй холбосон тэнцвэр буюу тасралтгүй байдлын тэгшитгэлд хүргэдэг.</p>
+<p>Жишээ нь массын хадгалагдлын зарчмыг ашиглан цуваа химийн реакторын загварыг томьёолж болно (PT3.1a зураг). Энэ тохиолдолд загварчилж буй хэмжигдэхүүн нь реактор бүр дэх химийн бодисын масс юм. Системийн шинж чанарууд нь химийн бодисын урвалын шинж чанар, реакторуудын хэмжээ болон урсгалын хурд юм. Үйлчлэх функцүүд нь системд орж буй химийн бодисын тэжээлийн хурд юм.</p>
+<div id="fig-pt3-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pt3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-pt3-1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pt3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;1: Шугаман алгебрын тэгшитгэлээр загварчилж болох системийн хоёр төрөл: (a) холбоотой төгсгөлөг элементүүдээс бүрдэх бөөгнөрсөн хувьсагчтай систем ба (b) тасралтгүй орчноос бүрдэх тархмал хувьсагчтай систем.
+</figcaption>
+</figure>
+</div>
+<p>II хэсэгт нэг бүрдэлтэй систем нь язгуур олох аргаар бодогдох ганц тэгшитгэлд хүргэдгийг та харсан. Олон бүрдэлтэй систем нь зэрэг бодох шаардлагатай, хоорондоо холбоотой математик тэгшитгэлүүдийн олонлогт хүргэдэг. Системийн тусдаа хэсгүүд бусад хэсгийн нөлөөнд ордог тул тэгшитгэлүүд хоорондоо холбоотой байна. Жишээлбэл, <a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a> a зурагт 4-р реактор 2 ба 3-р реактороос химийн бодис хүлээн авдаг. Иймээс түүний хариу үйлдэл эдгээр бусад реактор дахь химийн бодисын хэмжээнээс хамаарна.</p>
+<p>Эдгээр хамаарлыг математикаар илэрхийлэхэд гарч ирэх тэгшитгэлүүд нь ихэвчлэн (PT3.1) тэгшитгэлийн шугаман алгебрын хэлбэртэй болдог. <span class="math inline">\(x\)</span>-ууд нь ихэвчлэн тусдаа бүрдэл бүрийн хариу үйлдлийн хэмжээний хэмжүүр байна. <a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a> a зургийг жишээ болгон авбал <span class="math inline">\(x_1\)</span> нь эхний реактор дахь массын хэмжээг, <span class="math inline">\(x_2\)</span> нь хоёр дахь реактор дахь хэмжээг гэх мэтээр илэрхийлж болно. <span class="math inline">\(a\)</span>-ууд нь ихэвчлэн бүрдлүүдийн харилцан үйлчлэлд нөлөөлөх шинж чанар, онцлогийг төлөөлнө. Жишээ нь <a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a> a зураг дахь <span class="math inline">\(a\)</span>-ууд нь реакторуудын хоорондох массын урсгалын хурдыг тусгаж болно. Эцэст нь <span class="math inline">\(b\)</span>-үүд нь ихэвчлэн <a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a> a зураг дахь тэжээлийн хурд мэтийн системд үйлчлэх функцүүдийг төлөөлдөг. 12-р бүлгийн хэрэглээнүүд нь инженерийн практикаас гаргасан ийм тэгшитгэлийн бусад жишээг өгнө.</p>
+<p>Дээрх төрлийн олон бүрдэлтэй бодлогууд нь бөөгнөрсөн (макро) эсвэл тархмал (микро) хувьсагчтай математик загваруудаас аль алинаас нь үүсдэг (<a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a>). Бөөгнөрсөн хувьсагчтай бодлогод холбоотой төгсгөлөг бүрдлүүд оролцоно. Үүнд тулгуур хүрээ (12.2 хэсэг), реактор (<a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a> a ба 12.1 хэсэг), цахилгаан хэлхээ (12.3 хэсэг) зэрэг орно. Ийм төрлийн бодлогод орон зайн нарийвчилсан мэдээллийг бага өгдөг эсвэл огт өгдөггүй загвар ашигладаг.</p>
+<p>Харин тархмал хувьсагчтай бодлого нь системийн орон зайн нарийвчилсан мэдээллийг тасралтгүй буюу хагас тасралтгүй байдлаар тодорхойлохыг оролддог. Урт тэгш өнцөгт реактор дагуух химийн бодисын тархалт (<a href="#fig-pt3-1" class="quarto-xref">Зураг&nbsp;<span>1</span></a> b) нь тасралтгүй хувьсагчтай загварын жишээ юм. Хадгалагдах хуулиас гарган авсан дифференциал тэгшитгэлүүд ийм системд хамаарагч хувьсагчийн тархалтыг тодорхойлдог. Эдгээр дифференциал тэгшитгэлийг тэнцүү утгатай шугаман алгебрын тэгшитгэлийн системд шилжүүлснээр тоон аргаар бодож болно. Ийм тэгшитгэлийн олонлогийн шийд нь дараагийн бүлгүүдийн аргуудын инженерийн томоохон хэрэглээний салбар юм. Нэг цэг дэх хувьсагчид зэргэлдээ бүс нутгийн хувьсагчаас хамаардаг тул эдгээр тэгшитгэл холбоотой байна. Жишээлбэл, реакторын дунд хэсэг дэх концентраци нь зэргэлдээх бүс нутгийн концентрацийн функц болно. Температур эсвэл импульсийн орон зайн тархалтын хувьд ч ижил төстэй жишээ гаргаж болно. Ийм бодлогыг дифференциал тэгшитгэлийн тухай номын дараагийн хэсэгт авч үзнэ.</p>
+<p>Физик системээс гадна зэрэг бодох шугаман алгебрын тэгшитгэлүүд математикийн олон бодлогын нөхцөлд мөн үүсдэг. Эдгээр нь математик функц хэд хэдэн нөхцөлийг зэрэг хангахыг шаардах үед гарна. Нөхцөл бүр мэдэгдэж буй коэффициент ба үл мэдэгдэх хувьсагч агуулсан тэгшитгэлийг үүсгэнэ. Тэгшитгэлүүд шугаман бөгөөд алгебрын хэлбэртэй үед энэ хэсэгт авч үзсэн арга техникүүдээр үл мэдэгдлүүдийг олж болно. Зэрэг тэгшитгэл ашигладаг өргөн хэрэглэгддэг зарим тоон аргад регрессийн шинжилгээ (17-р бүлэг) болон сплайн интерполяц (18-р бүлэг) орно.</p>
+</section>
+</section>
+<section id="sec-pt3-2" class="level2">
+<h2 class="anchored" data-anchor-id="sec-pt3-2">PT3.2 Математикийн суурь мэдлэг</h2>
+<p>Энэ номын хэсэг бүр математикийн тодорхой суурь мэдлэг шаарддаг. III хэсгийн хувьд матрицын тэмдэглэгээ ба алгебр нь шугаман алгебрын тэгшитгэлийг товч илэрхийлэх, хувиргах боломжийг олгодог тул хэрэгтэй. Хэрэв та матрицтай аль хэдийн танил бол PT3.3 хэсэг рүү шууд шилжиж болно. Танил биш эсвэл давтах шаардлагатай хүмүүст дараах материал сэдвийн товч танилцуулгыг өгнө.</p>
+<section id="sec-pt3-2-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-2-1">PT3.2.1 Матрицын тэмдэглэгээ</h3>
+<p>Матриц нь ганц тэмдэгтээр илэрхийлэгдэх элементүүдийн тэгш өнцөгт хүснэгт юм. <a href="#fig-pt3-2" class="quarto-xref">Зураг&nbsp;<span>2</span></a> зурагт үзүүлснээр <span class="math inline">\([A]\)</span> нь матрицын товчилсон тэмдэглэгээ, <span class="math inline">\(a_{ij}\)</span> нь матрицын тусдаа элементийг тэмдэглэнэ.</p>
+<div id="fig-pt3-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pt3-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; \cdots &amp; a_{1m} \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; \cdots &amp; a_{2m} \\
+\vdots &amp; \vdots &amp; \vdots &amp;        &amp; \vdots \\
+a_{n1} &amp; a_{n2} &amp; a_{n3} &amp; \cdots &amp; a_{nm}
+\end{bmatrix}
+\]</span></p>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pt3-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;2: Матриц. Гуравдугаар багана болон хоёрдугаар мөр.
+</figcaption>
+</figure>
+</div>
+<p>Элементүүдийн хэвтээ олонлогийг <em>мөр</em> (row), босоо олонлогийг <em>багана</em> (column) гэнэ. Эхний индекс <span class="math inline">\(i\)</span> нь элемент байрлах мөрийн дугаарыг үргэлж тэмдэглэнэ. Хоёр дахь индекс <span class="math inline">\(j\)</span> нь баганыг тэмдэглэнэ. Жишээлбэл <span class="math inline">\(a_{23}\)</span> элемент нь 2-р мөр, 3-р баганад байрлана.</p>
+<p><a href="#fig-pt3-2" class="quarto-xref">Зураг&nbsp;<span>2</span></a> дахь матриц <span class="math inline">\(n\)</span> мөр, <span class="math inline">\(m\)</span> баганатай бөгөөд хэмжээс нь <span class="math inline">\(n\)</span> үржих <span class="math inline">\(m\)</span> (<span class="math inline">\(n \times m\)</span>) гэж хэлнэ. Үүнийг <span class="math inline">\(n \times m\)</span> матриц гэж нэрлэдэг.</p>
+<p>Мөрийн хэмжээс <span class="math inline">\(n = 1\)</span> байх, жишээлбэл</p>
+<p><span class="math display">\[
+[B] = [\,b_1 \ \ b_2 \ \ \cdots \ \ b_m\,]
+\]</span></p>
+<p>матрицыг <em>мөр вектор</em> (row vector) гэнэ. Энгийн болгох үүднээс элемент бүрийн эхний индексийг хасдгийг анхаараарай. Мөн мөр матрицыг бусад төрлийн матрицаас ялгахын тулд тусгай тэмдэглэгээ хэрэглэх нь зүйтэй тохиолдол бий гэдгийг дурдах хэрэгтэй. Үүнд нэг арга бол дээд талаа нээлттэй тусгай хаалт ашиглах явдал юм: <span class="math inline">\(\lfloor B \rfloor\)</span>.</p>
+<p>Баганын хэмжээс <span class="math inline">\(m = 1\)</span> байх, жишээлбэл</p>
+<p><span class="math display">\[
+[C] =
+\begin{bmatrix}
+c_1 \\ c_2 \\ \vdots \\ c_n
+\end{bmatrix}
+\]</span></p>
+<p>матрицыг <em>багана вектор</em> (column vector) гэнэ. Энгийн болгох үүднээс хоёр дахь индексийг хасна. Мөр векторын нэгэн адил багана матрицыг бусад төрлийн матрицаас ялгахын тулд тусгай тэмдэглэгээ хэрэглэх шаардлага гардаг. Үүний нэг арга бол тусгай хаалт ашиглах явдал бөгөөд жишээ нь <span class="math inline">\(\{C\}\)</span>.</p>
+<p><span class="math inline">\(n = m\)</span> байх матрицыг <em>квадрат матриц</em> (square matrix) гэнэ. Жишээлбэл, 4 × 4 матриц нь:</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; a_{14} \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; a_{24} \\
+a_{31} &amp; a_{32} &amp; a_{33} &amp; a_{34} \\
+a_{41} &amp; a_{42} &amp; a_{43} &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\(a_{11}\)</span>, <span class="math inline">\(a_{22}\)</span>, <span class="math inline">\(a_{33}\)</span>, <span class="math inline">\(a_{44}\)</span> элементүүдээс бүрдэх диагоналийг матрицын <em>үндсэн</em> буюу <em>гол диагональ</em> (principal diagonal) гэнэ.</p>
+<p>Квадрат матрицууд нь зэрэг шугаман тэгшитгэлийн системийг бодоход онцгой ач холбогдолтой. Ийм системийн хувьд цор ганц шийдтэй байхын тулд тэгшитгэлийн тоо (мөрүүдэд харгалзана) болон үл мэдэгдлийн тоо (баганад харгалзана) тэнцүү байх ёстой. Иймээс ийм системтэй ажиллахад коэффициентүүдийн квадрат матриц тулгардаг. Квадрат матрицын зарим тусгай төрлийг Хайрцаг PT3.1-д тайлбарлав.</p>
+<section id="хайрцаг-pt3.1.-квадрат-матрицын-тусгай-төрлүүд" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="хайрцаг-pt3.1.-квадрат-матрицын-тусгай-төрлүүд">Хайрцаг PT3.1. Квадрат матрицын тусгай төрлүүд</h4>
+<p>Анхаарах нь зүйтэй квадрат матрицын хэд хэдэн тусгай хэлбэр бий.</p>
+<p><em>Тэгш хэмт матриц</em> (symmetric matrix) нь бүх <span class="math inline">\(i\)</span>, <span class="math inline">\(j\)</span>-ийн хувьд <span class="math inline">\(a_{ij} = a_{ji}\)</span> байх матриц юм. Жишээлбэл,</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+5 &amp; 1 &amp; 2 \\
+1 &amp; 3 &amp; 7 \\
+2 &amp; 7 &amp; 8
+\end{bmatrix}
+\]</span></p>
+<p>нь 3 × 3 тэгш хэмт матриц юм.</p>
+<p><em>Диагональ матриц</em> (diagonal matrix) нь гол диагоналиас гадна бүх элемент тэгтэй тэнцүү квадрат матриц юм. Жишээлбэл,</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; &amp; &amp; \\
+&amp; a_{22} &amp; &amp; \\
+&amp; &amp; a_{33} &amp; \\
+&amp; &amp; &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p>Элементүүдийн том блок тэг байгаа тохиолдолд тэдгээрийг хоосон үлдээдгийг анхаараарай.</p>
+<p><em>Нэгж матриц</em> (identity matrix) нь гол диагонал дээрх бүх элемент нь 1-тэй тэнцүү диагональ матриц юм. Жишээлбэл,</p>
+<p><span class="math display">\[
+[I] =
+\begin{bmatrix}
+1 &amp; &amp; \\
+&amp; 1 &amp; \\
+&amp; &amp; 1
+\end{bmatrix}
+\]</span></p>
+<p>Нэгж матрицыг <span class="math inline">\([I]\)</span> тэмдгээр тэмдэглэнэ. Нэгж матриц нь нэгтэй төстэй шинж чанартай.</p>
+<p><em>Дээд гурвалжин матриц</em> (upper triangular matrix) нь гол диагоналаас доош байрлах бүх элемент нь тэг байх матриц юм. Жишээлбэл,</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; a_{14} \\
+&amp; a_{22} &amp; a_{23} &amp; a_{24} \\
+&amp; &amp; a_{33} &amp; a_{34} \\
+&amp; &amp; &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p><em>Доод гурвалжин матриц</em> (lower triangular matrix) нь гол диагоналаас дээш байрлах бүх элемент нь тэг байх матриц юм. Жишээлбэл,</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; &amp; &amp; \\
+a_{21} &amp; a_{22} &amp; &amp; \\
+a_{31} &amp; a_{32} &amp; a_{33} &amp; \\
+a_{41} &amp; a_{42} &amp; a_{43} &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p><em>Туузан матриц</em> (banded matrix) нь гол диагоналийг тойрсон туузнаас бусад бүх элемент нь тэгтэй тэнцүү матриц юм:</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; &amp; \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; \\
+&amp; a_{32} &amp; a_{33} &amp; a_{34} \\
+&amp; &amp; a_{43} &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p>Дээрх матриц нь туузны өргөн 3 бөгөөд <em>гурван диагональ матриц</em> (tridiagonal matrix) гэсэн тусгай нэртэй.</p>
+</section>
+</section>
+<section id="sec-pt3-2-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-2-2">PT3.2.2 Матрицын үйлдлийн дүрмүүд</h3>
+<p>Матриц гэж юу болохыг тодорхойлсон тул түүнийг хэрэглэх үйлдлийн зарим дүрмийг тодорхойлж болно. <span class="math inline">\(n \times m\)</span> хэмжээст хоёр матриц нь эхний матрицын элемент бүр хоёр дахь матрицын харгалзах элемент бүртэй тэнцүү байх үед, тэр үед л тэнцүү байна. Өөрөөр хэлбэл, бүх <span class="math inline">\(i\)</span> ба <span class="math inline">\(j\)</span>-ийн хувьд <span class="math inline">\(a_{ij} = b_{ij}\)</span> бол <span class="math inline">\([A] = [B]\)</span>.</p>
+<p>Хоёр матриц, жишээлбэл <span class="math inline">\([A]\)</span> ба <span class="math inline">\([B]\)</span>-ийн нэмэх үйлдлийг матриц бүрийн харгалзах гишүүдийг нэмэх замаар гүйцэтгэнэ. Үр дүнд гарах <span class="math inline">\([C]\)</span> матрицын элементүүдийг дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+c_{ij} = a_{ij} + b_{ij}
+\]</span></p>
+<p>Энд <span class="math inline">\(i = 1, 2, \dots, n\)</span> ба <span class="math inline">\(j = 1, 2, \dots, m\)</span>. Үүнтэй адил, <span class="math inline">\([E]\)</span> матрицаас <span class="math inline">\([F]\)</span> матрицыг хасахыг харгалзах гишүүдийг хасах замаар гүйцэтгэнэ:</p>
+<p><span class="math display">\[
+d_{ij} = e_{ij} - f_{ij}
+\]</span></p>
+<p>Энд <span class="math inline">\(i = 1, 2, \dots, n\)</span> ба <span class="math inline">\(j = 1, 2, \dots, m\)</span>. Дээрх тодорхойлолтоос шууд харахад нэмэх, хасах үйлдлийг зөвхөн ижил хэмжээстэй матрицуудын хооронд гүйцэтгэж болно.</p>
+<p>Нэмэх ба хасах үйлдэл хоёулаа сэлгэх (commutative) чанартай:</p>
+<p><span class="math display">\[
+[A] + [B] = [B] + [A]
+\]</span></p>
+<p>Нэмэх ба хасах үйлдэл мөн нэгтгэх (associative) чанартай, өөрөөр хэлбэл:</p>
+<p><span class="math display">\[
+([A] + [B]) + [C] = [A] + ([B] + [C])
+\]</span></p>
+<p><span class="math inline">\([A]\)</span> матрицыг скаляр <span class="math inline">\(g\)</span>-ээр үржихдээ <span class="math inline">\([A]\)</span>-ийн элемент бүрийг <span class="math inline">\(g\)</span>-ээр үржүүлнэ:</p>
+<p><span class="math display">\[
+[D] = g[A] =
+\begin{bmatrix}
+ga_{11} &amp; ga_{12} &amp; \cdots &amp; ga_{1m} \\
+ga_{21} &amp; ga_{22} &amp; \cdots &amp; ga_{2m} \\
+\vdots &amp; \vdots &amp; &amp; \vdots \\
+ga_{n1} &amp; ga_{n2} &amp; \cdots &amp; ga_{nm}
+\end{bmatrix}
+\]</span></p>
+<p>Хоёр матрицын үржвэрийг <span class="math inline">\([C] = [A][B]\)</span> гэж илэрхийлэх бөгөөд <span class="math inline">\([C]\)</span>-ийн элементүүдийг дараах байдлаар тодорхойлно (матрицын үржвэрийг ойлгоход хялбар аргыг Хайрцаг PT3.2-оос үзнэ үү):</p>
+<p><span class="math display">\[
+c_{ij} = \sum_{k=1}^{n} a_{ik}b_{kj}
+\tag{PT3.2}
+\]</span></p>
+<p>Энд <span class="math inline">\(n\)</span> нь <span class="math inline">\([A]\)</span>-ийн баганын хэмжээс ба <span class="math inline">\([B]\)</span>-ийн мөрийн хэмжээс юм. Өөрөөр хэлбэл, <span class="math inline">\(c_{ij}\)</span> элементийг эхний матриц, энэ тохиолдолд <span class="math inline">\([A]\)</span>-ийн <span class="math inline">\(i\)</span>-р мөрийн элементүүдийг хоёр дахь матриц <span class="math inline">\([B]\)</span>-ийн <span class="math inline">\(j\)</span>-р баганын харгалзах элементүүдээр үржүүлж нэмэх замаар гаргана.</p>
+<p>Энэ тодорхойлолтоор хоёр матрицыг үржүүлэхэд эхний матрицын баганын тоо хоёр дахь матрицын мөрийн тоотой тэнцүү байх ёстой. Иймд <span class="math inline">\([A]\)</span> нь <span class="math inline">\(n \times m\)</span> матриц бол <span class="math inline">\([B]\)</span> нь <span class="math inline">\(m \times l\)</span> матриц байж болно. Энэ тохиолдолд гарах <span class="math inline">\([C]\)</span> матрицын хэмжээс <span class="math inline">\(n \times l\)</span> болно. Гэвч <span class="math inline">\([B]\)</span> нь <span class="math inline">\(l \times m\)</span> матриц байвал үржүүлэх боломжгүй. <a href="#fig-pt3-3" class="quarto-xref">Зураг&nbsp;<span>3</span></a> зурагт хоёр матрицыг үржүүлж болох эсэхийг шалгах хялбар аргыг үзүүлэв.</p>
+<section id="хайрцаг-pt3.2.-хоёр-матрицыг-үржүүлэх-энгийн-арга" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="хайрцаг-pt3.2.-хоёр-матрицыг-үржүүлэх-энгийн-арга">Хайрцаг PT3.2. Хоёр матрицыг үржүүлэх энгийн арга</h4>
+<p>(PT3.2) тэгшитгэл нь компьютерт хэрэгжүүлэхэд тохиромжтой боловч матриц үржүүлэх механизмыг дүрслэхэд хамгийн энгийн арга биш. Дараах нь уг үйлдлийг илүү бодитоор харуулна.</p>
+<p><span class="math inline">\([X]\)</span>-ийг <span class="math inline">\([Y]\)</span>-д үржүүлж <span class="math inline">\([Z]\)</span>-ийг гаргая:</p>
+<p><span class="math display">\[
+[Z] = [X][Y] =
+\begin{bmatrix}
+3 &amp; 1 \\
+8 &amp; 6 \\
+0 &amp; 4
+\end{bmatrix}
+\begin{bmatrix}
+5 &amp; 9 \\
+7 &amp; 2
+\end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\([Z]\)</span>-ийн тооцоог дүрслэх энгийн арга бол <span class="math inline">\([Y]\)</span>-г дээш өргөх явдал юм:</p>
+<p><span class="math display">\[
+\begin{matrix}
+&amp; \begin{bmatrix} 5 &amp; 9 \\ 7 &amp; 2 \end{bmatrix} &amp; [Y] \\[1ex]
+[X]\ \begin{bmatrix} 3 &amp; 1 \\ 8 &amp; 6 \\ 0 &amp; 4 \end{bmatrix} &amp; \begin{bmatrix} ? &amp; \\ &amp; \\ &amp; \end{bmatrix} &amp; [Z]
+\end{matrix}
+\]</span></p>
+<p>Одоо хариу <span class="math inline">\([Z]\)</span>-ийг <span class="math inline">\([Y]\)</span>-ээс чөлөөлөгдсөн зайд тооцоолж болно. Энэ формат нь үржүүлэх ёстой тохирох мөр, баганыг зэрэгцүүлж харуулдаг учир ашигтай. Жишээлбэл (PT3.2) тэгшитгэлийн дагуу <span class="math inline">\(z_{11}\)</span> элементийг <span class="math inline">\([X]\)</span>-ийн эхний мөрийг <span class="math inline">\([Y]\)</span>-ийн эхний баганаар үржүүлж гаргана. Энэ нь <span class="math inline">\(x_{11}\)</span> ба <span class="math inline">\(y_{11}\)</span>-ийн үржвэрт <span class="math inline">\(x_{12}\)</span> ба <span class="math inline">\(y_{21}\)</span>-ийн үржвэрийг нэмсэнтэй тэнцэнэ:</p>
+<p><span class="math display">\[
+3 \times 5 + 1 \times 7 = 22
+\]</span></p>
+<p>Иймд <span class="math inline">\(z_{11}\)</span> нь 22-той тэнцүү. <span class="math inline">\(z_{21}\)</span> элементийг үүнтэй адил аргаар тооцоолно:</p>
+<p><span class="math display">\[
+8 \times 5 + 6 \times 7 = 82
+\]</span></p>
+<p>Мөр, баганын зэрэгцүүлэлтийг дагаж тооцоог ингэж үргэлжлүүлснээр дараах үр дүн гарна:</p>
+<p><span class="math display">\[
+[Z] =
+\begin{bmatrix}
+22 &amp; 29 \\
+82 &amp; 84 \\
+28 &amp; 8
+\end{bmatrix}
+\]</span></p>
+<p>Энэ энгийн арга нь эхний матрицын баганын тоо хоёр дахь матрицын мөрийн тоотой тэнцүү биш бол хоёр матрицыг яагаад үржүүлж болохгүйг тодорхой харуулж байгааг анхаараарай. Мөн үржүүлэх дараалал чухал буюу матрицын үржвэр сэлгэх чанаргүйг харуулж байна.</p>
+<div id="fig-pt3-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pt3-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<p><span class="math display">\[
+[A]_{n \times m}\,[B]_{m \times l} = [C]_{n \times l}
+\]</span></p>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pt3-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;3: Дотоод хэмжээсүүд тэнцүү бол үржүүлэх боломжтой; гадаад хэмжээсүүд үр дүнгийн хэмжээсийг тодорхойлно.
+</figcaption>
+</figure>
+</div>
+<p>Матрицын хэмжээсүүд тохирох үед матрицын үржвэр нэгтгэх чанартай:</p>
+<p><span class="math display">\[
+([A][B])[C] = [A]([B][C])
+\]</span></p>
+<p>ба түгээх чанартай:</p>
+<p><span class="math display">\[
+[A]([B] + [C]) = [A][B] + [A][C]
+\]</span></p>
+<p>эсвэл</p>
+<p><span class="math display">\[
+([A] + [B])[C] = [A][C] + [B][C]
+\]</span></p>
+<p>Харин үржвэр нь ерөнхийдөө сэлгэх чанаргүй:</p>
+<p><span class="math display">\[
+[A][B] \neq [B][A]
+\]</span></p>
+<p>Өөрөөр хэлбэл, үржүүлэх дараалал чухал.</p>
+<p><a href="#fig-pt3-4" class="quarto-xref">Зураг&nbsp;<span>4</span></a> зурагт <span class="math inline">\(n \times m\)</span> хэмжээст <span class="math inline">\([A]\)</span> матрицыг <span class="math inline">\(m \times l\)</span> хэмжээст <span class="math inline">\([B]\)</span> матрицаар үржүүлж, үр дүнг <span class="math inline">\(n \times l\)</span> хэмжээст <span class="math inline">\([C]\)</span> матрицад хадгалах псевдокодыг үзүүлэв. Дотоод үржвэрийг <span class="math inline">\([C]\)</span>-д шууд нөөцлөхийн оронд <code>sum</code> түр хувьсагчид цуглуулж байгааг анхаараарай. Үүнийг хоёр шалтгаанаар хийдэг. Нэгдүгээрт, энэ нь арай үр ашигтай, учир нь компьютер <span class="math inline">\(c_{i,j}\)</span>-ийн байрлалыг <span class="math inline">\(n \times l \times m\)</span> удаа биш зөвхөн <span class="math inline">\(n \times l\)</span> удаа тодорхойлоход хангалттай. Хоёрдугаарт, <code>sum</code>-ыг давхар нягтралтай хувьсагчаар зарласнаар үржвэрийн нарийвчлалыг ихээхэн сайжруулж болно (3.4.2 хэсэгт дотоод үржвэрийн талаар хэлэлцсэнийг санаарай).</p>
+<div id="fig-pt3-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pt3-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>SUBROUTINE Mmult(a, b, c, m, n, l)
+
+  DOFOR i = 1, n
+    DOFOR j = 1, l
+      sum = 0.
+      DOFOR k = 1, m
+        sum = sum + a(i,k) * b(k,j)
+      END DO
+      c(i,j) = sum
+    END DO
+  END DO
+
+END SUBROUTINE</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pt3-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;4: <span class="math inline">\(n \times m\)</span> хэмжээст <span class="math inline">\([A]\)</span> матрицыг <span class="math inline">\(m \times l\)</span> хэмжээст <span class="math inline">\([B]\)</span> матрицаар үржүүлж <span class="math inline">\(n \times l\)</span> хэмжээст <span class="math inline">\([C]\)</span> матриц гаргах псевдокод.
+</figcaption>
+</figure>
+</div>
+<p>Матрицын үржвэр боломжтой ч матрицын хуваалт нь тодорхойлогдоогүй үйлдэл юм. Гэсэн хэдий ч <span class="math inline">\([A]\)</span> матриц квадрат бөгөөд сингуляр биш (nonsingular) бол <span class="math inline">\([A]\)</span>-ийн <em>урвуу матриц</em> (inverse) гэж нэрлэгддэг, дараах нөхцөлийг хангах өөр <span class="math inline">\([A]^{-1}\)</span> матриц байдаг:</p>
+<p><span class="math display">\[
+[A][A]^{-1} = [A]^{-1}[A] = [I]
+\tag{PT3.3}
+\]</span></p>
+<p>Иймд матрицыг урвуу матрицаар нь үржүүлэх нь тоог өөрт нь хуваахад 1 гардагтай адил утгаар хуваалттай төстэй. Өөрөөр хэлбэл матрицыг урвуугаар нь үржүүлбэл нэгж матриц гарна (Хайрцаг PT3.1-ийг санаарай).</p>
+<p>Хоёр хэмжээст квадрат матрицын урвууг энгийнээр дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+[A]^{-1} = \frac{1}{a_{11}a_{22} - a_{12}a_{21}}
+\begin{bmatrix}
+a_{22} &amp; -a_{12} \\
+-a_{21} &amp; a_{11}
+\end{bmatrix}
+\tag{PT3.4}
+\]</span></p>
+<p>Илүү өндөр хэмжээст матрицын хувьд ижил төстэй томьёо хавьгүй төвөгтэй. 10 ба 11-р бүлгийн зарим хэсэг ийм системийн урвуу матрицыг тоон арга болон компьютер ашиглан тооцоолох аргуудад зориулагдсан болно.</p>
+<p>Бидний хэлэлцүүлэгт хэрэгтэй өөр хоёр матрицын хувиргалт бол матрицын <em>хөрвүүлэлт</em> (transpose) ба <em>мөр</em> (trace) юм. Матрицын хөрвүүлэлт нь түүний мөрүүдийг баганад, баганыг мөр болгон хувиргахыг хэлнэ. Жишээлбэл, 4 × 4 матрицын хувьд</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; a_{14} \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; a_{24} \\
+a_{31} &amp; a_{32} &amp; a_{33} &amp; a_{34} \\
+a_{41} &amp; a_{42} &amp; a_{43} &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\([A]^T\)</span> гэж тэмдэглэх хөрвүүлсэн матриц нь:</p>
+<p><span class="math display">\[
+[A]^T =
+\begin{bmatrix}
+a_{11} &amp; a_{21} &amp; a_{31} &amp; a_{41} \\
+a_{12} &amp; a_{22} &amp; a_{32} &amp; a_{42} \\
+a_{13} &amp; a_{23} &amp; a_{33} &amp; a_{43} \\
+a_{14} &amp; a_{24} &amp; a_{34} &amp; a_{44}
+\end{bmatrix}
+\]</span></p>
+<p>Өөрөөр хэлбэл, хөрвүүлсэн матрицын <span class="math inline">\(a_{ij}\)</span> элемент нь анхны матрицын <span class="math inline">\(a_{ji}\)</span> элементтэй тэнцүү.</p>
+<p>Хөрвүүлэлт нь матрицын алгебрт олон үүрэгтэй. Нэг энгийн давуу тал нь багана векторыг мөрөөр бичих боломжийг олгодог. Жишээлбэл,</p>
+<p><span class="math display">\[
+\{C\} =
+\begin{Bmatrix}
+c_1 \\ c_2 \\ c_3 \\ c_4
+\end{Bmatrix}
+\]</span></p>
+<p>бол</p>
+<p><span class="math display">\[
+\{C\}^T = \lfloor\, c_1 \ \ c_2 \ \ c_3 \ \ c_4 \,\rfloor
+\]</span></p>
+<p>Энд дээд индекс <span class="math inline">\(T\)</span> нь хөрвүүлэлтийг тэмдэглэнэ. Жишээ нь, гар бичмэлд багана вектор бичихдээ энэ хэлбэр нь зай хэмнэнэ. Үүнээс гадна хөрвүүлэлт нь математикийн олон хэрэглээтэй.</p>
+<p>Матрицын <em>мөр</em> (trace) нь түүний гол диагональ дээрх элементүүдийн нийлбэр юм. Үүнийг <span class="math inline">\(\operatorname{tr}[A]\)</span> гэж тэмдэглэж, дараах байдлаар тооцоолно:</p>
+<p><span class="math display">\[
+\operatorname{tr}[A] = \sum_{i=1}^{n} a_{ii}
+\]</span></p>
+<p>Матрицын мөрийг 27-р бүлэгт хувийн утгын тухай хэлэлцэхэд ашиглана.</p>
+<p>Хэлэлцүүлэгт хэрэгтэй сүүлчийн матрицын хувиргалт бол <em>өргөтгөл</em> (augmentation) юм. Матрицыг анхны матрицад багана (эсвэл баганууд) нэмж өргөтгөнө. Жишээлбэл, коэффициентүүдийн матрицтай гэе:</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; a_{13} \\
+a_{21} &amp; a_{22} &amp; a_{23} \\
+a_{31} &amp; a_{32} &amp; a_{33}
+\end{bmatrix}
+\]</span></p>
+<p>Энэ <span class="math inline">\([A]\)</span> матрицыг нэгж матрицаар (Хайрцаг PT3.1-ийг санаарай) өргөтгөж, 3 × 6 хэмжээст матриц гаргаж болно:</p>
+<p><span class="math display">\[
+\left[
+\begin{array}{ccc|ccc}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; 1 &amp; 0 &amp; 0 \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; 0 &amp; 1 &amp; 0 \\
+a_{31} &amp; a_{32} &amp; a_{33} &amp; 0 &amp; 0 &amp; 1
+\end{array}
+\right]
+\]</span></p>
+<p>Ийм илэрхийлэл нь хоёр матрицад ижил үйлдлүүдийг хийх шаардлагатай үед ашигтай. Тиймээс тусдаа хоёр матрицад үйлдэл хийхийн оронд нэг өргөтгөсөн матрицад үйлдлийг гүйцэтгэж болно.</p>
+</section>
+</section>
+<section id="sec-pt3-2-3" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-2-3">PT3.2.3 Шугаман алгебрын тэгшитгэлийг матриц хэлбэрээр илэрхийлэх</h3>
+<p>Матриц нь зэрэг шугаман тэгшитгэлийг товч тэмдэглэх боломжийг олгодог нь тодорхой байх ёстой. Жишээлбэл, (PT3.1) тэгшитгэлийг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+[A]\{X\} = \{B\}
+\tag{PT3.5}
+\]</span></p>
+<p>Энд <span class="math inline">\([A]\)</span> нь коэффициентүүдийн <span class="math inline">\(n \times n\)</span> квадрат матриц:</p>
+<p><span class="math display">\[
+[A] =
+\begin{bmatrix}
+a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1n} \\
+a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2n} \\
+\vdots &amp; \vdots &amp; &amp; \vdots \\
+a_{n1} &amp; a_{n2} &amp; \cdots &amp; a_{nn}
+\end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\(\{B\}\)</span> нь тогтмолуудын <span class="math inline">\(n \times 1\)</span> багана вектор:</p>
+<p><span class="math display">\[
+\{B\}^T = \lfloor\, b_1 \ \ b_2 \ \ \cdots \ \ b_n \,\rfloor
+\]</span></p>
+<p>ба <span class="math inline">\(\{X\}\)</span> нь үл мэдэгдлүүдийн <span class="math inline">\(n \times 1\)</span> багана вектор юм:</p>
+<p><span class="math display">\[
+\{X\}^T = \lfloor\, x_1 \ \ x_2 \ \ \cdots \ \ x_n \,\rfloor
+\]</span></p>
+<p>(PT3.1) ба (PT3.5) тэгшитгэлүүд эквивалент гэдэгт итгэлтэй болохын тулд матрицын үржвэрийн тодорхойлолтыг [(PT3.2) тэгшитгэл буюу Хайрцаг PT3.2] эргэн санаарай. Мөн эхний матриц <span class="math inline">\([A]\)</span>-ийн баганын тоо <span class="math inline">\(n\)</span> нь хоёр дахь матриц <span class="math inline">\(\{X\}\)</span>-ийн мөрийн тоо <span class="math inline">\(n\)</span>-тэй тэнцүү тул (PT3.5) тэгшитгэл нь зөв матрицын үржвэр болохыг ойлгоорой.</p>
+<p>Энэ номын энэ хэсэг нь (PT3.5) тэгшитгэлийг <span class="math inline">\(\{X\}\)</span>-ийн хувьд бодоход зориулагдсан. Матрицын алгебр ашиглан шийд олох албан ёсны арга бол тэгшитгэлийн хоёр талыг <span class="math inline">\([A]\)</span>-ийн урвуугаар үржүүлэх явдал юм:</p>
+<p><span class="math display">\[
+[A]^{-1}[A]\{X\} = [A]^{-1}\{B\}
+\]</span></p>
+<p><span class="math inline">\([A]^{-1}[A]\)</span> нь нэгж матрицтай тэнцүү тул тэгшитгэл дараах хэлбэртэй болно:</p>
+<p><span class="math display">\[
+\{X\} = [A]^{-1}\{B\}
+\tag{PT3.6}
+\]</span></p>
+<p>Ингэснээр тэгшитгэлийг <span class="math inline">\(\{X\}\)</span>-ийн хувьд бодсон болно. Энэ нь урвуу матриц матрицын алгебрт хуваалттай төстэй үүрэг гүйцэтгэдгийн бас нэг жишээ юм. Энэ нь тэгшитгэлийн системийг бодох үр ашигтай арга биш гэдгийг анхаарах хэрэгтэй. Иймд тоон алгоритмд бусад арга хэрэглэдэг. Гэвч 10-р бүлэгт тайлбарласнаар урвуу матриц өөрөө ийм системийн инженерийн шинжилгээнд асар их үнэ цэнэтэй.</p>
+<p>Эцэст нь заримдаа <span class="math inline">\([A]\)</span>-г <span class="math inline">\(\{B\}\)</span>-ээр өргөтгөх нь ашигтай байдаг. Жишээлбэл, <span class="math inline">\(n = 3\)</span> бол 3 × 4 хэмжээст матриц гарна:</p>
+<p><span class="math display">\[
+[A] =
+\left[
+\begin{array}{ccc|c}
+a_{11} &amp; a_{12} &amp; a_{13} &amp; b_1 \\
+a_{21} &amp; a_{22} &amp; a_{23} &amp; b_2 \\
+a_{31} &amp; a_{32} &amp; a_{33} &amp; b_3
+\end{array}
+\right]
+\tag{PT3.7}
+\]</span></p>
+<p>Тэгшитгэлийг ийм хэлбэрээр илэрхийлэх нь шугаман системийг бодох хэд хэдэн арга коэффициентүүдийн мөр болон баруун талын харгалзах тогтмол дээр ижил үйлдэл гүйцэтгэдэг тул ашигтай. (PT3.7) тэгшитгэлд илэрхийлснээр коэффициентүүдийн матриц болон баруун талын векторт тусад нь биш өргөтгөсөн матрицын нэг мөрөнд үйлдлийг нэг удаа гүйцэтгэж болно.</p>
+</section>
+</section>
+<section id="sec-pt3-3" class="level2">
+<h2 class="anchored" data-anchor-id="sec-pt3-3">PT3.3 Чиглүүлэг</h2>
+<p>Тоон аргууд руу шилжихээсээ өмнө бага зэрэг нэмэлт чиглүүлэг тустай байж магадгүй. Дараах хэсэг нь III хэсэгт хэлэлцэх материалын ерөнхий тойм болох зорилготой. Нэмж дурдахад материалыг судлах үед таны хүчин чармайлтыг чиглүүлэх зорилгоор зарим зорилтуудыг томьёолсон болно.</p>
+<section id="sec-pt3-3-1" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-3-1">PT3.3.1 Хамрах хүрээ ба урьдчилсан тойм</h3>
+<p><a href="#fig-pt3-5" class="quarto-xref">Зураг&nbsp;<span>5</span></a> зураг нь III хэсгийн ерөнхий тоймыг харуулна. 9-р бүлэг нь шугаман алгебрын системийг бодох хамгийн үндсэн арга болох Гауссын арилгах аргад (Gauss elimination) зориулагдсан. Энэ аргыг нарийвчлан хэлэлцэхээс өмнө бага тооны тэгшитгэлтэй системийг бодох энгийн аргуудыг авч үзэх тусгай хэсэг бий. Эдгээр аргыг таныг нүдэнд харагдахуйц ойлголттой болгох зорилгоор, мөн аргуудын нэг болох үл мэдэгдлийг арилгах арга нь Гауссын арилгах аргын үндэс болдог тул оруулсан.</p>
+<p>Энэ бэлтгэл материалын дараа “энгийн” Гауссын арилгах аргыг (naive Gauss elimination) авч үзнэ. Бид энэ “хялбарчилсан” хувилбараас эхэлдэг. Учир нь энэ нь үндсэн арга техникийг нарийн ширийн зүйлээр төвөгтэй болгохгүйгээр тайлбарлах боломжийг олгодог. Дараа нь дараагийн хэсгүүдэд энгийн арга боломжит бэрхшээлүүдийг авч үзэж, тэдгээрийг багасгах болон тойрч гарах хэд хэдэн өөрчлөлтийг танилцуулна. Энэ хэлэлцүүлгийн гол сэдэв нь мөрүүдийг сэлгэх буюу хэсэгчилсэн тэргүүлэх элемент сонголт (partial pivoting) юм.</p>
+<p>10-р бүлэг нь Гауссын арилгах аргыг LU задаргааны шийд болгон хэрхэн томьёолж болохыг үзүүлснээр эхэлнэ. Ийм шийдийн арга техник нь баруун талын олон векторыг үнэлэх шаардлагатай тохиолдолд үнэ цэнэтэй. Энэ шинж чанар нь инженерийн практикт асар их хэрэглээтэй урвуу матрицыг үр ашигтайгаар тооцоолох боломжийг олгодгийг үзүүлнэ. Эцэст нь бүлэг матрицын нөхцөлийн талаарх хэлэлцүүлгээр төгсөнө. Нөхцөлийн тоог муу нөхцөлтэй матрицыг бодоход үүсч болох утгатай цифрийн нарийвчлалын алдагдлын хэмжүүр болгон танилцуулна.</p>
+<p>11-р бүлгийн эхэнд инженерийн өргөн хэрэглээтэй тэгшитгэлийн системийн тусгай төрлүүдэд анхаарна. Тухайлбал, гурван диагональ системийг бодох үр ашигтай арга техникийг танилцуулна. Дараа нь бүлгийн үлдсэн хэсэг арилгах аргуудын өөр хувилбар болох Гаусс–Зейделийн аргад (Gauss-Seidel method) зориулагдсан. Энэ арга техник нь 6-р бүлэгт хэлэлцсэн тэгшитгэлийн язгуурын ойролцоо аргуудтай үндсэн санаагаараа төстэй. Өөрөөр хэлбэл, шийдийг таамаглаж, дараа нь итераци хийж нарийвчилсан ойролцоолол гаргадаг. Бүлэг нь шугаман алгебрын тэгшитгэлийг программ хангамжийн багцаар бодохтой холбоотой мэдээллээр төгсөнө.</p>
+<p>12-р бүлэг нь аргуудыг бодлого бодоход бодитоор хэрхэн хэрэглэж болохыг үзүүлнэ. Номын бусад хэсгийн нэгэн адил хэрэглээнүүдийг инженерийн бүх салбараас сонгон авсан.</p>
+<div id="fig-pt3-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pt3-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/fig-pt3-5.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pt3-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;5: III хэсгийн (Шугаман алгебрын тэгшитгэлүүд) материалын зохион байгуулалтын бүдүүвч.
+</figcaption>
+</figure>
+</div>
+<p>Эцэст нь III хэсгийн төгсгөлд төгсгөлийн үг орсон. Энэ тойм нь аргуудыг инженерийн практикт хэрэгжүүлэхтэй холбоотой харилцан буултуудын хэлэлцүүлгийг агуулна. Мөн энэ хэсэгт шугаман алгебрын тэгшитгэлтэй холбоотой чухал томьёонууд болон дэвшилтэт аргуудыг нэгтгэн оруулсан. Иймээс үүнийг шалгалтын өмнө эсвэл төгссөний дараа мэргэжлийн хувьд шугаман алгебрын тэгшитгэл рүү буцаж орох шаардлага гарсан үед санах хэрэгсэл болгон ашиглаж болно.</p>
+</section>
+<section id="sec-pt3-3-2" class="level3">
+<h3 class="anchored" data-anchor-id="sec-pt3-3-2">PT3.3.2 Зорилго ба зорилтууд</h3>
+<p><strong>Суралцах зорилтууд.</strong> III хэсгийг дүүргэснээр та шугаман алгебрын тэгшитгэлтэй холбоотой бодлогуудыг бодож, эдгээр тэгшитгэлийг инженерийн олон салбарт хэрэглэхийг үнэлж чаддаг байх ёстой. Та хэд хэдэн арга техникийг эзэмшиж, тэдгээрийн найдвартай байдлыг үнэлэхийг хичээх хэрэгтэй. Аливаа тодорхой бодлогод “хамгийн сайн” аргыг (эсвэл аргуудыг) сонгоход оролцох харилцан буултуудыг ойлгох ёстой. Эдгээр ерөнхий зорилтоос гадна <a href="#tbl-pt3-1" class="quarto-xref">Хүснэгт&nbsp;<span>1</span></a> хүснэгтэд жагсаасан тодорхой ойлголтуудыг эзэмшиж, сайн ойлгох хэрэгтэй.</p>
+<div id="tbl-pt3-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pt3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;1: III хэсгийн суралцах тодорхой зорилтууд.
+</figcaption>
+<div aria-describedby="tbl-pt3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 57%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">№</th>
+<th style="text-align: left;">Суралцах тодорхой зорилтууд</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Муу нөхцөлтэй системийн графикийн утга болон түүний тодорхойлогчтой хэрхэн холбогдохыг ойлгох.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: left;">Нэр томьёотой танилцах: урагш арилгалт (forward elimination), хойш орлуулалт (back substitution), тэргүүлэх тэгшитгэл (pivot equation), тэргүүлэх коэффициент (pivot coefficient).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Тэгт хуваах, тоймлолтын алдаа, муу нөхцөлтэй байдлын асуудлуудыг ойлгох.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Гауссын арилгах аргаар тодорхойлогчийг хэрхэн тооцохыг мэдэх.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Тэргүүлэх элемент сонголтын давуу талыг ойлгох; хэсэгчилсэн ба бүрэн сонголтын ялгааг мэдэх.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: left;">Гауссын арилгах арга ба Гаусс–Жорданы аргын үндсэн ялгаа болон аль нь илүү үр ашигтайг мэдэх.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: left;">Гауссын арилгах аргыг LU задаргаа хэлбэрээр хэрхэн томьёолж болохыг таних.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: left;">LU задаргааны алгоритмд тэргүүлэх элемент сонголт болон урвуу матрицыг хэрхэн оруулахыг мэдэх.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: left;">Инженерийн өдөөлт–хариу үйлдлийн тооцоонд урвуу матрицын элементүүдийг хэрхэн тайлбарлахыг мэдэх.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: left;">Системийн нөхцөлийг үнэлэхэд урвуу матриц болон матрицын нормыг хэрхэн ашиглахыг ойлгох.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: left;">Туузан болон тэгш хэмт системийг үр ашигтайгаар хэрхэн задалж, бодохыг ойлгох.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">12</td>
+<td style="text-align: left;">Гаусс–Зейделийн арга яагаад том, сийрэг тэгшитгэлийн системд онцгой тохиромжтойг ойлгох.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">13</td>
+<td style="text-align: left;">Тэгшитгэлийн системийн диагональ давамгайллыг хэрхэн үнэлэх болон диагональ давамгайлал нь системийг Гаусс–Зейделийн аргаар бодох боломжтой эсэхтэй хэрхэн холбогдохыг мэдэх.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">14</td>
+<td style="text-align: left;">Сулруулалтын (relaxation) үндэслэлийг ойлгох; дутуу сулруулалт ба илүү сулруулалтыг хаана хэрэглэх нь зохистойг мэдэх.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Компьютерийн зорилтууд.</strong> Таны хамгийн үндсэн компьютерийн зорилт бол шугаман алгебрын тэгшитгэлийн системийг бодох болон урвуу матрицыг тооцоолох чадвартай байх явдал юм. Та бүрэн болон гурван диагональ матрицын LU задаргаанд зориулсан дэд программуудыг боловсруулсан байхыг хүсэх болно. Мөн Гаусс–Зейделийн аргыг хэрэгжүүлэх өөрийн программ хангамжтай байхыг хүсч магадгүй.</p>
+<p>Та шугаман алгебрын тэгшитгэлийг бодох болон урвуу матрицыг олохдоо багцуудыг хэрхэн ашиглахаа мэдэх ёстой. Excel, MATLAB программ хангамж, Mathcad зэрэг түгээмэл программ хангамжийн багцад ижил үнэлгээг хэрхэн хэрэгжүүлж болохтой танилцах хэрэгтэй.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./e2.html" class="pagination-link" aria-label="II хэсэг: Төгсгөлийн үг">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">II хэсэг: Төгсгөлийн үг</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./9.html" class="pagination-link" aria-label="Гауссын арилгах арга">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

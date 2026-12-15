@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>14&nbsp; Олон хэмжээст хязгааргүй оновчлол – Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./15.html" rel="next">
+<link href="./13.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./14.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>II хэсэг: Тэгшитгэлийн язгуурууд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Тусгай матрицууд ба Гаусс–Зейделийн арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: шугаман алгебрын тэгшитгэлүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>IV хэсэг: Оновчлол</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>V хэсэг: Муруй тохируулга</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Фурьегийн ойролцоолол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: муруй тохируулга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>VI хэсэг: Тоон дифференциал ба интеграл</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тоон интегралчлал ба дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VI хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-14-1" id="toc-sec-14-1" class="nav-link active" data-scroll-target="#sec-14-1"><span class="header-section-number">14.1</span> Шууд аргууд</a>
+  <ul class="collapse">
+  <li><a href="#sec-14-1-1" id="toc-sec-14-1-1" class="nav-link" data-scroll-target="#sec-14-1-1"><span class="header-section-number">14.1.1</span> Санамсаргүй хайлт</a></li>
+  <li><a href="#sec-14-1-2" id="toc-sec-14-1-2" class="nav-link" data-scroll-target="#sec-14-1-2"><span class="header-section-number">14.1.2</span> Нэг хувьсагчтай ба хэв маягийн хайлт</a></li>
+  </ul></li>
+  <li><a href="#sec-14-2" id="toc-sec-14-2" class="nav-link" data-scroll-target="#sec-14-2"><span class="header-section-number">14.2</span> Градиентийн аргууд</a>
+  <ul class="collapse">
+  <li><a href="#sec-14-2-1" id="toc-sec-14-2-1" class="nav-link" data-scroll-target="#sec-14-2-1"><span class="header-section-number">14.2.1</span> Градиент ба Гессийн матриц</a></li>
+  <li><a href="#sec-14-2-2" id="toc-sec-14-2-2" class="nav-link" data-scroll-target="#sec-14-2-2"><span class="header-section-number">14.2.2</span> Хамгийн огцом өгсөх арга</a></li>
+  <li><a href="#sec-14-2-3" id="toc-sec-14-2-3" class="nav-link" data-scroll-target="#sec-14-2-3"><span class="header-section-number">14.2.3</span> Градиентийн дэвшилтэт хандлагууд</a></li>
+  </ul></li>
+  <li><a href="#sec-14-problems" id="toc-sec-14-problems" class="nav-link" data-scroll-target="#sec-14-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch14" class="quarto-section-identifier"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Энэ бүлэгт хэд хэдэн хувьсагчтай функцийн минимум эсвэл максимумыг олох аргуудыг тайлбарлана. 13-р бүлэгт нэг хэмжээст хайлтыг бид “галзуу уул”-той төстэй дүрслэлээр төсөөлж байсныг санаарай. Хоёр хэмжээст тохиолдолд энэ дүрслэл уул ба хөндийн дүрслэл болно (<a href="#fig-14-1" class="quarto-xref">Зураг&nbsp;<span>14.1</span></a>). Илүү өндөр хэмжээст бодлогод тохиромжтой дүрслэл байхгүй.</p>
+<p>Бид энэ бүлгийг хоёр хэмжээст тохиолдолд хязгаарлахаар сонгосон. Олон хэмжээст хайлтын гол шинжүүдийг ихэнхдээ нүдээр харж хамгийн сайн ойлгодог тул бид ийм хандлага баримталсан.</p>
+<p>Олон хэмжээст хязгааргүй оновчлолын аргуудыг хэд хэдэн байдлаар ангилж болно. Одоогийн хэлэлцүүлгийн зорилгоор бид тэдгээрийг уламжлал тооцоолох шаардлагатай эсэхээр хуваана. Уламжлал тооцоолохыг шаарддаггүй аргуудыг градиент бус буюу <em>шууд</em> (direct) арга гэнэ. Уламжлал шаарддаг аргуудыг <em>градиентийн</em> буюу өгсөх (эсвэл уруудах) арга гэнэ.</p>
+<div id="fig-14-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-1.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.1: Хоёр хэмжээст хайлтыг дүрслэх хамгийн бодитой арга бол уул өгсөх (максимумчлал) эсвэл хөндий рүү уруудах (минимумчлал) гэж төсөөлөх явдал юм. <strong>(a)</strong> (b)-д үзүүлсэн 3 хэмжээст ууланд харгалзах 2 хэмжээст топографик газрын зураг. Тогтмол <span class="math inline">\(f\)</span>-ийн шугамууд.
+</figcaption>
+</figure>
+</div>
+<section id="sec-14-1" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="sec-14-1"><span class="header-section-number">14.1</span> Шууд аргууд</h2>
+<p>Шууд аргууд нь энгийн шууд хүч хэрэглэх хандлагаас эхлээд функцийн мөн чанарыг ашиглахыг оролддог илүү нарийн аргууд хүртэл ялгаатай. Бид хэлэлцүүлгээ шууд хүч хэрэглэх хандлагаас эхэлнэ.</p>
+<section id="sec-14-1-1" class="level3" data-number="14.1.1">
+<h3 data-number="14.1.1" class="anchored" data-anchor-id="sec-14-1-1"><span class="header-section-number">14.1.1</span> Санамсаргүй хайлт</h3>
+<p>Шууд хүч хэрэглэх хандлагын энгийн жишээ бол <em>санамсаргүй хайлтын арга</em> (random search method) юм. Нэрнээс нь харахад энэ арга нь функцийг үл хамаарах хувьсагчдын санамсаргүй сонгосон утгуудад давтан үнэлдэг. Хангалттай олон түүвэр авбал оновчтой цэг эцэстээ олдоно.</p>
+<div id="exm-14-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 14.1 (Санамсаргүй хайлтын арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x = -2\)</span>-оос <span class="math inline">\(2\)</span>, <span class="math inline">\(y = 1\)</span>-ээс <span class="math inline">\(3\)</span>-аар хязгаарлагдсан мужид</p>
+<p><span class="math display">\[
+f(x, y) = y - x - 2x^2 - 2xy - y^2
+\tag{E14.1.1}
+\]</span></p>
+<p>функцийн максимумыг санамсаргүй тооны генератор ашиглан ол. Муж <a href="#fig-14-2" class="quarto-xref">Зураг&nbsp;<span>14.2</span></a> дээр дүрслэгдсэн. <span class="math inline">\(x = -1\)</span>, <span class="math inline">\(y = 1.5\)</span> цэгт 1.25 гэсэн ганц максимум байгааг анхаараарай.</p>
+<p><strong>Бодолт.</strong> Санамсаргүй тооны генераторууд ихэвчлэн 0 ба 1-ийн хоорондох утга үүсгэдэг. Ийм тоог <span class="math inline">\(r\)</span> гэж тэмдэглэвэл <span class="math inline">\(x_l\)</span>-ээс <span class="math inline">\(x_u\)</span> хүртэлх мужид <span class="math inline">\(x\)</span> утгыг санамсаргүй үүсгэхэд дараах томьёог хэрэглэж болно:</p>
+<p><span class="math display">\[
+x = x_l + (x_u - x_l)r
+\]</span></p>
+<p>Одоогийн хэрэглээнд <span class="math inline">\(x_l = -2\)</span>, <span class="math inline">\(x_u = 2\)</span> бөгөөд томьёо нь:</p>
+<p><span class="math display">\[
+x = -2 + (2 - (-2))r = -2 + 4r
+\]</span></p>
+<p>Үүнийг 0 ба 1-ийг орлуулж шалгахад харгалзан <span class="math inline">\(-2\)</span> ба <span class="math inline">\(2\)</span> гарна.</p>
+<div id="fig-14-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.2: (E14.1.1) тэгшитгэлийн график. Максимум <span class="math inline">\(x = -1\)</span>, <span class="math inline">\(y = 1.5\)</span> цэгт оршино.
+</figcaption>
+</figure>
+</div>
+<p>Үүнтэй адил <span class="math inline">\(y\)</span>-ийн хувьд одоогийн жишээнд зориулж дараах томьёог гаргаж болно:</p>
+<p><span class="math display">\[
+y = y_l + (y_u - y_l)r = 1 + (3 - 1)r = 1 + 2r
+\]</span></p>
+<p>Дараах Excel/VBA макро код нь VBA-ийн санамсаргүй тооны <code>Rnd</code> функцийг ашиглан <span class="math inline">\((x, y)\)</span> хосуудыг үүсгэнэ. Дараа нь эдгээрийг (E14.1.1) тэгшитгэлд орлуулна. Эдгээр санамсаргүй туршилтаас хамгийн их утгыг <code>maxf</code> хувьсагчид, харгалзах <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> утгуудыг <code>maxx</code> ба <code>maxy</code>-д хадгална.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode vb code-with-copy"><code class="sourceCode monobasic"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>maxf = -1E9</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="kw">For </span>j = 1 <span class="kw">To</span> n</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    x = -2 + 4 * Rnd</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    y = 1 + 2 * Rnd</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>    fn = y - x - 2 * x ^ 2 - 2 * x * y - y ^ 2</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="kw">If </span>fn &gt; maxf <span class="kw">Then</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>        maxf = fn</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>        maxx = x</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>        maxy = y</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="kw">End If</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="kw">Next </span>j</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Хэд хэдэн итераци хийснээр дараах үр дүн гарна:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Итераци</th>
+<th style="text-align: right;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(y\)</span></th>
+<th style="text-align: right;"><span class="math inline">\(f(x, y)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1000</td>
+<td style="text-align: right;">−0.9886</td>
+<td style="text-align: right;">1.4282</td>
+<td style="text-align: right;">1.2462</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2000</td>
+<td style="text-align: right;">−1.0040</td>
+<td style="text-align: right;">1.4724</td>
+<td style="text-align: right;">1.2490</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3000</td>
+<td style="text-align: right;">−1.0040</td>
+<td style="text-align: right;">1.4724</td>
+<td style="text-align: right;">1.2490</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4000</td>
+<td style="text-align: right;">−1.0040</td>
+<td style="text-align: right;">1.4724</td>
+<td style="text-align: right;">1.2490</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5000</td>
+<td style="text-align: right;">−1.0040</td>
+<td style="text-align: right;">1.4724</td>
+<td style="text-align: right;">1.2490</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6000</td>
+<td style="text-align: right;">−0.9837</td>
+<td style="text-align: right;">1.4936</td>
+<td style="text-align: right;">1.2496</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7000</td>
+<td style="text-align: right;">−0.9960</td>
+<td style="text-align: right;">1.5079</td>
+<td style="text-align: right;">1.2498</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8000</td>
+<td style="text-align: right;">−0.9960</td>
+<td style="text-align: right;">1.5079</td>
+<td style="text-align: right;">1.2498</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9000</td>
+<td style="text-align: right;">−0.9960</td>
+<td style="text-align: right;">1.5079</td>
+<td style="text-align: right;">1.2498</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10000</td>
+<td style="text-align: right;">−0.9978</td>
+<td style="text-align: right;">1.5039</td>
+<td style="text-align: right;">1.2500</td>
+</tr>
+</tbody>
+</table>
+<p>Үр дүн нь арга үнэн максимумд ойртож байгааг харуулж байна.</p>
+</div>
+<p>Энэ энгийн шууд хүч хэрэглэх арга нь тасралтат болон дифференциалчлагдахгүй функцэд ч ажилладаг. Түүнээс гадна энэ нь локал бус харин үргэлж глобал оновчтой цэгийг олдог. Түүний гол дутагдал нь үл хамаарах хувьсагчийн тоо өсөхөд шаардагдах хэрэгжүүлэлтийн ажил хэт ачаалалтай болж болох явдал юм. Нэмж хэлбэл, энэ нь үндсэн функцийн зан төлвийг огт тооцдоггүй тул үр ашиггүй. Энэ бүлэгт тайлбарласан бусад аргууд функцийн зан төлөв болон өмнөх туршилтуудын үр дүнг тооцож нийлэлтийн хурдыг сайжруулдаг. Иймд санамсаргүй хайлтын арга тодорхой бодлогын нөхцөлд ашигтай болох нь дамжиггүй ч дараах аргууд илүү ерөнхий хэрэглээтэй бөгөөд бараг үргэлж илүү үр ашигтай нийлэлтэд хүргэдэг.</p>
+<p>Илүү боловсронгуй хайлтын аргууд байдгийг дурдах хэрэгтэй. Эдгээр нь сонгодог оновчлол сайн шийдэж чаддаггүй, эсвэл огт шийдэж чаддаггүй шугаман бус болон/эсвэл тасралтат бодлогуудыг шийдэх зорилгоор боловсруулагдсан эвристик хандлагууд юм. Дуурайлган хөргөх арга (simulated annealing), табу хайлт (tabu search), хиймэл мэдрэлийн сүлжээ, генетик алгоритм зэрэг нь тэдний заримыг нь жагсааж болно. Хамгийн өргөн хэрэглэгддэг нь генетик алгоритм бөгөөд олон арилжааны багц байдаг. Холланд (1975) генетик алгоритмын хандлагыг анх санаачилсан бөгөөд Дэвис (1991), Голдберг (1989) нар аргын онол ба хэрэглээний сайн тоймыг өгдөг.</p>
+</section>
+<section id="sec-14-1-2" class="level3" data-number="14.1.2">
+<h3 data-number="14.1.2" class="anchored" data-anchor-id="sec-14-1-2"><span class="header-section-number">14.1.2</span> Нэг хувьсагчтай ба хэв маягийн хайлт</h3>
+<p>Уламжлал тооцоолохыг шаарддаггүй үр ашигтай оновчлолын арга байх нь маш сонирхол татна. Дээр тайлбарласан санамсаргүй хайлтын арга уламжлал тооцоолохыг шаарддаггүй ч тийм ч үр ашигтай биш. Энэ хэсэгт уламжлал тооцоолохыг шаарддаггүй хэвээр байгаа, илүү үр ашигтай арга болох <em>нэг хувьсагчтай хайлтын аргыг</em> (univariate search method) тайлбарлана.</p>
+<p>Нэг хувьсагчтай хайлтын аргын үндсэн стратеги нь бусад хувьсагчдыг тогтмол байлгаж, нэг удаад нэг хувьсагчийг өөрчилж ойролцооллыг сайжруулах явдал юм. Зөвхөн нэг хувьсагч өөрчлөгдөж байгаа тул бодлого нь 13-р бүлэгт тайлбарласан аргууд зэрэг олон аргаар бодож болох нэг хэмжээст хайлтуудын дараалал болж хувирна.</p>
+<p>Нэг хувьсагчтай хайлтыг <a href="#fig-14-3" class="quarto-xref">Зураг&nbsp;<span>14.3</span></a> дээр үзүүлсэнчлэн график аргаар гүйцэтгэе. 1-р цэгээс эхэлж, <span class="math inline">\(y\)</span>-ийг тогтмол байлган <span class="math inline">\(x\)</span> тэнхлэгийн дагуу 2-р цэг дэх максимум хүртэл хөдөл. <span class="math inline">\(x\)</span> тэнхлэгийн дагуух траектор нэг цэгт зөвхөн нэг тэгш өндрийн шугамыг шүргэж байгаагаас 2-р цэг максимум болохыг харж болно. Дараа нь <span class="math inline">\(x\)</span>-ийг тогтмол байлган <span class="math inline">\(y\)</span> тэнхлэгийн дагуу 3-р цэг рүү хөдөл. Энэ процессыг үргэлжлүүлж 4, 5, 6 гэх мэт цэгүүдийг үүсгэ.</p>
+<div id="fig-14-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.3: Нэг хувьсагчтай хайлтыг хэрхэн гүйцэтгэхийг харуулсан график дүрслэл. 1–6 цэгүүд.
+</figcaption>
+</figure>
+</div>
+<p>Максимум руу аажмаар ойртож байгаа ч нарийн нуруугаар максимум руу хөдлөх тусам хайлт улам үр ашиггүй болдог. Гэхдээ 1–3, 3–5 эсвэл 2–4, 4–6 зэрэг ээлжилсэн цэгүүдийг холбосон шугамууд максимумын ерөнхий чиглэлийг заадгийг мөн анхаараарай. Эдгээр траектор нь нуруугаар максимум руу шууд “харвах” боломж олгодог. Ийм траекторуудыг <em>хэв маягийн чиглэл</em> (pattern direction) гэнэ.</p>
+<p>Үр ашигтай оновчтой утгуудыг олохын тулд хэв маягийн чиглэлийн санааг ашигладаг албан ёсны алгоритмууд бий. Эдгээр алгоритмуудаас хамгийн алдартай нь <em>Пауэллын арга</em> юм. Энэ нь (<a href="#fig-14-4" class="quarto-xref">Зураг&nbsp;<span>14.4</span></a><span></span>-ийг үз) 1 ба 2-р цэгүүдийг өөр өөр эхлэх цэгээс ижил чиглэлд нэг хэмжээст хайлтаар олсон бол 1 ба 2-оор үүссэн шулуун максимум руу чиглэнэ гэсэн ажиглалтад суурилдаг. Ийм шулуунуудыг <em>хоршоо чиглэл</em> (conjugate direction) гэнэ.</p>
+<div id="fig-14-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-4.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.4: Хоршоо чиглэлүүд. 1 ба 2 цэгүүд.
+</figcaption>
+</figure>
+</div>
+<p>Үнэндээ <span class="math inline">\(f(x, y)\)</span> нь квадрат функц бол хоршоо чиглэлүүдийн дагуух дараалсан хайлтууд эхлэх цэгээс үл хамааран төгсгөлөг тооны алхамд яв цав нийлнэ гэдгийг батлаж болно. Ерөнхий шугаман бус функцийг квадрат функцээр ихэвчлэн зохистой ойролцоолж болдог тул хоршоо чиглэлд суурилсан аргууд ихэвчлэн нэлээд үр ашигтай бөгөөд оновчтой цэгт ойртох үедээ үнэндээ квадрат нийлэлттэй байдаг.</p>
+<p>Пауэллын аргын хялбаршуулсан хувилбарыг</p>
+<p><span class="math display">\[
+f(x, y) = c - (x - a)^2 - (y - b)^2
+\]</span></p>
+<p>функцийн максимумыг олоход графикаар хэрэгжүүлье. Энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, <span class="math inline">\(c\)</span> нь эерэг тогтмолууд. Энэ тэгшитгэл нь <span class="math inline">\(xy\)</span> хавтгайд <a href="#fig-14-5" class="quarto-xref">Зураг&nbsp;<span>14.5</span></a> дээр үзүүлсэн тойрог хэлбэрийн тэгш өндрийн шугамуудыг өгнө.</p>
+<p>0 цэгээс <span class="math inline">\(h_1\)</span> ба <span class="math inline">\(h_2\)</span> эхний чиглэлүүдтэйгээр хайлтыг эхлүүл. <span class="math inline">\(h_1\)</span> ба <span class="math inline">\(h_2\)</span> нь заавал хоршоо чиглэл биш гэдгийг анхаараарай. 0-ээс <span class="math inline">\(h_1\)</span>-ийн дагуу 1-р цэг дэх максимумыг олох хүртэл хөдөл. Дараа нь 1-р цэгээс <span class="math inline">\(h_2\)</span> чиглэлээр 2-р цэгийг ол. Дараа нь 0 ба 2 цэгүүдээр дайрсан шинэ хайлтын чиглэл <span class="math inline">\(h_3\)</span>-ийг үүсгэ. Энэ чиглэлийн дагуу 3-р цэг дэх максимумыг олох хүртэл хайна. Дараа нь 3-р цэгээс <span class="math inline">\(h_2\)</span> чиглэлээр 4-р цэг дэх максимумыг олох хүртэл хайна. 4-р цэгээс дахин <span class="math inline">\(h_3\)</span>-ийн дагуу хайж 5-р цэгт хүрнэ. Одоо 5 ба 3 цэгүүд хоёулаа <span class="math inline">\(h_3\)</span> чиглэлд хоёр өөр цэгээс хайж олдсонг ажигла. Пауэлл 3 ба 5 цэгүүдээр үүссэн <span class="math inline">\(h_4\)</span> ба <span class="math inline">\(h_3\)</span> нь хоршоо чиглэлүүд гэдгийг баталсан. Иймд 5-р цэгээс <span class="math inline">\(h_4\)</span>-ийн дагуу хайвал биднийг максимумд шууд хүргэнэ.</p>
+<div id="fig-14-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-5.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.5: Пауэллын арга. 0–5 цэгүүд, <span class="math inline">\(h_1\)</span>, <span class="math inline">\(h_2\)</span>, <span class="math inline">\(h_3\)</span>, <span class="math inline">\(h_4\)</span> чиглэлүүд.
+</figcaption>
+</figure>
+</div>
+<p>Пауэллын аргыг илүү үр ашигтай болгохоор сайжруулж болох боловч албан ёсны алгоритмууд энэ номын хүрээнээс гадуур. Гэсэн хэдий ч энэ нь уламжлал тооцоолохыг шаарддаггүй, квадрат нийлэлттэй үр ашигтай арга юм.</p>
+</section>
+</section>
+<section id="sec-14-2" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="sec-14-2"><span class="header-section-number">14.2</span> Градиентийн аргууд</h2>
+<p>Нэрнээс нь харахад градиентийн аргууд оновчтой цэгүүдийг олох үр ашигтай алгоритм бүтээхдээ уламжлалын мэдээллийг тодорхой ашигладаг. Тодорхой аргуудыг тайлбарлахын өмнө эхлээд зарим гол математик ойлголт, үйлдлүүдийг эргэн харах ёстой.</p>
+<section id="sec-14-2-1" class="level3" data-number="14.2.1">
+<h3 data-number="14.2.1" class="anchored" data-anchor-id="sec-14-2-1"><span class="header-section-number">14.2.1</span> Градиент ба Гессийн матриц</h3>
+<p>Математик анализаас нэг хэмжээст функцийн эхний уламжлал нь дифференциалчилж буй функцийн налуу буюу шүргэгчийг өгдөг гэдгийг санаарай. Оновчлолын үүднээс энэ нь ашигтай мэдээлэл юм. Жишээлбэл, налуу эерэг бол үл хамаарах хувьсагчийг нэмэгдүүлэх нь бидний судалж буй функцийн илүү их утгад хүргэнэ гэдгийг хэлж өгнө.</p>
+<p>Математик анализаас мөн эхний уламжлал тэг болох цэг нь оновчтой утга байдаг тул бид оновчтой утгад хүрсэн эсэхийг эхний уламжлал хэлж өгч болохыг санаарай. Цаашлаад хоёр дахь уламжлалын тэмдэг нь бид минимум (хоёр дахь уламжлал эерэг) эсвэл максимум (хоёр дахь уламжлал сөрөг)-д хүрсэн эсэхийг хэлж өгч болно.</p>
+<p>Эдгээр санаа 13-р бүлэгт судалсан нэг хэмжээст хайлтын алгоритмуудад бидэнд ашигтай байсан. Гэвч олон хэмжээст хайлтыг бүрэн ойлгохын тулд эхлээд эхний ба хоёр дахь уламжлалыг олон хэмжээст нөхцөлд хэрхэн илэрхийлдгийг ойлгох ёстой.</p>
+<p><strong>Градиент.</strong> Бидэнд <span class="math inline">\(f(x, y)\)</span> хоёр хэмжээст функц байна гэж бодъё. Жишээ нь таны уул дээрх өндөр таны байрлалын функц байж болно. Та уул дээр тодорхой <span class="math inline">\((a, b)\)</span> байрлалд байгаа бөгөөд дурын чиглэлд налууг мэдэхийг хүсэж байна гэе. Чиглэлийг тодорхойлох нэг арга бол <span class="math inline">\(x\)</span> тэнхлэгтэй <span class="math inline">\(\theta\)</span> өнцөг үүсгэсэн шинэ <span class="math inline">\(h\)</span> тэнхлэгийн дагуу авах явдал юм (<a href="#fig-14-6" class="quarto-xref">Зураг&nbsp;<span>14.6</span></a>). Энэ шинэ тэнхлэгийн дагуух өндрийг шинэ <span class="math inline">\(g(h)\)</span> функц гэж үзэж болно. Хэрэв та өөрийн байрлалыг энэ тэнхлэгийн эх (өөрөөр хэлбэл <span class="math inline">\(h = 0\)</span>) гэж тодорхойлбол энэ чиглэлийн налууг <span class="math inline">\(g'(0)\)</span> гэж тэмдэглэнэ. <em>Чиглэлийн уламжлал</em> (directional derivative) гэж нэрлэгдэх энэ налууг <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> тэнхлэгийн дагуух хувийн уламжлалуудаас дараах байдлаар тооцоолж болно:</p>
+<p><span id="eq-14-1"><span class="math display">\[
+g'(0) = \frac{\partial f}{\partial x}\cos\theta + \frac{\partial f}{\partial y}\sin\theta
+\tag{14.1}\]</span></span></p>
+<p>Энд хувийн уламжлалуудыг <span class="math inline">\(x = a\)</span> ба <span class="math inline">\(y = b\)</span> цэгт үнэлнэ.</p>
+<div id="fig-14-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-6.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.6: Чиглэлийн градиентийг <span class="math inline">\(x\)</span> тэнхлэгтэй <span class="math inline">\(\theta\)</span> өнцөг үүсгэсэн <span class="math inline">\(h\)</span> тэнхлэгийн дагуу тодорхойлно. <span class="math inline">\(x = a\)</span>, <span class="math inline">\(y = b\)</span>, <span class="math inline">\(h = 0\)</span>.
+</figcaption>
+</figure>
+</div>
+<p>Таны зорилго дараагийн алхмаар хамгийн их өндөр авах явдал гэж үзвэл дараагийн логик асуулт нь: Хамгийн огцом өгсөх чиглэл аль нь вэ? Энэ асуултын хариуг математикт <em>градиент</em> гэж нэрлэгдэх зүйл маш цэвэрхэн өгдөг бөгөөд дараах байдлаар тодорхойлогдоно:</p>
+<p><span id="eq-14-2"><span class="math display">\[
+\nabla f = \frac{\partial f}{\partial x}\mathbf{i} + \frac{\partial f}{\partial y}\mathbf{j}
+\tag{14.2}\]</span></span></p>
+<p>Энэ векторыг мөн “дель <span class="math inline">\(f\)</span>” гэж нэрлэдэг. Энэ нь <span class="math inline">\(x = a\)</span> ба <span class="math inline">\(y = b\)</span> цэг дэх <span class="math inline">\(f(x, y)\)</span>-ийн чиглэлийн уламжлалыг илэрхийлнэ.</p>
+<p>Вектор тэмдэглэгээ нь градиентийг <span class="math inline">\(n\)</span> хэмжээст болгон ерөнхийлөх товч арга өгнө:</p>
+<p><span class="math display">\[
+\nabla f(\mathbf{x}) =
+\begin{Bmatrix}
+\dfrac{\partial f}{\partial x_1}(\mathbf{x}) \\[1.5ex]
+\dfrac{\partial f}{\partial x_2}(\mathbf{x}) \\
+\vdots \\
+\dfrac{\partial f}{\partial x_n}(\mathbf{x})
+\end{Bmatrix}
+\]</span></p>
+<p>Градиентийг бид хэрхэн ашиглах вэ? Уул авирах бодлогод хэрэв бид аль болох хурдан өндөрлөг олж авахыг сонирхож байвал градиент нь бидэнд локал хэмжээнд аль чиглэлд хөдлөх, түүгээр хөдлөхөд бид хэр их өндөр авахыг хэлж өгнө. Гэхдээ энэ стратеги биднийг оргил руу шууд замаар хүргэх албагүйг анхаараарай! Бид эдгээр санааг энэ бүлгийн хожим илүү гүнзгий хэлэлцэнэ.</p>
+<div id="exm-14-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 14.2 (Хамгийн огцом өгсөх замыг үнэлэхэд градиент хэрэглэх нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\((2, 2)\)</span> цэг дэх</p>
+<p><span class="math display">\[
+f(x, y) = xy^2
+\]</span></p>
+<p>функцийн хамгийн огцом өгсөх чиглэлийг үнэлэхэд градиентийг ашигла. Эерэг <span class="math inline">\(x\)</span> дорно зүгийг, эерэг <span class="math inline">\(y\)</span> хойд зүгийг заана гэж үз.</p>
+<p><strong>Бодолт.</strong> Эхлээд бидний өндрийг тодорхойлж болно:</p>
+<p><span class="math display">\[
+f(2, 2) = 2(2)^2 = 8
+\]</span></p>
+<p>Дараа нь хувийн уламжлалуудыг үнэлж болно:</p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial x} = y^2 = 2^2 = 4
+\]</span></p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial y} = 2xy = 2(2)(2) = 8
+\]</span></p>
+<p>Эдгээр утгыг ашиглан градиентийг дараах байдлаар тодорхойлж болно:</p>
+<p><span class="math display">\[
+\nabla f = 4\mathbf{i} + 8\mathbf{j}
+\]</span></p>
+<p>Энэ векторыг функцийн топографик газрын зураг дээр <a href="#fig-14-7" class="quarto-xref">Зураг&nbsp;<span>14.7</span></a><span></span>-д үзүүлснээр зурж болно. Энэ нь бидний явах ёстой чиглэлийг шууд хэлж өгнө:</p>
+<p><span class="math display">\[
+\theta = \tan^{-1}\left(\frac{8}{4}\right) = 1.107\ \text{радиан}\ (= 63.4^\circ)
+\]</span></p>
+<p><span class="math inline">\(x\)</span> тэнхлэгтэй харьцангуй. Энэ чиглэлийн налуу, өөрөөр хэлбэл <span class="math inline">\(\nabla f\)</span>-ийн модуль нь:</p>
+<p><span class="math display">\[
+\sqrt{4^2 + 8^2} = 8.944
+\]</span></p>
+<div id="fig-14-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-7.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.7: Сум нь градиентаар тооцоолсон хамгийн огцом өгсөх чиглэлийг заана. Тэгш өндрийн шугамууд: 8, 24, 40.
+</figcaption>
+</figure>
+</div>
+<p>Иймд эхний алхамдаа бид энэ хамгийн огцом зам дагуу нэгж зайд урагшлахад 8.944 нэгж өндөр авна. (<a href="#eq-14-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.1</span></a>) мөн ижил үр дүн өгдгийг ажигла:</p>
+<p><span class="math display">\[
+g'(0) = 4\cos(1.107) + 8\sin(1.107) = 8.944
+\]</span></p>
+<p>Дурын бусад чиглэлийн хувьд, жишээлбэл <span class="math inline">\(\theta = 1.107/2 = 0.5535\)</span> үед <span class="math inline">\(g'(0) = 4\cos(0.5535) + 8\sin(0.5535) = 7.608\)</span> бөгөөд энэ нь илүү бага байна.</p>
+<p>Бид урагшлах тусам хамгийн огцом замын чиглэл ба хэмжээ хоёулаа өөрчлөгдөнө. Эдгээр өөрчлөлтийг алхам бүрт градиент ашиглан тоон хэлбэрээр илэрхийлж, авирах чиглэлээ тохируулан өөрчилж болно.</p>
+<p>Эцсийн ойлголтыг <a href="#fig-14-7" class="quarto-xref">Зураг&nbsp;<span>14.7</span></a><span></span>-г шалгаснаар олж болно. Заасны дагуу хамгийн огцом өгсөх чиглэл нь <span class="math inline">\((2, 2)\)</span> координат дахь өндрийн тэгш шугамд перпендикуляр буюу ортогональ байна. Энэ нь градиентийн ерөнхий шинж чанар юм.</p>
+</div>
+<p>Хамгийн огцом замыг тодорхойлохоос гадна эхний уламжлалыг оновчтой цэгт хүрсэн эсэхийг ялгахад ашиглаж болно. Нэг хэмжээст функцийн нэгэн адил <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хувьд хувийн уламжлалууд хоёулаа тэг бол хоёр хэмжээст оновчтой цэгт хүрсэн байна.</p>
+<p><strong>Гессийн матриц.</strong> Нэг хэмжээст бодлогод эхний ба хоёр дахь уламжлал хоёулаа оновчтой цэгийг хайхад үнэт мэдээлэл өгдөг. Эхний уламжлал (1) функцийн хамгийн огцом траекторийг өгч, (2) оновчтой цэгт хүрснийг бидэнд хэлж өгдөг. Оновчтой цэгт хүрсний дараа хоёр дахь уламжлал бидний максимум [сөрөг <span class="math inline">\(f''(x)\)</span>] уу, минимум [эерэг <span class="math inline">\(f''(x)\)</span>] уу гэдгийг хэлж өгдөг. Өмнөх догол мөрүүдэд бид градиент олон хэмжээст бодлогод хамгийн сайн локал траекторуудыг хэрхэн өгдгийг харуулсан. Одоо хоёр дахь уламжлалыг ийм нөхцөлд хэрхэн ашигладгийг авч үзье.</p>
+<div id="fig-14-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-8.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.8: Эмээл цэг (<span class="math inline">\(x = a\)</span> ба <span class="math inline">\(y = b\)</span>). Муруйг <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> чиглэлийн дагуу харахад функц минимумаар дамжиж байгаа мэт (эерэг хоёр дахь уламжлал) харагддаг бол <span class="math inline">\(x = y\)</span> тэнхлэгийн дагуу харахад доош хотгор (сөрөг хоёр дахь уламжлал) байгааг анхаараарай.
+</figcaption>
+</figure>
+</div>
+<p><span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хувьд хоёр дахь хувийн уламжлалууд хоёулаа сөрөг бол та максимумд хүрсэн гэж найдаж болох юм. <a href="#fig-14-8" class="quarto-xref">Зураг&nbsp;<span>14.8</span></a> дээр энэ нь үнэн биш функцийг үзүүлэв. Энэ графикийн <span class="math inline">\((a, b)\)</span> цэг нь <span class="math inline">\(x\)</span> хэмжээс эсвэл <span class="math inline">\(y\)</span> хэмжээсийн дагуу ажиглахад минимум мэт харагдана. Хоёр тохиолдолд хоёр дахь хувийн уламжлалууд эерэг. Гэвч функцийг <span class="math inline">\(y = x\)</span> шулууны дагуу ажиглавал яг тэр цэгт максимум оршиж байгааг харж болно. Ийм хэлбэрийг <em>эмээл</em> (saddle) гэх бөгөөд энэ цэгт максимум ч, минимум ч оршдоггүй нь тодорхой.</p>
+<p>Максимум эсвэл минимум оршиж байгаа эсэх нь зөвхөн <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хувьд хувийн уламжлалуудаас гадна <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хувьд хоёр дахь хувийн уламжлалуудаас хамаарна. Хувийн уламжлалууд үнэлж буй цэг ба түүний орчимд тасралтгүй гэж үзвэл дараах хэмжигдэхүүнийг тооцоолж болно:</p>
+<p><span id="eq-14-3"><span class="math display">\[
+H = \frac{\partial^2 f}{\partial x^2}\frac{\partial^2 f}{\partial y^2} - \left(\frac{\partial^2 f}{\partial x\,\partial y}\right)^2
+\tag{14.3}\]</span></span></p>
+<p>Гурван тохиолдол гарч болно:</p>
+<ul>
+<li>Хэрэв <span class="math inline">\(H &gt; 0\)</span> ба <span class="math inline">\(\dfrac{\partial^2 f}{\partial x^2} &gt; 0\)</span> бол <span class="math inline">\(f(x, y)\)</span> локал минимумтай.</li>
+<li>Хэрэв <span class="math inline">\(H &gt; 0\)</span> ба <span class="math inline">\(\dfrac{\partial^2 f}{\partial x^2} &lt; 0\)</span> бол <span class="math inline">\(f(x, y)\)</span> локал максимумтай.</li>
+<li>Хэрэв <span class="math inline">\(H &lt; 0\)</span> бол <span class="math inline">\(f(x, y)\)</span> эмээл цэгтэй.</li>
+</ul>
+<p><span class="math inline">\(H\)</span> хэмжигдэхүүн нь хоёр дахь уламжлалуудаас бүрдсэн матрицын тодорхойлогчтой тэнцүү<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>:</p>
+<p><span id="eq-14-4"><span class="math display">\[
+[H] =
+\begin{bmatrix}
+\dfrac{\partial^2 f}{\partial x^2} &amp; \dfrac{\partial^2 f}{\partial x\,\partial y} \\[1.5ex]
+\dfrac{\partial^2 f}{\partial y\,\partial x} &amp; \dfrac{\partial^2 f}{\partial y^2}
+\end{bmatrix}
+\tag{14.4}\]</span></span></p>
+<p>Энэ матрицыг албан ёсоор <span class="math inline">\(f\)</span>-ийн <em>Гессийн матриц</em> (Hessian) гэнэ.</p>
+<p>Олон хэмжээст функц оновчтой цэгт хүрсэн эсэхийг ялгах арга замаас гадна Гессийн матриц оновчлолд бусад хэрэглээтэй (жишээлбэл, Ньютоны аргын олон хэмжээст хэлбэрт). Тухайлбал, энэ нь хайлтад хоёрдугаар эрэмбийн муруйлтыг оруулж илүү сайн үр дүн авах боломж олгодог.</p>
+<p><strong>Төгсгөлөг ялгаврын ойролцоолол.</strong> Аналитик аргаар тооцоолоход хэцүү эсвэл тохиромжгүй тохиолдолд градиент ба Гессийн тодорхойлогч хоёуланг тоон аргаар үнэлж болохыг дурдах хэрэгтэй. Ихэнх тохиолдолд 6.3.3 хэсэгт өөрчилсөн хөндлөнгийн аргад танилцуулсан хандлагыг хэрэглэдэг. Өөрөөр хэлбэл, үл хамаарах хувьсагчдыг бага зэрэг хөдөлгөж шаардлагатай хувийн уламжлалуудыг үүсгэж болно. Жишээлбэл, төвлөрсөн ялгаврын хандлагыг хэрэглэвэл тэдгээрийг дараах байдлаар тооцоолж болно:</p>
+<p><span id="eq-14-5"><span class="math display">\[
+\frac{\partial f}{\partial x} = \frac{f(x + \delta x, y) - f(x - \delta x, y)}{2\delta x}
+\tag{14.5}\]</span></span></p>
+<p><span id="eq-14-6"><span class="math display">\[
+\frac{\partial f}{\partial y} = \frac{f(x, y + \delta y) - f(x, y - \delta y)}{2\delta y}
+\tag{14.6}\]</span></span></p>
+<p><span id="eq-14-7"><span class="math display">\[
+\frac{\partial^2 f}{\partial x^2} = \frac{f(x + \delta x, y) - 2f(x, y) + f(x - \delta x, y)}{(\delta x)^2}
+\tag{14.7}\]</span></span></p>
+<p><span id="eq-14-8"><span class="math display">\[
+\frac{\partial^2 f}{\partial y^2} = \frac{f(x, y + \delta y) - 2f(x, y) + f(x, y - \delta y)}{(\delta y)^2}
+\tag{14.8}\]</span></span></p>
+<p><span id="eq-14-9"><span class="math display">\[
+\frac{\partial^2 f}{\partial x\,\partial y} = \frac{f(x + \delta x, y + \delta y) - f(x + \delta x, y - \delta y) - f(x - \delta x, y + \delta y) + f(x - \delta x, y - \delta y)}{4\delta x\,\delta y}
+\tag{14.9}\]</span></span></p>
+<p>Энд <span class="math inline">\(\delta\)</span> нь бага хэмжээтэй бутархай утга юм.</p>
+<p>Арилжааны программ хангамжийн багцад хэрэглэгддэг аргууд мөн урагш ялгавар ашигладгийг анхаараарай. Нэмж хэлбэл, тэдгээр нь ихэвчлэн (<a href="#eq-14-5" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.5</span></a>)-аас (<a href="#eq-14-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.9</span></a>) хүртэл жагсаасан ойролцооллуудаас илүү төвөгтэй байдаг. Деннис ба Шнабел (1996) ийм хандлагын талаар илүү дэлгэрэнгүй өгдөг.</p>
+<p>Ойролцоолол хэрхэн хэрэгжүүлэгдэхээс үл хамааран чухал зүйл нь градиент ба/эсвэл Гессийг аналитик аргаар үнэлэх сонголттой байж болох явдал юм. Энэ нь заримдаа төвөгтэй ажил байж болох ч алгоритмын гүйцэтгэл таны хүчин чармайлтыг зөвтгөхүйц хэмжээгээр сайжирч болно. Хаалттай хэлбэрийн уламжлалууд нь яв цав байх бөгөөд хамгийн чухал нь функцийн үнэлгээний тоог багасгана. Сүүлчийн санаа нь гүйцэтгэх хугацаанд чухал нөлөөтэй байж болно.</p>
+<p>Нөгөө талаас, хэмжигдэхүүнүүдийг тоон аргаар дотооддоо тооцоолуулах сонголтыг та ихэвчлэн хэрэглэнэ. Олон тохиолдолд гүйцэтгэл нь хангалттай сайн байх бөгөөд олон тооны хувийн дифференциалчлалын бэрхшээлээс чөлөөлөгдөнө. Зарим электрон хүснэгт болон математикийн программ хангамжийн багцад (жишээлбэл, Excel) хэрэглэгддэг оновчлогчдын хувьд ийм байна. Ийм тохиолдолд аналитик аргаар гаргасан градиент ба Гессийг оруулах сонголт огт өгөгдөхгүй байж ч болно. Гэхдээ жижиг болон дунд хэмжээний бодлогод энэ нь ихэвчлэн гол дутагдал биш.</p>
+</section>
+<section id="sec-14-2-2" class="level3" data-number="14.2.2">
+<h3 data-number="14.2.2" class="anchored" data-anchor-id="sec-14-2-2"><span class="header-section-number">14.2.2</span> Хамгийн огцом өгсөх арга</h3>
+<p>Толгод авирах тодорхой стратеги нь эхлэх байрлал дахь хамгийн их налууг тодорхойлж, дараа нь тэр чиглэлд алхаж эхлэх явдал юм. Гэвч бараг тэр дороо өөр асуудал үүсэх нь ойлгомжтой. Та үнэхээр азтай байж оргил руу шууд чиглэсэн нуруун дээр эхлээгүй л бол та хөдөлмөгц таны зам хамгийн огцом өгсөх чиглэлээс салж эхэлнэ.</p>
+<p>Энэ баримтыг ухаарч та дараах стратегийг баримтлаж болно. Градиентийн чиглэлд богино зайд алхаж болно. Дараа нь зогсож, градиентийг дахин үнэлж, өөр богино зайд алхана. Процессыг давтсаар та эцэстээ толгодын оройд хүрнэ.</p>
+<p>Энэ стратеги гадаад харцаар зөв сонсогдох ч бодитоор тийм ч практик биш. Тухайлбал, градиентийг тасралтгүй дахин үнэлэх нь тооцооллын хувьд ачаалалтай байж болно. Илүүд үздэг хандлага нь <span class="math inline">\(f(x, y)\)</span> өсөхөө больтол, өөрөөр хэлбэл таны хөдөлж буй чиглэлд тэгшрэх хүртэл эхний градиентийн дагуу тогтмол замаар хөдлөх явдал юм. Энэ зогсолтын цэг нь <span class="math inline">\(f\)</span>-ийг дахин үнэлж шинэ чиглэлийг дагах эхлэх цэг болно. Процессыг оройд хүртэл давтана. Энэ хандлагыг <em>хамгийн огцом өгсөх арга</em> (steepest ascent method)<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> гэнэ. Энэ нь градиентийн хайлтын аргуудаас хамгийн энгийн нь юм. Хандлагын цаадах үндсэн санааг <a href="#fig-14-9" class="quarto-xref">Зураг&nbsp;<span>14.9</span></a> дээр дүрсэлсэн.</p>
+<p>Бид зураг дээр “0” гэж тэмдэглэсэн эхний <span class="math inline">\((x_0, y_0)\)</span> цэгээс эхэлнэ. Энэ цэгт хамгийн огцом өгсөх чиглэл, өөрөөр хэлбэл градиентийг тодорхойлно. Дараа нь градиентийн чиглэл <span class="math inline">\(h_0\)</span>-ийн дагуу зураг дээр “1” гэж тэмдэглэсэн максимумыг олох хүртэл хайна. Дараа нь процессыг давтана.</p>
+<div id="fig-14-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-9.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.9: Хамгийн огцом өгсөх аргын график дүрслэл. <span class="math inline">\(h_0\)</span>, <span class="math inline">\(h_1\)</span>, <span class="math inline">\(h_2\)</span> чиглэлүүд; 0, 1, 2 цэгүүд.
+</figcaption>
+</figure>
+</div>
+<p>Иймд бодлого хоёр хэсэгт хуваагдана: (1) хайх “хамгийн сайн” чиглэлийг тодорхойлох, (2) тэр хайлтын чиглэлийн дагуух “хамгийн сайн утга”-ыг тодорхойлох. Бидний харах гэж буй дараагийн хуудсуудад тайлбарлагдах янз бүрийн алгоритмуудын үр дүнтэй байдал нь энэ хоёр хэсэгт бид хэр ухаалаг байхаас шалтгаална.</p>
+<p>Одоогоор хамгийн огцом өгсөх арга нь “хамгийн сайн” чиглэл болгон градиентийн хандлагыг ашигладаг. Градиентийг хэрхэн үнэлэхийг бид 14.2 жишээнд аль хэдийн үзүүлсэн. Одоо алгоритм хамгийн огцом чиглэлийн дагуу максимумыг хэрхэн олдгийг шалгахын өмнө <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн функцийг градиентийн чиглэлийн дагуух <span class="math inline">\(h\)</span>-ийн функц болгон хэрхэн хувиргахыг судлахаар түр зогсох хэрэгтэй.</p>
+<div id="fig-14-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-10.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.10: Дурын <span class="math inline">\(h\)</span> чиглэл болон <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> координатуудын хоорондын хамаарал. <span class="math inline">\(\nabla f = 3\mathbf{i} + 4\mathbf{j}\)</span>; <span class="math inline">\(h = 0\)</span>, <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span>.
+</figcaption>
+</figure>
+</div>
+<p><span class="math inline">\(x_0\)</span>, <span class="math inline">\(y_0\)</span> цэгээс эхлэн градиентийн чиглэл дэх аливаа цэгийн координатыг дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-14-10"><span class="math display">\[
+x = x_0 + \frac{\partial f}{\partial x}h
+\tag{14.10}\]</span></span></p>
+<p><span id="eq-14-11"><span class="math display">\[
+y = y_0 + \frac{\partial f}{\partial y}h
+\tag{14.11}\]</span></span></p>
+<p>Энд <span class="math inline">\(h\)</span> нь <span class="math inline">\(h\)</span> тэнхлэгийн дагуух зай. Жишээлбэл, <span class="math inline">\(x_0 = 1\)</span>, <span class="math inline">\(y_0 = 2\)</span> ба <a href="#fig-14-10" class="quarto-xref">Зураг&nbsp;<span>14.10</span></a> дээр үзүүлснээр <span class="math inline">\(\nabla f = 3\mathbf{i} + 4\mathbf{j}\)</span> гэж үзье. <span class="math inline">\(h\)</span> тэнхлэгийн дагуух аливаа цэгийн координат нь дараах байдлаар өгөгдөнө:</p>
+<p><span id="eq-14-12"><span class="math display">\[
+x = 1 + 3h
+\tag{14.12}\]</span></span></p>
+<p><span id="eq-14-13"><span class="math display">\[
+y = 2 + 4h
+\tag{14.13}\]</span></span></p>
+<p>Дараах жишээ нь <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хоёр хэмжээст функцийг <span class="math inline">\(h\)</span>-ийн нэг хэмжээст функц болгон хувиргахад эдгээр хувиргалтыг хэрхэн ашиглаж болохыг харуулна.</p>
+<div id="exm-14-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 14.3 (Градиентийн чиглэлийн дагуу нэг хэмжээст функц гаргах нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Бидэнд дараах хоёр хэмжээст функц байна гэж бодъё:</p>
+<p><span class="math display">\[
+f(x, y) = 2xy + 2x - x^2 - 2y^2
+\]</span></p>
+<p><span class="math inline">\(x = -1\)</span> ба <span class="math inline">\(y = 1\)</span> цэг дэх градиентийн чиглэлийн дагуу энэ тэгшитгэлийн нэг хэмжээст хувилбарыг гарга.</p>
+<p><strong>Бодолт.</strong> Хувийн уламжлалуудыг <span class="math inline">\((-1, 1)\)</span> цэгт үнэлж болно:</p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial x} = 2y + 2 - 2x = 2(1) + 2 - 2(-1) = 6
+\]</span></p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial y} = 2x - 4y = 2(-1) - 4(1) = -6
+\]</span></p>
+<p>Иймд градиент вектор нь:</p>
+<p><span class="math display">\[
+\nabla f = 6\mathbf{i} - 6\mathbf{j}
+\]</span></p>
+<p>Максимумыг олохын тулд бид градиентийн чиглэлийн дагуу, өөрөөр хэлбэл энэ векторын чиглэлээр өнгөрөх <span class="math inline">\(h\)</span> тэнхлэгийн дагуу хайж болно. Функцийг энэ тэнхлэгийн дагуу дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+f\left(x_0 + \frac{\partial f}{\partial x}h,\ y_0 + \frac{\partial f}{\partial y}h\right) = f(-1 + 6h,\ 1 - 6h)
+\]</span></p>
+<p><span class="math display">\[
+= 2(-1 + 6h)(1 - 6h) + 2(-1 + 6h) - (-1 + 6h)^2 - 2(1 - 6h)^2
+\]</span></p>
+<p>Энд хувийн уламжлалуудыг <span class="math inline">\(x = -1\)</span> ба <span class="math inline">\(y = 1\)</span> цэгт үнэлсэн.</p>
+<p>Гишүүдийг нэгтгэснээр <span class="math inline">\(f(x, y)\)</span>-ийг <span class="math inline">\(h\)</span> тэнхлэгийн дагуу дүрсэлсэн нэг хэмжээст <span class="math inline">\(g(h)\)</span> функцийг гаргана:</p>
+<p><span class="math display">\[
+g(h) = -180h^2 + 72h - 7
+\]</span></p>
+<p>Одоо хамгийн огцом өгсөх замын дагуух функцийг гаргасан тул хоёр дахь асуултад хэрхэн хариулахыг судалж болно. Өөрөөр хэлбэл, бид энэ зам дагуу хэр хол явах вэ? Нэг арга нь энэ функцийн максимумыг олох хүртэл энэ зам дагуу хөдлөх явдал байж болно. Энэ максимумын байрлалыг <span class="math inline">\(h^*\)</span> гэж нэрлэе. Энэ нь градиентийн чиглэлд <span class="math inline">\(g\)</span> (улмаар <span class="math inline">\(f\)</span>)-ийг максимум болгох алхмын утга юм. Энэ бодлого нь нэг хувьсагчтай <span class="math inline">\(h\)</span> функцийн максимумыг олохтой эквивалент. Үүнийг 13-р бүлэгт хэлэлцсэн шиг нэг хэмжээст хайлтын янз бүрийн аргаар хийж болно. Иймд бид хоёр хэмжээст функцийн оновчтой цэгийг олохоос градиентийн чиглэлийн дагуу нэг хэмжээст хайлт хийх болгон хувиргаж байна.</p>
+</div>
+<p>Дурын алхмын хэмжээ <span class="math inline">\(h\)</span>-ийг хэрэглэх үед энэ аргыг хамгийн огцом өгсөх арга гэнэ. Хэрэв градиентийн чиглэлийн дагуу биднийг максимумд шууд хүргэх ганц алхмын <span class="math inline">\(h^*\)</span> утгыг олсон бол аргыг <em>оновчтой хамгийн огцом өгсөх арга</em> (optimal steepest ascent) гэнэ.</p>
+<div id="exm-14-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 14.4 (Оновчтой хамгийн огцом өгсөх арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах функцийг максимумчил:</p>
+<p><span class="math display">\[
+f(x, y) = 2xy + 2x - x^2 - 2y^2
+\]</span></p>
+<p>Анхны таамаглал нь <span class="math inline">\(x = -1\)</span> ба <span class="math inline">\(y = 1\)</span>.</p>
+<p><strong>Бодолт.</strong> Энэ функц маш энгийн учраас эхлээд аналитик шийдийг гаргаж болно. Үүний тулд хувийн уламжлалуудыг дараах байдлаар үнэлж болно:</p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial x} = 2y + 2 - 2x = 0
+\]</span></p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial y} = 2x - 4y = 0
+\]</span></p>
+<p>Энэ хос тэгшитгэлийг оновчтой цэгийн хувьд бодвол <span class="math inline">\(x = 2\)</span> ба <span class="math inline">\(y = 1\)</span>. Хоёр дахь хувийн уламжлалуудыг мөн тодорхойлж оновчтой цэгт үнэлж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{\partial^2 f}{\partial x^2} &amp;= -2 \\
+\frac{\partial^2 f}{\partial y^2} &amp;= -4 \\
+\frac{\partial^2 f}{\partial x\,\partial y} &amp;= \frac{\partial^2 f}{\partial y\,\partial x} = 2
+\end{aligned}
+\]</span></p>
+<p>ба Гессийн тодорхойлогчийг <a href="#eq-14-3" class="quarto-xref">(&nbsp;<span>14.3</span></a> тооцоолно:</p>
+<p><span class="math display">\[
+H = -2(-4) - 2^2 = 4
+\]</span></p>
+<p>Иймд <span class="math inline">\(H &gt; 0\)</span> ба <span class="math inline">\(\dfrac{\partial^2 f}{\partial x^2} &lt; 0\)</span> тул <span class="math inline">\(f(2, 1)\)</span> функцийн утга нь максимум юм.</p>
+<p>Одоо оновчтой хамгийн огцом өгсөх аргыг хэрэгжүүлье. 14.3 жишээний төгсгөлд бид бодлогын эхний алхмуудыг</p>
+<p><span class="math display">\[
+g(h) = -180h^2 + 72h - 7
+\]</span></p>
+<p>гаргаснаар аль хэдийн хэрэгжүүлсэнийг санаарай.</p>
+<p>Одоо энэ нь энгийн парабол учраас</p>
+<p><span class="math display">\[
+\begin{aligned}
+g'(h^*) &amp;= 0 \\
+-360h^* + 72 &amp;= 0 \\
+h^* &amp;= 0.2
+\end{aligned}
+\]</span></p>
+<p>бодлогыг бодож максимумыг (өөрөөр хэлбэл <span class="math inline">\(h = h^*\)</span>) шууд олж болно.</p>
+<p>Энэ нь <span class="math inline">\(h\)</span> тэнхлэгийн дагуу явбал <span class="math inline">\(g(h)\)</span> нь <span class="math inline">\(h = h^* = 0.2\)</span> үед хамгийн их утгад хүрнэ гэсэн үг. Энэ үр дүнг (<a href="#eq-14-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.10</span></a>) ба (<a href="#eq-14-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.11</span></a>)-д буцааж орлуулж энэ цэгт харгалзах <span class="math inline">\((x, y)\)</span> координатуудыг бодож болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x &amp;= -1 + 6(0.2) = 0.2 \\
+y &amp;= 1 - 6(0.2) = -0.2
+\end{aligned}
+\]</span></p>
+<p>Энэ алхмыг <a href="#fig-14-11" class="quarto-xref">Зураг&nbsp;<span>14.11</span></a> дээр 0 цэгээс 1 цэг рүү шилжих хөдөлгөөн болгон дүрсэлсэн.</p>
+<div id="fig-14-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-11.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.11: Оновчтой хамгийн огцом өгсөх арга. 0, 1, 2 цэгүүд; максимум <span class="math inline">\((2, 1)\)</span> цэгт.
+</figcaption>
+</figure>
+</div>
+<p>Хоёр дахь алхмыг зөвхөн процедурыг давтаж хэрэгжүүлнэ. Эхлээд хувийн уламжлалуудыг шинэ эхлэх цэг <span class="math inline">\((0.2, -0.2)\)</span>-д үнэлж дараахыг гаргана:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{\partial f}{\partial x} &amp;= 2(-0.2) + 2 - 2(0.2) = 1.2 \\
+\frac{\partial f}{\partial y} &amp;= 2(0.2) - 4(-0.2) = 1.2
+\end{aligned}
+\]</span></p>
+<p>Иймд градиент вектор нь:</p>
+<p><span class="math display">\[
+\nabla f = 1.2\mathbf{i} + 1.2\mathbf{j}
+\]</span></p>
+<p>Энэ нь хамгийн огцом чиглэл одоо <span class="math inline">\(x\)</span> тэнхлэгтэй <span class="math inline">\(45^\circ\)</span> өнцөг үүсгэн дээш баруун тийш чиглэж байна гэсэн үг (<a href="#fig-14-11" class="quarto-xref">Зураг&nbsp;<span>14.11</span></a><span></span>-ийг үз). Энэ шинэ <span class="math inline">\(h\)</span> тэнхлэгийн дагуух координатуудыг одоо дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x &amp;= 0.2 + 1.2h \\
+y &amp;= -0.2 + 1.2h
+\end{aligned}
+\]</span></p>
+<p>Эдгээр утгыг функцэд орлуулбал:</p>
+<p><span class="math display">\[
+f(0.2 + 1.2h,\ -0.2 + 1.2h) = g(h) = -1.44h^2 + 2.88h + 0.2
+\]</span></p>
+<p>Хайлтын чиглэлийн дагуух максимумд хүргэх <span class="math inline">\(h^*\)</span> алхмыг дараа нь шууд тооцоолж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+g'(h^*) &amp;= -2.88h^* + 2.88 = 0 \\
+h^* &amp;= 1
+\end{aligned}
+\]</span></p>
+<p>Энэ үр дүнг (<a href="#eq-14-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.10</span></a>) ба (<a href="#eq-14-11" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.11</span></a>)-д буцааж орлуулж энэ шинэ цэгт харгалзах <span class="math inline">\((x, y)\)</span> координатуудыг бодож болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+x &amp;= 0.2 + 1.2(1) = 1.4 \\
+y &amp;= -0.2 + 1.2(1) = 1
+\end{aligned}
+\]</span></p>
+<p><a href="#fig-14-11" class="quarto-xref">Зураг&nbsp;<span>14.11</span></a> дээр дүрсэлсэнчлэн бид зураг дээр 2-р цэг гэж тэмдэглэсэн шинэ координат руу шилжиж, ингэснээр максимумд ойртоно. Хандлагыг давтаж болох бөгөөд эцсийн үр дүн аналитик шийд <span class="math inline">\(x = 2\)</span> ба <span class="math inline">\(y = 1\)</span>-д нийлнэ.</p>
+</div>
+<p>Хамгийн огцом өгсөх арга нь шугаман нийлэлттэй гэдгийг батлаж болно. Түүнээс гадна энэ нь урт, нарийн нуруугаар маш удаан хөдлөх хандлагатай. Учир нь максимум цэг бүрийн шинэ градиент нь анхны чиглэлд перпендикуляр байх болно. Иймд арга нь оргил руу шууд замыг огтлон туулсан олон жижиг алхам хийдэг. Иймд энэ нь найдвартай боловч, ялангуяа оновчтой цэгийн орчимд хамаагүй хурдан нийлдэг бусад хандлагууд бий. Энэ хэсгийн үлдсэн хэсэг нь ийм аргуудад зориулагдсан.</p>
+</section>
+<section id="sec-14-2-3" class="level3" data-number="14.2.3">
+<h3 data-number="14.2.3" class="anchored" data-anchor-id="sec-14-2-3"><span class="header-section-number">14.2.3</span> Градиентийн дэвшилтэт хандлагууд</h3>
+<p><strong>Хосмог градиентийн арга (Флетчер–Ривз).</strong> 14.1.2 хэсэгт Пауэллын аргын хоршоо чиглэлүүд нэг хувьсагчтай хайлтын үр ашгийг хэрхэн ихээхэн сайжруулсныг бид харсан. Үүнтэй адил аргаар шугаман нийлэлттэй хамгийн огцом өгсөх аргыг хосмог градиентуудыг ашиглан сайжруулж болно. Үнэндээ хайлтын чиглэлийг тодорхойлоход хосмог градиентуудыг ашигладаг оновчлолын арга нь квадрат нийлэлттэй гэдгийг батлаж болно. Хосмог градиентуудыг ашиглах нь мөн аргыг эхлэх цэгээс үл хамааран квадрат функцийг төгсгөлөг тооны алхамд яв цав оновчтой болгохыг баталгаажуулдаг. Сайн ааш араншинтай ихэнх функцийг оновчтой цэгийн орчимд квадратаар зохистой сайн ойролцоолж болох тул квадрат нийлэлттэй хандлагууд оновчтой цэгийн ойролцоо ихэвчлэн маш үр ашигтай байдаг.</p>
+<p>Хоёр дураар сонгосон хайлтын чиглэлээс эхлээд Пауэллын арга шинэ хоршоо хайлтын чиглэлүүдийг хэрхэн үүсгэдгийг бид харсан. Энэ арга нь квадрат нийлэлттэй бөгөөд градиентийн мэдээлэл шаарддаггүй. Нөгөө талаас уламжлалыг үнэлэх нь практик бол хамгийн огцом уруудах болон хоршоо чиглэлийн санааг хослуулж, эхний гүйцэтгэл бат бөх, оновчтой цэг рүү хандах үед хурдан нийлэлттэй алгоритмуудыг зохиож болно. Флетчер–Ривзийн хосмог градиентийн алгоритм нь дараалсан градиентийн хайлтын чиглэлүүд хоорондоо хоршоо байх нөхцөлийг тавьж хамгийн огцом өгсөх аргыг өөрчилдөг. Баталгаа ба алгоритм нь энэ номын хүрээнээс гадуур боловч Рао (1996) тайлбарласан.</p>
+<p><strong>Ньютоны арга.</strong> Нэг хувьсагчтай Ньютоны аргыг (13.3 хэсгийг санаарай) олон хувьсагчтай тохиолдолд өргөтгөж болно. <span class="math inline">\(x = x_i\)</span>-ийн ойролцоо <span class="math inline">\(f(\mathbf{x})\)</span>-ийн хоёрдугаар эрэмбийн Тейлорын цувааг бич:</p>
+<p><span class="math display">\[
+f(\mathbf{x}) = f(\mathbf{x}_i) + \nabla f^T(\mathbf{x}_i)(\mathbf{x} - \mathbf{x}_i) + \tfrac12(\mathbf{x} - \mathbf{x}_i)^T H_i(\mathbf{x} - \mathbf{x}_i)
+\]</span></p>
+<p>Энд <span class="math inline">\(H_i\)</span> нь Гессийн матриц. Минимумд</p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial x_j} = 0 \qquad j = 1, 2, \ldots, n
+\]</span></p>
+<p>Иймд</p>
+<p><span class="math display">\[
+\nabla f = \nabla f(\mathbf{x}_i) + H_i(\mathbf{x} - \mathbf{x}_i) = 0
+\]</span></p>
+<p>Хэрэв <span class="math inline">\(H\)</span> сингуляр биш бол</p>
+<p><span id="eq-14-14"><span class="math display">\[
+\mathbf{x}_{i+1} = \mathbf{x}_i - H_i^{-1}\nabla f
+\tag{14.14}\]</span></span></p>
+<p>бөгөөд энэ нь оновчтой цэгийн ойролцоо квадрат нийлэлттэй гэдгийг баталж болно. Энэ арга нь мөн л хамгийн огцом өгсөх аргаас сайн ажилладаг (<a href="#fig-14-12" class="quarto-xref">Зураг&nbsp;<span>14.12</span></a><span></span>-ийг үз). Гэхдээ арга нь итераци бүрт хоёр дахь уламжлалуудыг тооцоолох болон матриц урвуулахыг шаарддагийг анхаараарай. Иймд арга нь олон хувьсагчтай функцийн хувьд практикт тийм ч ашигтай биш. Түүнээс гадна эхлэх цэг нь оновчтой цэгт ойрхон биш бол Ньютоны арга нийлэхгүй байж болно.</p>
+<div id="fig-14-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-14-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-14-12.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-14-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.12: Эхлэх цэг оновчтой цэгт ойрхон үед градиентийг дагах нь үр ашиггүй байж болно. Ньютоны арга оновчтой цэг рүү шууд замаар хайхыг оролддог (тасралтгүй шугам).
+</figcaption>
+</figure>
+</div>
+<p><strong>Марквардтын арга.</strong> Хамгийн огцом өгсөх арга нь эхлэх цэг оновчтой цэгээс хол байсан ч функцийн утгыг нэмэгдүүлдэг гэдгийг бид мэднэ. Нөгөө талаас бид дөнгөж сая максимумын ойролцоо хурдан нийлдэг Ньютоны аргыг тайлбарласан. Марквардтын арга нь <span class="math inline">\(\mathbf{x}\)</span> нь <span class="math inline">\(\mathbf{x}^*\)</span>-аас хол үед хамгийн огцом өгсөх аргыг, <span class="math inline">\(\mathbf{x}\)</span> оновчтой цэгт ойртох үед Ньютоны аргыг хэрэглэдэг. Үүнийг (<a href="#eq-14-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.14</span></a>) дэх Гессийн диагоналийг өөрчилж гүйцэтгэнэ:</p>
+<p><span class="math display">\[
+\tilde H_i = H_i + \alpha_i I
+\]</span></p>
+<p>Энд <span class="math inline">\(\alpha_i\)</span> нь эерэг тогтмол, <span class="math inline">\(I\)</span> нь нэгж матриц юм. Процедурын эхэнд <span class="math inline">\(\alpha_i\)</span>-г том гэж үзэх ба</p>
+<p><span class="math display">\[
+\tilde H_i^{-1} \approx \frac{1}{\alpha_i}I
+\]</span></p>
+<p>нь (<a href="#eq-14-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.14</span></a>)-ийг хамгийн огцом өгсөх арга болгон хялбарчилна. Итераци үргэлжлэх тусам <span class="math inline">\(\alpha_i\)</span> тэг рүү ойртож арга нь Ньютоны арга болно.</p>
+<p>Иймд Марквардтын арга хоёр ертөнцийн хамгийн сайныг санал болгодог: энэ нь муу эхлэх утгуудаас найдвартай алхаж, оновчтой цэгт ойртох үедээ хурдан түргэсдэг. Харамсалтай нь энэ арга алхам бүрт Гессийг үнэлж, матриц урвуулахыг шаарддаг хэвээр. Марквардтын аргыг голчлон шугаман бус хамгийн бага квадратын бодлогод хэрэглэдгийг дурдах хэрэгтэй.</p>
+<p><strong>Квази-Ньютоны аргууд.</strong> Квази-Ньютоны буюу хувьсах метрик аргууд нь Ньютоны аргатай төстэй байдлаар оновчтой цэг рүү шууд замыг үнэлэхийг эрэлхийлдэг. Гэхдээ (<a href="#eq-14-14" class="quarto-xref">Тэгшитгэл&nbsp;<span>14.14</span></a>) дэх Гессийн матриц алхам тутамд өөрчлөгдөх <span class="math inline">\(f\)</span>-ийн хоёр дахь уламжлалуудаас бүрддэгийг анхаараарай. Квази-Ньютоны аргууд эдгээр бэрхшээлээс зайлсхийхийг <span class="math inline">\(f\)</span>-ийн зөвхөн эхний хувийн уламжлалуудыг ашиглан <span class="math inline">\(H\)</span>-ийг өөр <span class="math inline">\(A\)</span> матрицаар ойролцоолж оролддог. Хандлага нь <span class="math inline">\(H^{-1}\)</span>-ийн анхны ойролцоололоос эхэлж, итераци бүрт түүнийг шинэчилж сайжруулахаас бүрдэнэ. Бид жинхэнэ Гессийг бус ойролцоолол ашигладаг тул эдгээр аргыг квази-Ньютоны гэнэ. Иймд бид зэрэг ажиллаж буй хоёр ойролцоололтой: (1) анхны Тейлорын цувааны ойролцоолол ба (2) Гессийн ойролцоолол.</p>
+<p>Энэ төрлийн хоёр үндсэн арга бий: Дэвидон–Флетчер–Пауэлл (DFP) болон Бройден–Флетчер–Гольдфарб–Шанно (BFGS) алгоритмууд. Тэдгээр нь тоймлолтын алдаа болон нийлэлтийн асуудлыг хэрхэн шийдэх нарийн ширийнээс бусад тал дээр төстэй. BFGS нь ихэнх тохиолдолд илүү гэж ерөнхийд нь хүлээн зөвшөөрөгддөг. Рао (1996) DFP болон BFGS алгоритмуудын дэлгэрэнгүй болон албан ёсны томьёолол өгдөг.</p>
+</section>
+</section>
+<section id="sec-14-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-14-problems">Бодлогууд</h2>
+<p><strong>14.1</strong> <span class="math inline">\(x = 2\)</span>, <span class="math inline">\(y = 2\)</span> цэг дэх</p>
+<p><span class="math display">\[
+f(x, y) = 2x^2 + y^2
+\]</span></p>
+<p>функцийн <span class="math inline">\(\mathbf{h} = 3\mathbf{i} + 2\mathbf{j}\)</span> чиглэлийн уламжлалыг ол.</p>
+<p><strong>14.2</strong> 14.2 жишээг <span class="math inline">\((0.8, 1.2)\)</span> цэг дэх дараах функцийн хувьд давт:</p>
+<p><span class="math display">\[
+f(x, y) = 2.1xy + 1.6y - 1.3x^2 - 1.75y^2 + 4
+\]</span></p>
+<p><strong>14.3</strong> Дараах функц өгөгдөв:</p>
+<p><span class="math display">\[
+f(x, y) = 2.25xy + 1.75y - 1.5x^2 - 2y^2
+\]</span></p>
+<p><span class="math inline">\(f(x)\)</span>-ийг максимумчлах шугаман алгебрын тэгшитгэлийн системийг зохиож бод. Үүнийг <span class="math inline">\(f\)</span>-ийн <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хувьд хувийн уламжлалуудыг тэгтэй тэнцүүлж хийснийг анхаараарай.</p>
+<p><strong>14.4</strong></p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(x = 1\)</span>, <span class="math inline">\(y = 1\)</span> анхны таамаглалаас эхэлж, 14.3-р бодлогын <span class="math inline">\(f(x, y)\)</span>-д хамгийн огцом өгсөх аргыг хоёр удаа хэрэглэ.</li>
+<li><strong>(b)</strong> (a)-ийн үр дүнгээс хайлтын замыг харуулсан график байгуул.</li>
+</ul>
+<p><strong>14.5</strong> Дараах функц тус бүрийн градиент вектор ба Гессийн матрицыг ол:</p>
+<ul>
+<li><strong>(a)</strong> <span class="math inline">\(f(x, y) = 2xy^2 + 3e^{xy}\)</span></li>
+<li><strong>(b)</strong> <span class="math inline">\(f(x, y, z) = x^2 + y^2 + 2z^2\)</span></li>
+<li><strong>(c)</strong> <span class="math inline">\(f(x, y) = \ln(x^2 + 2xy + 3y^2)\)</span></li>
+</ul>
+<p><strong>14.6</strong></p>
+<p><span class="math display">\[
+f(x, y) = (x - 3)^2 + (y - 2)^2
+\]</span></p>
+<p>функцийн минимум утгыг <span class="math inline">\(x = 1\)</span> ба <span class="math inline">\(y = 1\)</span>-ээс эхлэн, зогсоох шалгуур <span class="math inline">\(\varepsilon_s = 1\%\)</span>-тай хамгийн огцом уруудах аргаар ол. Үр дүнгээ тайлбарла.</p>
+<p><strong>14.7</strong> Дараах функцийн максимумыг олохын тулд хамгийн огцом өгсөх аргын нэг итераци гүйцэтгэ:</p>
+<p><span class="math display">\[
+f(x, y) = 3.5x + 2y + x^2 - x^4 + 2xy - y^2
+\]</span></p>
+<p>Анхны таамаглал <span class="math inline">\(x = 0\)</span> ба <span class="math inline">\(y = 0\)</span>. Градиентийн хайлтын чиглэл дэх оновчтой алхмын хэмжээг олоход хоёр хуваах аргыг хэрэглэ.</p>
+<p><strong>14.8</strong> Дараах функцийн минимумыг олохын тулд оновчтой градиентийн хамгийн огцом уруудах аргын нэг итераци гүйцэтгэ:</p>
+<p><span class="math display">\[
+f(x, y) = -9x + x^2 + 11y + 4y^2 - 2xy
+\]</span></p>
+<p>Анхны таамаглал <span class="math inline">\(x = 0\)</span> ба <span class="math inline">\(y = 0\)</span>.</p>
+<p><strong>14.9</strong> Санамсаргүй хайлтын аргыг хэрэгжүүлэх программыг программчлалын эсвэл макро хэлээр боловсруул. Дэд программыг максимум олоход тусгайлан зориулагдсан байхаар зохио. Программаа 14.7-р бодлогын <span class="math inline">\(f(x, y)\)</span>-аар шалга. <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хоёуланд нь <span class="math inline">\(-2\)</span>-оос <span class="math inline">\(2\)</span> хүртэлх мужийг хэрэглэ.</p>
+<p><strong>14.10</strong> Торт хайлт (grid search) нь оновчлолын өөр нэг шууд хүч хэрэглэх арга юм. Хоёр хэмжээст хувилбарыг <a href="#fig-p14-10" class="quarto-xref">Зураг&nbsp;<span>14.13</span></a> дээр дүрсэлсэн. <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хэмжээсүүдийг өсөлтүүдэд хувааж тор үүсгэнэ. Дараа нь функцийг торын зангилаа бүрт үнэлнэ. Тор нягт байх тусам оновчтой цэгийг олох магадлал өснө.</p>
+<p>Торт хайлтын аргыг хэрэгжүүлэх программыг программчлалын эсвэл макро хэлээр боловсруул. Программыг максимум олоход тусгайлан зориулагдсан байхаар зохио. Үүнийг 14.1 жишээтэй ижил бодлогоор шалга.</p>
+<div id="fig-p14-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-p14-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-p14-10.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-p14-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;14.13: Торт хайлт. <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> хэмжээсүүд өсөлтүүдэд хуваагдсан; тогтмол <span class="math inline">\(f\)</span>-ийн шугамууд (<span class="math inline">\(-5\)</span>, <span class="math inline">\(-10\)</span>, <span class="math inline">\(-15\)</span>, <span class="math inline">\(-20\)</span>, <span class="math inline">\(-25\)</span>); максимум.
+</figcaption>
+</figure>
+</div>
+<p><strong>14.11</strong> <span class="math inline">\((4, 2)\)</span> цэг дэх даралтын градиентийн чиглэлд нэг хэмжээст тэгшитгэл гарга. Даралтын функц нь:</p>
+<p><span class="math display">\[
+f(x, y) = 6x^2y - 9y^2 - 8x^2
+\]</span></p>
+<p><strong>14.12</strong> Температурын функц нь:</p>
+<p><span class="math display">\[
+f(x, y) = 2x^3y^2 - 6xy - x^2 + 3y
+\]</span></p>
+<p><span class="math inline">\((1, 1)\)</span> цэг дэх температурын градиентийн чиглэлд нэг хэмжээст функц гарга.</p>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><span class="math inline">\(\dfrac{\partial^2 f}{\partial x\,\partial y} = \dfrac{\partial^2 f}{\partial y\,\partial x}\)</span> гэдгийг анхаараарай.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Бид энд максимумчлалд анхаарч байгаа тул хамгийн огцом өгсөх гэсэн нэр томьёо хэрэглэж байна. Ижил хандлагыг минимумчлалд бас хэрэглэж болох бөгөөд тэр тохиолдолд хамгийн огцом уруудах гэсэн нэр томьёо хэрэглэнэ.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./13.html" class="pagination-link" aria-label="Нэг хэмжээст хязгааргүй оновчлол">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./15.html" class="pagination-link" aria-label="Хязгаарлалттай оновчлол">
+        <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

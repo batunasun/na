@@ -1,0 +1,3427 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="mn" xml:lang="mn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17&nbsp; Хамгийн бага квадратын регресс – Тоон аргууд</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./18.html" rel="next">
+<link href="./p5.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="custom.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./17.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/must-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Тоон аргууд</a> 
+        <div class="sidebar-tools-main">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Өмнөх үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>I хэсэг: Загварчлал, компьютер ба алдааны шинжилгээ</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Математик загварчлал ба инженерийн бодлого бодох нь</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Программчлал ба программ хангамж</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Ойролцоолол ба тоймлолтын алдаа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Таслалтын алдаа ба Тейлорын цуваа</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">I хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>II хэсэг: Тэгшитгэлийн язгуурууд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Язгуурыг завсраар хаших аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Нээлттэй аргууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Олон гишүүнтийн язгуур</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">II хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>III хэсэг: Шугаман алгебрын тэгшитгэлүүд</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арилгах арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">LU задаргаа ба матрицын урвуулалт</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Тусгай матрицууд ба Гаусс–Зейделийн арга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: шугаман алгебрын тэгшитгэлүүд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">III хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>IV хэсэг: Оновчлол</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Нэг хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Олон хэмжээст хязгааргүй оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Хязгаарлалттай оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: оновчлол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">IV хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>V хэсэг: Муруй тохируулга</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./17.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./19.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Фурьегийн ойролцоолол</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./20.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: муруй тохируулга</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">V хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./p6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><strong>VI хэсэг: Тоон дифференциал ба интеграл</strong></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./21.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Ньютон–Котесын интегралчлалын томьёонууд</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./22.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн интегралчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./23.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Тоон дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./24.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тоон интегралчлал ба дифференциалчлал</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./e6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">VI хэсэг: Төгсгөлийн үг</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Дэд гарчиг</h2>
+   
+  <ul>
+  <li><a href="#sec-17-1" id="toc-sec-17-1" class="nav-link active" data-scroll-target="#sec-17-1"><span class="header-section-number">17.1</span> Шугаман регресс</a>
+  <ul class="collapse">
+  <li><a href="#sec-17-1-1" id="toc-sec-17-1-1" class="nav-link" data-scroll-target="#sec-17-1-1"><span class="header-section-number">17.1.1</span> “Хамгийн сайн” тохируулгын шалгуурууд</a></li>
+  <li><a href="#sec-17-1-2" id="toc-sec-17-1-2" class="nav-link" data-scroll-target="#sec-17-1-2"><span class="header-section-number">17.1.2</span> Шулууны хамгийн бага квадратын тохируулга</a></li>
+  <li><a href="#sec-17-1-3" id="toc-sec-17-1-3" class="nav-link" data-scroll-target="#sec-17-1-3"><span class="header-section-number">17.1.3</span> Шугаман регрессийн алдааны тоон үнэлгээ</a></li>
+  <li><a href="#sec-17-1-4" id="toc-sec-17-1-4" class="nav-link" data-scroll-target="#sec-17-1-4"><span class="header-section-number">17.1.4</span> Шугаман регрессийн компьютерийн программ</a></li>
+  <li><a href="#sec-17-1-5" id="toc-sec-17-1-5" class="nav-link" data-scroll-target="#sec-17-1-5"><span class="header-section-number">17.1.5</span> Шугаман бус хамаарлыг шугамчлах нь</a></li>
+  <li><a href="#sec-17-1-6" id="toc-sec-17-1-6" class="nav-link" data-scroll-target="#sec-17-1-6"><span class="header-section-number">17.1.6</span> Шугаман регрессийн тухай ерөнхий тайлбар</a></li>
+  </ul></li>
+  <li><a href="#sec-17-2" id="toc-sec-17-2" class="nav-link" data-scroll-target="#sec-17-2"><span class="header-section-number">17.2</span> Олон гишүүнтийн регресс</a>
+  <ul class="collapse">
+  <li><a href="#sec-17-2-1" id="toc-sec-17-2-1" class="nav-link" data-scroll-target="#sec-17-2-1"><span class="header-section-number">17.2.1</span> Олон гишүүнтийн регрессийн алгоритм</a></li>
+  </ul></li>
+  <li><a href="#sec-17-3" id="toc-sec-17-3" class="nav-link" data-scroll-target="#sec-17-3"><span class="header-section-number">17.3</span> Олон хувьсагчит шугаман регресс</a></li>
+  <li><a href="#sec-17-4" id="toc-sec-17-4" class="nav-link" data-scroll-target="#sec-17-4"><span class="header-section-number">17.4</span> Ерөнхий шугаман хамгийн бага квадрат</a>
+  <ul class="collapse">
+  <li><a href="#sec-17-4-1" id="toc-sec-17-4-1" class="nav-link" data-scroll-target="#sec-17-4-1"><span class="header-section-number">17.4.1</span> Шугаман хамгийн бага квадратын ерөнхий матрицан томьёолол</a></li>
+  <li><a href="#sec-17-4-2" id="toc-sec-17-4-2" class="nav-link" data-scroll-target="#sec-17-4-2"><span class="header-section-number">17.4.2</span> Хамгийн бага квадратын онолын статистик талууд</a></li>
+  </ul></li>
+  <li><a href="#sec-17-5" id="toc-sec-17-5" class="nav-link" data-scroll-target="#sec-17-5"><span class="header-section-number">17.5</span> Шугаман бус регресс</a></li>
+  <li><a href="#sec-17-problems" id="toc-sec-17-problems" class="nav-link" data-scroll-target="#sec-17-problems">Бодлогууд</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-ch17" class="quarto-section-identifier"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Хамгийн бага квадратын регресс</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Өгөгдөлд мэдэгдэхүйц алдаа агуулагдаж байгаа тохиолдолд олон гишүүнтийн интерполяц тохиромжгүй бөгөөд завсрын утгыг урьдчилан таамаглахад ашиглавал сэтгэл ханамжгүй үр дүн өгч болно. Туршилтын өгөгдөл ихэвчлэн ийм шинжтэй байдаг. Жишээлбэл, <a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (a) дээр мэдэгдэхүйц хэлбэлзэлтэй туршилтаар гарган авсан долоон өгөгдлийн цэгийг үзүүлэв. Эдгээр өгөгдлийг нүдээр ажиглахад <span class="math inline">\(y\)</span> ба <span class="math inline">\(x\)</span> хооронд эерэг хамаарал байгааг харж болно. Өөрөөр хэлбэл, ерөнхий хандлага нь <span class="math inline">\(y\)</span>-ийн өндөр утгууд <span class="math inline">\(x\)</span>-ийн өндөр утгатай холбоотойг заана. Одоо хэрэв эдгээр өгөгдөлд зургадугаар эрэмбийн интерполяцийн олон гишүүнт тохируулбал (<a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (b)) энэ нь бүх цэгийг яг дайрна. Гэвч өгөгдлийн хэлбэлзлээс болж муруй цэгүүдийн хоорондох завсарт хүчтэй хэлбэлзэнэ. Ялангуяа <span class="math inline">\(x = 1.5\)</span> ба <span class="math inline">\(x = 6.5\)</span> дахь интерполяцийн утгууд эдгээр өгөгдлөөс харагдах мужаас хамаагүй гадна байх шиг байна.</p>
+<p>Ийм тохиолдолд илүү зохимжтой стратеги нь тусдаа цэгүүдтэй заавал давхцахгүйгээр өгөгдлийн хэлбэр буюу ерөнхий хандлагад тохирох ойролцоолох функц гаргах явдал юм. <a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (c) зураг нь шулуун шугамыг ямар ч тодорхой цэгийг дайрахгүйгээр эдгээр өгөгдлийн хандлагыг ерөнхийд нь тодорхойлоход хэрхэн ашиглаж болохыг харуулна.</p>
+<div id="fig-17-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-1.png) -->
+<ol type="a">
+<li>Мэдэгдэхүйц алдаатай өгөгдөл. (b) Өгөгдлийн мужаас цааш хэлбэлзэж буй олон гишүүнтийн тохируулга. (c) Хамгийн бага квадратын тохируулгаар гарсан илүү хангалттай үр дүн.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.1
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (c) дээрх шулууныг тодорхойлох нэг арга бол зурсан өгөгдлийг нүдээр ажиглаад цэгүүдээр “хамгийн сайн” шугамыг зурах явдал юм. Хэдий ийм “нүдэн” аргууд нь ухаалаг байдлын хувьд сэтгэл татам, “нугалсан цаасан дээрх” (back-of-the-envelope) тооцоонд хүчинтэй боловч дур зоргын шинжтэй учир дутагдалтай. Өөрөөр хэлбэл, цэгүүд төгс шулуун шугам үүсгэхгүй л бол (тэр тохиолдолд интерполяц тохиромжтой байх байсан) өөр өөр шинжээчид өөр өөр шугам зурна.</p>
+<p>Энэ субъектив байдлыг арилгахын тулд тохируулгын үндэс болох ямар нэг шалгуурыг боловсруулах шаардлагатай. Үүнийг хийх нэг арга бол өгөгдлийн цэгүүд ба муруй хоорондох зөрүүг хамгийн бага болгох муруй гаргаж авах явдал юм. Энэ зорилгыг биелүүлэх <em>хамгийн бага квадратын регресс</em> (least-squares regression) хэмээх арга техникийг энэ бүлэгт авч үзнэ.</p>
+<section id="sec-17-1" class="level2" data-number="17.1">
+<h2 data-number="17.1" class="anchored" data-anchor-id="sec-17-1"><span class="header-section-number">17.1</span> Шугаман регресс</h2>
+<p>Хамгийн бага квадратын ойролцооллын хамгийн энгийн жишээ нь хос ажиглалтуудын олонлог <span class="math inline">\((x_1, y_1), (x_2, y_2), \dots, (x_n, y_n)\)</span>-д шулуун шугам тохируулах явдал юм. Шулуун шугамын математик илэрхийлэл нь:</p>
+<p><span id="eq-17-1"><span class="math display">\[
+y = a_0 + a_1 x + e
+\tag{17.1}\]</span></span></p>
+<p>энд <span class="math inline">\(a_0\)</span> ба <span class="math inline">\(a_1\)</span> нь тус тус огтлол ба налууг илэрхийлэх коэффициентүүд, <span class="math inline">\(e\)</span> нь загвар ба ажиглалтын хоорондох алдаа буюу үлдэгдэл бөгөөд (<a href="#eq-17-1" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.1</span></a>)-ийг дахин зохион байгуулснаар дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+e = y - a_0 - a_1 x
+\]</span></p>
+<p>Иймд алдаа буюу үлдэгдэл нь <span class="math inline">\(y\)</span>-ийн жинхэнэ утга ба шугаман тэгшитгэлээр урьдчилан тооцоолсон <span class="math inline">\(a_0 + a_1 x\)</span> ойролцоо утгын хоорондох зөрүү юм.</p>
+<section id="sec-17-1-1" class="level3" data-number="17.1.1">
+<h3 data-number="17.1.1" class="anchored" data-anchor-id="sec-17-1-1"><span class="header-section-number">17.1.1</span> “Хамгийн сайн” тохируулгын шалгуурууд</h3>
+<p>Өгөгдөлд “хамгийн сайн” шулуун тохируулах нэг стратеги бол бүх боломжит өгөгдлийн үлдэгдэл алдаануудын нийлбэрийг хамгийн бага болгох явдал байж болох юм:</p>
+<p><span id="eq-17-2"><span class="math display">\[
+\sum_{i=1}^{n} e_i = \sum_{i=1}^{n}(y_i - a_0 - a_1 x_i)
+\tag{17.2}\]</span></span></p>
+<p>энд <span class="math inline">\(n\)</span> = нийт цэгийн тоо. Гэхдээ энэ нь хангалтгүй шалгуур юм. Үүнийг <a href="#fig-17-2" class="quarto-xref">Зураг&nbsp;<span>17.2</span></a> (a) дээр хоёр цэгт шулуун тохируулсан байдлаар харуулав. Мэдээж хамгийн сайн тохируулга нь цэгүүдийг холбосон шугам юм. Гэвч холбосон шугамын дундаж цэгийг дайрсан ямар ч шулуун шугам (босоо шугамаас бусад) нь алдаанууд бие биенээ цуцалж байгаа тул (<a href="#eq-17-2" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.2</span></a>)-ын хамгийн бага утга болох тэгийг өгнө.</p>
+<div id="fig-17-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-2.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.2: Регресст хангалтгүй “хамгийн сайн тохируулга”-ын зарим шалгуурын жишээ: (a) үлдэгдлүүдийн нийлбэрийг хамгийн бага болгох, (b) үлдэгдлүүдийн абсолют утгын нийлбэрийг хамгийн бага болгох, (c) аливаа ганц цэгийн хамгийн их алдааг хамгийн бага болгох.
+</figcaption>
+</figure>
+</div>
+<p>Иймд өөр нэг логик шалгуур нь зөрүүнүүдийн абсолют утгын нийлбэрийг хамгийн бага болгох явдал байж болно:</p>
+<p><span class="math display">\[
+\sum_{i=1}^{n}|e_i| = \sum_{i=1}^{n}|y_i - a_0 - a_1 x_i|
+\]</span></p>
+<p><a href="#fig-17-2" class="quarto-xref">Зураг&nbsp;<span>17.2</span></a> (b) нь энэ шалгуур мөн ч хангалтгүй байгааг харуулна. Үзүүлсэн дөрвөн цэгийн хувьд тасархай шугамын хооронд орших ямар ч шулуун шугам абсолют утгын нийлбэрийг хамгийн бага болгоно. Иймд энэ шалгуур нь мөн цор ганц хамгийн сайн тохируулгыг өгдөггүй.</p>
+<p>Хамгийн сайн шугам тохируулах гурав дахь стратеги нь <em>минимакс шалгуур</em> (minimax criterion) юм. Энэ аргад аль нэг цэг шугамаас хамгийн их хол байх зайг хамгийн бага болгох шугамыг сонгоно. <a href="#fig-17-2" class="quarto-xref">Зураг&nbsp;<span>17.2</span></a> (c) дээр дүрсэлснээр энэ стратеги нь регресст тохиромжгүй, учир нь том алдаатай ганц цэг буюу <em>гажуудал</em> (outlier)-д хэт их нөлөө өгдөг. Минимакс зарчим нь заримдаа энгийн функцийг нарийн төвөгтэй функцэд тохируулахад сайн тохирдгийг тэмдэглэе (Carnahan, Luther, Wilkes 1969).</p>
+<p>Дээрх аргуудын дутагдлыг даван туулах стратеги нь хэмжсэн <span class="math inline">\(y\)</span> ба шугаман загвараар тооцоолсон <span class="math inline">\(y\)</span>-ийн хоорондох үлдэгдлүүдийн квадратуудын нийлбэрийг хамгийн бага болгох явдал юм:</p>
+<p><span id="eq-17-3"><span class="math display">\[
+S_r = \sum_{i=1}^{n} e_i^2 = \sum_{i=1}^{n}(y_{i,\text{хэмжсэн}} - y_{i,\text{загвар}})^2 = \sum_{i=1}^{n}(y_i - a_0 - a_1 x_i)^2
+\tag{17.3}\]</span></span></p>
+<p>Энэ шалгуур нь тухайн өгөгдлийн олонлогт цор ганц шугам өгдөг зэрэг олон давуу талтай. Эдгээр шинж чанарыг хэлэлцэхээсээ өмнө (<a href="#eq-17-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.3</span></a>)-ын үр дүнг хамгийн бага болгох <span class="math inline">\(a_0\)</span> ба <span class="math inline">\(a_1\)</span>-ийн утгыг тодорхойлох аргыг толилуулъя.</p>
+</section>
+<section id="sec-17-1-2" class="level3" data-number="17.1.2">
+<h3 data-number="17.1.2" class="anchored" data-anchor-id="sec-17-1-2"><span class="header-section-number">17.1.2</span> Шулууны хамгийн бага квадратын тохируулга</h3>
+<p><span class="math inline">\(a_0\)</span> ба <span class="math inline">\(a_1\)</span>-ийн утгыг тодорхойлохын тулд (<a href="#eq-17-3" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.3</span></a>)-ыг коэффициент бүрээр нь дифференциалчилна:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{\partial S_r}{\partial a_0} &amp;= -2\sum(y_i - a_0 - a_1 x_i) \\[4pt]
+\frac{\partial S_r}{\partial a_1} &amp;= -2\sum\left[(y_i - a_0 - a_1 x_i)x_i\right]
+\end{aligned}
+\]</span></p>
+<p>Нийлбэрийн тэмдэглэгээг хялбарчилсныг анхаарна уу; өөрөөр заагаагүй бол бүх нийлбэр <span class="math inline">\(i = 1\)</span>-ээс <span class="math inline">\(n\)</span> хүртэл явна. Эдгээр уламжлалыг тэгтэй тэнцүүлбэл <span class="math inline">\(S_r\)</span>-ийн хамгийн бага утга гарна. Ингэснээр тэгшитгэлүүдийг дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+0 &amp;= \sum y_i - \sum a_0 - \sum a_1 x_i \\
+0 &amp;= \sum y_i x_i - \sum a_0 x_i - \sum a_1 x_i^2
+\end{aligned}
+\]</span></p>
+<p>Одоо <span class="math inline">\(\sum a_0 = na_0\)</span> гэдгийг анхаарвал тэгшитгэлүүдийг хоёр үл мэдэгдэгчтэй (<span class="math inline">\(a_0\)</span> ба <span class="math inline">\(a_1\)</span>) хоёр нэгэн зэрэг шугаман тэгшитгэлийн систем хэлбэрээр илэрхийлж болно:</p>
+<p><span id="eq-17-4"><span class="math display">\[
+n a_0 + \left(\sum x_i\right)a_1 = \sum y_i
+\tag{17.4}\]</span></span></p>
+<p><span id="eq-17-5"><span class="math display">\[
+\left(\sum x_i\right)a_0 + \left(\sum x_i^2\right)a_1 = \sum x_i y_i
+\tag{17.5}\]</span></span></p>
+<p>Эдгээрийг <em>нормаль тэгшитгэлүүд</em> (normal equations) гэнэ. Тэдгээрийг нэгэн зэрэг бодож болно:</p>
+<p><span id="eq-17-6"><span class="math display">\[
+a_1 = \frac{n\sum x_i y_i - \sum x_i \sum y_i}{n\sum x_i^2 - \left(\sum x_i\right)^2}
+\tag{17.6}\]</span></span></p>
+<p>Дараа нь энэ үр дүнг (<a href="#eq-17-4" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.4</span></a>)-тэй хамтатган ашиглаж дараахыг бодож болно:</p>
+<p><span id="eq-17-7"><span class="math display">\[
+a_0 = \bar{y} - a_1 \bar{x}
+\tag{17.7}\]</span></span></p>
+<p>энд <span class="math inline">\(\bar{y}\)</span> ба <span class="math inline">\(\bar{x}\)</span> нь тус тус <span class="math inline">\(y\)</span> ба <span class="math inline">\(x\)</span>-ийн дундаж юм.</p>
+<div id="exm-17-1" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.1 (Шугаман регресс)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a><span></span>-ийн эхний хоёр баганад байгаа <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн утгуудад шулуун шугам тохируул.</p>
+<p><strong>Бодолт.</strong> Дараах хэмжигдэхүүнүүдийг тооцоолж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+n &amp;= 7 &amp; \sum x_i y_i &amp;= 119.5 &amp; \sum x_i^2 &amp;= 140 \\
+\sum x_i &amp;= 28 &amp; \bar{x} &amp;= \frac{28}{7} = 4 \\
+\sum y_i &amp;= 24 &amp; \bar{y} &amp;= \frac{24}{7} = 3.428571
+\end{aligned}
+\]</span></p>
+<ol class="example" type="1">
+<li>ба (<a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a>)-г ашиглавал:</li>
+</ol>
+<p><span class="math display">\[
+\begin{aligned}
+a_1 &amp;= \frac{7(119.5) - 28(24)}{7(140) - (28)^2} = 0.8392857 \\
+a_0 &amp;= 3.428571 - 0.8392857(4) = 0.07142857
+\end{aligned}
+\]</span></p>
+<p>Иймд хамгийн бага квадратын тохируулга нь:</p>
+<p><span class="math display">\[
+y = 0.07142857 + 0.8392857x
+\]</span></p>
+<p>Энэ шулууныг өгөгдлийн хамт <a href="#fig-17-1" class="quarto-xref">Зураг&nbsp;<span>17.1</span></a> (c) дээр үзүүлэв.</p>
+<div id="tbl-17-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;17.1: Шугаман тохируулгын алдааны шинжилгээний тооцоо.
+</figcaption>
+<div aria-describedby="tbl-17-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y_i\)</span></th>
+<th style="text-align: center;"><span class="math inline">\((y_i - \bar{y})^2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\((y_i - a_0 - a_1 x_i)^2\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">8.5765</td>
+<td style="text-align: center;">0.1687</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">0.8622</td>
+<td style="text-align: center;">0.5625</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">2.0</td>
+<td style="text-align: center;">2.0408</td>
+<td style="text-align: center;">0.3473</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4.0</td>
+<td style="text-align: center;">0.3265</td>
+<td style="text-align: center;">0.3265</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">3.5</td>
+<td style="text-align: center;">0.0051</td>
+<td style="text-align: center;">0.5896</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">6.0</td>
+<td style="text-align: center;">6.6122</td>
+<td style="text-align: center;">0.7972</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">5.5</td>
+<td style="text-align: center;">4.2908</td>
+<td style="text-align: center;">0.1993</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>Σ</strong></td>
+<td style="text-align: center;"><strong>24.0</strong></td>
+<td style="text-align: center;"><strong>22.7143</strong></td>
+<td style="text-align: center;"><strong>2.9911</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+</section>
+<section id="sec-17-1-3" class="level3" data-number="17.1.3">
+<h3 data-number="17.1.3" class="anchored" data-anchor-id="sec-17-1-3"><span class="header-section-number">17.1.3</span> Шугаман регрессийн алдааны тоон үнэлгээ</h3>
+<p><a href="#exm-17-1" class="quarto-xref">Жишээ&nbsp;<span>17.1</span></a><span></span>-д тооцоолсноос өөр ямар ч шулуун шугам үлдэгдлүүдийн квадратуудын нийлбэрийг илүү их болгоно. Иймд энэ шугам нь цор ганц бөгөөд бидний сонгосон шалгуурын хувьд цэгүүдээр татсан “хамгийн сайн” шугам мөн. Үлдэгдлүүдийг хэрхэн тооцсоныг илүү нарийвчлан судалснаар энэ тохируулгын хэд хэдэн нэмэлт шинж чанарыг тодруулж болно. Квадратуудын нийлбэрийг <a href="#eq-17-3" class="quarto-xref">(&nbsp;<span>17.3</span></a> гэж тодорхойлсныг санаарай:</p>
+<p><span id="eq-17-8"><span class="math display">\[
+S_r = \sum_{i=1}^{n} e_i^2 = \sum_{i=1}^{n}(y_i - a_0 - a_1 x_i)^2
+\tag{17.8}\]</span></span></p>
+<p>(PT5.3) ба (<a href="#eq-17-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.8</span></a>) хоорондох ижил төстэй байдлыг анхаарна уу. Эхний тохиолдолд үлдэгдлийн квадрат нь өгөгдөл ба төвийн хандлагын хэмжүүрийн ганц тооцоо буюу дунджийн хоорондох зөрүүний квадратыг илэрхийлж байв. (<a href="#eq-17-8" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.8</span></a>)-д үлдэгдлийн квадрат нь өгөгдөл ба төвийн хандлагын өөр нэг хэмжүүр буюу шулуун шугамын хоорондох босоо зайн квадратыг илэрхийлнэ (<a href="#fig-17-3" class="quarto-xref">Зураг&nbsp;<span>17.3</span></a>).</p>
+<div id="fig-17-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-3.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.3: Шугаман регресс дэх үлдэгдэл нь өгөгдлийн цэг ба шулуун шугамын хоорондох босоо зайг илэрхийлнэ. (Хэмжилт <span class="math inline">\(y_i\)</span>, үлдэгдэл <span class="math inline">\(y_i - a_0 - a_1 x_i\)</span>, регрессийн шугам, <span class="math inline">\(a_0 + a_1 x_i\)</span>.)
+</figcaption>
+</figure>
+</div>
+<p>Энэ ижил төстэй байдлыг (1) цэгүүдийн шугамын орчим сарнилт өгөгдлийн бүх мужид ижил хэмжээтэй, (2) эдгээр цэгүүдийн шугамын орчим тархалт хэвийн байх тохиолдолд цаашид өргөтгөж болно. Хэрэв эдгээр шалгуур биелэгдвэл хамгийн бага квадратын регресс нь <span class="math inline">\(a_0\)</span> ба <span class="math inline">\(a_1\)</span>-ийн хамгийн сайн (өөрөөр хэлбэл хамгийн магадлал ихтэй) тооцоог өгдгийг батлах боломжтой (Draper ба Smith 1981). Үүнийг статистикийн <em>хамгийн их үнэний хувь зарчим</em> (maximum likelihood principle) гэнэ. Нэмж хэлэхэд, эдгээр шалгуур биелэгдвэл регрессийн шугамын “стандарт хазайлт”-ыг дараах байдлаар тодорхойлж болно [(PT5.2)-той харьцуул]:</p>
+<p><span id="eq-17-9"><span class="math display">\[
+s_{y/x} = \sqrt{\frac{S_r}{n - 2}}
+\tag{17.9}\]</span></span></p>
+<p>энд <span class="math inline">\(s_{y/x}\)</span>-ийг <em>тооцооны стандарт алдаа</em> (standard error of the estimate) гэнэ. “<span class="math inline">\(y/x\)</span>” дэд тэмдэглэгээ нь алдаа нь <span class="math inline">\(x\)</span>-ийн тодорхой утганд харгалзах <span class="math inline">\(y\)</span>-ийн урьдчилан тооцоолсон утгын хувьд байгааг заана. Мөн одоо <span class="math inline">\(n - 2\)</span>-т хуваасныг анхаарна уу, учир нь <span class="math inline">\(S_r\)</span>-г тооцоолоход өгөгдлөөс гарсан хоёр тооцоо буюу <span class="math inline">\(a_0\)</span> ба <span class="math inline">\(a_1\)</span>-ийг ашигласан тул бид хоёр чөлөөний зэргийг алдсан болно. PT5.2.1-д стандарт хазайлтын тухай хэлэлцүүлэгт дурдсантай адил <span class="math inline">\(n - 2\)</span>-т хуваах өөр нэг үндэслэл нь хоёр цэгийг холбосон шулууны орчим “өгөгдлийн сарнилт” гэж байдаггүй явдал юм. Иймд <span class="math inline">\(n = 2\)</span> үед (<a href="#eq-17-9" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.9</span></a>) нь хязгааргүй гэсэн утгагүй үр дүн өгнө.</p>
+<p>Стандарт хазайлтын нэгэн адил тооцооны стандарт алдаа нь өгөгдлийн сарнилтыг тоон хэлбэрээр илэрхийлнэ. Гэхдээ <span class="math inline">\(s_{y/x}\)</span> нь <a href="#fig-17-4" class="quarto-xref">Зураг&nbsp;<span>17.4</span></a> (b) дээр үзүүлснээр регрессийн шугамын орчим сарнилтыг тоон хэлбэрээр илэрхийлдэг бол анхны стандарт хазайлт <span class="math inline">\(s_y\)</span> нь дунджийн орчим сарнилтыг тоон хэлбэрээр илэрхийлдэг (<a href="#fig-17-4" class="quarto-xref">Зураг&nbsp;<span>17.4</span></a> (a)).</p>
+<div id="fig-17-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-4.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.4: Регрессийн өгөгдөл: (a) хамааралтай хувьсагчийн дунджийн орчим өгөгдлийн сарнилт ба (b) хамгийн сайн тохирох шугамын орчим өгөгдлийн сарнилт. Баруун талын хонхон хэлбэрийн муруйгаар заасан (a)-аас (b)-д шилжихэд сарнилт буурч байгаа нь шугаман регрессээр гарсан сайжралыг илэрхийлнэ.
+</figcaption>
+</figure>
+</div>
+<p>Дээрх ойлголтуудыг бидний тохируулгын “сайн чанарыг” тоон хэлбэрээр илэрхийлэхэд ашиглаж болно. Энэ нь ялангуяа хэд хэдэн регрессийг харьцуулахад тустай (<a href="#fig-17-5" class="quarto-xref">Зураг&nbsp;<span>17.5</span></a>). Үүний тулд анхны өгөгдөлд буцаж, хамааралтай хувьсагч (манай тохиолдолд <span class="math inline">\(y\)</span>)-ийн дунджийн орчим квадратуудын нийт нийлбэрийг тодорхойлно. (PT5.3)-ын адил энэ хэмжигдэхүүнийг <span class="math inline">\(S_t\)</span> гэж тэмдэглэнэ. Энэ нь регрессээс өмнө хамааралтай хувьсагчтай холбоотой үлдэгдэл алдааны хэмжээ юм. Регрессийг гүйцэтгэсний дараа бид регрессийн шугамын орчим үлдэгдлүүдийн квадратуудын нийлбэр <span class="math inline">\(S_r\)</span>-ийг тооцоолж болно. Энэ нь регрессийн дараа үлдэж буй үлдэгдэл алдааг тодорхойлно. Иймд үүнийг заримдаа тайлбарлагдаагүй</p>
+<p>квадратуудын нийлбэр гэж нэрлэдэг. Энэ хоёр хэмжигдэхүүний зөрүү буюу <span class="math inline">\(S_t - S_r\)</span> нь өгөгдлийг дундаж утгаар биш шулуун шугамаар дүрслэснээс үүссэн сайжрал буюу алдааны бууралтыг тоон хэлбэрээр илэрхийлнэ. Энэ хэмжигдэхүүний хэмжээ масштабаас хамаардаг тул зөрүүг <span class="math inline">\(S_t\)</span>-д нормчилж дараахыг гаргана:</p>
+<p><span id="eq-17-10"><span class="math display">\[
+r^2 = \frac{S_t - S_r}{S_t}
+\tag{17.10}\]</span></span></p>
+<p>энд <span class="math inline">\(r^2\)</span>-ийг <em>тодорхойлолтын коэффициент</em> (coefficient of determination), <span class="math inline">\(r\)</span>-ийг <em>корреляцийн коэффициент</em> (<span class="math inline">\(= \sqrt{r^2}\)</span>) гэнэ. Төгс тохируулгын хувьд <span class="math inline">\(S_r = 0\)</span> ба <span class="math inline">\(r = r^2 = 1\)</span> байх бөгөөд энэ нь шулуун шугам өгөгдлийн хэлбэлзлийн 100 хувийг тайлбарлаж байгааг илэрхийлнэ. <span class="math inline">\(r = r^2 = 0\)</span> үед <span class="math inline">\(S_r = S_t\)</span> байх бөгөөд тохируулга ямар ч сайжрал өгөөгүй гэсэн үг. Компьютерт хэрэгжүүлэхэд илүү тохиромжтой <span class="math inline">\(r\)</span>-ийн өөр томьёолол нь:</p>
+<p><span id="eq-17-11"><span class="math display">\[
+r = \frac{n\sum x_i y_i - \left(\sum x_i\right)\left(\sum y_i\right)}{\sqrt{n\sum x_i^2 - \left(\sum x_i\right)^2}\;\sqrt{n\sum y_i^2 - \left(\sum y_i\right)^2}}
+\tag{17.11}\]</span></span></p>
+<div id="fig-17-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-5.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.5: Шугаман регрессийн жишээнүүд: (a) бага ба (b) том үлдэгдэл алдаатай.
+</figcaption>
+</figure>
+</div>
+<div id="exm-17-2" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.2 (Шугаман хамгийн бага квадратын тохируулгын алдааны тооцоо)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-17-1" class="quarto-xref">Жишээ&nbsp;<span>17.1</span></a><span></span>-ийн өгөгдлийн нийт стандарт хазайлт, тооцооны стандарт алдаа ба корреляцийн коэффициентийг тооцоол.</p>
+<p><strong>Бодолт.</strong> Нийлбэрүүдийг <a href="#tbl-17-1" class="quarto-xref">Хүснэгт&nbsp;<span>17.1</span></a><span></span>-д гүйцэтгэж үзүүлсэн. Стандарт хазайлт нь [(PT5.2)]:</p>
+<p><span class="math display">\[
+s_y = \sqrt{\frac{22.7143}{7 - 1}} = 1.9457
+\]</span></p>
+<p>ба тооцооны стандарт алдаа нь <a href="#eq-17-9" class="quarto-xref">(&nbsp;<span>17.9</span></a>:</p>
+<p><span class="math display">\[
+s_{y/x} = \sqrt{\frac{2.9911}{7 - 2}} = 0.7735
+\]</span></p>
+<p>Иймд <span class="math inline">\(s_{y/x} &lt; s_y\)</span> тул шугаман регрессийн загвар үнэ цэнэтэй байна. Сайжралын хэмжээг <a href="#eq-17-10" class="quarto-xref">(&nbsp;<span>17.10</span></a> тоон хэлбэрээр илэрхийлнэ:</p>
+<p><span class="math display">\[
+r^2 = \frac{22.7143 - 2.9911}{22.7143} = 0.868
+\]</span></p>
+<p>буюу</p>
+<p><span class="math display">\[
+r = \sqrt{0.868} = 0.932
+\]</span></p>
+<p>Эдгээр үр дүн нь анхны тодорхойгүй байдлын 86.8%-ийг шугаман загвар тайлбарлаж байгааг харуулна.</p>
+</div>
+<p>Шугаман регрессийн компьютерийн программд шилжихээсээ өмнө нэг анхааруулга хэлэх хэрэгтэй. Корреляцийн коэффициент нь тохируулгын чанарын тохиромжтой хэмжүүр боловч түүнд зохих хэмжээнээс илүү утга шингээхгүй байхыг анхаараарай. <span class="math inline">\(r\)</span> нь 1-д “ойр” байгаа нь тохируулга заавал “сайн” гэсэн үг биш. Жишээлбэл, <span class="math inline">\(y\)</span> ба <span class="math inline">\(x\)</span> хоорондох үндсэн хамаарал шугаман ч биш байхад харьцангуй өндөр <span class="math inline">\(r\)</span> утга гарч болно. Draper ба Smith (1981) шугаман регрессийн үр дүнг үнэлэхтэй холбоотой удирдамж болон нэмэлт материалыг өгдөг. Нэмж хэлэхэд, хамгийн багадаа өгөгдлийн графикийг регрессийн муруйн хамт үргэлж шалгах хэрэгтэй. Дараагийн хэсэгт тайлбарласнаар программ хангамжийн багцууд ийм боломжийг агуулдаг.</p>
+</section>
+<section id="sec-17-1-4" class="level3" data-number="17.1.4">
+<h3 data-number="17.1.4" class="anchored" data-anchor-id="sec-17-1-4"><span class="header-section-number">17.1.4</span> Шугаман регрессийн компьютерийн программ</h3>
+<p>Шугаман регрессийн псевдокодыг боловсруулах нь харьцангуй энгийн асуудал (<a href="#fig-17-6" class="quarto-xref">Зураг&nbsp;<span>17.6</span></a>). Дээр дурдсанчлан зурах сонголт нь регрессийг үр дүнтэй ашиглах, тайлбарлахад чухал. MATLAB, Excel зэрэг түгээмэл багцууд ийм боломжийг агуулдаг. Хэрэв таны компьютерийн хэл зурах боломжтой бол программаа <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(x\)</span>-ээс хамааруулсан, өгөгдөл ба регрессийн шугамыг хоёуланг үзүүлсэн график оруулахаар өргөтгөхийг зөвлөе. Энэ боломжийг оруулснаар бодлого бодох орчинд программын хэрэглээ эрс нэмэгдэнэ.</p>
+<div id="fig-17-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>SUB Regress(x, y, n, a1, a0, syx, r2)
+  sumx = 0: sumxy = 0: st = 0
+  sumy = 0: sumx2 = 0: sr = 0
+  DOFOR i = 1, n
+    sumx = sumx + xi
+    sumy = sumy + yi
+    sumxy = sumxy + xi*yi
+    sumx2 = sumx2 + xi*xi
+  END DO
+  xm = sumx/n
+  ym = sumy/n
+  a1 = (n*sumxy - sumx*sumy)/(n*sumx2 - sumx*sumx)
+  a0 = ym - a1*xm
+  DOFOR i = 1, n
+    st = st + (yi - ym)^2
+    sr = sr + (yi - a1*xi - a0)^2
+  END DO
+  syx = (sr/(n - 2))^0.5
+  r2 = (st - sr)/st
+END Regress</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.6: Шугаман регрессийн алгоритм.
+</figcaption>
+</figure>
+</div>
+<div id="exm-17-3" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.3 (Компьютер ашигласан шугаман регресс)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-17-6" class="quarto-xref">Зураг&nbsp;<span>17.6</span></a> дээр суурилсан программ хангамжийг ашиглан 1-р бүлэгт хэлэлцсэн унаж буй шүхэрчинтэй холбоотой таамаглал шалгалтын бодлогыг бодож болно. Шүхэрчний хурдны онолын математик загварыг дараах байдлаар өгсөн [(1.10) тэгшитгэл]:</p>
+<p><span class="math display">\[
+v(t) = \frac{gm}{c}\left(1 - e^{-(c/m)t}\right)
+\]</span></p>
+<p>энд <span class="math inline">\(v\)</span> = хурд (м/с), <span class="math inline">\(g\)</span> = таталцлын тогтмол (9.8 м/с²), <span class="math inline">\(m\)</span> = шүхэрчний масс буюу 68.1 кг, <span class="math inline">\(c\)</span> = 12.5 кг/с чирэлтийн коэффициент. Загвар нь <a href="1.html#exm-1-1" class="quarto-xref">Жишээ&nbsp;<span>1.1</span></a><span></span>-д тайлбарласнаар шүхэрчний хурдыг цаг хугацаанаас хамааруулан урьдчилан тооцоолно.</p>
+<p>Шүхэрчний хурдын өөр нэг эмпирик загварыг дараах байдлаар өгнө:</p>
+<p><span class="math display">\[
+v(t) = \frac{gm}{c}\left(\frac{t}{3.75 + t}\right) \tag{E17.3.1}
+\]</span></p>
+<p>Та эдгээр хоёр математик загварын хангалттай байдлыг шалгаж харьцуулахыг хүсч байна гэж үзье. Үүнийг шүхэрчний жинхэнэ хурдыг цаг хугацааны мэдэгдэж буй утгуудад хэмжиж, эдгээр үр дүнг загвар бүрийн таамагласан хурдтай харьцуулах замаар хийж болно.</p>
+<p>Ийм туршилтын өгөгдөл цуглуулах хөтөлбөрийг хэрэгжүүлсэн бөгөөд үр дүнг <a href="#tbl-17-2" class="quarto-xref">Хүснэгт&nbsp;<span>17.2</span></a><span></span>-ийн (a) баганад жагсаав. Загвар бүрээр тооцоолсон хурдуудыг (b) ба (c) баганад жагсаав.</p>
+<p><strong>Бодолт.</strong> Загваруудын хангалттай байдлыг загвараар тооцоолсон хурдыг хэмжсэн хурдтай харьцуулан зурж шалгаж болно. Зургийн налуу ба огтлолыг тооцоолоход шугаман регрессийг ашиглаж болно. Загвар өгөгдөлтэй төгс таарвал энэ шугам 1-тэй тэнцүү налуу, 0-тэй тэнцүү огтлол, <span class="math inline">\(r^2 = 1\)</span> байна. Эдгээр утгаас мэдэгдэхүйц зөрүү нь загвар хангалтгүйг илтгэж болно.</p>
+<p><a href="#fig-17-7" class="quarto-xref">Зураг&nbsp;<span>17.7</span></a> (a) ба b нь (b) болон (c) баганыг (a) баганад харьцуулсан регрессийн шугам ба өгөгдлийн график юм. Эхний загварын хувьд <a href="#fig-17-7" class="quarto-xref">Зураг&nbsp;<span>17.7</span></a>:</p>
+<p><span class="math display">\[
+v_{\text{загвар}} = -0.859 + 1.032v_{\text{хэмжсэн}}
+\]</span></p>
+<p>ба хоёр дахь загварын хувьд <a href="#fig-17-7" class="quarto-xref">Зураг&nbsp;<span>17.7</span></a>:</p>
+<p><span class="math display">\[
+v_{\text{загвар}} = 5.776 + 0.752v_{\text{хэмжсэн}}
+\]</span></p>
+<p>Эдгээр график нь өгөгдөл ба загвар бүрийн хоорондох шугаман регресс маш чухал байгааг харуулна. Хоёр загвар хоёулаа 0.99-ээс их корреляцийн коэффициентээр өгөгдөлтэй таарна.</p>
+<p>Гэсэн хэдий ч (1.10) тэгшитгэлээр тодорхойлогдсон загвар нь (E17.3.1) тэгшитгэлийнхээс таамаглал шалгалтын шалгуурт хамаагүй сайн нийцнэ, учир нь налуу ба огтлол нь харгалзан 1 ба 0-д илүү ойр байна. Иймд зураг бүр шулуун шугамаар сайн дүрслэгдэж байгаа ч (1.10) тэгшитгэл нь (E17.3.1) тэгшитгэлээс илүү сайн загвар юм шиг байна.</p>
+<div id="tbl-17-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-17-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;17.2: Унаж буй шүхэрчний хэмжсэн ба тооцоолсон хурдууд.
+</figcaption>
+<div aria-describedby="tbl-17-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Хугацаа, с</th>
+<th style="text-align: center;">Хэмжсэн <span class="math inline">\(v\)</span>, м/с (a)</th>
+<th style="text-align: center;">Загварын <span class="math inline">\(v\)</span>, м/с, (1.10) (b)</th>
+<th style="text-align: center;">Загварын <span class="math inline">\(v\)</span>, м/с, (E17.3.1) (c)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">10.00</td>
+<td style="text-align: center;">8.953</td>
+<td style="text-align: center;">11.240</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">16.30</td>
+<td style="text-align: center;">16.405</td>
+<td style="text-align: center;">18.570</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">23.00</td>
+<td style="text-align: center;">22.607</td>
+<td style="text-align: center;">23.729</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">27.50</td>
+<td style="text-align: center;">27.769</td>
+<td style="text-align: center;">27.556</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">31.00</td>
+<td style="text-align: center;">32.065</td>
+<td style="text-align: center;">30.509</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">35.60</td>
+<td style="text-align: center;">35.641</td>
+<td style="text-align: center;">32.855</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">39.00</td>
+<td style="text-align: center;">38.617</td>
+<td style="text-align: center;">34.766</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">41.50</td>
+<td style="text-align: center;">41.095</td>
+<td style="text-align: center;">36.351</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">42.90</td>
+<td style="text-align: center;">43.156</td>
+<td style="text-align: center;">37.687</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">45.00</td>
+<td style="text-align: center;">44.872</td>
+<td style="text-align: center;">38.829</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">46.00</td>
+<td style="text-align: center;">46.301</td>
+<td style="text-align: center;">39.816</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">45.50</td>
+<td style="text-align: center;">47.490</td>
+<td style="text-align: center;">40.678</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">46.00</td>
+<td style="text-align: center;">48.479</td>
+<td style="text-align: center;">41.437</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">49.00</td>
+<td style="text-align: center;">49.303</td>
+<td style="text-align: center;">42.110</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">50.00</td>
+<td style="text-align: center;">49.988</td>
+<td style="text-align: center;">42.712</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="fig-17-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-7.png) -->
+<ol type="a">
+<li>Онолын загвар [(1.10) тэгшитгэл]-аар тооцоолсон таамаглалыг хэмжсэн утгатай харьцуулсан шугаман регрессийн үр дүн. (b) Эмпирик загвар [(E17.3.1) тэгшитгэл]-ээр тооцоолсон таамаглалыг хэмжсэн утгатай харьцуулсан шугаман регрессийн үр дүн.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-17-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.7
+</figcaption>
+</figure>
+</div>
+<p>Загварыг шалгах ба сонгох нь инженерчлэлийн бүх салбарт гүйцэтгэгддэг түгээмэл бөгөөд туйлын чухал үйл ажиллагаа юм. Энэ бүлэгт өгсөн суурь материал нь таны программ хангамжийн хамт ийм төрлийн олон практик бодлогод хандах боломжийг олгох ёстой.</p>
+<p><a href="#exm-17-3" class="quarto-xref">Жишээ&nbsp;<span>17.3</span></a><span></span>-ын шинжилгээнд нэг дутагдал бий. Эмпирик загвар [(E17.3.1) тэгшитгэл] нь (1.10) тэгшитгэлээс илт муу байсан тул жишээ нь тодорхой байсан. Өөрөөр хэлбэл, эхнийх нь налуу ба огтлол хүссэн үр дүн болох 1 ба 0-д хамаагүй ойр байсан тул аль загвар нь давуутай нь ойлгомжтой байлаа.</p>
+<p>Гэвч налуу 0.85, огтлол 2 гэж үзье. Тэгвэл налуу ба огтлол нь 1 ба 0 гэсэн дүгнэлт мэтгэлцээнтэй болох нь ойлгомжтой. Мэдээж ийм дүгнэлтийг субъектив дүгнэлтэд найдахын оронд тоон шалгуурт үндэслэх нь дээр. Үүнийг PT5.2.3-т дунджийн итгэх завсрыг гаргасантай адил загварын параметрүүдийн итгэх завсрыг тооцоолох замаар хийж болно. Бид энэ сэдэв рүү бүлгийн хожуу хэсэгт эргэн орно.</p>
+</div>
+</section>
+<section id="sec-17-1-5" class="level3" data-number="17.1.5">
+<h3 data-number="17.1.5" class="anchored" data-anchor-id="sec-17-1-5"><span class="header-section-number">17.1.5</span> Шугаман бус хамаарлыг шугамчлах нь</h3>
+<p>Шугаман регресс нь өгөгдөлд хамгийн сайн шулуун тохируулах хүчирхэг арга юм. Гэхдээ энэ нь хамааралтай ба хамааралгүй хувьсагчдын хоорондох хамаарал шугаман гэсэн нөхцөл дээр суурилдаг. Энэ нь үргэлж тийм байдаггүй тул аливаа регрессийн шинжилгээний эхний алхам нь шугаман загвар хэрэгжих эсэхийг тогтоохын тулд өгөгдлийг зурж нүдээр ажиглах явдал байх ёстой. Жишээлбэл, <a href="#fig-17-8" class="quarto-xref">Зураг&nbsp;<span>17.8</span></a> дээр зураг нь илт муруйн хэлбэртэй зарим өгөгдлийг үзүүлэв. Зарим тохиолдолд 17.2 хэсэгт тайлбарласан олон гишүүнтийн регресс зэрэг аргууд тохиромжтой. Бусад тохиолдолд өгөгдлийг шугаман регресстэй нийцэх хэлбэрээр илэрхийлэхийн тулд хувиргалтыг ашиглаж болно.</p>
+<div id="fig-17-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-8.png) -->
+<ol type="a">
+<li>Шугаман хамгийн бага квадратын регрессэд тохиромжгүй өгөгдөл. (b) Парабол илүү тохиромжтойг илтгэх зураг.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-17-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.8
+</figcaption>
+</figure>
+</div>
+<p>Нэг жишээ нь экспоненциал загвар юм:</p>
+<p><span id="eq-17-12"><span class="math display">\[
+y = \alpha_1 e^{\beta_1 x}
+\tag{17.12}\]</span></span></p>
+<p>энд <span class="math inline">\(\alpha_1\)</span> ба <span class="math inline">\(\beta_1\)</span> нь тогтмолууд. Энэ загварыг инженерчлэлийн олон салбарт өөрийн хэмжээтэй шууд пропорциональ хурдаар өсөх (<span class="math inline">\(\beta_1\)</span> эерэг) эсвэл буурах (<span class="math inline">\(\beta_1\)</span> сөрөг) хэмжигдэхүүнийг тодорхойлоход ашигладаг. Жишээлбэл, популяцийн өсөлт эсвэл цацраг идэвхт задрал ийм шинж чанар үзүүлж болно. <a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> (a) дээр дүрсэлснээр энэ тэгшитгэл <span class="math inline">\(y\)</span> ба <span class="math inline">\(x\)</span> хоорондох шугаман бус хамаарлыг (<span class="math inline">\(\beta_1 \ne 0\)</span> үед) илэрхийлнэ.</p>
+<p>Шугаман бус загварын өөр жишээ бол энгийн зэргийн тэгшитгэл юм:</p>
+<p><span id="eq-17-13"><span class="math display">\[
+y = \alpha_2 x^{\beta_2}
+\tag{17.13}\]</span></span></p>
+<p>энд <span class="math inline">\(\alpha_2\)</span> ба <span class="math inline">\(\beta_2\)</span> нь тогтмол коэффициентүүд. Энэ загвар инженерчлэлийн бүх салбарт өргөн хэрэглэгддэг. <a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> (b) дээр дүрсэлснээр энэ тэгшитгэлийн график (<span class="math inline">\(\beta_2 \ne 0\)</span> эсвэл 1 үед) шугаман бус байна.</p>
+<p>Шугаман бус загварын гурав дахь жишээ нь ханалтын өсөлтийн хурдны тэгшитгэл юм [(E17.3.1)-ийг санаарай]:</p>
+<p><span id="eq-17-14"><span class="math display">\[
+y = \alpha_3\frac{x}{\beta_3 + x}
+\tag{17.14}\]</span></span></p>
+<p>энд <span class="math inline">\(\alpha_3\)</span> ба <span class="math inline">\(\beta_3\)</span> нь тогтмол коэффициентүүд. Энэ загвар нь хязгаарлагдмал нөхцөл дэх популяцийн өсөлтийн хурдыг тодорхойлоход онцгой тохиромжтой бөгөөд <span class="math inline">\(x\)</span> өсөхөд тэгшхэн болох буюу “ханах” <span class="math inline">\(y\)</span> ба <span class="math inline">\(x\)</span> хоорондох шугаман бус хамаарлыг (<a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> (c)) мөн илэрхийлнэ.</p>
+<div id="fig-17-9" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-9.png) -->
+<ol type="a">
+<li>Экспоненциал тэгшитгэл, (b) зэргийн тэгшитгэл ба (c) ханалтын өсөлтийн хурдны тэгшитгэл. (d), (e), (f) хэсгүүд нь энгийн хувиргалтаар гарсан эдгээр тэгшитгэлийн шугамчилсан хувилбарууд. ((a) <span class="math inline">\(y = \alpha_1 e^{\beta_1 x}\)</span>; (b) <span class="math inline">\(y = \alpha_2 x^{\beta_2}\)</span>; (c) <span class="math inline">\(y = \alpha_3 x/(\beta_3 + x)\)</span>; (d) <span class="math inline">\(\ln y\)</span> — <span class="math inline">\(x\)</span>, налуу <span class="math inline">\(= \beta_1\)</span>, огтлол <span class="math inline">\(= \ln\alpha_1\)</span>; (e) <span class="math inline">\(\log y\)</span> — <span class="math inline">\(\log x\)</span>, налуу <span class="math inline">\(= \beta_2\)</span>, огтлол <span class="math inline">\(= \log\alpha_2\)</span>; (f) <span class="math inline">\(1/y\)</span> — <span class="math inline">\(1/x\)</span>, налуу <span class="math inline">\(= \beta_3/\alpha_3\)</span>, огтлол <span class="math inline">\(= 1/\alpha_3\)</span>.)</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-17-9-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.9
+</figcaption>
+</figure>
+</div>
+<p>Эдгээр тэгшитгэлийг туршилтын өгөгдөлд шууд тохируулах шугаман бус регрессийн аргууд бий. (Шугаман бус регрессийг 17.5 хэсэгт авч үзэхийг тэмдэглэе.) Гэхдээ илүү энгийн өөр арга бол математик хувиргалтаар тэгшитгэлүүдийг шугаман хэлбэрт шилжүүлэх явдал юм. Дараа нь тэгшитгэлүүдийг өгөгдөлд тохируулахад энгийн шугаман регрессийг ашиглаж болно.</p>
+<p>Жишээлбэл, (<a href="#eq-17-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.12</span></a>) тэгшитгэлийг натурал логарифмыг авч шугамчилж болно:</p>
+<p><span class="math display">\[
+\ln y = \ln\alpha_1 + \beta_1 x \ln e
+\]</span></p>
+<p>Гэвч <span class="math inline">\(\ln e = 1\)</span> тул:</p>
+<p><span id="eq-17-15"><span class="math display">\[
+\ln y = \ln\alpha_1 + \beta_1 x
+\tag{17.15}\]</span></span></p>
+<p>Иймд <span class="math inline">\(\ln y\)</span>-ийг <span class="math inline">\(x\)</span>-ээс хамааруулсан график нь налуу нь <span class="math inline">\(\beta_1\)</span>, огтлол нь <span class="math inline">\(\ln\alpha_1\)</span> байх шулуун шугам үүсгэнэ (<a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> (d)).</p>
+<ol start="2" class="example" type="1">
+<li>тэгшитгэлийг 10 суурьтай логарифм авч шугамчилбал:</li>
+</ol>
+<p><span id="eq-17-16"><span class="math display">\[
+\log y = \beta_2\log x + \log\alpha_2
+\tag{17.16}\]</span></span></p>
+<p>Иймд <span class="math inline">\(\log y\)</span>-ийг <span class="math inline">\(\log x\)</span>-ээс хамааруулсан график нь налуу нь <span class="math inline">\(\beta_2\)</span>, огтлол нь <span class="math inline">\(\log\alpha_2\)</span> байх шулуун шугам үүсгэнэ (<a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> (e)).</p>
+<ol start="3" class="example" type="1">
+<li>тэгшитгэлийг урвуулан шугамчилбал:</li>
+</ol>
+<p><span id="eq-17-17"><span class="math display">\[
+\frac{1}{y} = \frac{\beta_3}{\alpha_3}\frac{1}{x} + \frac{1}{\alpha_3}
+\tag{17.17}\]</span></span></p>
+<p>Иймд <span class="math inline">\(1/y\)</span>-ийг <span class="math inline">\(1/x\)</span>-ээс хамааруулсан график нь налуу нь <span class="math inline">\(\beta_3/\alpha_3\)</span>, огтлол нь <span class="math inline">\(1/\alpha_3\)</span> байх шугаман байна (<a href="#fig-17-9" class="quarto-xref">Зураг&nbsp;<span>17.9</span></a> (f)).</p>
+<p>Хувиргасан хэлбэрээр эдгээр загвар нь тогтмол коэффициентүүдийг тодорхойлоход шугаман регрессийг ашиглах боломжийг олгоно. Дараа нь тэдгээрийг анхны төлөв рүү нь буцааж хувиргаад урьдчилан таамаглахад ашиглаж болно. <a href="#exm-17-4" class="quarto-xref">Жишээ&nbsp;<span>17.4</span></a> нь (2)-ийн хувьд энэ журмыг харуулна. Нэмж хэлэхэд 20.4 хэсэг нь ижил төрлийн тооцооны илүү нарийн инженерийн жишээг өгнө.</p>
+<div id="exm-17-4" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.4 (Зэргийн тэгшитгэлийг шугамчлах нь)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Өгөгдлийг логарифмаар хувиргах аргаар (2) тэгшитгэлийг <a href="#tbl-17-3" class="quarto-xref">Хүснэгт&nbsp;<span>17.3</span></a><span></span>-ийн өгөгдөлд тохируул.</p>
+<p><strong>Бодолт.</strong> <a href="#fig-17-10" class="quarto-xref">Зураг&nbsp;<span>17.10</span></a> (a) нь хувиргаагүй анхны өгөгдлийн график юм. <a href="#fig-17-10" class="quarto-xref">Зураг&nbsp;<span>17.10</span></a> (b) нь хувиргасан өгөгдлийн график юм. Логарифмаар хувиргасан өгөгдлийн шугаман регресс дараах үр дүнг өгнө:</p>
+<p><span class="math display">\[
+\log y = 1.75\log x - 0.300
+\]</span></p>
+<div id="tbl-17-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-17-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;17.3: Зэргийн тэгшитгэлд тохируулах өгөгдөл.
+</figcaption>
+<div aria-describedby="tbl-17-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\log x\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(\log y\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">−0.301</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.7</td>
+<td style="text-align: center;">0.301</td>
+<td style="text-align: center;">0.226</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3.4</td>
+<td style="text-align: center;">0.477</td>
+<td style="text-align: center;">0.534</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5.7</td>
+<td style="text-align: center;">0.602</td>
+<td style="text-align: center;">0.753</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">8.4</td>
+<td style="text-align: center;">0.699</td>
+<td style="text-align: center;">0.922</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="fig-17-10" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-10.png) -->
+<ol type="a">
+<li>Өгөгдөлд тохирох зэргийн тэгшитгэлийн хамт хувиргаагүй өгөгдлийн график. (b) Зэргийн тэгшитгэлийн коэффициентүүдийг тодорхойлоход ашигласан хувиргасан өгөгдлийн график.</li>
+</ol>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-17-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.10
+</figcaption>
+</figure>
+</div>
+<p>Иймд огтлол <span class="math inline">\(\log\alpha_2\)</span> нь <span class="math inline">\(-0.300\)</span>-тай тэнцүү тул антилогарифм авбал <span class="math inline">\(\alpha_2 = 10^{-0.3} = 0.5\)</span> болно. Налуу нь <span class="math inline">\(\beta_2 = 1.75\)</span>. Үүний үр дүнд зэргийн тэгшитгэл:</p>
+<p><span class="math display">\[
+y = 0.5x^{1.75}
+\]</span></p>
+<p>Энэ муруй <a href="#fig-17-10" class="quarto-xref">Зураг&nbsp;<span>17.10</span></a> (a) дээр зурагдсанаар сайн тохирч байгааг харуулна.</p>
+</div>
+</section>
+<section id="sec-17-1-6" class="level3" data-number="17.1.6">
+<h3 data-number="17.1.6" class="anchored" data-anchor-id="sec-17-1-6"><span class="header-section-number">17.1.6</span> Шугаман регрессийн тухай ерөнхий тайлбар</h3>
+<p>Муруйн болон олон хувьсагчит шугаман регресс рүү шилжихээсээ өмнө шугаман регрессийн тухай дээрх материал нь танилцуулга шинжтэй гэдгийг онцлох хэрэгтэй. Бид өгөгдөлд тохируулах тэгшитгэлүүдийн энгийн гарган авалт болон практик хэрэглээнд анхаарсан. Регрессийн онолын талууд практикийн хувьд чухал боловч энэ номын хүрээнээс гадуур байгааг та мэдэж байх ёстой. Жишээлбэл, шугаман хамгийн бага квадратын журамд агуулагдсан зарим статистик таамаглал нь:</p>
+<ol type="1">
+<li><span class="math inline">\(x\)</span> бүр тогтмол утгатай; санамсаргүй биш бөгөөд алдаагүй мэдэгдэж байна.</li>
+<li><span class="math inline">\(y\)</span>-ийн утгууд нь хамааралгүй санамсаргүй хэмжигдэхүүнүүд бөгөөд бүгд ижил дисперстэй.</li>
+<li>Өгөгдсөн <span class="math inline">\(x\)</span>-ийн <span class="math inline">\(y\)</span>-ийн утгууд хэвийн тархалттай байх ёстой.</li>
+</ol>
+<p>Ийм таамаглалууд нь регрессийг зөв гарган авах, ашиглахад хамааралтай. Жишээлбэл, эхний таамаглал нь (1) <span class="math inline">\(x\)</span>-ийн утгууд алдаагүй байх ёстой, (2) <span class="math inline">\(y\)</span>-ийг <span class="math inline">\(x\)</span>-ээс хамааруулсан регресс нь <span class="math inline">\(x\)</span>-ийг <span class="math inline">\(y\)</span>-ээс хамааруулсантай адил биш гэсэн үг (бүлгийн төгсгөлийн 17.4-р бодлогыг хий). Энэ номын хүрээнээс гадуурх регрессийн талууд ба нарийн ширийнийг ойлгохын тулд Draper ба Smith (1981) зэрэг бусад эх сурвалжтай танилцахыг зөвлөе.</p>
+</section>
+</section>
+<section id="sec-17-2" class="level2" data-number="17.2">
+<h2 data-number="17.2" class="anchored" data-anchor-id="sec-17-2"><span class="header-section-number">17.2</span> Олон гишүүнтийн регресс</h2>
+<p>17.1 хэсэгт хамгийн бага квадратын шалгуурыг ашиглан шулуун шугамын тэгшитгэлийг гаргах журмыг боловсруулсан. Зарим инженерийн өгөгдөл <a href="#fig-17-8" class="quarto-xref">Зураг&nbsp;<span>17.8</span></a><span></span>-д үзүүлсэн шиг тодорхой хэв маяг үзүүлдэг боловч шулуун шугамаар муу илэрхийлэгддэг. Ийм тохиолдолд муруй нь эдгээр өгөгдөлд тохируулахад илүү тохиромжтой. Өмнөх хэсэгт хэлэлцсэнээр энэ зорилгод хүрэх нэг арга бол хувиргалт ашиглах явдал юм. Өөр нэг хувилбар бол олон гишүүнтийн регрессээр өгөгдөлд олон гишүүнт тохируулах явдал юм.</p>
+<p>Хамгийн бага квадратын журмыг өгөгдлийг өндөр эрэмбийн олон гишүүнтэд тохируулахаар хялбархан өргөтгөж болно. Жишээлбэл, хоёрдугаар эрэмбийн олон гишүүнт буюу квадрат функц тохируулсан гэж үзье:</p>
+<p><span class="math display">\[
+y = a_0 + a_1 x + a_2 x^2 + e
+\]</span></p>
+<p>Энэ тохиолдолд үлдэгдлүүдийн квадратуудын нийлбэр нь <a href="#eq-17-3" class="quarto-xref">(&nbsp;<span>17.3</span></a>:</p>
+<p><span id="eq-17-18"><span class="math display">\[
+S_r = \sum_{i=1}^{n}\left(y_i - a_0 - a_1 x_i - a_2 x_i^2\right)^2
+\tag{17.18}\]</span></span></p>
+<p>Өмнөх хэсгийн журмыг дагаж (<a href="#eq-17-18" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.18</span></a>)-ын уламжлалыг олон гишүүнтийн үл мэдэгдэх коэффициент бүрээр авбал:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{\partial S_r}{\partial a_0} &amp;= -2\sum\left(y_i - a_0 - a_1 x_i - a_2 x_i^2\right) \\[4pt]
+\frac{\partial S_r}{\partial a_1} &amp;= -2\sum x_i\left(y_i - a_0 - a_1 x_i - a_2 x_i^2\right) \\[4pt]
+\frac{\partial S_r}{\partial a_2} &amp;= -2\sum x_i^2\left(y_i - a_0 - a_1 x_i - a_2 x_i^2\right)
+\end{aligned}
+\]</span></p>
+<p>Эдгээр тэгшитгэлийг тэгтэй тэнцүүлж, дахин зохион байгуулбал дараах нормаль тэгшитгэлүүдийн олонлог гарна:</p>
+<p><span id="eq-17-19"><span class="math display">\[
+\begin{aligned}
+n a_0 + \left(\sum x_i\right)a_1 + \left(\sum x_i^2\right)a_2 &amp;= \sum y_i \\
+\left(\sum x_i\right)a_0 + \left(\sum x_i^2\right)a_1 + \left(\sum x_i^3\right)a_2 &amp;= \sum x_i y_i \\
+\left(\sum x_i^2\right)a_0 + \left(\sum x_i^3\right)a_1 + \left(\sum x_i^4\right)a_2 &amp;= \sum x_i^2 y_i
+\end{aligned}
+\tag{17.19}\]</span></span></p>
+<p>энд бүх нийлбэр <span class="math inline">\(i = 1\)</span>-ээс <span class="math inline">\(n\)</span> хүртэл явна. Дээрх гурван тэгшитгэл нь шугаман бөгөөд <span class="math inline">\(a_0\)</span>, <span class="math inline">\(a_1\)</span>, <span class="math inline">\(a_2\)</span> гэсэн гурван үл мэдэгдэгчтэй гэдгийг анхаарна уу. Үл мэдэгдэгчдийн коэффициентүүдийг ажиглагдсан өгөгдлөөс шууд тооцоолж болно.</p>
+<p>Энэ тохиолдолд хамгийн бага квадратын хоёрдугаар эрэмбийн олон гишүүнтийг тодорхойлох бодлого нь гурван нэгэн зэрэг шугаман тэгшитгэлийн системийг бодохтой тэнцүү болохыг бид харж байна. Ийм тэгшитгэлүүдийг бодох аргуудыг III хэсэгт хэлэлцсэн.</p>
+<p>Хоёр хэмжээст тохиолдлыг <span class="math inline">\(m\)</span>-р эрэмбийн олон гишүүнт болгон хялбархан өргөтгөж болно:</p>
+<p><span class="math display">\[
+y = a_0 + a_1 x + a_2 x^2 + \cdots + a_m x^m + e
+\]</span></p>
+<p>Дээрх шинжилгээг энэ ерөнхий тохиолдолд хялбархан өргөтгөж болно. Иймд <span class="math inline">\(m\)</span>-р эрэмбийн олон гишүүнтийн коэффициентүүдийг тодорхойлох нь <span class="math inline">\(m + 1\)</span> нэгэн зэрэг шугаман тэгшитгэлийн системийг бодохтой тэнцүү гэдгийг таньж болно. Энэ тохиолдолд стандарт алдааг дараах байдлаар томьёолно:</p>
+<p><span id="eq-17-20"><span class="math display">\[
+s_{y/x} = \sqrt{\frac{S_r}{n - (m + 1)}}
+\tag{17.20}\]</span></span></p>
+<p>Энэ хэмжигдэхүүнийг <span class="math inline">\(n - (m + 1)\)</span>-д хуваасан, учир нь <span class="math inline">\(S_r\)</span>-г тооцоолоход өгөгдлөөс гарсан <span class="math inline">\((m + 1)\)</span> коэффициент буюу <span class="math inline">\(a_0, a_1, \dots, a_m\)</span>-ийг ашигласан тул бид <span class="math inline">\(m + 1\)</span> чөлөөний зэргийг алдсан. Стандарт алдаанаас гадна олон гишүүнтийн регрессийн тодорхойлолтын коэффициентийг мөн (<a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a>)-аар тооцоолж болно.</p>
+<div id="exm-17-5" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.5 (Олон гишүүнтийн регресс)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#tbl-17-4" class="quarto-xref">Хүснэгт&nbsp;<span>17.4</span></a><span></span>-ийн эхний хоёр баганад байгаа өгөгдөлд хоёрдугаар эрэмбийн олон гишүүнт тохируул.</p>
+<p><strong>Бодолт.</strong> Өгөгдсөн өгөгдлөөс:</p>
+<p><span class="math display">\[
+\begin{aligned}
+m &amp;= 2 &amp; \sum x_i &amp;= 15 &amp; \sum x_i^4 &amp;= 979 \\
+n &amp;= 6 &amp; \sum y_i &amp;= 152.6 &amp; \sum x_i y_i &amp;= 585.6 \\
+\bar{x} &amp;= 2.5 &amp; \sum x_i^2 &amp;= 55 &amp; \sum x_i^2 y_i &amp;= 2488.8 \\
+\bar{y} &amp;= 25.433 &amp; \sum x_i^3 &amp;= 225
+\end{aligned}
+\]</span></p>
+<p>Иймд нэгэн зэрэг шугаман тэгшитгэлүүд нь:</p>
+<p><span class="math display">\[
+\begin{bmatrix} 6 &amp; 15 &amp; 55 \\ 15 &amp; 55 &amp; 225 \\ 55 &amp; 225 &amp; 979 \end{bmatrix}
+\begin{Bmatrix} a_0 \\ a_1 \\ a_2 \end{Bmatrix}
+=
+\begin{Bmatrix} 152.6 \\ 585.6 \\ 2488.8 \end{Bmatrix}
+\]</span></p>
+<p>Эдгээр тэгшитгэлийг Гауссын арилгах аргаар бодвол <span class="math inline">\(a_0 = 2.47857\)</span>, <span class="math inline">\(a_1 = 2.35929\)</span>, <span class="math inline">\(a_2 = 1.86071\)</span> гарна. Иймд энэ тохиолдолд хамгийн бага квадратын квадрат тэгшитгэл нь:</p>
+<p><span class="math display">\[
+y = 2.47857 + 2.35929x + 1.86071x^2
+\]</span></p>
+<p>Регрессийн олон гишүүнт дээр суурилсан тооцооны стандарт алдаа нь <a href="#eq-17-20" class="quarto-xref">(&nbsp;<span>17.20</span></a>:</p>
+<p><span class="math display">\[
+s_{y/x} = \sqrt{\frac{3.74657}{6 - 3}} = 1.12
+\]</span></p>
+<p>Тодорхойлолтын коэффициент нь:</p>
+<p><span class="math display">\[
+r^2 = \frac{2513.39 - 3.74657}{2513.39} = 0.99851
+\]</span></p>
+<p>ба корреляцийн коэффициент <span class="math inline">\(r = 0.99925\)</span>.</p>
+<p>Эдгээр үр дүн нь анхны тодорхойгүй байдлын 99.851%-ийг загвар тайлбарлаж байгааг харуулна. Энэ үр дүн нь <a href="#fig-17-11" class="quarto-xref">Зураг&nbsp;<span>17.11</span></a><span></span>-ээс мөн ойлгомжтой байгаа шиг квадрат тэгшитгэл нь маш сайн тохируулга болохыг баталж байна.</p>
+<div id="tbl-17-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-17-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;17.4: Квадрат хамгийн бага квадратын тохируулгын алдааны шинжилгээний тооцоо.
+</figcaption>
+<div aria-describedby="tbl-17-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 21%">
+<col style="width: 32%">
+<col style="width: 32%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x_i\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y_i\)</span></th>
+<th style="text-align: center;"><span class="math inline">\((y_i - \bar{y})^2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\((y_i - a_0 - a_1 x_i - a_2 x_i^2)^2\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2.1</td>
+<td style="text-align: center;">544.44</td>
+<td style="text-align: center;">0.14332</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">7.7</td>
+<td style="text-align: center;">314.47</td>
+<td style="text-align: center;">1.00286</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">13.6</td>
+<td style="text-align: center;">140.03</td>
+<td style="text-align: center;">1.08158</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">27.2</td>
+<td style="text-align: center;">3.12</td>
+<td style="text-align: center;">0.80491</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">40.9</td>
+<td style="text-align: center;">239.22</td>
+<td style="text-align: center;">0.61951</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">61.1</td>
+<td style="text-align: center;">1272.11</td>
+<td style="text-align: center;">0.09439</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>Σ</strong></td>
+<td style="text-align: center;"><strong>152.6</strong></td>
+<td style="text-align: center;"><strong>2513.39</strong></td>
+<td style="text-align: center;"><strong>3.74657</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="fig-17-11" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-11.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.11: Хоёрдугаар эрэмбийн олон гишүүнтийн тохируулга. (Хамгийн бага квадратын парабол.)
+</figcaption>
+</figure>
+</div>
+</div>
+<section id="sec-17-2-1" class="level3" data-number="17.2.1">
+<h3 data-number="17.2.1" class="anchored" data-anchor-id="sec-17-2-1"><span class="header-section-number">17.2.1</span> Олон гишүүнтийн регрессийн алгоритм</h3>
+<p>Олон гишүүнтийн регрессийн алгоритмыг <a href="#fig-17-12" class="quarto-xref">Зураг&nbsp;<span>17.12</span></a> дээр тодорхойлсон. Гол ажил нь нормаль тэгшитгэлүүдийн коэффициентүүдийг <a href="#eq-17-19" class="quarto-xref">(&nbsp;<span>17.19</span></a> үүсгэх явдал гэдгийг анхаарна уу. (Үүнийг гүйцэтгэх псевдокодыг <a href="#fig-17-13" class="quarto-xref">Зураг&nbsp;<span>17.13</span></a> дээр үзүүлсэн.) Дараа нь III хэсгийн аргуудыг эдгээр нэгэн зэрэг тэгшитгэлийг коэффициентүүдэд зориулан бодоход хэрэглэж болно.</p>
+<p>Олон гишүүнтийн регрессийг компьютерт хэрэгжүүлэхэд гарч болох нэг асуудал нь нормаль тэгшитгэлүүд муу нөхцөлтэй байх хандлагатай байдаг. Энэ нь ялангуяа өндөр эрэмбийн хувилбаруудад үнэн. Ийм тохиолдолд тооцоолсон коэффициентүүд нь бөөрөнхийлөлтийн алдаанд маш мэдрэмтгий байж, үр дүн нь буруу байж болно. Бусад зүйлсийн дотор энэ асуудал нь нормаль тэгшитгэлүүдийн бүтэц, мөн өндөр эрэмбийн олон гишүүнтийн хувьд нормаль тэгшитгэлүүд маш том ба маш жижиг коэффициенттэй байж болдогтой холбоотой. Учир нь коэффициентүүд нь өгөгдлийн зэрэгт дэвшүүлсэн нийлбэрүүд юм.</p>
+<p>III хэсэгт хэлэлцсэн бөөрөнхийлөлтийн алдааг багасгах стратегиуд, жишээлбэл, тэргүүлэх элемент сонголт нь энэ асуудлыг хэсэгчлэн засахад тусалж болох ч илүү энгийн хувилбар нь өндөр нарийвчлалтай компьютер ашиглах явдал юм. Аз болоход ихэнх практик бодлого нь бөөрөнхийлөлт ихэвчлэн үл тоомсорлохоор бага болох доод эрэмбийн олон гишүүнтээр хязгаарлагддаг. Өндөр эрэмбийн хувилбар шаардлагатай нөхцөлд тодорхой төрлийн өгөгдөлд өөр хувилбарууд бий. Гэхдээ эдгээр техник (жишээлбэл, ортогональ олон гишүүнтүүд) нь энэ номын хүрээнээс гадуур. Энэ асуудал болон боломжит хувилбаруудын талаар нэмэлт мэдээлэл авахын тулд уншигч Draper ба Smith (1981) зэрэг регрессийн сурах бичгүүдийг үзэх хэрэгтэй.</p>
+<div id="fig-17-12" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>Алхам 1: Тохируулах олон гишүүнтийн эрэмбэ m-ийг оруул.
+Алхам 2: Өгөгдлийн цэгийн тоо n-ийг оруул.
+Алхам 3: Хэрэв n &lt; m + 1 бол регресс боломжгүй гэсэн алдааны мэдээлэл хэвлэж,
+         процессыг зогсоо. Хэрэв n &gt;= m + 1 бол үргэлжлүүл.
+Алхам 4: Нормаль тэгшитгэлийн элементүүдийг өргөтгөсөн матрицын хэлбэрээр тооцоол.
+Алхам 5: Өргөтгөсөн матрицыг арилгах аргаар бодож a0, a1, a2, ..., am
+         коэффициентүүдийг ол.
+Алхам 6: Коэффициентүүдийг хэвлэ.</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-12-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.12: Олон гишүүнтийн ба олон хувьсагчит шугаман регрессийг хэрэгжүүлэх алгоритм.
+</figcaption>
+</figure>
+</div>
+<div id="fig-17-13" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>DOFOR i = 1, order + 1
+  DOFOR j = 1, i
+    k = i + j - 2
+    sum = 0
+    DOFOR l = 1, n
+      sum = sum + x_l^k
+    END DO
+    a(i,j) = sum
+    a(j,i) = sum
+  END DO
+  sum = 0
+  DOFOR l = 1, n
+    sum = sum + y_l * x_l^(i-1)
+  END DO
+  a(i,order+2) = sum
+END DO</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-13-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.13: Олон гишүүнтийн регрессийн нормаль тэгшитгэлүүдийн элементүүдийг угсрах псевдокод.
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-17-3" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="sec-17-3"><span class="header-section-number">17.3</span> Олон хувьсагчит шугаман регресс</h2>
+<p>Шугаман регрессийн хэрэгтэй өргөтгөл нь <span class="math inline">\(y\)</span> нь хоёр буюу түүнээс олон хамааралгүй хувьсагчийн шугаман функц байх тохиолдол юм. Жишээлбэл, <span class="math inline">\(y\)</span> нь <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span>-ийн шугаман функц байж болно:</p>
+<p><span class="math display">\[
+y = a_0 + a_1 x_1 + a_2 x_2 + e
+\]</span></p>
+<p>Ийм тэгшитгэл нь судалж буй хувьсагч нь өөр хоёр хувьсагчийн функц байх нь элбэг туршилтын өгөгдөлд тохируулахад онцгой хэрэгтэй. Энэ хоёр хэмжээст тохиолдолд регрессийн “шугам” нь “хавтгай” болно (<a href="#fig-17-14" class="quarto-xref">Зураг&nbsp;<span>17.14</span></a>).</p>
+<div id="fig-17-14" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<!-- ![](images/fig-17-14.png) -->
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-14-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.14: <span class="math inline">\(y\)</span> нь <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span>-ийн шугаман функц байх олон хувьсагчит шугаман регрессийн график дүрслэл.
+</figcaption>
+</figure>
+</div>
+<p>Өмнөх тохиолдлуудын нэгэн адил коэффициентүүдийн “хамгийн сайн” утгыг үлдэгдлүүдийн квадратуудын нийлбэрийг байгуулж:</p>
+<p><span id="eq-17-21"><span class="math display">\[
+S_r = \sum_{i=1}^{n}\left(y_i - a_0 - a_1 x_{1i} - a_2 x_{2i}\right)^2
+\tag{17.21}\]</span></span></p>
+<p>үл мэдэгдэх коэффициент бүрээр дифференциалчилж тодорхойлно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\frac{\partial S_r}{\partial a_0} &amp;= -2\sum\left(y_i - a_0 - a_1 x_{1i} - a_2 x_{2i}\right) \\[4pt]
+\frac{\partial S_r}{\partial a_1} &amp;= -2\sum x_{1i}\left(y_i - a_0 - a_1 x_{1i} - a_2 x_{2i}\right) \\[4pt]
+\frac{\partial S_r}{\partial a_2} &amp;= -2\sum x_{2i}\left(y_i - a_0 - a_1 x_{1i} - a_2 x_{2i}\right)
+\end{aligned}
+\]</span></p>
+<p>Үлдэгдлүүдийн квадратуудын хамгийн бага нийлбэрийг өгөх коэффициентүүдийг хувийн уламжлалуудыг тэгтэй тэнцүүлж, үр дүнг матрицан хэлбэрээр илэрхийлэх замаар гаргана:</p>
+<p><span id="eq-17-22"><span class="math display">\[
+\begin{bmatrix}
+n &amp; \sum x_{1i} &amp; \sum x_{2i} \\
+\sum x_{1i} &amp; \sum x_{1i}^2 &amp; \sum x_{1i}x_{2i} \\
+\sum x_{2i} &amp; \sum x_{1i}x_{2i} &amp; \sum x_{2i}^2
+\end{bmatrix}
+\begin{Bmatrix} a_0 \\ a_1 \\ a_2 \end{Bmatrix}
+=
+\begin{Bmatrix} \sum y_i \\ \sum x_{1i}y_i \\ \sum x_{2i}y_i \end{Bmatrix}
+\tag{17.22}\]</span></span></p>
+<div id="exm-17-6" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.6 (Олон хувьсагчит шугаман регресс)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Дараах өгөгдлийг <span class="math inline">\(y = 5 + 4x_1 - 3x_2\)</span> тэгшитгэлээс тооцоолсон:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(y\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">27</td>
+</tr>
+</tbody>
+</table>
+<p>Эдгээр өгөгдөлд олон хувьсагчит шугаман регресс ашиглан тохируул.</p>
+<p><strong>Бодолт.</strong> (<a href="#eq-17-22" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.22</span></a>)-ыг гаргахад шаардлагатай нийлбэрүүдийг <a href="#tbl-17-5" class="quarto-xref">Хүснэгт&nbsp;<span>17.5</span></a><span></span>-д тооцоолсон. Үр дүн нь:</p>
+<p><span class="math display">\[
+\begin{bmatrix} 6 &amp; 16.5 &amp; 14 \\ 16.5 &amp; 76.25 &amp; 48 \\ 14 &amp; 48 &amp; 54 \end{bmatrix}
+\begin{Bmatrix} a_0 \\ a_1 \\ a_2 \end{Bmatrix}
+=
+\begin{Bmatrix} 54 \\ 243.5 \\ 100 \end{Bmatrix}
+\]</span></p>
+<p>Энэ тэгшитгэлийг Гауссын арилгах зэрэг аргаар бодвол дараахыг гаргана:</p>
+<p><span class="math display">\[
+a_0 = 5 \qquad a_1 = 4 \qquad a_2 = -3
+\]</span></p>
+<p>Эдгээр нь өгөгдлийг гаргаж авсан анхны тэгшитгэлтэй нийцэж байна.</p>
+<div id="tbl-17-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-17-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;17.5: <a href="#exm-17-6" class="quarto-xref">Жишээ&nbsp;<span>17.6</span></a><span></span>-ийн нормаль тэгшитгэлийг гаргахад шаардлагатай тооцоо.
+</figcaption>
+<div aria-describedby="tbl-17-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 13%">
+<col style="width: 11%">
+<col style="width: 11%">
+<col style="width: 15%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(y\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1^2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_2^2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1 x_2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_1 y\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(x_2 y\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">6.25</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">22.5</td>
+<td style="text-align: center;">18</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">16</td>
+<td style="text-align: center;">36</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">18</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">27</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">49</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">189</td>
+<td style="text-align: center;">54</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>54</strong></td>
+<td style="text-align: center;"><strong>16.5</strong></td>
+<td style="text-align: center;"><strong>14</strong></td>
+<td style="text-align: center;"><strong>76.25</strong></td>
+<td style="text-align: center;"><strong>54</strong></td>
+<td style="text-align: center;"><strong>48</strong></td>
+<td style="text-align: center;"><strong>243.5</strong></td>
+<td style="text-align: center;"><strong>100</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<p>Дээрх хоёр хэмжээст тохиолдлыг <span class="math inline">\(m\)</span> хэмжээст болгон хялбархан өргөтгөж болно:</p>
+<p><span class="math display">\[
+y = a_0 + a_1 x_1 + a_2 x_2 + \cdots + a_m x_m + e
+\]</span></p>
+<p>энд стандарт алдааг дараах байдлаар томьёолно:</p>
+<p><span class="math display">\[
+s_{y/x} = \sqrt{\frac{S_r}{n - (m + 1)}}
+\]</span></p>
+<p>мөн тодорхойлолтын коэффициентийг (<a href="#eq-17-10" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.10</span></a>)-ын адил тооцно. Нормаль тэгшитгэлийг байгуулах алгоритмыг <a href="#fig-17-15" class="quarto-xref">Зураг&nbsp;<span>17.15</span></a> дээр жагсаав.</p>
+<p>Хувьсагч нь хоёр буюу түүнээс олон өөр хувьсагчтай шугаман хамааралтай тохиолдол байж болох ч олон хувьсагчит шугаман регресс нь дараах ерөнхий хэлбэрийн зэргийн тэгшитгэлийг гаргахад нэмэлт ач холбогдолтой:</p>
+<p><span class="math display">\[
+y = a_0 x_1^{a_1}x_2^{a_2}\cdots x_m^{a_m}
+\]</span></p>
+<p>Ийм тэгшитгэл нь туршилтын өгөгдөлд тохируулахад туйлын хэрэгтэй. Олон хувьсагчит шугаман регрессийг ашиглахын тулд тэгшитгэлийн логарифмыг авч хувиргана:</p>
+<p><span class="math display">\[
+\log y = \log a_0 + a_1\log x_1 + a_2\log x_2 + \cdots + a_m\log x_m
+\]</span></p>
+<p>Энэ хувиргалт нь нэг <span class="math inline">\(x\)</span> хувьсагчийн функц байх үеийн зэргийн тэгшитгэлд тохируулахад 17.1.5 хэсэг ба <a href="#exm-17-4" class="quarto-xref">Жишээ&nbsp;<span>17.4</span></a><span></span>-д ашигласантай үндсэн санаагаараа төстэй. 20.4 хэсэгт хоёр хамааралгүй хувьсагчийн ийм хэрэглээний жишээг өгсөн.</p>
+<div id="fig-17-15" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-17-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<pre class="text"><code>DOFOR i = 1, order + 1
+  DOFOR j = 1, i
+    sum = 0
+    DOFOR l = 1, n
+      sum = sum + x(i-1,l) * x(j-1,l)
+    END DO
+    a(i,j) = sum
+    a(j,i) = sum
+  END DO
+  sum = 0
+  DOFOR l = 1, n
+    sum = sum + y(l) * x(i-1,l)
+  END DO
+  a(i,order+2) = sum
+END DO</code></pre>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-17-15-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Зураг&nbsp;17.15: Олон хувьсагчит регрессийн нормаль тэгшитгэлүүдийн элементүүдийг угсрах псевдокод. Хамааралгүй хувьсагчдыг <span class="math inline">\(x_{1,i}\)</span>, <span class="math inline">\(x_{2,i}\)</span> гэх мэтээр хадгалахаас гадна, алгоритм ажиллахын тулд <span class="math inline">\(x_{0,i}\)</span>-д 1-үүдийг хадгалах ёстойг анхаарна уу.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-17-4" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="sec-17-4"><span class="header-section-number">17.4</span> Ерөнхий шугаман хамгийн бага квадрат</h2>
+<p>Одоог хүртэл бид зарим энгийн функцийг өгөгдөлд хамгийн бага квадратаар тохируулах механизмд анхаарч ирсэн. Шугаман бус регресс рүү шилжихээсээ өмнө өмнөх материалын талаарх таны ойлголтыг баяжуулах хэд хэдэн асуудлыг хэлэлцэхийг хүсч байна.</p>
+<section id="sec-17-4-1" class="level3" data-number="17.4.1">
+<h3 data-number="17.4.1" class="anchored" data-anchor-id="sec-17-4-1"><span class="header-section-number">17.4.1</span> Шугаман хамгийн бага квадратын ерөнхий матрицан томьёолол</h3>
+<p>Өмнөх хуудсуудад бид регрессийн гурван төрлийг танилцуулсан: энгийн шугаман, олон гишүүнтийн болон олон хувьсагчит шугаман. Үнэндээ эдгээр гурвуулаа дараах ерөнхий шугаман хамгийн бага квадратын загварт хамаарна:</p>
+<p><span id="eq-17-23"><span class="math display">\[
+y = a_0 z_0 + a_1 z_1 + a_2 z_2 + \cdots + a_m z_m + e
+\tag{17.23}\]</span></span></p>
+<p>энд <span class="math inline">\(z_0, z_1, \dots, z_m\)</span> нь <span class="math inline">\(m + 1\)</span> <em>суурь функц</em> (basis functions) юм. Энгийн ба олон хувьсагчит шугаман регресс нь энэ загварт хэрхэн багтахыг хялбархан харж болно, өөрөөр хэлбэл <span class="math inline">\(z_0 = 1\)</span>, <span class="math inline">\(z_1 = x_1\)</span>, <span class="math inline">\(z_2 = x_2\)</span>, <span class="math inline">\(\dots\)</span>, <span class="math inline">\(z_m = x_m\)</span>. Цаашилбал, суурь функцүүд нь энгийн нэг гишүүнтүүд буюу <span class="math inline">\(z_0 = x^0 = 1\)</span>, <span class="math inline">\(z_1 = x\)</span>, <span class="math inline">\(z_2 = x^2\)</span>, <span class="math inline">\(\dots\)</span>, <span class="math inline">\(z_m = x^m\)</span> бол олон гишүүнтийн регресс бас багтана.</p>
+<p>“Шугаман” гэсэн нэр томьёо нь зөвхөн загварын параметрүүдээс буюу <span class="math inline">\(a\)</span>-уудаас хамаарахыг л илэрхийлдгийг анхаарна уу. Олон гишүүнтийн регрессийн нэгэн адил функцүүд өөрсдөө өндөр түвшинд шугаман бус байж болно. Жишээлбэл, <span class="math inline">\(z\)</span>-ууд нь дараах мэт синусоид байж болно:</p>
+<p><span class="math display">\[
+y = a_0 + a_1\cos(\omega t) + a_2\sin(\omega t)
+\]</span></p>
+<p>Ийм хэлбэр нь 19-р бүлэгт тайлбарласан Фурьегийн шинжилгээний үндэс юм.</p>
+<p>Нөгөө талаас дараах мэт энгийн харагдах загвар</p>
+<p><span class="math display">\[
+f(x) = a_0\left(1 - e^{-a_1 x}\right)
+\]</span></p>
+<p>нь (<a href="#eq-17-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.23</span></a>)-ын хэлбэрт оруулах боломжгүй тул үнэхээр шугаман бус. Ийм загваруудад бид бүлгийн төгсгөлд хандана.</p>
+<p>Одоохондоо (<a href="#eq-17-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.23</span></a>)-ыг матрицан тэмдэглэгээгээр дараах байдлаар илэрхийлж болно:</p>
+<p><span id="eq-17-24"><span class="math display">\[
+\{Y\} = [Z]\{A\} + \{E\}
+\tag{17.24}\]</span></span></p>
+<p>энд <span class="math inline">\([Z]\)</span> нь хамааралгүй хувьсагчдын хэмжсэн утгууд дахь суурь функцүүдийн тооцоолсон утгуудын матриц юм:</p>
+<p><span class="math display">\[
+[Z] = \begin{bmatrix}
+z_{01} &amp; z_{11} &amp; \cdots &amp; z_{m1} \\
+z_{02} &amp; z_{12} &amp; \cdots &amp; z_{m2} \\
+\vdots &amp; \vdots &amp; &amp; \vdots \\
+z_{0n} &amp; z_{1n} &amp; \cdots &amp; z_{mn}
+\end{bmatrix}
+\]</span></p>
+<p>энд <span class="math inline">\(m\)</span> нь загварт орсон хувьсагчдын тоо, <span class="math inline">\(n\)</span> нь өгөгдлийн цэгийн тоо. <span class="math inline">\(n \ge m + 1\)</span> учраас <span class="math inline">\([Z]\)</span> нь ихэнх тохиолдолд квадрат матриц биш болохыг та мэдэх ёстой.</p>
+<p><span class="math inline">\(\{Y\}\)</span> баганан вектор нь хамааралтай хувьсагчийн ажиглагдсан утгуудыг агуулна:</p>
+<p><span class="math display">\[
+\{Y\}^T = \lfloor y_1 \;\; y_2 \;\; \cdots \;\; y_n \rfloor
+\]</span></p>
+<p><span class="math inline">\(\{A\}\)</span> баганан вектор нь үл мэдэгдэх коэффициентүүдийг агуулна:</p>
+<p><span class="math display">\[
+\{A\}^T = \lfloor a_0 \;\; a_1 \;\; \cdots \;\; a_m \rfloor
+\]</span></p>
+<p><span class="math inline">\(\{E\}\)</span> баганан вектор нь үлдэгдлүүдийг агуулна:</p>
+<p><span class="math display">\[
+\{E\}^T = \lfloor e_1 \;\; e_2 \;\; \cdots \;\; e_n \rfloor
+\]</span></p>
+<p>Энэ бүлгийн туршид хийсэнтэй адил энэ загварын үлдэгдлүүдийн квадратуудын нийлбэрийг дараах байдлаар тодорхойлж болно:</p>
+<p><span class="math display">\[
+S_r = \sum_{i=1}^{n}\left(y_i - \sum_{j=0}^{m}a_j z_{ji}\right)^2
+\]</span></p>
+<p>Энэ хэмжигдэхүүнийг коэффициент бүрээр хувийн уламжлал авч, гарсан тэгшитгэлүүдийг тэгтэй тэнцүүлж хамгийн бага болгож болно. Энэ процессын үр дүн нь матрицан хэлбэрээр товч илэрхийлэгдэх нормаль тэгшитгэлүүд юм:</p>
+<p><span id="eq-17-25"><span class="math display">\[
+\left[[Z]^T[Z]\right]\{A\} = \left\{[Z]^T\{Y\}\right\}
+\tag{17.25}\]</span></span></p>
+<ol start="4" class="example" type="1">
+<li>нь үнэндээ энгийн шугаман, олон гишүүнтийн болон олон хувьсагчит шугаман регрессид өмнө гаргасан нормаль тэгшитгэлүүдтэй тэнцүү болохыг харуулж болно.</li>
+</ol>
+<p>Дээрх өгүүлэлийн бидний үндсэн зорилго нь гурван хандлагын нэгдмэл байдлыг харуулах, мөн бүгдийг ижил матрицан тэмдэглэгээгээр хэрхэн энгийнээр илэрхийлж болохыг үзүүлэх явдал байв. Бүлгийн сүүлийн хэсэгт шугаман бус регресс рүү шилжих үед матрицан тэмдэглэгээ ч бас хамааралтай болно.</p>
+<p>(PT3.6) тэгшитгэлээс урвуу матрицыг (4)-ыг бодоход ашиглаж болохыг санаарай:</p>
+<p><span id="eq-17-26"><span class="math display">\[
+\{A\} = \left[[Z]^T[Z]\right]^{-1}\left\{[Z]^T\{Y\}\right\}
+\tag{17.26}\]</span></span></p>
+<p>III хэсэгт үзсэнчлэн энэ нь нэгэн зэрэг тэгшитгэлийн олонлогийг бодох үр ашиггүй арга юм. Гэсэн хэдий ч статистикийн үүднээс урвуу матрицыг гаргаж, түүний коэффициентүүдийг судлахыг сонирхох хэд хэдэн шалтгаан бий. Эдгээр шалтгааныг дараа нь хэлэлцэнэ.</p>
+</section>
+<section id="sec-17-4-2" class="level3" data-number="17.4.2">
+<h3 data-number="17.4.2" class="anchored" data-anchor-id="sec-17-4-2"><span class="header-section-number">17.4.2</span> Хамгийн бага квадратын онолын статистик талууд</h3>
+<p>PT5.2.1 хэсэгт бид түүврийг дүрслэхэд ашиглаж болох хэд хэдэн тодорхойлох статистикийг хянан үзсэн. Эдгээрт арифметик дундаж, стандарт хазайлт, дисперс орсон.</p>
+<p>Регрессийн коэффициентүүдийн шийдийг гаргахаас гадна (<a href="#eq-17-26" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.26</span></a>)-ын матрицан томьёолол нь тэдгээрийн статистикийн тооцоог өгдөг. <span class="math inline">\(\left[[Z]^T[Z]\right]^{-1}\)</span> матрицын диагональ ба диагональ бус гишүүд нь харгалзан <span class="math inline">\(a\)</span>-уудын дисперс ба ковариац<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>-ыг өгдгийг харуулж болно (Draper ба Smith 1981). Хэрэв <span class="math inline">\(\left[[Z]^T[Z]\right]^{-1}\)</span>-ийн диагональ элементүүдийг <span class="math inline">\(z_{i,i}^{-1}\)</span> гэж тэмдэглэвэл:</p>
+<p><span id="eq-17-27"><span class="math display">\[
+\text{var}(a_{i-1}) = z_{i,i}^{-1}\,s_{y/x}^2
+\tag{17.27}\]</span></span></p>
+<p>ба</p>
+<p><span id="eq-17-28"><span class="math display">\[
+\text{cov}(a_{i-1}, a_{j-1}) = z_{i,j}^{-1}\,s_{y/x}^2
+\tag{17.28}\]</span></span></p>
+<p>Эдгээр статистик нь хэд хэдэн чухал хэрэглээтэй. Одоогийн зорилгод бид тэдгээрийг огтлол ба налууны итгэх завсрыг гаргахад хэрхэн ашиглаж болохыг харуулна.</p>
+<p>PT5.2.3 хэсэгт хэрэглэсэнтэй төстэй аргаар огтлолын доод ба дээд хязгаарыг дараах байдлаар томьёолж болохыг харуулж болно (дэлгэрэнгүйг Milton ба Arnold 2002-оос үз):</p>
+<p><span id="eq-17-29"><span class="math display">\[
+L = a_0 - t_{\alpha/2,\,n-2}\,s(a_0) \qquad U = a_0 + t_{\alpha/2,\,n-2}\,s(a_0)
+\tag{17.29}\]</span></span></p>
+<p>энд <span class="math inline">\(s(a_j) = \sqrt{\text{var}(a_j)}\)</span> нь <span class="math inline">\(a_j\)</span> коэффициентийн стандарт алдаа. Үүнтэй адил налууны доод ба дээд хязгаарыг дараах байдлаар томьёолж болно:</p>
+<p><span id="eq-17-30"><span class="math display">\[
+L = a_1 - t_{\alpha/2,\,n-2}\,s(a_1) \qquad U = a_1 + t_{\alpha/2,\,n-2}\,s(a_1)
+\tag{17.30}\]</span></span></p>
+<p>Дараах жишээ нь эдгээр завсрыг шугаман регрессийн тухай тоон дүгнэлт гаргахад хэрхэн ашиглаж болохыг харуулна.</p>
+<div id="exm-17-7" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.7 (Шугаман регрессийн итгэх завсрууд)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#exm-17-3" class="quarto-xref">Жишээ&nbsp;<span>17.3</span></a><span></span>-д бид регрессийг ашиглан хэмжилт ба загварын таамаглалын хоорондох дараах хамаарлыг гаргасан:</p>
+<p><span class="math display">\[
+y = -0.859 + 1.032x
+\]</span></p>
+<p>энд <span class="math inline">\(y\)</span> = загварын таамаглал, <span class="math inline">\(x\)</span> = хэмжилтүүд. Огтлол нь ойролцоогоор 0, налуу нь ойролцоогоор 1-тэй тэнцүү учраас тэдгээрийн хооронд сайн тохироо байна гэж дүгнэсэн. Регрессийг дахин тооцоолж, гэхдээ параметрүүдийн стандарт алдааг тооцоолоход матрицан аргыг ашигла. Дараа нь эдгээр алдааг ашиглан итгэх завсруудыг гаргаж, тэдгээрээр тохируулгын чанарын талаар магадлалтай дүгнэлт хий.</p>
+<p><strong>Бодолт.</strong> Эдгээр өгөгдлийг энгийн шугаман регрессийн матрицан хэлбэрээр дараах байдлаар бичиж болно:</p>
+<p><span class="math display">\[
+[Z] = \begin{bmatrix} 1 &amp; 10 \\ 1 &amp; 16.3 \\ 1 &amp; 23 \\ \vdots &amp; \vdots \\ 1 &amp; 50 \end{bmatrix}
+\qquad
+\{Y\} = \begin{Bmatrix} 8.953 \\ 16.405 \\ 22.607 \\ \vdots \\ 49.988 \end{Bmatrix}
+\]</span></p>
+<p>Дараа нь матрицыг шилжүүлэх болон үржүүлэх үйлдлээр нормаль тэгшитгэлүүдийг гаргаж болно:</p>
+<p><span class="math display">\[
+\left[[Z]^T[Z]\right]\{A\} = \left\{[Z]^T\{Y\}\right\}
+\]</span></p>
+<p><span class="math display">\[
+\begin{bmatrix} 15 &amp; 548.3 \\ 548.3 &amp; 22191.21 \end{bmatrix}
+\begin{Bmatrix} a_0 \\ a_1 \end{Bmatrix}
+=
+\begin{Bmatrix} 552.741 \\ 22421.43 \end{Bmatrix}
+\]</span></p>
+<p>Налуу ба огтлолыг олохын тулд матрицын урвуулалтыг ашиглаж болно:</p>
+<p><span class="math display">\[
+\{A\} = \left[[Z]^T[Z]\right]^{-1}\left\{[Z]^T\{Y\}\right\}
+= \begin{bmatrix} 0.688414 &amp; -0.01701 \\ -0.01701 &amp; 0.000465 \end{bmatrix}
+\begin{Bmatrix} 552.741 \\ 22421.43 \end{Bmatrix}
+= \begin{Bmatrix} -0.85872 \\ 1.031592 \end{Bmatrix}
+\]</span></p>
+<p>Иймд огтлол ба налууг харгалзан <span class="math inline">\(a_0 = -0.85872\)</span> ба <span class="math inline">\(a_1 = 1.031592\)</span> гэж тодорхойлно. Эдгээр утгыг ашиглан тооцооны стандарт алдаа <span class="math inline">\(s_{y/x} = 0.863403\)</span>-ийг бодож болно. Энэ утгыг урвуу матрицын диагональ элементүүдтэй хамт коэффициентүүдийн стандарт алдааг тооцоолоход ашиглаж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+s(a_0) &amp;= \sqrt{z_{11}^{-1}s_{y/x}^2} = \sqrt{0.688414(0.863403)^2} = 0.716372 \\
+s(a_1) &amp;= \sqrt{z_{22}^{-1}s_{y/x}^2} = \sqrt{0.000465(0.863403)^2} = 0.018625
+\end{aligned}
+\]</span></p>
+<p>95%-ийн итгэх завсарт шаардлагатай <span class="math inline">\(t_{\alpha/2,\,n-2}\)</span> статистикийг <span class="math inline">\(n - 2 = 15 - 2 = 13\)</span> чөлөөний зэрэгтэй статистикийн хүснэгтээс эсвэл программ хангамжаар тодорхойлж болно. Бид Excel-ийн TINV функцийг ашиглан зохих утгыг олсон:</p>
+<pre class="text"><code>=TINV(0.05,13)</code></pre>
+<p>энэ нь 2.160368 утгыг өгсөн. Дараа нь (<a href="#eq-17-29" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.29</span></a>) ба (<a href="#eq-17-30" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.30</span></a>) тэгшитгэлүүдийг итгэх завсрыг тооцоолоход ашиглаж болно:</p>
+<p><span class="math display">\[
+\begin{aligned}
+a_0 &amp;= -0.85872 \pm 2.160368(0.716372) \\
+&amp;= -0.85872 \pm 1.547627 = [-2.40634,\ 0.688912] \\[4pt]
+a_1 &amp;= 1.031592 \pm 2.160368(0.018625) \\
+&amp;= 1.031592 \pm 0.040237 = [0.991355,\ 1.071828]
+\end{aligned}
+\]</span></p>
+<p>Хүссэн утгууд (огтлол ба налууны хувьд харгалзан 0 ба 1) завсруудын дотор байгааг анхаарна уу. Энэ шинжилгээнд үндэслэн налууны талаар дараах мэдэгдлийг хийж болно: Жинхэнэ регрессийн шугамын налуу 0.991355-аас 1.071828 хүртэлх завсарт орших гэж үзэх хүчтэй үндэслэл бидэнд бий. 1 нь энэ завсарт орсон тул үр дүн нь хэмжилт ба загвар хоорондын нийцлийг дэмжиж байна гэж үзэх хүчтэй үндэслэл бас бий. Тэг нь огтлолын завсарт орсон тул огтлолын талаар ижил төстэй мэдэгдэл хийж болно.</p>
+</div>
+<p>17.2.1 хэсэгт өмнө дурдсанчлан нормаль тэгшитгэлүүд нь муу нөхцөлтэй гэдгээрээ алдартай. Иймд LU задаргаа зэрэг уламжлалт аргаар бодвол тооцоолсон коэффициентүүд бөөрөнхийлөлтийн алдаанд маш мэдрэмтгий байж болно. Үүний үр дүнд энэ асуудлыг тойрохын тулд QR задаргаа зэрэг илүү боловсронгуй ортогоналчлалын алгоритмууд бий. Эдгээр техник энэ номын хүрээнээс гадуур тул асуудал болон боломжит хувилбаруудын талаар нэмэлт мэдээлэл авахын тулд уншигч Draper ба Smith (1981) зэрэг регрессийн сурах бичгүүдийг үзэх хэрэгтэй. Moler (2004) мөн тоон аргуудад чиглэсэн энэ сэдвийн сайн хэлэлцүүлгийг өгдөг.</p>
+<p>Дээрх нь статистик дүгнэлтийн баялаг сэдэв ба түүний регресстэй холбоо бүхий хязгаарлагдмал танилцуулга юм. Энэ номын хүрээнээс гадуурх олон нарийн зүйл бий. Бидний үндсэн зорилго нь ерөнхий шугаман хамгийн бага квадратад матрицан хандлагын хүчийг харуулах явдал байв. Нэмж хэлэхэд, Excel, MATLAB, Mathcad зэрэг программ хангамжийн багцууд хамгийн бага квадратын регрессийн тохируулгыг дүгнэлтийн статистикт хамаарах мэдээлэлтэй хамт гаргаж чадна гэдгийг тэмдэглэе. Бид 19-р бүлгийн төгсгөлд эдгээр багцыг тайлбарлахдаа зарим боломжийг судална.</p>
+</section>
+</section>
+<section id="sec-17-5" class="level2" data-number="17.5">
+<h2 data-number="17.5" class="anchored" data-anchor-id="sec-17-5"><span class="header-section-number">17.5</span> Шугаман бус регресс</h2>
+<p>Инженерчлэлд шугаман бус загварыг өгөгдөлд тохируулах шаардлагатай олон тохиолдол бий. Одоогийн хүрээнд эдгээр загварыг параметрүүдээсээ шугаман бус хамааралтай загвараар тодорхойлно. Жишээлбэл:</p>
+<p><span id="eq-17-31"><span class="math display">\[
+f(x) = a_0\left(1 - e^{-a_1 x}\right) + e
+\tag{17.31}\]</span></span></p>
+<p>Энэ тэгшитгэлийг (<a href="#eq-17-23" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.23</span></a>)-ын ерөнхий хэлбэрт нийцүүлж хувиргах боломжгүй.</p>
+<p>Шугаман хамгийн бага квадратын нэгэн адил шугаман бус регресс нь үлдэгдлүүдийн квадратуудын нийлбэрийг хамгийн бага болгох параметрүүдийн утгыг тодорхойлоход суурилна. Гэхдээ шугаман бус тохиолдолд шийдийг давталтын аргаар гаргах ёстой.</p>
+<p><em>Гаусс–Ньютоны арга</em> (Gauss–Newton method) нь өгөгдөл ба шугаман бус тэгшитгэлийн хоорондох үлдэгдлүүдийн квадратуудын нийлбэрийг хамгийн бага болгох нэг алгоритм юм. Энэ аргын үндсэн ойлголт нь Тейлорын цуваа задаргааг ашиглан анхны шугаман бус тэгшитгэлийг ойролцоо шугаман хэлбэрээр илэрхийлэх явдал юм. Дараа нь хамгийн бага квадратын онолыг ашиглан үлдэгдлүүдийг багасгах чиглэлд шилжих параметрүүдийн шинэ тооцоог гаргаж болно.</p>
+<p>Үүнийг хэрхэн хийхийг харуулахын тулд эхлээд шугаман бус тэгшитгэл ба өгөгдлийн хоорондох хамаарлыг ерөнхийд нь дараах байдлаар илэрхийлж болно:</p>
+<p><span class="math display">\[
+y_i = f(x_i;\, a_0, a_1, \dots, a_m) + e_i
+\]</span></p>
+<p>энд <span class="math inline">\(y_i\)</span> = хамааралтай хувьсагчийн хэмжсэн утга, <span class="math inline">\(f(x_i; a_0, a_1, \dots, a_m)\)</span> = хамааралгүй хувьсагч <span class="math inline">\(x_i\)</span>-ийн функц ба <span class="math inline">\(a_0, a_1, \dots, a_m\)</span> параметрүүдийн шугаман бус функц болох тэгшитгэл, <span class="math inline">\(e_i\)</span> = санамсаргүй алдаа. Тохиромжтой болгохын тулд энэ загварыг параметрүүдийг орхин товчилсон хэлбэрээр илэрхийлж болно:</p>
+<p><span id="eq-17-32"><span class="math display">\[
+y_i = f(x_i) + e_i
+\tag{17.32}\]</span></span></p>
+<p>Шугаман бус загварыг параметрийн утгуудын орчим Тейлорын цуваагаар задалж, эхний уламжлалаас хойш тасалж болно. Жишээлбэл, хоёр параметртэй тохиолдолд:</p>
+<p><span id="eq-17-33"><span class="math display">\[
+f(x_i)_{j+1} = f(x_i)_j + \frac{\partial f(x_i)_j}{\partial a_0}\Delta a_0 + \frac{\partial f(x_i)_j}{\partial a_1}\Delta a_1
+\tag{17.33}\]</span></span></p>
+<p>энд <span class="math inline">\(j\)</span> = анхны таамаг, <span class="math inline">\(j + 1\)</span> = таамаглал, <span class="math inline">\(\Delta a_0 = a_{0,j+1} - a_{0,j}\)</span> ба <span class="math inline">\(\Delta a_1 = a_{1,j+1} - a_{1,j}\)</span>. Иймд бид анхны загварыг параметрүүдийн хувьд шугамчилсан болно. (<a href="#eq-17-33" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.33</span></a>)-ыг (<a href="#eq-17-32" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.32</span></a>)-д орлуулбал:</p>
+<p><span class="math display">\[
+y_i - f(x_i)_j = \frac{\partial f(x_i)_j}{\partial a_0}\Delta a_0 + \frac{\partial f(x_i)_j}{\partial a_1}\Delta a_1 + e_i
+\]</span></p>
+<p>буюу матрицан хэлбэрээр <a href="#eq-17-24" class="quarto-xref">(&nbsp;<span>17.24</span></a>:</p>
+<p><span id="eq-17-34"><span class="math display">\[
+\{D\} = [Z_j]\{\Delta A\} + \{E\}
+\tag{17.34}\]</span></span></p>
+<p>Энд <span class="math inline">\([Z_j]\)</span> нь анхны таамаг <span class="math inline">\(j\)</span> дахь функцийн хувийн уламжлалуудын матриц юм:</p>
+<p><span class="math display">\[
+[Z_j] = \begin{bmatrix}
+\partial f_1/\partial a_0 &amp; \partial f_1/\partial a_1 \\
+\partial f_2/\partial a_0 &amp; \partial f_2/\partial a_1 \\
+\vdots &amp; \vdots \\
+\partial f_n/\partial a_0 &amp; \partial f_n/\partial a_1
+\end{bmatrix}
+\]</span></p>
+<p>энд <span class="math inline">\(n\)</span> = өгөгдлийн цэгийн тоо, <span class="math inline">\(\partial f_i/\partial a_k\)</span> = <span class="math inline">\(i\)</span>-р өгөгдлийн цэг дээр тооцоолсон <span class="math inline">\(k\)</span>-р параметрээр авсан функцийн хувийн уламжлал. <span class="math inline">\(\{D\}\)</span> вектор нь хэмжилт ба функцийн утгуудын зөрүүг агуулна:</p>
+<p><span class="math display">\[
+\{D\} = \begin{Bmatrix} y_1 - f(x_1) \\ y_2 - f(x_2) \\ \vdots \\ y_n - f(x_n) \end{Bmatrix}
+\]</span></p>
+<p>ба <span class="math inline">\(\{\Delta A\}\)</span> вектор нь параметрийн утгуудын өөрчлөлтийг агуулна:</p>
+<p><span class="math display">\[
+\{\Delta A\} = \begin{Bmatrix} \Delta a_0 \\ \Delta a_1 \\ \vdots \\ \Delta a_m \end{Bmatrix}
+\]</span></p>
+<p>(<a href="#eq-17-34" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.34</span></a>)-д шугаман хамгийн бага квадратын онолыг хэрэглэвэл дараах нормаль тэгшитгэлүүд гарна <a href="#eq-17-25" class="quarto-xref">(&nbsp;<span>17.25</span></a>:</p>
+<p><span id="eq-17-35"><span class="math display">\[
+\left[[Z_j]^T[Z_j]\right]\{\Delta A\} = \left\{[Z_j]^T\{D\}\right\}
+\tag{17.35}\]</span></span></p>
+<p>Иймд энэ арга нь (<a href="#eq-17-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.35</span></a>)-ыг <span class="math inline">\(\{\Delta A\}\)</span>-ийн хувьд бодоход оршино. Үүнийг дараах байдлаар параметрүүдийн сайжруулсан утгыг тооцоолоход ашиглаж болно:</p>
+<p><span class="math display">\[
+a_{0,j+1} = a_{0,j} + \Delta a_0
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+a_{1,j+1} = a_{1,j} + \Delta a_1
+\]</span></p>
+<p>Энэ журмыг шийд нийлэх хүртэл, өөрөөр хэлбэл дараах хэмжигдэхүүн</p>
+<p><span id="eq-17-36"><span class="math display">\[
+|\varepsilon_a|_k = \left|\frac{a_{k,j+1} - a_{k,j}}{a_{k,j+1}}\right|100\%
+\tag{17.36}\]</span></span></p>
+<p>зөвшөөрөгдөх зогсоох шалгуураас доош орох хүртэл давтана.</p>
+<div id="exm-17-8" class="theorem example">
+<p><span class="theorem-title"><strong>Жишээ 17.8 (Гаусс–Ньютоны арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(f(x;\, a_0, a_1) = a_0\left(1 - e^{-a_1 x}\right)\)</span> функцийг дараах өгөгдөлд тохируул:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(x\)</span></th>
+<th style="text-align: center;">0.25</th>
+<th style="text-align: center;">0.75</th>
+<th style="text-align: center;">1.25</th>
+<th style="text-align: center;">1.75</th>
+<th style="text-align: center;">2.25</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">0.28</td>
+<td style="text-align: center;">0.57</td>
+<td style="text-align: center;">0.68</td>
+<td style="text-align: center;">0.74</td>
+<td style="text-align: center;">0.79</td>
+</tr>
+</tbody>
+</table>
+<p>Параметрүүдийн анхны таамгийг <span class="math inline">\(a_0 = 1.0\)</span> ба <span class="math inline">\(a_1 = 1.0\)</span> гэж ав. Эдгээр таамгийн хувьд үлдэгдлүүдийн квадратуудын анхны нийлбэр 0.0248 болохыг анхаарна уу.</p>
+<p><strong>Бодолт.</strong> Функцийн параметрүүдээр авсан хувийн уламжлалууд нь:</p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial a_0} = 1 - e^{-a_1 x}
+\tag{E17.8.1}
+\]</span></p>
+<p>ба</p>
+<p><span class="math display">\[
+\frac{\partial f}{\partial a_1} = a_0 x e^{-a_1 x}
+\tag{E17.8.2}
+\]</span></p>
+<p>(E17.8.1) ба (E17.8.2) тэгшитгэлүүдийг матрицыг тооцоолоход ашиглаж болно:</p>
+<p><span class="math display">\[
+[Z_0] = \begin{bmatrix}
+0.2212 &amp; 0.1947 \\
+0.5276 &amp; 0.3543 \\
+0.7135 &amp; 0.3581 \\
+0.8262 &amp; 0.3041 \\
+0.8946 &amp; 0.2371
+\end{bmatrix}
+\]</span></p>
+<p>Энэ матрицыг өөрийн шилжүүлсэн матрицаар үржүүлбэл:</p>
+<p><span class="math display">\[
+[Z_0]^T[Z_0] = \begin{bmatrix} 2.3193 &amp; 0.9489 \\ 0.9489 &amp; 0.4404 \end{bmatrix}
+\]</span></p>
+<p>үүнийг урвууллавал:</p>
+<p><span class="math display">\[
+\left[[Z_0]^T[Z_0]\right]^{-1} = \begin{bmatrix} 3.6397 &amp; -7.8421 \\ -7.8421 &amp; 19.1678 \end{bmatrix}
+\]</span></p>
+<p><span class="math inline">\(\{D\}\)</span> вектор нь хэмжилт ба загварын таамаглалуудын зөрүүнээс бүрдэнэ:</p>
+<p><span class="math display">\[
+\{D\} = \begin{Bmatrix} 0.28 - 0.2212 \\ 0.57 - 0.5276 \\ 0.68 - 0.7135 \\ 0.74 - 0.8262 \\ 0.79 - 0.8946 \end{Bmatrix}
+= \begin{Bmatrix} 0.0588 \\ 0.0424 \\ -0.0335 \\ -0.0862 \\ -0.1046 \end{Bmatrix}
+\]</span></p>
+<p>Үүнийг <span class="math inline">\([Z_0]^T\)</span>-аар үржүүлбэл:</p>
+<p><span class="math display">\[
+[Z_0]^T\{D\} = \begin{Bmatrix} -0.1533 \\ -0.0365 \end{Bmatrix}
+\]</span></p>
+<p>Дараа нь <span class="math inline">\(\{\Delta A\}\)</span> векторыг (<a href="#eq-17-35" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.35</span></a>)-ыг бодож тооцоолно:</p>
+<p><span class="math display">\[
+\{\Delta A\} = \begin{Bmatrix} -0.2714 \\ 0.5019 \end{Bmatrix}
+\]</span></p>
+<p>Үүнийг параметрүүдийн анхны таамагт нэмж дараахыг гаргана:</p>
+<p><span class="math display">\[
+\begin{Bmatrix} a_0 \\ a_1 \end{Bmatrix} = \begin{Bmatrix} 1.0 \\ 1.0 \end{Bmatrix} + \begin{Bmatrix} -0.2714 \\ 0.5019 \end{Bmatrix} = \begin{Bmatrix} 0.7286 \\ 1.5019 \end{Bmatrix}
+\]</span></p>
+<p>Иймд параметрүүдийн сайжруулсан тооцоо нь <span class="math inline">\(a_0 = 0.7286\)</span> ба <span class="math inline">\(a_1 = 1.5019\)</span> болно. Шинэ параметрүүд нь үлдэгдлүүдийн квадратуудын нийлбэрийг 0.0242 болгоно. (<a href="#eq-17-36" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.36</span></a>)-ыг ашиглан <span class="math inline">\(|\varepsilon_a|_0\)</span> ба <span class="math inline">\(|\varepsilon_a|_1\)</span>-ийг харгалзан 37% ба 33% гэж тооцоолж болно. Дараа нь эдгээр утга заасан зогсоох шалгуураас доош орох хүртэл тооцоог давтана. Эцсийн үр дүн нь <span class="math inline">\(a_0 = 0.79186\)</span> ба <span class="math inline">\(a_1 = 1.6751\)</span>. Эдгээр коэффициентүүд нь үлдэгдлүүдийн квадратуудын нийлбэрийг 0.000662 болгоно.</p>
+</div>
+<p>Энэ хүртэл боловсруулсан Гаусс–Ньютоны аргын нэг боломжит асуудал нь функцийн хувийн уламжлалуудыг тооцоолоход хэцүү байж болох явдал юм. Иймээс олон компьютерийн программ хувийн уламжлалуудыг ойролцоолоход ялгаврын тэгшитгэлийг ашигладаг. Ийм тэгшитгэлүүдийн нэг нь:</p>
+<p><span id="eq-17-37"><span class="math display">\[
+\frac{\partial f_i}{\partial a_k} \approx \frac{f(x_i;\, a_0, \dots, a_k + \delta a_k, \dots, a_m) - f(x_i;\, a_0, \dots, a_k, \dots, a_m)}{\delta a_k}
+\tag{17.37}\]</span></span></p>
+<p>энд <span class="math inline">\(\delta\)</span> = жижиг бутархай хэлбэлзэл.</p>
+<p>Гаусс–Ньютоны арга өөр хэд хэдэн боломжит сул талтай:</p>
+<ol type="1">
+<li>Удаан нийлж болно.</li>
+<li>Хүчтэй хэлбэлзэж, өөрөөр хэлбэл чиглэлээ тасралтгүй өөрчилж болно.</li>
+<li>Огт нийлэхгүй байж болно.</li>
+</ol>
+<p>Эдгээр сул талыг засахын тулд аргын өөрчлөлтүүдийг боловсруулсан (Booth ба Peterson 1958; Hartley 1961).</p>
+<p>Нэмж хэлэхэд регрессэд тусгайлан зориулагдсан хэд хэдэн хандлага байгаа ч илүү ерөнхий хандлага нь IV хэсэгт тайлбарласан шугаман бус оновчлолын дэд программуудыг ашиглах явдал юм. Үүний тулд параметрүүдийн таамгийг хийж, үлдэгдлүүдийн квадратуудын нийлбэрийг тооцоолно. Жишээлбэл, (<a href="#eq-17-31" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.31</span></a>)-ын хувьд үүнийг дараах байдлаар тооцоолно:</p>
+<p><span id="eq-17-38"><span class="math display">\[
+S_r = \sum_{i=1}^{n}\left[y_i - a_0\left(1 - e^{-a_1 x_i}\right)\right]^2
+\tag{17.38}\]</span></span></p>
+<p>Дараа нь 14-р бүлэгт өмнө тайлбарласан хайлтын аргуудыг ашиглан <span class="math inline">\(S_r\)</span>-ийг хамгийн бага болгохоор параметрүүдийг системтэйгээр тохируулна. Бид үүнийг 19-р бүлгийн төгсгөлд программ хангамжийн хэрэглээг тайлбарлахдаа хэрхэн хийхийг харуулна.</p>
+</section>
+<section id="sec-17-problems" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="sec-17-problems">Бодлогууд</h2>
+<p><strong>17.1</strong> Дараах өгөгдөл өгөгдсөн:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">0.90</td>
+<td style="text-align: center;">1.42</td>
+<td style="text-align: center;">1.30</td>
+<td style="text-align: center;">1.55</td>
+<td style="text-align: center;">1.63</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1.32</td>
+<td style="text-align: center;">1.35</td>
+<td style="text-align: center;">1.47</td>
+<td style="text-align: center;">1.95</td>
+<td style="text-align: center;">1.66</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">1.96</td>
+<td style="text-align: center;">1.47</td>
+<td style="text-align: center;">1.92</td>
+<td style="text-align: center;">1.35</td>
+<td style="text-align: center;">1.05</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1.85</td>
+<td style="text-align: center;">1.74</td>
+<td style="text-align: center;">1.65</td>
+<td style="text-align: center;">1.78</td>
+<td style="text-align: center;">1.71</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2.29</td>
+<td style="text-align: center;">1.82</td>
+<td style="text-align: center;">2.06</td>
+<td style="text-align: center;">2.14</td>
+<td style="text-align: center;">1.27</td>
+</tr>
+</tbody>
+</table>
+<ol type="a">
+<li>дундаж, (b) стандарт хазайлт, (c) дисперс, (d) вариацийн коэффициент, (e) дунджийн 95%-ийн итгэх завсрыг тодорхойл. (f) 0.6-аас 2.4 хүртэлх мужид 0.2 алхамтай завсруудаар гистограмм байгуул.</li>
+</ol>
+<p><strong>17.2</strong> Дараах өгөгдөл өгөгдсөн:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">28.65</td>
+<td style="text-align: center;">26.55</td>
+<td style="text-align: center;">26.65</td>
+<td style="text-align: center;">27.65</td>
+<td style="text-align: center;">27.35</td>
+<td style="text-align: center;">28.35</td>
+<td style="text-align: center;">26.85</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">28.65</td>
+<td style="text-align: center;">29.65</td>
+<td style="text-align: center;">27.85</td>
+<td style="text-align: center;">27.05</td>
+<td style="text-align: center;">28.25</td>
+<td style="text-align: center;">28.85</td>
+<td style="text-align: center;">26.75</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">27.65</td>
+<td style="text-align: center;">28.45</td>
+<td style="text-align: center;">28.65</td>
+<td style="text-align: center;">28.45</td>
+<td style="text-align: center;">26.35</td>
+<td style="text-align: center;">27.75</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">29.25</td>
+<td style="text-align: center;">27.65</td>
+<td style="text-align: center;">28.65</td>
+<td style="text-align: center;">27.65</td>
+<td style="text-align: center;">31.65</td>
+<td style="text-align: center;">27.65</td>
+<td style="text-align: center;">27.25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">28.55</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<ol type="a">
+<li>дундаж, (b) стандарт хазайлт, (c) дисперс, (d) вариацийн коэффициент, (e) дунджийн 90%-ийн итгэх завсрыг тодорхойл. (f) гистограмм байгуул. 26-аас 32 хүртэлх мужид 0.5 алхамтай завсар ашигла. (g) Тархалтыг хэвийн бөгөөд стандарт хазайлтын тооцоо хүчинтэй гэж үзвэл заалтуудын 68%-ийг хамарсан муж (өөрөөр хэлбэл доод ба дээд утга)-ийг тооцоол. Энэ нь энэ бодлогын өгөгдлийн хувьд хүчинтэй тооцоо мөн эсэхийг тодорхойл.</li>
+</ol>
+<p><strong>17.3</strong> Хамгийн бага квадратын регрессээр шулуун тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">17</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">12</td>
+</tr>
+</tbody>
+</table>
+<p>Налуу ба огтлолоос гадна тооцооны стандарт алдаа ба корреляцийн коэффициентийг тооцоол. Өгөгдөл ба регрессийн шугамыг зур. Дараа нь бодлогыг давт, гэхдээ <span class="math inline">\(x\)</span>-ийг <span class="math inline">\(y\)</span>-ээс хамааруулан регресс хий, өөрөөр хэлбэл хувьсагчдыг солих. Үр дүнгээ тайлбарла.</p>
+<p><strong>17.4</strong> Хамгийн бага квадратын регрессээр шулуун тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">23</td>
+<td style="text-align: center;">29</td>
+<td style="text-align: center;">29</td>
+<td style="text-align: center;">37</td>
+<td style="text-align: center;">39</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">29</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">29</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">3</td>
+</tr>
+</tbody>
+</table>
+<p>Налуу ба огтлолоос гадна тооцооны стандарт алдаа ба корреляцийн коэффициентийг тооцоол. Өгөгдөл ба регрессийн шугамыг зур. Хэрэв хэн нэгэн <span class="math inline">\(x = 10\)</span>, <span class="math inline">\(y = 10\)</span> гэсэн нэмэлт хэмжилт хийвэл нүдэн үнэлгээ ба стандарт алдаанд үндэслэн энэ хэмжилт зөв үү, буруу юу гэж сэжиглэх вэ? Дүгнэлтээ үндэслэ.</p>
+<p><strong>17.5</strong> (1) ба (<a href="#eq-17-7" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.7</span></a>) тэгшитгэлүүдийг гаргасан аргатай адил аргаар дараах загварын хамгийн бага квадратын тохируулгыг гарга:</p>
+<p><span class="math display">\[
+y = a_1 x + e
+\]</span></p>
+<p>Өөрөөр хэлбэл, огтлол нь тэг байх шулууны хамгийн бага квадратын тохируулгыг өгөх налууг тодорхойл. Дараах өгөгдлийг энэ загвараар тохируулж, үр дүнг график хэлбэрээр харуул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">20</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">12</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.6</strong> Хамгийн бага квадратын регрессээр шулуун тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">13</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>(a)</strong> Налуу ба огтлолоос гадна тооцооны стандарт алдаа ба корреляцийн коэффициентийг тооцоол. Өгөгдөл ба шулуун шугамыг зур. Тохируулгыг үнэл.</li>
+<li><strong>(b)</strong> (a)-г давт, гэхдээ өгөгдөлд парабол тохируулахад олон гишүүнтийн регрессийг ашигла. Үр дүнг (a)-тай харьцуул.</li>
+</ul>
+<p><strong>17.7</strong> Дараах өгөгдөлд (a) ханалтын өсөлтийн хурдны загвар, (b) зэргийн тэгшитгэл, (c) парабол тохируул. Тохиолдол бүрт өгөгдөл ба тэгшитгэлийг зур.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0.75</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">8.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">1.2</td>
+<td style="text-align: center;">1.95</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2.4</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">2.7</td>
+<td style="text-align: center;">2.6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.8</strong> Дараах өгөгдөлд зэргийн загвар (<span class="math inline">\(y = \alpha x^\beta\)</span>) тохируул. Гарсан зэргийн тэгшитгэлийг ашиглан <span class="math inline">\(x = 9\)</span> үеийн <span class="math inline">\(y\)</span>-ийг урьдчилан таамагла:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">3.5</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7.5</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">12.5</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">17.5</td>
+<td style="text-align: center;">20</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">8.5</td>
+<td style="text-align: center;">8.2</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">6.2</td>
+<td style="text-align: center;">5.2</td>
+<td style="text-align: center;">4.8</td>
+<td style="text-align: center;">4.6</td>
+<td style="text-align: center;">4.3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.9</strong> Дараах өгөгдөлд экспоненциал загвар тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0.4</td>
+<td style="text-align: center;">0.8</td>
+<td style="text-align: center;">1.2</td>
+<td style="text-align: center;">1.6</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: center;">980</td>
+<td style="text-align: center;">1500</td>
+<td style="text-align: center;">1945</td>
+<td style="text-align: center;">2900</td>
+<td style="text-align: center;">3600</td>
+</tr>
+</tbody>
+</table>
+<p>Өгөгдөл ба тэгшитгэлийг энгийн болон хагас логарифмын тор дээр зур.</p>
+<p><strong>17.10</strong> Суурь <span class="math inline">\(e\)</span>-тэй экспоненциал загвар <a href="#eq-17-12" class="quarto-xref">(&nbsp;<span>17.12</span></a>-ын оронд түгээмэл өөр хувилбар нь суурь 10-тай загвар юм:</p>
+<p><span class="math display">\[
+y = \alpha_5 10^{\beta_5 x}
+\]</span></p>
+<p>Муруй тохируулахад ашиглахад энэ тэгшитгэл суурь <span class="math inline">\(e\)</span>-тэй хувилбартай ижил үр дүн өгөх боловч экспонентын параметр (<span class="math inline">\(\beta_5\)</span>)-ийн утга нь (<a href="#eq-17-12" class="quarto-xref">Тэгшитгэл&nbsp;<span>17.12</span></a>)-аар тооцоолсон (<span class="math inline">\(\beta_1\)</span>)-ээс өөр байна. 17.9-р бодлогыг бодоход суурь 10-тай хувилбарыг ашигла. Нэмж хэлэхэд <span class="math inline">\(\beta_1\)</span>-ийг <span class="math inline">\(\beta_5\)</span>-тай холбох томьёолол гарга.</p>
+<p><strong>17.11</strong> <a href="#fig-17-10" class="quarto-xref">Зураг&nbsp;<span>17.10</span></a><span></span>-ийн жишээнүүдээс гадна хувиргалтаар шугамчилж болох өөр загварууд бий. Жишээлбэл:</p>
+<p><span class="math display">\[
+y = \alpha_4 x e^{\beta_4 x}
+\]</span></p>
+<p>Энэ загварыг шугамчилж, дараах өгөгдөлд үндэслэн <span class="math inline">\(\alpha_4\)</span> ба <span class="math inline">\(\beta_4\)</span>-ийг тооцоолоход ашигла. Тохируулгын график болон өгөгдлийг хамт зур.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0.1</td>
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">0.4</td>
+<td style="text-align: center;">0.6</td>
+<td style="text-align: center;">0.9</td>
+<td style="text-align: center;">1.3</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">1.7</td>
+<td style="text-align: center;">1.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">0.75</td>
+<td style="text-align: center;">1.25</td>
+<td style="text-align: center;">1.45</td>
+<td style="text-align: center;">1.25</td>
+<td style="text-align: center;">0.85</td>
+<td style="text-align: center;">0.55</td>
+<td style="text-align: center;">0.35</td>
+<td style="text-align: center;">0.28</td>
+<td style="text-align: center;">0.18</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.12</strong> Судлаач бактерийн өсөлтийн хурд <span class="math inline">\(k\)</span> (өдөр<span class="math inline">\(^{-1}\)</span>)-ыг хүчилтөрөгчийн концентраци <span class="math inline">\(c\)</span> (мг/л)-ээс хамааруулан тодорхойлох туршилтын дараах өгөгдлийг мэдээлсэн. Ийм өгөгдлийг дараах тэгшитгэлээр загварчилж болдог:</p>
+<p><span class="math display">\[
+k = \frac{k_{max}c^2}{c_s + c^2}
+\]</span></p>
+<p>энд <span class="math inline">\(c_s\)</span> ба <span class="math inline">\(k_{max}\)</span> нь параметрүүд. Энэ тэгшитгэлийг шугамчлахын тулд хувиргалт ашигла. Дараа нь шугаман регрессээр <span class="math inline">\(c_s\)</span> ба <span class="math inline">\(k_{max}\)</span>-ийг тооцоолж, <span class="math inline">\(c = 2\)</span> мг/л үеийн өсөлтийн хурдыг урьдчилан таамагла.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(c\)</span></td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">0.8</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(k\)</span></td>
+<td style="text-align: center;">1.1</td>
+<td style="text-align: center;">2.4</td>
+<td style="text-align: center;">5.3</td>
+<td style="text-align: center;">7.6</td>
+<td style="text-align: center;">8.9</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.13</strong> Судлаач дараах өгөгдлийг мэдээлсэн. Ийм өгөгдлийг дараах тэгшитгэлээр загварчилж болдог:</p>
+<p><span class="math display">\[
+x = e^{(y - b)/a}
+\]</span></p>
+<p>энд <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> нь параметрүүд. Энэ тэгшитгэлийг шугамчлахын тулд хувиргалт ашиглаад дараа нь шугаман регрессээр <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span>-г тодорхойл. Шинжилгээндээ үндэслэн <span class="math inline">\(x = 2.6\)</span> үеийн <span class="math inline">\(y\)</span>-ийг урьдчилан таамагла.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3.8</td>
+<td style="text-align: center;">5.9</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.14</strong> Дараах өгөгдлийг доорх тэгшитгэлээр загварчилж болдог нь мэдэгдэж байна:</p>
+<p><span class="math display">\[
+y = \left(\frac{a + \sqrt{x}}{b\sqrt{x}}\right)^2
+\]</span></p>
+<p>Энэ тэгшитгэлийг шугамчлахын тулд хувиргалт ашиглаад дараа нь шугаман регрессээр <span class="math inline">\(a\)</span> ба <span class="math inline">\(b\)</span> параметрүүдийг тодорхойл. Шинжилгээндээ үндэслэн <span class="math inline">\(x = 1.6\)</span> үеийн <span class="math inline">\(y\)</span>-ийг урьдчилан таамагла.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">10.4</td>
+<td style="text-align: center;">5.8</td>
+<td style="text-align: center;">3.3</td>
+<td style="text-align: center;">2.4</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.15</strong> Дараах загвар нь үелэх реакторуудын гуравдугаар эрэмбийн химийн урвалд хамаарна:</p>
+<p><span class="math display">\[
+c = c_0\frac{1}{\sqrt{1 + 2kc_0^2 t}}
+\]</span></p>
+<p>энд <span class="math inline">\(c\)</span> = концентраци (мг/л), <span class="math inline">\(c_0\)</span> = анхны концентраци (мг/л), <span class="math inline">\(k\)</span> = урвалын хурд (л²/(мг²·өдөр)), <span class="math inline">\(t\)</span> = хугацаа (өдөр). Энэ загварыг шугамчилж, дараах өгөгдөлд үндэслэн <span class="math inline">\(k\)</span> ба <span class="math inline">\(c_0\)</span>-ийг тооцоолоход ашигла. Анхны ба шугамчилсан тэгшитгэл хоёрын хувьд тохируулгын график болон өгөгдлийг хамт зур.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(t\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(c\)</span></td>
+<td style="text-align: center;">3.26</td>
+<td style="text-align: center;">2.09</td>
+<td style="text-align: center;">1.62</td>
+<td style="text-align: center;">1.48</td>
+<td style="text-align: center;">1.17</td>
+<td style="text-align: center;">1.06</td>
+<td style="text-align: center;">0.9</td>
+<td style="text-align: center;">0.85</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.16</strong> Дараах өгөгдөл өгөгдсөн:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">2.2</td>
+<td style="text-align: center;">2.8</td>
+<td style="text-align: center;">3.6</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: center;">5.5</td>
+</tr>
+</tbody>
+</table>
+<p>Та эдгээр өгөгдлийг дараах загвараар хамгийн бага квадратын регрессээр тохируулахыг хүсч байна:</p>
+<p><span class="math display">\[
+y = a + bx + \frac{c}{x}
+\]</span></p>
+<ol start="4" class="example" type="1">
+<li>тэгшитгэлийг үүсгэж бодох замаар коэффициентүүдийг тодорхойл.</li>
+</ol>
+<p><strong>17.17</strong> Дараах өгөгдөл өгөгдсөн:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">30</td>
+<td style="text-align: center;">35</td>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">45</td>
+<td style="text-align: center;">50</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">31</td>
+<td style="text-align: center;">33</td>
+<td style="text-align: center;">37</td>
+<td style="text-align: center;">37</td>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">42</td>
+<td style="text-align: center;">41</td>
+</tr>
+</tbody>
+</table>
+<p>Хамгийн бага квадратын регрессээр (a) шулуун, (b) зэргийн тэгшитгэл, (c) ханалтын өсөлтийн хурдны тэгшитгэл, (d) парабол тохируул. Бүх муруйг өгөгдлийн хамт зур. Муруйнуудаас аль нэг нь давуу юу? Хэрэв тийм бол үндэслэ.</p>
+<p><strong>17.18</strong> Дараах өгөгдөлд куб тэгшитгэл тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">12</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">1.6</td>
+<td style="text-align: center;">3.6</td>
+<td style="text-align: center;">4.4</td>
+<td style="text-align: center;">3.4</td>
+<td style="text-align: center;">2.2</td>
+<td style="text-align: center;">2.8</td>
+<td style="text-align: center;">3.8</td>
+<td style="text-align: center;">4.6</td>
+</tr>
+</tbody>
+</table>
+<p>Коэффициентүүдээс гадна <span class="math inline">\(r^2\)</span> ба <span class="math inline">\(s_{y/x}\)</span>-ийг тодорхойл.</p>
+<p><strong>17.19</strong> Олон хувьсагчит шугаман регрессээр дараах өгөгдөлд тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x_1\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(x_2\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">15.1</td>
+<td style="text-align: center;">17.9</td>
+<td style="text-align: center;">12.7</td>
+<td style="text-align: center;">25.6</td>
+<td style="text-align: center;">20.5</td>
+<td style="text-align: center;">35.1</td>
+<td style="text-align: center;">29.7</td>
+<td style="text-align: center;">45.4</td>
+<td style="text-align: center;">40.2</td>
+</tr>
+</tbody>
+</table>
+<p>Коэффициентүүд, тооцооны стандарт алдаа ба корреляцийн коэффициентийг тооцоол.</p>
+<p><strong>17.20</strong> Олон хувьсагчит шугаман регрессээр дараах өгөгдөлд тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x_1\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(x_2\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">23</td>
+<td style="text-align: center;">23</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">11</td>
+</tr>
+</tbody>
+</table>
+<p>Коэффициентүүд, тооцооны стандарт алдаа ба корреляцийн коэффициентийг тооцоол.</p>
+<p><strong>17.21</strong> Шугаман бус регрессээр дараах өгөгдөлд парабол тохируул:</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">0.5</td>
+<td style="text-align: center;">0.8</td>
+<td style="text-align: center;">1.2</td>
+<td style="text-align: center;">1.7</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">500</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: center;">1200</td>
+<td style="text-align: center;">2200</td>
+<td style="text-align: center;">2650</td>
+<td style="text-align: center;">3750</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.22</strong> 17.17-р бодлогын өгөгдөлд шугаман бус регрессээр ханалтын өсөлтийн хурдны тэгшитгэл тохируул.</p>
+<p><strong>17.23</strong> (a) 17.3 ба (b) 17.18-р бодлогын регрессийн тохируулгыг матрицан аргаар дахин тооцоол. Стандарт алдаануудыг тооцоолж, коэффициентүүдийн 90%-ийн итгэх завсрыг гарга.</p>
+<p><strong>17.24</strong> Шугаман регрессийг хэрэгжүүлэх программыг өндөр түвшний хэл эсвэл макро хэлний сонголтоороо боловсруул, дибаг хий, турш. Бусад зүйлсийн дотор: (a) кодыг баримтжуулах хэллэгүүдийг оруул, (b) стандарт алдаа ба тодорхойлолтын коэффициентийг тодорхойл.</p>
+<p><strong>17.25</strong> Материалд мөчлөгт ядралтын эвдрэлийн туршилт хийдэг. Үүнд материалд МПа-аар хүчдэл үйлчилж, эвдрэхэд шаардагдах мөчлөгийн тоог хэмждэг. Үр дүнг доорх хүснэгтэд өгөв. Хүчдэлийг мөчлөгийн тооноос хамааруулсан лог-лог график байгуулахад өгөгдлийн хандлага шугаман хамаарал үзүүлнэ. Хамгийн бага квадратын регрессээр эдгээр өгөгдөлд хамгийн сайн тохирох тэгшитгэлийг тодорхойл.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Мөчлөгийн тоо</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">100</th>
+<th style="text-align: center;">1000</th>
+<th style="text-align: center;">10,000</th>
+<th style="text-align: center;">100,000</th>
+<th style="text-align: center;">1,000,000</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Хүчдэл, МПа</td>
+<td style="text-align: center;">1100</td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: center;">925</td>
+<td style="text-align: center;">800</td>
+<td style="text-align: center;">625</td>
+<td style="text-align: center;">550</td>
+<td style="text-align: center;">420</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.26</strong> Дараах өгөгдөл SAE 70 тосны зуурамтгай чанар ба температурын хоорондох хамаарлыг харуулна. Өгөгдлийн логарифмыг авсны дараа шугаман регрессээр өгөгдөлд хамгийн сайн тохирох шугамын тэгшитгэл ба <span class="math inline">\(r^2\)</span>-ийн утгыг ол.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Температур, °C</th>
+<th style="text-align: center;">26.67</th>
+<th style="text-align: center;">93.33</th>
+<th style="text-align: center;">148.89</th>
+<th style="text-align: center;">315.56</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Зуурамтгай чанар, <span class="math inline">\(\mu\)</span>, Н·с/м²</td>
+<td style="text-align: center;">1.35</td>
+<td style="text-align: center;">0.085</td>
+<td style="text-align: center;">0.012</td>
+<td style="text-align: center;">0.00075</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.27</strong> Дараах өгөгдөл шингэн өсгөвөр дэх бактерийн өсөлтийг хэдэн өдрийн туршид харуулна.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Өдөр</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">16</th>
+<th style="text-align: center;">20</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(10^6\)</span> организм</td>
+<td style="text-align: center;">67</td>
+<td style="text-align: center;">84</td>
+<td style="text-align: center;">98</td>
+<td style="text-align: center;">125</td>
+<td style="text-align: center;">149</td>
+<td style="text-align: center;">185</td>
+</tr>
+</tbody>
+</table>
+<p>Өгөгдлийн хандлагад хамгийн сайн тохирох тэгшитгэлийг ол. Хэд хэдэн боломжийг оролд, өөрөөр хэлбэл шугаман, парабол ба экспоненциал. Сонгосон программ хангамжийн багцаараа 40 хоногийн дараах бактерийн хэмжээг урьдчилан таамаглах хамгийн сайн тэгшитгэлийг ол.</p>
+<p><strong>17.28</strong> Шуурганы дараа усан сэлэлтийн газрын <em>E. coli</em> бактерийн концентрацийг мониторинг хийжээ:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(t\)</span> (цаг)</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">16</th>
+<th style="text-align: center;">20</th>
+<th style="text-align: center;">24</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(c\)</span> (CFU/100 мл)</td>
+<td style="text-align: center;">1600</td>
+<td style="text-align: center;">1320</td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: center;">890</td>
+<td style="text-align: center;">650</td>
+<td style="text-align: center;">560</td>
+</tr>
+</tbody>
+</table>
+<p>Хугацааг шуурга дууссанаас хойш цагаар хэмжсэн бөгөөд CFU нэгж нь “колони үүсгэгч нэгж” (colony forming unit) юм. Эдгээр өгөгдлийг ашиглан (a) шуурга дуусах үеийн (<span class="math inline">\(t = 0\)</span>) концентраци, (b) концентраци 200 CFU/100 мл болох хугацааг тооцоол. Таны сонгосон загвар сөрөг концентраци боломжгүй, бактерийн концентраци хугацаатай хамт үргэлж буурдаг гэсэн баримттай нийцэх ёстой гэдгийг анхаарна уу.</p>
+<p><strong>17.29</strong> Объектийг салхин хоолойд өлгөж, салхины хурдны өөр өөр түвшинд хүчийг хэмжив. Үр дүнг доор хүснэгтэд өгөв.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(v\)</span>, м/с</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">20</th>
+<th style="text-align: center;">30</th>
+<th style="text-align: center;">40</th>
+<th style="text-align: center;">50</th>
+<th style="text-align: center;">60</th>
+<th style="text-align: center;">70</th>
+<th style="text-align: center;">80</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(F\)</span>, Н</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">70</td>
+<td style="text-align: center;">380</td>
+<td style="text-align: center;">550</td>
+<td style="text-align: center;">610</td>
+<td style="text-align: center;">1220</td>
+<td style="text-align: center;">830</td>
+<td style="text-align: center;">1450</td>
+</tr>
+</tbody>
+</table>
+<p>Хамгийн бага квадратын регрессээр эдгээр өгөгдөлд (a) шулуун, (b) логарифм хувиргалтад суурилсан зэргийн тэгшитгэл, (c) шугаман бус регрессэд суурилсан зэргийн загвар тохируул. Үр дүнг график хэлбэрээр харуул.</p>
+<p><strong>17.30</strong> 17.29-р бодлогын өгөгдөлд зэргийн загвар тохируул, гэхдээ хувиргалтад натурал логарифм ашигла.</p>
+<p><strong>17.31</strong> Дараах загварын хамгийн бага квадратын тохируулгыг гарга:</p>
+<p><span class="math display">\[
+y = a_1 x + a_2 x^2 + e
+\]</span></p>
+<p>Өөрөөр хэлбэл, огтлол нь тэг байх хоёрдугаар эрэмбийн олон гишүүнтийн хамгийн бага квадратын тохируулгыг өгөх коэффициентүүдийг тодорхойл. Энэ аргыг 17.29-р бодлогын өгөгдөлд тохируулахад ашиглаж шалга.</p>
+<p><strong>17.32</strong> 17.11-р бодлогод бид дараах загварыг шугамчилж тохируулахад хувиргалт ашигласан:</p>
+<p><span class="math display">\[
+y = \alpha_4 x e^{\beta_4 x}
+\]</span></p>
+<p>Дараах өгөгдөлд үндэслэн <span class="math inline">\(\alpha_4\)</span> ба <span class="math inline">\(\beta_4\)</span>-ийг тооцоолоход шугаман бус регресс ашигла. Тохируулгын график болон өгөгдлийг хамт зур.</p>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(x\)</span></td>
+<td style="text-align: center;">0.1</td>
+<td style="text-align: center;">0.2</td>
+<td style="text-align: center;">0.4</td>
+<td style="text-align: center;">0.6</td>
+<td style="text-align: center;">0.9</td>
+<td style="text-align: center;">1.3</td>
+<td style="text-align: center;">1.5</td>
+<td style="text-align: center;">1.7</td>
+<td style="text-align: center;">1.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(y\)</span></td>
+<td style="text-align: center;">0.75</td>
+<td style="text-align: center;">1.25</td>
+<td style="text-align: center;">1.45</td>
+<td style="text-align: center;">1.25</td>
+<td style="text-align: center;">0.85</td>
+<td style="text-align: center;">0.55</td>
+<td style="text-align: center;">0.35</td>
+<td style="text-align: center;">0.28</td>
+<td style="text-align: center;">0.18</td>
+</tr>
+</tbody>
+</table>
+<p><strong>17.33</strong> <a href="#tbl-p17-33" class="quarto-xref">Хүснэгт&nbsp;<span>17.6</span></a><span></span>-д 2015 оны задгай талбайн гүйлтийн дэлхийн рекорд хугацаа болон эзэмшигчдийг жагсаав. 100 м ба марафон (42,195 м)-оос бусад нь овал замд явагддаг гэдгийг анхаарна уу. Хүйс тус бүрийн хувьд зэргийн загвар тохируулж, хагас марафон (21,097.5 м)-ы рекорд хугацааг урьдчилан таамаглахад ашигла. Хагас марафоны жинхэнэ рекорд эрэгтэйчүүдийнх 3503 с (Тадесе), эмэгтэйчүүдийнх 3909 с (Кипляагат) байгааг анхаарна уу.</p>
+<div id="tbl-p17-33" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-p17-33-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Хүснэгт&nbsp;17.6: 2015 оны задгай талбайн гүйлтийн дэлхийн рекорд хугацаа ба эзэмшигчид.
+</figcaption>
+<div aria-describedby="tbl-p17-33-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 16%">
+<col style="width: 27%">
+<col style="width: 16%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Төрөл (м)</th>
+<th style="text-align: center;">Эрэгтэй: хугацаа (с)</th>
+<th style="text-align: left;">Рекорд эзэмшигч</th>
+<th style="text-align: center;">Эмэгтэй: хугацаа (с)</th>
+<th style="text-align: left;">Рекорд эзэмшигч</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">100</td>
+<td style="text-align: center;">9.58</td>
+<td style="text-align: left;">Болт</td>
+<td style="text-align: center;">10.49</td>
+<td style="text-align: left;">Гриффит-Жойнер</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">200</td>
+<td style="text-align: center;">19.19</td>
+<td style="text-align: left;">Болт</td>
+<td style="text-align: center;">21.34</td>
+<td style="text-align: left;">Гриффит-Жойнер</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">400</td>
+<td style="text-align: center;">43.18</td>
+<td style="text-align: left;">Жонсон</td>
+<td style="text-align: center;">47.60</td>
+<td style="text-align: left;">Кох</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">800</td>
+<td style="text-align: center;">100.90</td>
+<td style="text-align: left;">Рудиша</td>
+<td style="text-align: center;">113.28</td>
+<td style="text-align: left;">Кратохвилова</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">1000</td>
+<td style="text-align: center;">131.96</td>
+<td style="text-align: left;">Нгени</td>
+<td style="text-align: center;">148.98</td>
+<td style="text-align: left;">Мастеркова</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">1500</td>
+<td style="text-align: center;">206.00</td>
+<td style="text-align: left;">Эль Гуэрруж</td>
+<td style="text-align: center;">230.07</td>
+<td style="text-align: left;">Дибаба</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">2000</td>
+<td style="text-align: center;">284.79</td>
+<td style="text-align: left;">Эль Гуэрруж</td>
+<td style="text-align: center;">325.35</td>
+<td style="text-align: left;">О’Салливан</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">5000</td>
+<td style="text-align: center;">757.40</td>
+<td style="text-align: left;">Бекеле</td>
+<td style="text-align: center;">851.15</td>
+<td style="text-align: left;">Дибаба</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">10,000</td>
+<td style="text-align: center;">1577.53</td>
+<td style="text-align: left;">Бекеле</td>
+<td style="text-align: center;">1771.78</td>
+<td style="text-align: left;">Ван</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">20,000</td>
+<td style="text-align: center;">3386.00</td>
+<td style="text-align: left;">Гебрселасси</td>
+<td style="text-align: center;">3926.60</td>
+<td style="text-align: left;">Лоруп</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">42,195</td>
+<td style="text-align: center;">7377.00</td>
+<td style="text-align: left;">Кимето</td>
+<td style="text-align: center;">8125.00</td>
+<td style="text-align: left;">Рэдклифф</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+
+
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Ковариац нь нэг хувьсагчийн нөгөөгөөс хамаарах хамаарлыг хэмждэг статистик юм. Иймд <span class="math inline">\(\text{cov}(x, y)\)</span> нь <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span>-ийн хамаарлыг илэрхийлнэ. Жишээлбэл, <span class="math inline">\(\text{cov}(x, y) = 0\)</span> нь <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> бүрэн хамааралгүй гэдгийг илтгэнэ.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./p5.html" class="pagination-link" aria-label="**V хэсэг: Муруй тохируулга**">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><strong>V хэсэг: Муруй тохируулга</strong></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./18.html" class="pagination-link" aria-label="Интерполяц">
+        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Интерполяц</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
