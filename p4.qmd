@@ -1,9 +1,4 @@
----
-language:
-  crossref-exm-title: "Жишээ"
----
-
-# **IV хэсэг: Оновчлол** {#sec-pt4 .unnumbered}
+# IV хэсэг: Оновчлол {#sec-pt4 .unnumbered}
 
 ## PT4.1 Сэдэл {#sec-pt4-1}
 
