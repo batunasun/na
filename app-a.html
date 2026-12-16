@@ -539,8 +539,8 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./p6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-6-label">VI хэсэг: Тоон дифференциал ба интеграл</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: VI хэсэг: Тоон дифференциал ба интеграл">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">VI хэсэг: Тоон дифференциалчлал ба интегралчлал</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: VI хэсэг: Тоон дифференциалчлал ба интегралчлал">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
@@ -750,23 +750,23 @@ c_k = \sqrt{a_k^2 + b_k^2}
 <img src="images/fig-app-a-1.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-a-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;A.1: Фурьегийн цувааны коэффициентүүдийн тэгш өнцөгт ба туйлын хэлбэрүүдийн хоорондын хамаарал. <span class="math inline">\(a_k\)</span> ба <span class="math inline">\(b_k\)</span> нь тэгш өнцөгт гурвалжны катетууд, <span class="math inline">\(c_k = \sqrt{a_k^2 + b_k^2}\)</span> нь гипотенуз, <span class="math inline">\(\theta_k = -\tan^{-1}(b_k/a_k)\)</span> нь өнцөг.
+Зураг&nbsp;A.1: Фурьегийн цувааны коэффициентүүдийн тэгш өнцөгт ба туйлын хэлбэрүүдийн хоорондын хамаарал.
 </figcaption>
 </figure>
 </div>
 <p>Тригонометрийн хэлбэрүүдээс гадна цувааг экспоненциал функцээр дараах байдлаар илэрхийлж болно:</p>
 <p><span id="eq-app-a-1"><span class="math display">\[
-f(t) = c_0 + \sum_{k=1}^{\infty}\left[\tilde{c}_k e^{ik\omega_0 t} + \tilde{c}_{-k}e^{-ik\omega_0 t}\right]
+f(t) = \tilde{c}_0 + \sum_{k=1}^{\infty}\left[\tilde{c}_k e^{ik\omega_0 t} + \tilde{c}_{-k}e^{-ik\omega_0 t}\right]
 \tag{A.1}\]</span></span></p>
 <p>энд (<a href="#fig-app-a-2" class="quarto-xref">Зураг&nbsp;<span>A.2</span></a><span></span>-ыг үз)</p>
 <p><span class="math display">\[
-c_0 = a_0
+\tilde{c}_0 = a_0
 \]</span></p>
 <p><span class="math display">\[
-\tilde{c}_k = \frac{1}{2}\left(a_k - ib_k\right) = |\tilde{c}_k|e^{i\theta_k}
+\tilde{c}_k = \frac{1}{2}\left(a_k - ib_k\right) = |\tilde{c}_k|e^{i\phi_k}
 \]</span></p>
 <p><span class="math display">\[
-\tilde{c}_{-k} = \frac{1}{2}\left(a_k + ib_k\right) = |\tilde{c}_k|e^{-i\theta_k}
+\tilde{c}_{-k} = \frac{1}{2}\left(a_k + ib_k\right) = |\tilde{c}_k|e^{-i\phi_k}
 \]</span></p>
 <div id="fig-app-a-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -774,17 +774,17 @@ c_0 = a_0
 <img src="images/fig-app-a-2.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-app-a-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;A.2: Фурьегийн цувааны комплекс экспоненциал ба бодит коэффициентүүдийн хоорондын хамаарал. Комплекс хавтгайд <span class="math inline">\(\tilde{c}_k\)</span> ба <span class="math inline">\(\tilde{c}_{-k}\)</span> нь бодит тэнхлэгийн дагуу <span class="math inline">\(a_k/2\)</span>, имажинар тэнхлэгийн дагуу <span class="math inline">\(\mp b_k/2\)</span> бүрдүүлэгчтэй, модуль нь <span class="math inline">\(|\tilde{c}_k| = c_k/2\)</span>, аргумент нь <span class="math inline">\(\pm\theta_k\)</span> байна.
+Зураг&nbsp;A.2: Фурьегийн цувааны комплекс экспоненциал ба бодит коэффициентүүдийн хоорондын хамаарал.
 </figcaption>
 </figure>
 </div>
-<p>энд <span class="math inline">\(c_0 = a_0\)</span> ба</p>
+<p>энд <span class="math inline">\(\tilde{c}_0 = a_0\)</span> ба</p>
 <p><span class="math display">\[
 |\tilde{c}_k| = \frac{1}{2}\sqrt{a_k^2 + b_k^2} = \frac{c_k}{2}
 \]</span></p>
 <p>ба</p>
 <p><span class="math display">\[
-\theta_k = \tan^{-1}\left(\frac{-b_k}{a_k}\right)
+\phi_k = \tan^{-1}\left(\frac{-b_k}{a_k}\right)
 \]</span></p>
 <p>Тильд (<span class="math inline">\(\sim\)</span>) тэмдэг нь коэффициент комплекс тоо гэдгийг заана гэдгийг тэмдэглэе.</p>
 <p>(<a href="#eq-app-a-1" class="quarto-xref"><span>A.1</span></a>) дэх гишүүн бүрийг эргэлдэж буй фазор (<a href="#fig-app-a-2" class="quarto-xref">Зураг&nbsp;<span>A.2</span></a> дахь сумнууд) гэж төсөөлж болно. Эерэг индекстэй гишүүд цагийн зүүний эсрэг чиглэлд, сөрөг индекстэй гишүүд цагийн зүүний дагуу чиглэлд эргэнэ. <span class="math inline">\(\tilde{c}_k\)</span> ба <span class="math inline">\(\tilde{c}_{-k}\)</span> коэффициентүүд нь <span class="math inline">\(t = 0\)</span> үед фазорын байрлалыг тодорхойлно. Дараа нь <span class="math inline">\(t = 0\)</span> үеэс эргэлдэхийг зөвшөөрсөн эргэлдэж буй фазоруудын төгсгөлгүй нийлбэр нь <span class="math inline">\(f(t)\)</span>-тэй тэнцүү байна.</p>

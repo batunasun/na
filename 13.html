@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -539,8 +558,8 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./p6.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-6-label">VI хэсэг: Тоон дифференциал ба интеграл</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: VI хэсэг: Тоон дифференциал ба интеграл">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">VI хэсэг: Тоон дифференциалчлал ба интегралчлал</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section: VI хэсэг: Тоон дифференциалчлал ба интегралчлал">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
@@ -708,7 +727,6 @@ window.Quarto = {
    
   <ul>
   <li><a href="#sec-13-1" id="toc-sec-13-1" class="nav-link active" data-scroll-target="#sec-13-1"><span class="header-section-number">13.1</span> Алтан огтлолын хайлт</a></li>
-  <li><a href="#хайрцаг-13.1.-алтан-харьцаа-ба-фибоначчийн-тоонууд" id="toc-хайрцаг-13.1.-алтан-харьцаа-ба-фибоначчийн-тоонууд" class="nav-link" data-scroll-target="#хайрцаг-13.1.-алтан-харьцаа-ба-фибоначчийн-тоонууд">Хайрцаг 13.1. Алтан харьцаа ба Фибоначчийн тоонууд</a></li>
   <li><a href="#sec-13-2" id="toc-sec-13-2" class="nav-link" data-scroll-target="#sec-13-2"><span class="header-section-number">13.2</span> Параболын интерполяц</a></li>
   <li><a href="#sec-13-3" id="toc-sec-13-3" class="nav-link" data-scroll-target="#sec-13-3"><span class="header-section-number">13.3</span> Ньютоны арга</a></li>
   <li><a href="#sec-13-4" id="toc-sec-13-4" class="nav-link" data-scroll-target="#sec-13-4"><span class="header-section-number">13.4</span> Брентийн арга</a></li>
@@ -739,30 +757,30 @@ window.Quarto = {
 </header>
 
 
-<p>Энэ бүлэгт нэг хувьсагчтай <span class="math inline">\(f(x)\)</span> функцийн минимум эсвэл максимумыг олох аргуудыг тайлбарлана. Энэ тохиолдолд <a href="#fig-13-1" class="quarto-xref">Зураг&nbsp;<span>13.1</span></a> дээр үзүүлсэн нэг хэмжээст, “галзуу уул”-тай төстэй функцийг төсөөлөх нь ашигтай. II хэсэгт язгуур олоход нэг функц хэд хэдэн язгууртай байж болох нь асуудлыг төвөгтэй болгодог байсныг санаарай. Үүний нэгэн адил оновчлолд ч локал болон глобал оновчтой цэгүүд байж болно. Ийм тохиолдлыг <em>олон оройт</em> (multimodal) гэнэ. Бараг бүх тохиолдолд бид функцийн үнэмлэхүй хамгийн их эсвэл хамгийн бага утгыг олох сонирхолтой байдаг. Иймд локал үр дүнг глобал оновчтой цэг гэж андуурахгүйг анхаарах хэрэгтэй.</p>
-<p>Глобал экстремумыг локалаас ялгах нь ерөнхий тохиолдолд маш хүнд асуудал байж болно. Энэ асуудлыг шийдэх гурван ердийн арга бий. Нэгдүгээрт, бага хэмжээст функцүүдийн зан төлвийг график аргаар ойлгож болдог. Хоёрдугаарт, өргөн хүрээнд, магадгүй санамсаргүй үүсгэсэн эхний таамаглалуудаас оновчтой цэгүүдийг олж, тэдгээрээс хамгийн томыг нь глобал гэж сонгож болно. Эцэст нь локал оновчтой цэгтэй холбоотой эхлэх цэгийг бага зэрэг өөрчилж, алгоритм илүү сайн цэг олох эсвэл үргэлж ижил цэгт буцаж ирэх эсэхийг шалгаж болно. Эдгээр бүх арга ашигтай байж болох боловч зарим бодлогод (ихэвчлэн том бодлогод) глобал оновчтой цэгийг олсоныг баталгаажуулах практик арга байхгүй байж болно. Гэхдээ энэ асуудалд үргэлж анхаарал тавьж байх хэрэгтэй боловч глобал оновчтой цэгийг тодорхой олох боломжтой инженерийн бодлого олон байдаг нь азтай хэрэг.</p>
+<p>Энэ бүлэгт нэг хувьсагчтай <span class="math inline">\(f(x)\)</span> функцийн минимум эсвэл максимумыг олох аргуудыг тайлбарлана. Энэ тохиолдолд <a href="#fig-13-1" class="quarto-xref">Зураг&nbsp;<span>13.1</span></a> дээр үзүүлсэн нэг хэмжээст, «галзуу уул»-тай төстэй функцийг төсөөлөх нь ашигтай. <a href="./p2.html">II</a> хэсэгт язгуур олоход нэг функц хэд хэдэн язгууртай байж болох нь асуудлыг төвөгтэй болгодог байсныг санаарай. Үүний нэгэн адил оновчлолд ч локал болон глобал оновчтой цэгүүд байж болно. Ийм тохиолдлыг <em>олон оройт</em> (multimodal) гэнэ. Бараг бүх тохиолдолд бид функцийн үнэмлэхүй хамгийн их эсвэл хамгийн бага утгыг олох сонирхолтой байдаг. Иймд локал үр дүнг глобал оновчтой цэг гэж андуурахгүйг анхаарах хэрэгтэй.</p>
+<p>Глобал экстремумыг локалаас ялгах нь ерөнхий тохиолдолд маш хүнд асуудал байж болно. Энэ асуудлыг шийдэх гурван ердийн арга бий. Нэгдүгээрт, бага хэмжээст функцүүдийн төлөв байдлыг график аргаар ойлгож болдог. Хоёрдугаарт, өргөн хүрээнд, магадгүй санамсаргүй үүсгэсэн анхны таамгуудаас оновчтой цэгүүдийг олж, тэдгээрээс хамгийн томыг нь глобал гэж сонгож болно. Эцэст нь локал оновчтой цэгтэй холбоотой эхлэх цэгийг бага зэрэг өөрчилж, алгоритм илүү сайн цэг олох эсвэл үргэлж ижил цэгт буцаж ирэх эсэхийг шалгаж болно. Эдгээр бүх арга ашигтай байж болох боловч зарим бодлогод (ихэвчлэн том бодлогод) глобал оновчтой цэгийг олсоныг баталгаажуулах практик арга байхгүй байж болно. Гэхдээ энэ асуудалд үргэлж анхаарал тавьж байх хэрэгтэй боловч глобал оновчтой цэгийг тодорхой олох боломжтой инженерийн бодлого олон байдаг нь азтай хэрэг.</p>
 <div id="fig-13-1" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-13-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-13-1.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;13.1: Хязгааргүй ба сөрөг хязгааргүйд тэг рүү асимптот ойртох, координатын эхийн орчимд хоёр максимум, хоёр минимум цэгтэй функц. Баруун талын хоёр цэг нь локал оновчтой, зүүн талын хоёр цэг нь глобал. Тэмдэглэгээ: глобал максимум, локал максимум, глобал минимум, локал минимум.
+Зураг&nbsp;13.1: Хязгааргүй ба сөрөг хязгааргүйд тэг рүү асимптот ойртох, координатын эхийн орчимд хоёр максимум, хоёр минимум цэгтэй функц. Баруун талын хоёр цэг нь локал оновчтой, зүүн талын хоёр цэг нь глобал.
 </figcaption>
 </figure>
 </div>
-<p>Язгуур олоход байсантай адил нэг хэмжээст оновчлолыг хаах (bracketing) ба нээлттэй аргууд гэж хувааж болно. Дараагийн хэсэгт тайлбарласнаар алтан огтлолын хайлт нь ганц оновчтой цэгийг хаасан анхны таамаглалуудаас хамаарах хаах аргын жишээ юм. Үүний дараа алтан огтлолын хайлтаас ихэвчлэн хурдан нийлдэг боловч заримдаа сарнидаг өөр хандлага болох параболын интерполяцыг авч үзнэ.</p>
-<p>Энэ бүлэгт тайлбарласан өөр нэг арга нь <span class="math inline">\(f'(x) = 0\)</span>-ийг бодож минимум буюу максимумыг олж болно гэсэн математик анализын санаанд суурилсан нээлттэй арга юм. Энэ нь оновчлолын бодлогыг II хэсэгт тайлбарласан төрлийн аргуудыг ашиглан <span class="math inline">\(f'(x)\)</span>-ийн язгуурыг олох бодлого болгон хувиргана. Бид энэ хандлагын нэг хувилбар болох Ньютоны аргыг үзүүлнэ.</p>
+<p>Язгуур олоход байсантай адил нэг хэмжээст оновчлолыг хаших (bracketing) ба нээлттэй аргууд гэж хувааж болно. Дараагийн хэсэгт тайлбарласнаар алтан огтлолын хайлт нь ганц оновчтой цэгийг хашсан анхны таамгуудаас хамаарах хаших аргын жишээ юм. Үүний дараа алтан огтлолын хайлтаас ихэвчлэн хурдан нийлдэг боловч заримдаа сарнидаг өөр хандлага болох параболын интерполяцыг авч үзнэ.</p>
+<p>Энэ бүлэгт тайлбарласан өөр нэг арга нь <span class="math inline">\(f'(x) = 0\)</span>-ийг бодож минимум буюу максимумыг олж болно гэсэн математик анализын санаанд суурилсан нээлттэй арга юм. Энэ нь оновчлолын бодлогыг <a href="./p2.html">II</a> хэсэгт тайлбарласан төрлийн аргуудыг ашиглан <span class="math inline">\(f'(x)\)</span>-ийн язгуурыг олох бодлого болгон хувиргана. Бид энэ хандлагын нэг хувилбар болох Ньютоны аргыг үзүүлнэ.</p>
 <p>Эцэст нь дэвшилтэт эрлийз хандлага болох Брентийн аргыг тайлбарлана. Энэ арга нь алтан огтлолын хайлтын найдвартай байдлыг параболын интерполяцын хурдтай хослуулдаг.</p>
 <section id="sec-13-1" class="level2" data-number="13.1">
 <h2 data-number="13.1" class="anchored" data-anchor-id="sec-13-1"><span class="header-section-number">13.1</span> Алтан огтлолын хайлт</h2>
 <p>Нэг шугаман бус тэгшитгэлийн язгуурыг олохдоо зорилго нь <span class="math inline">\(f(x)\)</span> функцийг тэг болгох <span class="math inline">\(x\)</span> хувьсагчийн утгыг олох байв. Нэг хувьсагчтай оновчлолын зорилго нь <span class="math inline">\(f(x)\)</span>-ийн экстремум буюу максимум эсвэл минимумыг өгөх <span class="math inline">\(x\)</span>-ийн утгыг олох явдал юм.</p>
-<p><em>Алтан огтлолын хайлт</em> (golden-section search) нь энгийн, ерөнхий зориулалтын нэг хувьсагчтай хайлтын арга юм. Энэ нь 5-р бүлгийн язгуур олох таллан хуваах аргатай санаагаараа төстэй. Таллан хуваах арга нь доод таамаглал (<span class="math inline">\(x_l\)</span>), дээд таамаглал (<span class="math inline">\(x_u\)</span>)-аар тодорхойлогдсон, ганц язгуурыг хаасан завсар тодорхойлоход тулгуурладаг байсныг санаарай. Эдгээр хилийн хооронд язгуур байгааг <span class="math inline">\(f(x_l)\)</span> ба <span class="math inline">\(f(x_u)\)</span> нь өөр өөр тэмдэгтэй гэдгийг тодорхойлж баталгаажуулдаг байв. Дараа нь язгуурыг энэ завсрын дундаж цэг</p>
+<p><em>Алтан огтлолын хайлт</em> (golden-section search) нь энгийн, ерөнхий зориулалтын нэг хувьсагчтай хайлтын арга юм. Энэ нь <a href="5.html" class="quarto-xref"><span>5</span></a>-р бүлгийн язгуур олох таллан хуваах аргатай санаагаараа төстэй. Таллан хуваах арга нь доод таамаг (<span class="math inline">\(x_l\)</span>), дээд таамаг (<span class="math inline">\(x_u\)</span>)-аар тодорхойлогдсон, ганц язгуурыг хашсан завсар тодорхойлоход тулгуурладаг байсныг санаарай. Эдгээр хилийн хооронд язгуур байгааг <span class="math inline">\(f(x_l)\)</span> ба <span class="math inline">\(f(x_u)\)</span> нь өөр өөр тэмдэгтэй гэдгийг тодорхойлж баталгаажуулдаг байв. Дараа нь язгуурыг энэ завсрын дунд цэг</p>
 <p><span class="math display">\[
 x_r = \frac{x_l + x_u}{2}
 \]</span></p>
 <p>гэж үнэлдэг. Таллан хуваах аргын итерацийн сүүлийн алхам нь шинэ, жижиг завсар тодорхойлох явдал байв. Үүнийг <span class="math inline">\(x_l\)</span> эсвэл <span class="math inline">\(x_u\)</span> хилүүдээс функцийн утга нь <span class="math inline">\(f(x_r)\)</span>-тэй ижил тэмдэгтэй аль нэгийг нь сольж хийдэг. Энэ хандлагын нэг давуу тал нь <span class="math inline">\(x_r\)</span>-ийн шинэ утга хуучин хилийн аль нэгийг орлодог явдал байв.</p>
-<p>Одоо нэг хэмжээст функцийн оновчтой цэгийг олох ижил төстэй хандлагыг боловсруулж болно. Хялбар болгохын тулд бид максимум олох бодлогод анхаарлаа төвлөрүүлье. Компьютерийн алгоритмыг хэлэлцэхдээ минимумыг дуурайхад шаардагдах бага зэргийн өөрчлөлтийг тайлбарлана.</p>
+<p>Одоо нэг хэмжээст функцийн оновчтой цэгийг олох ижил төстэй хандлагыг боловсруулж болно. Хялбар болгохын тулд бид максимум олох бодлогод анхаарлаа төвлөрүүлье. Компьютерийн алгоритмыг хэлэлцэхдээ минимум олоход шаардагдах бага зэргийн өөрчлөлтийг тайлбарлана.</p>
 <p>Таллан хуваах аргын адил ганц хариу агуулсан завсар тодорхойлохоос эхэлж болно. Өөрөөр хэлбэл, завсар ганц максимум агуулах ёстой тул түүнийг <em>нэг оройт</em> (unimodal) гэнэ. Таллан хуваах аргатай ижил нэр томьёог хэрэглэж болох бөгөөд <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> нь тухайн завсрын харгалзан доод ба дээд хил юм. Гэвч таллан хуваах аргаас ялгаатай нь завсар доторх максимумыг олох шинэ стратеги хэрэгтэй. Функцийн хоёр утга (энэ нь тэмдгийн өөрчлөлт, улмаар тэг илрүүлэхэд хангалттай) ашиглахын оронд максимум байгааг илрүүлэхэд функцийн гурван утга хэрэгтэй болно. Иймд завсар доторх нэмэлт цэгийг сонгох ёстой. Дараа нь дөрөв дэх цэгийг сонгоно. Тэгэхэд максимум эхний гурван цэг дотор эсвэл сүүлийн гурван цэг дотор байгааг ялгахын тулд максимумын шалгалтыг хэрэглэж болно.</p>
 <div id="fig-13-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -770,11 +788,11 @@ x_r = \frac{x_l + x_u}{2}
 <img src="images/fig-13-2.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;13.2: Алтан огтлолын хайлтын алгоритмын анхны алхам нь алтан харьцаагаар хоёр дотоод цэгийг сонгох явдал юм. <span class="math inline">\(\ell_0 = \ell_1 + \ell_2\)</span>; эхний ба хоёр дахь итераци.
+Зураг&nbsp;13.2: Алтан огтлолын хайлтын алгоритмын анхны алхам нь алтан харьцаагаар хоёр дотоод цэгийг сонгох явдал юм.
 </figcaption>
 </figure>
 </div>
-<p>Энэ хандлагыг үр ашигтай болгох түлхүүр нь завсрын цэгүүдийг ухаалгаар сонгох явдал юм. Таллан хуваах аргын адил зорилго нь хуучин утгуудыг шинэ утгуудаар орлуулж функцийн үнэлгээний тоог багасгах юм. Энэ зорилгод дараах хоёр нөхцөлийг (<a href="#fig-13-2" class="quarto-xref">Зураг&nbsp;<span>13.2</span></a>) хангуулснаар хүрч болно:</p>
+<p>Энэ хандлагыг үр ашигтай болгох түлхүүр нь завсрын цэгүүдийг ухаалгаар сонгох явдал юм. Таллан хуваах аргын адил зорилго нь хуучин утгуудыг шинэ утгуудаар орлуулж функцийн утга бодох тоог багасгах юм. Энэ зорилгод дараах хоёр нөхцөлийг (<a href="#fig-13-2" class="quarto-xref">Зураг&nbsp;<span>13.2</span></a>) хангуулснаар хүрч болно:</p>
 <p><span id="eq-13-1"><span class="math display">\[
 \ell_0 = \ell_1 + \ell_2
 \tag{13.1}\]</span></span></p>
@@ -797,11 +815,18 @@ R^2 + R - 1 = 0
 <p><span id="eq-13-6"><span class="math display">\[
 R = \frac{-1 + \sqrt{1 - 4(-1)}}{2} = \frac{\sqrt5 - 1}{2} = 0.61803\ldots
 \tag{13.6}\]</span></span></p>
-<p>Эртний үеэс мэдэгдэж байсан энэ утгыг <em>алтан харьцаа</em> (golden ratio) гэнэ (Хайрцаг 13.1-ийг үз). Энэ нь оновчтой цэгүүдийг үр ашигтай олох боломж олгодог тул бидний ойлголтын түвшинд боловсруулж буй алтан огтлолын аргын гол элемент юм.</p>
-</section>
-<section id="хайрцаг-13.1.-алтан-харьцаа-ба-фибоначчийн-тоонууд" class="level2 unnumbered">
-<h2 class="unnumbered anchored" data-anchor-id="хайрцаг-13.1.-алтан-харьцаа-ба-фибоначчийн-тоонууд">Хайрцаг 13.1. Алтан харьцаа ба Фибоначчийн тоонууд</h2>
-<p>Олон соёлд зарим тоонд тусгай чанар олгодог. Жишээлбэл, барууны бид “Азтай 7”, “13-ны Баасан гараг” гэдгийг сайн мэднэ. Эртний Грекчүүд дараах тоог “алтан харьцаа” гэж нэрлэсэн:</p>
+<p>Эртний үеэс мэдэгдэж байсан энэ утгыг <em>алтан харьцаа</em> (golden ratio) гэнэ (<a href="#box-13-1">Хайрцаг 13.1</a>-ийг үз). Энэ нь оновчтой цэгүүдийг үр ашигтай олох боломж олгодог тул бидний ойлголтын түвшинд боловсруулж буй алтан огтлолын аргын гол элемент юм.</p>
+<div id="box-13-1" class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Хайрцаг 13.1. Алтан харьцаа ба Фибоначчийн тоонууд
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Олон соёлд зарим тоонд тусгай чанар олгодог. Жишээлбэл, барууны бид «Азтай 7», «13-ны Баасан гараг» гэдгийг сайн мэднэ. Эртний Грекчүүд дараах тоог «алтан харьцаа» гэж нэрлэсэн:</p>
 <p><span class="math display">\[
 \frac{\sqrt5 - 1}{2} = 0.61803\ldots
 \]</span></p>
@@ -817,12 +842,14 @@ R = \frac{-1 + \sqrt{1 - 4(-1)}}{2} = \frac{\sqrt5 - 1}{2} = 0.61803\ldots
 <img src="images/fig-13-3.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;13.3: Грекийн Афин дахь Парфенон МЭӨ 5-р зуунд баригдсан. Урд талын хэмжээс нь алтан тэгш өнцөгтөд бараг яг багтдаг. Харьцаа <span class="math inline">\(0.61803 : 1\)</span>.
+Зураг&nbsp;13.3: Грекийн Афин дахь Парфенон МЭӨ 5-р зуунд баригдсан. Урд талын хэмжээс нь алтан тэгш өнцөгтөд бараг яг багтдаг.
 </figcaption>
 </figure>
 </div>
+</div>
+</div>
 <p>Одоо энэ хандлагыг компьютер дээр хэрэгжүүлэх алгоритм гаргая.</p>
-<p>Дээр дурдсан бөгөөд <a href="#fig-13-4" class="quarto-xref">Зураг&nbsp;<span>13.4</span></a><span></span>-т дүрслэгдсэнээр арга нь <span class="math inline">\(f(x)\)</span>-ийн нэг локал экстремумыг хаасан <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> гэсэн хоёр анхны таамаглалаас эхэлнэ. Дараа нь <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span> гэсэн хоёр дотоод цэгийг алтан харьцаагаар сонгоно:</p>
+<p>Дээр дурдсан бөгөөд <a href="#fig-13-4" class="quarto-xref">Зураг&nbsp;<span>13.4</span></a><span></span>-т дүрслэгдсэнээр арга нь <span class="math inline">\(f(x)\)</span>-ийн нэг локал экстремумыг хашсан <span class="math inline">\(x_l\)</span> ба <span class="math inline">\(x_u\)</span> гэсэн хоёр анхны таамгаас эхэлнэ. Дараа нь <span class="math inline">\(x_1\)</span> ба <span class="math inline">\(x_2\)</span> гэсэн хоёр дотоод цэгийг алтан харьцаагаар сонгоно:</p>
 <p><span class="math display">\[
 d = \frac{\sqrt5 - 1}{2}(x_u - x_l)
 \]</span></p>
@@ -832,7 +859,7 @@ x_1 = x_l + d
 <p><span class="math display">\[
 x_2 = x_u - d
 \]</span></p>
-<p>Функцийг эдгээр хоёр дотоод цэгт үнэлнэ. Хоёр үр дүн гарч болно:</p>
+<p>Эдгээр хоёр дотоод цэгт функцийн утгыг бодно. Хоёр үр дүн гарч болно:</p>
 <ol type="1">
 <li><p><a href="#fig-13-4" class="quarto-xref">Зураг&nbsp;<span>13.4</span></a><span></span>-т үзүүлсэн шиг <span class="math inline">\(f(x_1) &gt; f(x_2)\)</span> бол <span class="math inline">\(x_l\)</span>-ээс <span class="math inline">\(x_2\)</span> хүртэлх <span class="math inline">\(x_2\)</span>-ийн зүүн талын мужийг хасаж болно, учир нь энэ нь максимум агуулаагүй. Энэ тохиолдолд <span class="math inline">\(x_2\)</span> нь дараагийн мөчлөгийн шинэ <span class="math inline">\(x_l\)</span> болно.</p></li>
 <li><p><span class="math inline">\(f(x_2) &gt; f(x_1)\)</span> бол <span class="math inline">\(x_1\)</span>-ээс <span class="math inline">\(x_u\)</span> хүртэлх <span class="math inline">\(x_1\)</span>-ийн баруун талын мужийг хасна. Энэ тохиолдолд <span class="math inline">\(x_1\)</span> нь дараагийн мөчлөгийн шинэ <span class="math inline">\(x_u\)</span> болно.</p></li>
@@ -843,7 +870,7 @@ x_2 = x_u - d
 <img src="images/fig-13-4.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;13.4: <strong>(a)</strong> Алтан огтлолын хайлтын алгоритмын анхны алхам нь алтан харьцаагаар хоёр дотоод цэгийг сонгох явдал юм. <strong>(b)</strong> Хоёр дахь алхам нь оновчтой цэгийг агуулсан шинэ завсрыг тодорхойлно. Тэмдэглэгээ: хасах муж, экстремум (максимум), хуучин <span class="math inline">\(x_2\)</span>, хуучин <span class="math inline">\(x_1\)</span>.
+Зураг&nbsp;13.4: <strong>(a)</strong> Алтан огтлолын хайлтын алгоритмын анхны алхам нь алтан харьцаагаар хоёр дотоод цэгийг сонгох явдал юм. <strong>(b)</strong> Хоёр дахь алхам нь оновчтой цэгийг агуулсан шинэ завсрыг тодорхойлно.
 </figcaption>
 </figure>
 </div>
@@ -868,7 +895,7 @@ x_1 &amp;= 0 + 2.472 = 2.472 \\
 x_2 &amp;= 4 - 2.472 = 1.528
 \end{aligned}
 \]</span></p>
-<p>Функцийг дотоод цэгүүдэд үнэлж болно:</p>
+<p>Дотоод цэгүүд дээр функцийн утгыг бодож болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 f(x_2) &amp;= f(1.528) = 2\sin(1.528) - \frac{1.528^2}{10} = 1.765 \\
@@ -883,7 +910,7 @@ d &amp;= \frac{\sqrt5 - 1}{2}(2.472 - 0) = 1.528 \\
 x_2 &amp;= 2.472 - 1.528 = 0.944
 \end{aligned}
 \]</span></p>
-<p><span class="math inline">\(x_2\)</span> дахь функцийн утга <span class="math inline">\(f(0.944) = 1.531\)</span>. Энэ утга <span class="math inline">\(x_1\)</span> дахь функцийн утгаас бага тул максимум <span class="math inline">\(x_2\)</span>, <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_u\)</span>-ээр тодорхойлогдсон завсарт байна.</p>
+<p><span class="math inline">\(x_2\)</span> дахь функцийн утга <span class="math inline">\(f(0.944) = 1.531\)</span>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Энэ утга <span class="math inline">\(x_1\)</span> дахь функцийн утгаас бага тул максимум <span class="math inline">\(x_2\)</span>, <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_u\)</span>-ээр тодорхойлогдсон завсарт байна.</p>
 <p>Процессыг давтаж болох бөгөөд үр дүнг доорх хүснэгтэд харуулав:</p>
 <table class="caption-top table">
 <colgroup>
@@ -917,8 +944,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">1</td>
 <td style="text-align: center;">0.0000</td>
 <td style="text-align: center;">0.0000</td>
-<td style="text-align: center;">1.5279</td>
-<td style="text-align: center;">1.7647</td>
+<td style="text-align: center;"><strong>1.5279</strong></td>
+<td style="text-align: center;"><strong>1.7647</strong></td>
 <td style="text-align: center;">2.4721</td>
 <td style="text-align: center;">0.6300</td>
 <td style="text-align: center;">4.0000</td>
@@ -931,8 +958,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">0.0000</td>
 <td style="text-align: center;">0.9443</td>
 <td style="text-align: center;">1.5310</td>
-<td style="text-align: center;">1.5279</td>
-<td style="text-align: center;">1.7647</td>
+<td style="text-align: center;"><strong>1.5279</strong></td>
+<td style="text-align: center;"><strong>1.7647</strong></td>
 <td style="text-align: center;">2.4721</td>
 <td style="text-align: center;">0.6300</td>
 <td style="text-align: center;">1.5279</td>
@@ -941,8 +968,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">3</td>
 <td style="text-align: center;">0.9443</td>
 <td style="text-align: center;">1.5310</td>
-<td style="text-align: center;">1.5279</td>
-<td style="text-align: center;">1.7647</td>
+<td style="text-align: center;"><strong>1.5279</strong></td>
+<td style="text-align: center;"><strong>1.7647</strong></td>
 <td style="text-align: center;">1.8885</td>
 <td style="text-align: center;">1.5432</td>
 <td style="text-align: center;">2.4721</td>
@@ -955,8 +982,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">1.5310</td>
 <td style="text-align: center;">1.3050</td>
 <td style="text-align: center;">1.7595</td>
-<td style="text-align: center;">1.5279</td>
-<td style="text-align: center;">1.7647</td>
+<td style="text-align: center;"><strong>1.5279</strong></td>
+<td style="text-align: center;"><strong>1.7647</strong></td>
 <td style="text-align: center;">1.8885</td>
 <td style="text-align: center;">1.5432</td>
 <td style="text-align: center;">0.5836</td>
@@ -965,8 +992,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">5</td>
 <td style="text-align: center;">1.3050</td>
 <td style="text-align: center;">1.7595</td>
-<td style="text-align: center;">1.5279</td>
-<td style="text-align: center;">1.7647</td>
+<td style="text-align: center;"><strong>1.5279</strong></td>
+<td style="text-align: center;"><strong>1.7647</strong></td>
 <td style="text-align: center;">1.6656</td>
 <td style="text-align: center;">1.7136</td>
 <td style="text-align: center;">1.8885</td>
@@ -977,8 +1004,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">6</td>
 <td style="text-align: center;">1.3050</td>
 <td style="text-align: center;">1.7595</td>
-<td style="text-align: center;">1.4427</td>
-<td style="text-align: center;">1.7755</td>
+<td style="text-align: center;"><strong>1.4427</strong></td>
+<td style="text-align: center;"><strong>1.7755</strong></td>
 <td style="text-align: center;">1.5279</td>
 <td style="text-align: center;">1.7647</td>
 <td style="text-align: center;">1.6656</td>
@@ -991,8 +1018,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">1.7595</td>
 <td style="text-align: center;">1.3901</td>
 <td style="text-align: center;">1.7742</td>
-<td style="text-align: center;">1.4427</td>
-<td style="text-align: center;">1.7755</td>
+<td style="text-align: center;"><strong>1.4427</strong></td>
+<td style="text-align: center;"><strong>1.7755</strong></td>
 <td style="text-align: center;">1.5279</td>
 <td style="text-align: center;">1.7647</td>
 <td style="text-align: center;">0.1378</td>
@@ -1001,8 +1028,8 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 <td style="text-align: center;">8</td>
 <td style="text-align: center;">1.3901</td>
 <td style="text-align: center;">1.7742</td>
-<td style="text-align: center;">1.4427</td>
-<td style="text-align: center;">1.7755</td>
+<td style="text-align: center;"><strong>1.4427</strong></td>
+<td style="text-align: center;"><strong>1.7755</strong></td>
 <td style="text-align: center;">1.4752</td>
 <td style="text-align: center;">1.7732</td>
 <td style="text-align: center;">1.5279</td>
@@ -1013,7 +1040,7 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 </table>
 <p>Итераци бүрт одоогийн максимумыг тодруулсныг анхаараарай. Наймдугаар итерацийн дараа максимум <span class="math inline">\(x = 1.4427\)</span> цэгт, функцийн утга 1.7755 байна. Иймд үр дүн <span class="math inline">\(x = 1.4276\)</span> цэг дэх 1.7757 гэсэн үнэн утгад нийлж байна.</p>
 </div>
-<p>Таллан хуваах аргад (5.2.1 хэсэг) итерац бүрт алдааны яг дээд хязгаарыг тооцоолж болдгийг санаарай. Үүнтэй төстэй үндэслэлээр алтан огтлолын хайлтын алдааны дээд хязгаарыг дараах байдлаар гаргаж болно. Итераци дуусахад оновчтой цэг хоёр завсрын аль нэгэнд орно. Хэрэв <span class="math inline">\(x_2\)</span> нь функцийн оновчтой утга бол энэ нь доод завсар <span class="math inline">\((x_l, x_2, x_1)\)</span>-д байна. Хэрэв <span class="math inline">\(x_1\)</span> нь функцийн оновчтой утга бол дээд завсар <span class="math inline">\((x_2, x_1, x_u)\)</span>-д байна. Дотоод цэгүүд тэгш хэмтэй учир аль ч тохиолдлыг алдааг тодорхойлоход ашиглаж болно.</p>
+<p>Таллан хуваах аргад (<a href="5.html#sec-5-2-1" class="quarto-xref"><span>5.2.1</span></a> хэсэг) итераци бүрт алдааны яг дээд хязгаарыг тооцоолж болдгийг санаарай. Үүнтэй төстэй үндэслэлээр алтан огтлолын хайлтын алдааны дээд хязгаарыг дараах байдлаар гаргаж болно. Итераци дуусахад оновчтой цэг хоёр завсрын аль нэгэнд орно. Хэрэв <span class="math inline">\(x_2\)</span> нь функцийн оновчтой утга бол энэ нь доод завсар <span class="math inline">\((x_l, x_2, x_1)\)</span>-д байна. Хэрэв <span class="math inline">\(x_1\)</span> нь функцийн оновчтой утга бол дээд завсар <span class="math inline">\((x_2, x_1, x_u)\)</span>-д байна. Дотоод цэгүүд тэгш хэмтэй учир аль ч тохиолдлыг алдааг тодорхойлоход ашиглаж болно.</p>
 <p>Дээд завсрыг авч үзвэл, хэрэв үнэн утга хамгийн зүүн талд байвал үнэлгээнээс авах хамгийн их зай нь:</p>
 <p><span class="math display">\[
 \begin{aligned}
@@ -1037,11 +1064,11 @@ x_2 &amp;= 2.472 - 1.528 = 0.944
 \varepsilon_a = (1 - R)\left|\frac{x_u - x_l}{x_{opt}}\right| \times 100\%
 \]</span></p>
 <p>Энэ үнэлгээ нь итерацийг зогсоох үндэс болно.</p>
-<p>Алтан огтлолын хайлтын алгоритмын максимумчлалын псевдокодыг <a href="#fig-13-5" class="quarto-xref">Зураг&nbsp;<span>13.5</span></a> дээр (a) хэсэгт үзүүлэв. Алгоритмыг минимумчлал болгон хувиргах бага зэргийн өөрчлөлтүүдийг (b) хэсэгт жагсаав. Хоёр хувилбарт оновчтой <span class="math inline">\(x\)</span> утгыг функцийн утга (<code>Gold</code>) болгон буцаана. Нэмж хэлбэл, оновчтой цэг дэх <span class="math inline">\(f(x)\)</span>-ийн утгыг <code>fx</code> хувьсагчаар буцаана.</p>
+<p>Алтан огтлолын хайлтын алгоритмын максимумчлалын псевдокодыг <a href="#fig-13-5" class="quarto-xref">Зураг&nbsp;<span>13.5</span></a> (a)-д үзүүлэв. Алгоритмыг минимумчлал болгон хувиргах бага зэргийн өөрчлөлтүүдийг (b)-д жагсаав. Хоёр хувилбарт оновчтой <span class="math inline">\(x\)</span> утгыг функцийн утга (<code>Gold</code>) болгон буцаана. Нэмж хэлбэл, оновчтой цэг дэх <span class="math inline">\(f(x)\)</span>-ийн утгыг <code>fx</code> хувьсагчаар буцаана.</p>
 <div id="fig-13-5" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-13-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<pre class="text"><code>(a) Maximization
+<pre class="text"><code>(a) Максимумчлал
 
 FUNCTION Gold(xlow, xhigh, maxit, es, fx)
   R = (SQRT(5) - 1) / 2
@@ -1089,45 +1116,45 @@ FUNCTION Gold(xlow, xhigh, maxit, es, fx)
   Gold = xopt
 END Gold
 
-(b) Minimization
-  Replace each "IF f1 &gt; f2 THEN" above by "IF f1 &lt; f2 THEN".</code></pre>
+(b) Минимумчлал
+  Дээрх "IF f1 &gt; f2 THEN" бүрийг "IF f1 &lt; f2 THEN"-ээр солино.</code></pre>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Зураг&nbsp;13.5: Алтан огтлолын хайлтын алгоритм. <strong>(a)</strong> Максимумчлал. <strong>(b)</strong> Минимумчлал: <code>f1 &gt; f2</code> нөхцөлийг <code>f1 &lt; f2</code>-оор солино.
 </figcaption>
 </figure>
 </div>
-<p>Алтан огтлолын хайлтад функцийн үнэлгээний тоог багасгахыг бид яагаад онцолсон бэ гэж та гайхаж байж магадгүй. Мэдээж ганц оновчлолыг бодоход хурдны хэмнэлт ач холбогдолгүй. Гэхдээ функцийн үнэлгээний тоог багасгах нь чухал байж болох хоёр чухал нөхцөл бий:</p>
+<p>Алтан огтлолын хайлтад функцийн утга бодох тоог багасгахыг бид яагаад онцолсон бэ гэж та гайхаж байж магадгүй. Мэдээж ганц оновчлолыг бодоход хурдны хэмнэлт ач холбогдолгүй. Гэхдээ функцийн утга бодох тоог багасгах нь чухал байж болох хоёр шалтгаан бий:</p>
 <ol type="1">
-<li><p><strong>Олон үнэлгээ.</strong> Алтан огтлолын хайлтын алгоритм илүү том тооцооллын нэг хэсэг байж болох тохиолдол бий. Ийм тохиолдолд түүнийг олон удаа дуудаж болно. Иймд функцийн үнэлгээг хамгийн бага байлгах нь ийм тохиолдолд ихээхэн ашиг өгч болно.</p></li>
-<li><p><strong>Цаг хугацаа их шаарддаг үнэлгээ.</strong> Заавар болгон үзүүлэхийн тулд бид ихэнх жишээнд энгийн функц ашигладаг. Функц нь маш нарийн төвөгтэй бөгөөд үнэлэхэд цаг их шаардаж болохыг ойлгох хэрэгтэй. Жишээлбэл, номын хожим хэсэгт бид дифференциал тэгшитгэлийн системээс бүрдэх загварын параметрүүдийг үнэлэхэд оновчлолыг хэрхэн ашиглахыг тайлбарлана. Ийм тохиолдолд “функц” нь цаг хугацаа их шаарддаг загварын интегралчлалыг агуулна. Ийм үнэлгээг хамгийн бага болгодог аливаа арга давуу талтай.</p></li>
+<li><p><strong>Олон удаагийн тооцоолол.</strong> Алтан огтлолын хайлтын алгоритм илүү том тооцооллын нэг хэсэг байж болох тохиолдол бий. Ийм тохиолдолд түүнийг олон удаа дуудаж болно. Иймд функцийн утга бодох тоог хамгийн бага байлгах нь ийм тохиолдолд ихээхэн ашиг өгч болно.</p></li>
+<li><p><strong>Цаг хугацаа их шаарддаг тооцоолол.</strong> Заавар болгон үзүүлэхийн тулд бид ихэнх жишээнд энгийн функц ашигладаг. Функц нь маш нарийн төвөгтэй бөгөөд утгыг нь бодоход цаг их шаардаж болохыг ойлгох хэрэгтэй. Жишээлбэл, номын хожим хэсэгт бид дифференциал тэгшитгэлийн системээс бүрдэх загварын параметрүүдийг үнэлэхэд оновчлолыг хэрхэн ашиглахыг тайлбарлана. Ийм тохиолдолд «функц» нь цаг хугацаа их шаарддаг загварын интегралчлалыг агуулна. Ийм тооцооллыг хамгийн бага болгодог аливаа арга давуу талтай.</p></li>
 </ol>
 </section>
 <section id="sec-13-2" class="level2" data-number="13.2">
 <h2 data-number="13.2" class="anchored" data-anchor-id="sec-13-2"><span class="header-section-number">13.2</span> Параболын интерполяц</h2>
 <p><em>Параболын интерполяц</em> (parabolic interpolation) нь хоёрдугаар зэргийн олон гишүүнт оновчтой цэгийн орчимд <span class="math inline">\(f(x)\)</span>-ийн хэлбэрийг сайн ойролцоолдог (<a href="#fig-13-6" class="quarto-xref">Зураг&nbsp;<span>13.6</span></a>) гэсэн баримтыг ашигладаг.</p>
-<p>Хоёр цэгийг холбосон шулуун ганц байдагтай адил гурван цэгийг холбосон квадрат олон гишүүнт буюу парабол ганц байна. Иймд оновчтой цэгийг хамтдаа хаасан гурван цэг байвал тэдгээрт парабол тохируулж болно. Дараа нь квадрат олон гишүүнтийг дифференциалчилж, үр дүнг тэгтэй тэнцүүлж, оновчтой <span class="math inline">\(x\)</span>-ийн үнэлгээг бодож болно. Алгебрын зарим хувиргалтаар үр дүн нь</p>
+<p>Хоёр цэгийг холбосон шулуун ганц байдагтай адил гурван цэгийг холбосон квадрат олон гишүүнт буюу парабол ганц байна. Иймд оновчтой цэгийг хамтдаа хашсан гурван цэг байвал тэдгээрт парабол тохируулж болно. Дараа нь квадрат олон гишүүнтийг дифференциалчилж, үр дүнг тэгтэй тэнцүүлж, оновчтой <span class="math inline">\(x\)</span>-ийн үнэлгээг бодож болно. Алгебрын зарим хувиргалтаар үр дүн нь</p>
 <p><span id="eq-13-7"><span class="math display">\[
 x_3 = \frac{f(x_0)(x_1^2 - x_2^2) + f(x_1)(x_2^2 - x_0^2) + f(x_2)(x_0^2 - x_1^2)}{2f(x_0)(x_1 - x_2) + 2f(x_1)(x_2 - x_0) + 2f(x_2)(x_0 - x_1)}
 \tag{13.7}\]</span></span></p>
-<p>гэдгийг батлаж болно. Энд <span class="math inline">\(x_0\)</span>, <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> нь анхны таамаглалууд, <span class="math inline">\(x_3\)</span> нь таамаглалуудад тохируулсан параболын максимум утгатай харгалзах <span class="math inline">\(x\)</span>-ийн утга юм. Шинэ цэгийг үүсгэсний дараа дараагийн итерацид зориулан цэгүүдийг сонгох хоёр стратеги бий. Хамгийн энгийн нь хөндлөнгийн аргатай төстэй байдлаар шинэ цэгүүдийг дараалан оноох явдал юм. Өөрөөр хэлбэл, шинэ итерацид <span class="math inline">\(x_0 = x_1\)</span>, <span class="math inline">\(x_1 = x_2\)</span>, <span class="math inline">\(x_2 = x_3\)</span>. Өөр хувилбар болгон дараах жишээнд үзүүлсэнчлэн таллан хуваах арга эсвэл алтан огтлолын хайлттай төстэй хаах аргыг хэрэглэж болно.</p>
+<p>гэдгийг батлаж болно. Энд <span class="math inline">\(x_0\)</span>, <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_2\)</span> нь анхны таамгууд, <span class="math inline">\(x_3\)</span> нь таамгуудад тохируулсан параболын максимум утгатай харгалзах <span class="math inline">\(x\)</span>-ийн утга юм. Шинэ цэгийг үүсгэсний дараа дараагийн итерацид зориулан цэгүүдийг сонгох хоёр стратеги бий. Хамгийн энгийн нь огтлогчийн аргатай төстэй байдлаар шинэ цэгүүдийг дараалан оноох явдал юм. Өөрөөр хэлбэл, шинэ итерацид <span class="math inline">\(x_0 = x_1\)</span>, <span class="math inline">\(x_1 = x_2\)</span>, <span class="math inline">\(x_2 = x_3\)</span>.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> Өөр хувилбар болгон дараах жишээнд үзүүлсэнчлэн таллан хуваах арга эсвэл алтан огтлолын хайлттай төстэй хаших аргыг хэрэглэж болно.</p>
 <div id="fig-13-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-13-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-13-6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;13.6: Параболын интерполяцын график тайлбар. Үнэн функц, параболик функц, үнэн максимум, максимумын параболик ойролцоолол; <span class="math inline">\(x_0\)</span>, <span class="math inline">\(x_1\)</span>, <span class="math inline">\(x_3\)</span>, <span class="math inline">\(x_2\)</span> цэгүүд.
+Зураг&nbsp;13.6: Параболын интерполяцын график тайлбар.
 </figcaption>
 </figure>
 </div>
 <div id="exm-13-2" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 13.2 (Параболын интерполяц)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 4\)</span> анхны таамаглалуудтайгаар параболын интерполяц ашиглан</p>
+<p><span class="theorem-title"><strong>Жишээ 13.2 (Параболын интерполяц)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 4\)</span> анхны таамгуудтайгаар параболын интерполяц ашиглан</p>
 <p><span class="math display">\[
 f(x) = 2\sin x - \frac{x^2}{10}
 \]</span></p>
 <p>функцийн максимумыг ойролцоолж ол.</p>
-<p><strong>Бодолт.</strong> Гурван таамаглал дээрх функцийн утгуудыг үнэлж болно:</p>
+<p><strong>Бодолт.</strong> Гурван таамаг дээрх функцийн утгуудыг бодож болно:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x_0 &amp;= 0 &amp; f(x_0) &amp;= 0 \\
@@ -1140,7 +1167,7 @@ x_2 &amp;= 4 &amp; f(x_2) &amp;= -3.1136
 x_3 = \frac{0(1^2 - 4^2) + 1.5829(4^2 - 0^2) + (-3.1136)(0^2 - 1^2)}{2(0)(1 - 4) + 2(1.5829)(4 - 0) + 2(-3.1136)(0 - 1)} = 1.5055
 \]</span></p>
 <p>бөгөөд энэ цэгийн функцийн утга <span class="math inline">\(f(1.5055) = 1.7691\)</span>.</p>
-<p>Дараа нь аль цэгийг хасахыг тодорхойлоход алтан огтлолын хайлттай төстэй стратеги хэрэглэж болно. Шинэ цэгийн функцийн утга завсрын цэгийнхээс (<span class="math inline">\(x_1\)</span>) их, мөн шинэ <span class="math inline">\(x\)</span> утга завсрын цэгийн баруун талд байгаа тул доод таамаглал (<span class="math inline">\(x_0\)</span>)-ийг хасна. Иймд дараагийн итерацийн хувьд:</p>
+<p>Дараа нь аль цэгийг хасахыг тодорхойлоход алтан огтлолын хайлттай төстэй стратеги хэрэглэж болно. Шинэ цэгийн функцийн утга завсрын цэгийнхээс (<span class="math inline">\(x_1\)</span>) их, мөн шинэ <span class="math inline">\(x\)</span> утга завсрын цэгийн баруун талд байгаа тул доод таамаг (<span class="math inline">\(x_0\)</span>)-ийг хасна. Иймд дараагийн итерацийн хувьд:</p>
 <p><span class="math display">\[
 \begin{aligned}
 x_0 &amp;= 1 &amp; f(x_0) &amp;= 1.5829 \\
@@ -1244,7 +1271,7 @@ x_3 = \frac{1.5829(1.5055^2 - 4^2) + 1.7691(4^2 - 1^2) + (-3.1136)(1^2 - 1.5055^
 </section>
 <section id="sec-13-3" class="level2" data-number="13.3">
 <h2 data-number="13.3" class="anchored" data-anchor-id="sec-13-3"><span class="header-section-number">13.3</span> Ньютоны арга</h2>
-<p>6-р бүлгийн Ньютон–Рафсоны арга нь <span class="math inline">\(f(x) = 0\)</span> байх функцийн <span class="math inline">\(x\)</span> язгуурыг олдог нээлттэй арга гэдгийг санаарай. Аргыг дараах байдлаар нэгтгэн харуулдаг:</p>
+<p><a href="6.html" class="quarto-xref"><span>6</span></a>-р бүлгийн Ньютон–Рафсоны арга нь <span class="math inline">\(f(x) = 0\)</span> байх функцийн <span class="math inline">\(x\)</span> язгуурыг олдог нээлттэй арга гэдгийг санаарай. Аргыг дараах байдлаар нэгтгэн харуулдаг:</p>
 <p><span class="math display">\[
 x_{i+1} = x_i - \frac{f(x_i)}{f'(x_i)}
 \]</span></p>
@@ -1256,14 +1283,14 @@ f'(x^*) = g(x^*) = 0
 <p><span id="eq-13-8"><span class="math display">\[
 x_{i+1} = x_i - \frac{f'(x_i)}{f''(x_i)}
 \tag{13.8}\]</span></span></p>
-<p><span class="math inline">\(f(x)\)</span>-ийн минимум буюу максимумыг олох арга болгон ашиглаж болно. Энэ тэгшитгэлийг <span class="math inline">\(f(x)\)</span>-ийн хоёрдугаар эрэмбийн Тейлорын цуваа бичиж, цувааны уламжлалыг тэгтэй тэнцүүлэх замаар мөн гаргаж болохыг дурдах хэрэгтэй. Ньютоны арга нь оновчтой цэгийг хаасан анхны таамаглал шаарддаггүй тул Ньютон–Рафсонтой төстэй нээлттэй арга юм. Нэмж хэлбэл, энэ нь мөн сарнидаг гэсэн сул талыг хуваалцдаг. Эцэст нь арга таны хүссэн үр дүнд нийлж байгааг баталгаажуулахын тулд хоёр дахь уламжлалын тэмдэг зөв эсэхийг шалгах нь ихэвчлэн сайн санаа юм.</p>
+<p><span class="math inline">\(f(x)\)</span>-ийн минимум буюу максимумыг олох арга болгон ашиглаж болно. Энэ тэгшитгэлийг <span class="math inline">\(f(x)\)</span>-ийн хоёрдугаар эрэмбийн Тейлорын цуваа бичиж, цувааны уламжлалыг тэгтэй тэнцүүлэх замаар мөн гаргаж болохыг дурдах хэрэгтэй. Ньютоны арга нь оновчтой цэгийг хашсан анхны таамаг шаарддаггүй тул Ньютон–Рафсонтой төстэй нээлттэй арга юм. Нэмж хэлбэл, энэ нь мөн сарнидаг гэсэн сул талыг хуваалцдаг. Эцэст нь арга таны хүссэн үр дүнд нийлж байгааг баталгаажуулахын тулд хоёр дахь уламжлалын тэмдэг зөв эсэхийг шалгах нь ихэвчлэн сайн санаа юм.</p>
 <div id="exm-13-3" class="theorem example">
 <p><span class="theorem-title"><strong>Жишээ 13.3 (Ньютоны арга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> Ньютоны аргаар</p>
 <p><span class="math display">\[
 f(x) = 2\sin x - \frac{x^2}{10}
 \]</span></p>
-<p>функцийн максимумыг <span class="math inline">\(x_0 = 2.5\)</span> анхны таамаглалтай ол.</p>
-<p><strong>Бодолт.</strong> Функцийн эхний ба хоёр дахь уламжлалыг дараах байдлаар үнэлж болно:</p>
+<p>функцийн максимумыг <span class="math inline">\(x_0 = 2.5\)</span> анхны таамагтай ол.</p>
+<p><strong>Бодолт.</strong> Функцийн эхний ба хоёр дахь уламжлал нь дараах байдалтай:</p>
 <p><span class="math display">\[
 \begin{aligned}
 f'(x) &amp;= 2\cos x - \frac{x}{5} \\
@@ -1274,7 +1301,7 @@ f''(x) &amp;= -2\sin x - \frac15
 <p><span class="math display">\[
 x_{i+1} = x_i - \frac{2\cos x_i - \dfrac{x_i}{5}}{-2\sin x_i - \dfrac15}
 \]</span></p>
-<p>Анхны таамаглалыг орлуулбал:</p>
+<p>Анхны таамгийг орлуулбал:</p>
 <p><span class="math display">\[
 x_1 = 2.5 - \frac{2\cos 2.5 - \dfrac{2.5}{5}}{-2\sin 2.5 - \dfrac15} = 0.99508
 \]</span></p>
@@ -1334,14 +1361,14 @@ x_2 = 0.995 - \frac{2\cos 0.995 - \dfrac{0.995}{5}}{-2\sin 0.995 - \dfrac15} = 1
 </table>
 <p>Иймд дөрвөн итерацийн дотор үр дүн үнэн утгад хурдан нийлж байна.</p>
 </div>
-<p>Ньютоны арга зарим тохиолдолд сайн ажилладаг боловч уламжлалыг тохиромжтой үнэлэх боломжгүй тохиолдолд практикт хэрэглэх боломжгүй. Ийм тохиолдолд уламжлал үнэлэхгүй бусад аргууд бий. Жишээлбэл, уламжлалыг үнэлэхэд төгсгөлөг ялгаварын ойролцоолол ашиглан Ньютоны аргын хөндлөнгийн аргатай төстэй хувилбарыг боловсруулж болно.</p>
-<p>Энэ аргын талаарх илүү том сэжиг нь функцийн мөн чанар болон анхны таамаглалын чанараас шалтгаалан сарнидаг явдал юм. Иймд үүнийг ихэвчлэн оновчтой цэгт ойрхон байх үед л хэрэглэдэг. Дараа нь тайлбарласнаар оновчтой цэгээс хол үед хаах аргыг, ойрхон үед нээлттэй аргыг ашигладаг эрлийз аргууд хоёр хандлагын давуу талыг ашиглахыг оролддог.</p>
+<p>Ньютоны арга зарим тохиолдолд сайн ажилладаг боловч уламжлалыг хялбар бодох боломжгүй тохиолдолд практикт хэрэглэх боломжгүй. Ийм тохиолдолд уламжлал боддоггүй бусад аргууд бий. Жишээлбэл, уламжлалыг бодоход төгсгөлөг ялгаврын ойролцоолол ашиглан Ньютоны аргын огтлогчийн аргатай төстэй хувилбарыг боловсруулж болно.</p>
+<p>Энэ аргын илүү ноцтой дутагдал нь функцийн мөн чанар болон анхны таамгийн чанараас шалтгаалан сарнидаг явдал юм. Иймд үүнийг ихэвчлэн оновчтой цэгт ойрхон байх үед л хэрэглэдэг. Дараа нь тайлбарласнаар оновчтой цэгээс хол үед хаших аргыг, ойрхон үед нээлттэй аргыг ашигладаг эрлийз аргууд хоёр хандлагын давуу талыг ашиглахыг оролддог.</p>
 </section>
 <section id="sec-13-4" class="level2" data-number="13.4">
 <h2 data-number="13.4" class="anchored" data-anchor-id="sec-13-4"><span class="header-section-number">13.4</span> Брентийн арга</h2>
-<p>6.4 хэсэгт бид язгуур олох Брентийн аргыг тайлбарласныг санаарай. Энэ эрлийз арга нь язгуур олох хэд хэдэн аргыг найдвартай байдал, үр ашгийн тэнцвэртэй нэг алгоритмд нэгтгэсэн.</p>
-<p>Брент мөн нэг хэмжээст минимумчлалын хувьд үүнтэй төстэй хандлага боловсруулсан. Энэ нь удаан боловч найдвартай алтан огтлолын хайлтыг илүү хурдан боловч найдваргүй байж болох параболын интерполяцтай хослуулсан. Эхлээд параболын интерполяцыг оролдож, хүлээн зөвшөөрөгдөхүйц үр дүн гарах тутамд үргэлжлүүлэн хэрэглэнэ. Үгүй бол алтан огтлолын хайлтыг ашиглан нөхцөл байдлыг барьж авна.</p>
-<p><a href="#fig-13-7" class="quarto-xref">Зураг&nbsp;<span>13.7</span></a> дээр Клив Молер (2004)-ийн боловсруулсан MATLAB программ хангамжийн M-файлд суурилсан алгоритмын псевдокодыг үзүүлэв. Энэ нь MATLAB-д хэрэглэгддэг мэргэжлийн минимумчлалын функц <code>fminbnd</code>-ийн хялбарчилсан хувилбар юм. Тиймээс бид хялбарчилсан хувилбарыг <code>fminsimp</code> гэж нэрлэв. Энэ нь минимумыг нь үнэлж буй тэгшитгэлийг агуулсан өөр <code>f</code> функц шаардахыг анхаараарай.</p>
+<p><a href="6.html#sec-6-4" class="quarto-xref"><span>6.4</span></a> хэсэгт бид язгуур олох Брентийн аргыг тайлбарласныг санаарай. Энэ эрлийз арга нь язгуур олох хэд хэдэн аргыг найдвартай байдал, үр ашгийн тэнцвэртэй нэг алгоритмд нэгтгэсэн.</p>
+<p>Брент мөн нэг хэмжээст минимумчлалын хувьд үүнтэй төстэй хандлага боловсруулсан. Энэ нь удаан боловч найдвартай алтан огтлолын хайлтыг илүү хурдан боловч найдваргүй байж болох параболын интерполяцтай хослуулсан. Эхлээд параболын интерполяцыг оролдож, хүлээн зөвшөөрөгдөхүйц үр дүн гарах тутамд үргэлжлүүлэн хэрэглэнэ. Үгүй бол алтан огтлолын хайлт руу шилжиж асуудлыг шийднэ.</p>
+<p><a href="#fig-13-7" class="quarto-xref">Зураг&nbsp;<span>13.7</span></a> дээр Клив Молер <span class="citation" data-cites="moler2004">(<a href="biblio.html#ref-moler2004" role="doc-biblioref">2004</a>)</span>-ийн боловсруулсан MATLAB программ хангамжийн M-файлд суурилсан алгоритмын псевдокодыг үзүүлэв.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Энэ нь MATLAB-д хэрэглэгддэг мэргэжлийн минимумчлалын функц <code>fminbnd</code>-ийн хялбарчилсан хувилбар юм. Тиймээс бид хялбарчилсан хувилбарыг <code>fminsimp</code> гэж нэрлэв. Энэ нь минимумыг нь олж буй тэгшитгэлийг агуулсан өөр <code>f</code> функц шаардахыг анхаараарай.</p>
 <div id="fig-13-7" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-13-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1352,28 +1379,28 @@ x_2 = 0.995 - \frac{2\cos 0.995 - \dfrac{0.995}{5}}{-2\sin 0.995 - \dfrac15} = 1
   xm = 0.5 * (xl + xu); d = 0; e = 0
   DO
     IF |x - xm| &lt;= tol EXIT
-    ' Try parabolic fit
+    ' Параболоор ойролцоолохыг оролдох
     para = |e| &gt; tol
     IF para THEN
       r = (x - w) * (fx - fv); q = (x - v) * (fx - fw)
       p = (x - v) * q - (x - w) * r; s = 2 * (q - r)
       IF s &gt; 0 THEN p = -p
       s = |s|
-      ' Is the parabola acceptable?
+      ' Парабол тохиромжтой юу?
       para = |p| &lt; |0.5 * s * e| AND p &gt; s * (xl - x) AND p &lt; s * (xu - x)
       IF para THEN
-        e = d; d = p / s            ' Parabolic interpolation step
+        e = d; d = p / s            ' Параболын интерполяцын алхам
       ENDIF
     ENDIF
     IF NOT para THEN
-      IF x &gt;= xm THEN               ' Golden-section search step
+      IF x &gt;= xm THEN               ' Алтан огтлолын хайлтын алхам
         e = xl - x
       ELSE
         e = xu - x
       ENDIF
       d = rho * e
     ENDIF
-    u = x + d; fu = f(u)            ' Update xl, xu, x, v, w, xm
+    u = x + d; fu = f(u)            ' Шинэчлэх: xl, xu, x, v, w, xm
     IF fu &lt;= fx THEN
       IF u &gt;= x THEN
         xl = x
@@ -1399,11 +1426,11 @@ x_2 = 0.995 - \frac{2\cos 0.995 - \dfrac{0.995}{5}}{-2\sin 0.995 - \dfrac15} = 1
 END fminsimp</code></pre>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-13-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;13.7: Клив Молер (2004)-ийн боловсруулсан MATLAB M-файлд суурилсан Брентийн минимум олох алгоритмын псевдокод.
+Зураг&nbsp;13.7: Клив Молер <span class="citation" data-cites="moler2004">(<a href="biblio.html#ref-moler2004" role="doc-biblioref">2004</a>)</span>-ийн боловсруулсан MATLAB M-файлд суурилсан Брентийн минимум олох алгоритмын псевдокод.
 </figcaption>
 </figure>
 </div>
-<p>Энэ нь нэг хувьсагчтай функцийн оновчтой цэгийг олох аргуудын тухай бидний авч үзэлтийг төгсгөж байна. Зарим инженерийн жишээг 16-р бүлэгт толилуулна. Нэмж хэлбэл, энд тайлбарласан аргууд нь 14-р бүлэгт хэлэлцэх олон хувьсагчтай функцийг оновчтой болгох зарим процедурын чухал элемент юм.</p>
+<p>Энэ нь нэг хувьсагчтай функцийн оновчтой цэгийг олох аргуудын тухай бидний авч үзэлтийг төгсгөж байна. Зарим инженерийн жишээг <a href="16.html" class="quarto-xref"><span>16</span></a>-р бүлэгт толилуулна. Нэмж хэлбэл, энд тайлбарласан аргууд нь <a href="14.html" class="quarto-xref"><span>14</span></a>-р бүлэгт хэлэлцэх олон хувьсагчтай функцийг оновчтой болгох зарим процедурын чухал элемент юм.</p>
 </section>
 <section id="sec-13-problems" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="sec-13-problems">Бодлогууд</h2>
@@ -1413,7 +1440,7 @@ f(x) = -x^2 + 9x - 11
 \]</span></p>
 <ul>
 <li><strong>(a)</strong> Энэ функцийн максимум болон харгалзах <span class="math inline">\(x\)</span>-ийн утгыг аналитик аргаар (өөрөөр хэлбэл дифференциалчилж) тодорхойл.</li>
-<li><strong>(b)</strong> <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 2\)</span>, <span class="math inline">\(x_2 = 6\)</span> анхны таамаглалуудаас (<a href="#eq-13-7" class="quarto-xref"><span>13.7</span></a>) тэгшитгэл ижил үр дүн өгдгийг шалга.</li>
+<li><strong>(b)</strong> <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 2\)</span>, <span class="math inline">\(x_2 = 6\)</span> анхны таамгуудаас (<a href="#eq-13-7" class="quarto-xref"><span>13.7</span></a>) тэгшитгэл ижил үр дүн өгдгийг шалга.</li>
 </ul>
 <p><strong>13.2</strong> Өгөгдсөн функц:</p>
 <p><span class="math display">\[
@@ -1421,12 +1448,12 @@ f(x) = -1.6x^6 - 3x^4 + 10x
 \]</span></p>
 <ul>
 <li><strong>(a)</strong> Функцийг зур.</li>
-<li><strong>(b)</strong> Аналитик аргаар функц <span class="math inline">\(x\)</span>-ийн бүх утгын хувьд хотгор (concave) гэдгийг батал.</li>
+<li><strong>(b)</strong> Аналитик аргаар функц <span class="math inline">\(x\)</span>-ийн бүх утгын хувьд дээшээ гүдгэр (concave) гэдгийг батал.</li>
 <li><strong>(c)</strong> Функцийг дифференциалчилж, дараа нь язгуур олох аргыг ашиглан <span class="math inline">\(f(x)\)</span>-ийн максимум ба харгалзах <span class="math inline">\(x\)</span>-ийн утгыг бод.</li>
 </ul>
-<p><strong>13.3</strong> 13.2-р бодлогын <span class="math inline">\(f(x)\)</span>-ийг максимум болгох <span class="math inline">\(x\)</span>-ийн утгыг алтан огтлолын хайлтаар ол. <span class="math inline">\(x_l = 0\)</span>, <span class="math inline">\(x_u = 1\)</span> анхны таамаглал хэрэглэж, гурван итераци хий.</p>
-<p><strong>13.4</strong> 13.3-р бодлогыг давт, гэхдээ 13.2 жишээтэй ижил хэлбэрээр параболын интерполяц хэрэглэ. <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 2\)</span> анхны таамаглал хэрэглэж, гурван итераци хий.</p>
-<p><strong>13.5</strong> 13.3-р бодлогыг давт, гэхдээ Ньютоны арга хэрэглэ. <span class="math inline">\(x_0 = 1\)</span> анхны таамаглал хэрэглэж, гурван итераци хий.</p>
+<p><strong>13.3</strong> 13.2-р бодлогын <span class="math inline">\(f(x)\)</span>-ийг максимум болгох <span class="math inline">\(x\)</span>-ийн утгыг алтан огтлолын хайлтаар ол. <span class="math inline">\(x_l = 0\)</span>, <span class="math inline">\(x_u = 1\)</span> анхны таамаг хэрэглэж, гурван итераци хий.</p>
+<p><strong>13.4</strong> 13.3-р бодлогыг давт, гэхдээ <a href="#exm-13-2" class="quarto-xref"><span>13.2</span></a> жишээтэй ижил хэлбэрээр параболын интерполяц хэрэглэ. <span class="math inline">\(x_0 = 0\)</span>, <span class="math inline">\(x_1 = 1\)</span>, <span class="math inline">\(x_2 = 2\)</span> анхны таамаг хэрэглэж, гурван итераци хий.</p>
+<p><strong>13.5</strong> 13.3-р бодлогыг давт, гэхдээ Ньютоны арга хэрэглэ. <span class="math inline">\(x_0 = 1\)</span> анхны таамаг хэрэглэж, гурван итераци хий.</p>
 <p><strong>13.6</strong> Дараах аргуудыг ашиглан</p>
 <p><span class="math display">\[
 f(x) = 4x - 1.8x^2 + 1.2x^3 - 0.3x^4
@@ -1452,16 +1479,16 @@ f(x) = -x^4 - 2x^3 - 9x^2 - 6x
 <p><span class="math display">\[
 f(x) = 2x + \frac{3}{x}
 \]</span></p>
-<p>Минимумыг олохын тулд параболын интерполяцын 10 итераци хий. Шинэ цэгүүдийг 13.2 жишээтэй ижил хэлбэрээр сонго. Үр дүнгийн нийлэлтийн талаар тайлбар өг. (<span class="math inline">\(x_0 = 0.1\)</span>, <span class="math inline">\(x_1 = 0.5\)</span>, <span class="math inline">\(x_2 = 5\)</span>)</p>
+<p>Минимумыг олохын тулд параболын интерполяцын 10 итераци хий. Шинэ цэгүүдийг <a href="#exm-13-2" class="quarto-xref"><span>13.2</span></a> жишээтэй ижил хэлбэрээр сонго. Үр дүнгийн нийлэлтийн талаар тайлбар өг. (<span class="math inline">\(x_0 = 0.1\)</span>, <span class="math inline">\(x_1 = 0.5\)</span>, <span class="math inline">\(x_2 = 5\)</span>)</p>
 <p><strong>13.10</strong> Дараах функцийг авч үзье:</p>
 <p><span class="math display">\[
 f(x) = 3 + 6x + 5x^2 + 3x^3 + 4x^4
 \]</span></p>
-<p>Энэ функцийн уламжлалын язгуурыг олох замаар минимумыг ол. <span class="math inline">\(x_l = -2\)</span> ба <span class="math inline">\(x_u = 1\)</span> анхны таамаглалтай таллан хуваах аргыг хэрэглэ.</p>
+<p>Энэ функцийн уламжлалын язгуурыг олох замаар минимумыг ол. <span class="math inline">\(x_l = -2\)</span> ба <span class="math inline">\(x_u = 1\)</span> анхны таамагтай таллан хуваах аргыг хэрэглэ.</p>
 <p><strong>13.11</strong> 13.10-р бодлогын функцийн минимумыг дараах аргуудаар тодорхойл:</p>
 <ul>
 <li><strong>(a)</strong> Ньютоны арга (<span class="math inline">\(x_0 = -1\)</span>, <span class="math inline">\(\varepsilon_s = 1\%\)</span>).</li>
-<li><strong>(b)</strong> Ньютоны арга, гэхдээ уламжлалын үнэлгээнд төгсгөлөг ялгаварын ойролцоолол ашигла:</li>
+<li><strong>(b)</strong> Ньютоны арга, гэхдээ уламжлалын үнэлгээнд төгсгөлөг ялгаврын ойролцоолол ашигла:<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></li>
 </ul>
 <p><span class="math display">\[
 f'(x) = \frac{f(x_i + \delta x_i) - f(x_i - \delta x_i)}{2\delta x_i}
@@ -1469,42 +1496,42 @@ f'(x) = \frac{f(x_i + \delta x_i) - f(x_i - \delta x_i)}{2\delta x_i}
 <p><span class="math display">\[
 f''(x) = \frac{f(x_i + \delta x_i) - 2f(x_i) + f(x_i - \delta x_i)}{(\delta x_i)^2}
 \]</span></p>
-<p>Энд <span class="math inline">\(\delta\)</span> = хөндлөнгийн бутархай хэмжээ (<span class="math inline">\(= 0.01\)</span>). <span class="math inline">\(x_0 = -1\)</span> анхны таамаглал хэрэглэж, <span class="math inline">\(\varepsilon_s = 1\%\)</span> хүртэл итераци хий.</p>
+<p>Энд <span class="math inline">\(\delta\)</span> = хөндлөнгийн бутархай хэмжээ (<span class="math inline">\(= 0.01\)</span>). <span class="math inline">\(x_0 = -1\)</span> анхны таамаг хэрэглэж, <span class="math inline">\(\varepsilon_s = 1\%\)</span> хүртэл итераци хий.</p>
 <p><strong>13.12</strong> Алтан огтлолын хайлтын алгоритмыг хэрэгжүүлэх программыг программчлалын эсвэл макро хэлээр боловсруул. Программыг максимум олоход тусгайлан зориулагдсан байхаар зохио. Дэд программ дараах онцлогуудтай байх ёстой:</p>
 <ul>
 <li>Харьцангуй алдаа зогсоох шалгуураас буурах эсвэл итерацийн дээд тоонд хүртэл итераци хий.</li>
 <li>Оновчтой <span class="math inline">\(x\)</span> ба <span class="math inline">\(f(x)\)</span>-ийн аль алиныг буцаа.</li>
-<li>Функцийн үнэлгээний тоог хамгийн бага болго.</li>
+<li>Функцийн утга бодох тоог хамгийн бага болго.</li>
 </ul>
-<p>Программаа 13.1 жишээтэй ижил бодлогоор шалга.</p>
+<p>Программаа <a href="#exm-13-1" class="quarto-xref"><span>13.1</span></a> жишээтэй ижил бодлогоор шалга.</p>
 <p><strong>13.13</strong> 13.12-р бодлогод тайлбарласны дагуу программ боловсруул, гэхдээ хэрэглэгчийн сонголтоор минимумчлал эсвэл максимумчлал хийхээр болго.</p>
-<p><strong>13.14</strong> Параболын интерполяцын алгоритмыг хэрэгжүүлэх программыг программчлалын эсвэл макро хэлээр боловсруул. Программыг максимум олоход тусгайлан зориулагдсан байхаар зохиож, шинэ цэгүүдийг 13.2 жишээний адил сонго. Дэд программ дараах онцлогуудтай байх ёстой:</p>
+<p><strong>13.14</strong> Параболын интерполяцын алгоритмыг хэрэгжүүлэх программыг программчлалын эсвэл макро хэлээр боловсруул. Программыг максимум олоход тусгайлан зориулагдсан байхаар зохиож, шинэ цэгүүдийг <a href="#exm-13-2" class="quarto-xref"><span>13.2</span></a> жишээний адил сонго. Дэд программ дараах онцлогуудтай байх ёстой:</p>
 <ul>
-<li>Хоёр анхны таамаглалд үндэслэж, гурав дахь анхны утгыг завсрын дунд цэгээс программ өөрөө үүсгэ.</li>
-<li>Таамаглалууд максимумыг хаасан эсэхийг шалга. Үгүй бол дэд программ алгоритмыг хэрэгжүүлэхгүй, харин алдааны мэдэгдэл буцаах ёстой.</li>
+<li>Хоёр анхны таамагт үндэслэж, гурав дахь анхны утгыг завсрын дунд цэгээс программ өөрөө үүсгэ.</li>
+<li>Таамгууд максимумыг хашсан эсэхийг шалга. Үгүй бол дэд программ алгоритмыг хэрэгжүүлэхгүй, харин алдааны мэдэгдэл буцаах ёстой.</li>
 <li>Харьцангуй алдаа зогсоох шалгуураас буурах эсвэл итерацийн дээд тоонд хүртэл итераци хий.</li>
 <li>Оновчтой <span class="math inline">\(x\)</span> ба <span class="math inline">\(f(x)\)</span>-ийн аль алиныг буцаа.</li>
-<li>Функцийн үнэлгээний тоог хамгийн бага болго.</li>
+<li>Функцийн утга бодох тоог хамгийн бага болго.</li>
 </ul>
-<p>Программаа 13.2 жишээтэй ижил бодлогоор шалга.</p>
+<p>Программаа <a href="#exm-13-2" class="quarto-xref"><span>13.2</span></a> жишээтэй ижил бодлогоор шалга.</p>
 <p><strong>13.15</strong> Ньютоны аргыг хэрэгжүүлэх программыг программчлалын эсвэл макро хэлээр боловсруул. Дэд программ дараах онцлогуудтай байх ёстой:</p>
 <ul>
 <li>Харьцангуй алдаа зогсоох шалгуураас буурах эсвэл итерацийн дээд тоонд хүртэл итераци хий.</li>
 <li>Оновчтой <span class="math inline">\(x\)</span> ба <span class="math inline">\(f(x)\)</span>-ийн аль алиныг буцаа.</li>
 </ul>
-<p>Программаа 13.3 жишээтэй ижил бодлогоор шалга.</p>
+<p>Программаа <a href="#exm-13-3" class="quarto-xref"><span>13.3</span></a> жишээтэй ижил бодлогоор шалга.</p>
 <p><strong>13.16</strong> Далавчны ард тодорхой цэгүүдэд даралтыг цаг хугацааны явцад хэмжсэн. Эдгээр өгөгдөл <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(6\)</span> секундын хооронд <span class="math inline">\(y = 5\cos x - 1.2\sin x\)</span> муруйд хамгийн сайн тохирно. Алтан огтлолын хайлтын дөрвөн итераци ашиглан хамгийн бага даралтыг ол. <span class="math inline">\(x_l = 2\)</span>, <span class="math inline">\(x_u = 4\)</span> гэж ав.</p>
 <p><strong>13.17</strong> Бөмбөгний траекторыг дараах томьёогоор тооцоолж болно:</p>
 <p><span class="math display">\[
 y = (\tan\theta_0)x - \frac{g}{2v_0^2\cos^2\theta_0}x^2 + y_0
 \]</span></p>
-<p>Энд <span class="math inline">\(y\)</span> = өндөр (м), <span class="math inline">\(\theta_0\)</span> = анхны өнцөг (радиан), <span class="math inline">\(v_0\)</span> = анхны хурд (м/с), <span class="math inline">\(g\)</span> = хүндийн хүчний тогтмол <span class="math inline">\(= 9.81\)</span> м/с², <span class="math inline">\(y_0\)</span> = анхны өндөр (м). <span class="math inline">\(y_0 = 2\)</span> м, <span class="math inline">\(v_0 = 24\)</span> м/с, <span class="math inline">\(\theta_0 = 52^\circ\)</span> өгөгдсөн бол алтан огтлолын хайлтаар хамгийн их өндрийг ол. <span class="math inline">\(x_l = 0\)</span> ба <span class="math inline">\(x_u = 60\)</span> м анхны таамаглал хэрэглэж, ойролцоо алдаа <span class="math inline">\(\varepsilon_s = 1\%\)</span>-аас буурах хүртэл итераци хий.</p>
+<p>Энд <span class="math inline">\(y\)</span> = өндөр (м), <span class="math inline">\(\theta_0\)</span> = анхны өнцөг (радиан), <span class="math inline">\(v_0\)</span> = анхны хурд (м/с), <span class="math inline">\(g\)</span> = хүндийн хүчний тогтмол <span class="math inline">\(= 9.81\)</span> м/с², <span class="math inline">\(y_0\)</span> = анхны өндөр (м). <span class="math inline">\(y_0 = 2\)</span> м, <span class="math inline">\(v_0 = 24\)</span> м/с, <span class="math inline">\(\theta_0 = 52^\circ\)</span> өгөгдсөн бол алтан огтлолын хайлтаар хамгийн их өндрийг ол. <span class="math inline">\(x_l = 0\)</span> ба <span class="math inline">\(x_u = 60\)</span> м анхны таамаг хэрэглэж, ойролцоо алдаа <span class="math inline">\(\varepsilon_s = 1\%\)</span>-аас буурах хүртэл итераци хий.</p>
 <p><strong>13.18</strong> Шугаман өсөх тархмал ачаалалтай жигд дов тулгын хазайлтыг дараах томьёогоор тооцоолж болно:</p>
 <p><span class="math display">\[
 y = \frac{w_0}{120EIL}\left(-x^5 + 2L^2x^3 - L^4x\right)
 \]</span></p>
-<p><span class="math inline">\(L = 500\)</span> см, <span class="math inline">\(E = 50{,}000\)</span> кН/см², <span class="math inline">\(I = 30{,}000\)</span> см⁴, <span class="math inline">\(w_0 = 2.5\)</span> кН/см өгөгдсөн бол хамгийн их хазайлтын цэгийг <strong>(a)</strong> график аргаар ба <strong>(b)</strong> <span class="math inline">\(x_l = 0\)</span> ба <span class="math inline">\(x_u = L\)</span> анхны таамаглалтайгаар ойролцоо алдаа <span class="math inline">\(\varepsilon_s = 5\%\)</span>-аас буурах хүртэл алтан огтлолын хайлтаар ол.</p>
-<p><strong>13.19</strong> 120 кг масстай биеийг дэлхийн гадаргаас 55 м/с хурдтайгаар дээш шидэв. Хэрэв бие шугаман эсэргүүцлийн хүчинд (<span class="math inline">\(c = 16\)</span> кг/с) өртөж байвал биеийн хүрэх хамгийн их өндөр болон түүнд хүрэх хугацааг алтан огтлолын хайлтаар ол. Сануулга: PT4.1.2 хэсгийг санаарай.</p>
+<p><span class="math inline">\(L = 500\)</span> см, <span class="math inline">\(E = 50{,}000\)</span> кН/см², <span class="math inline">\(I = 30{,}000\)</span> см⁴, <span class="math inline">\(w_0 = 2.5\)</span> кН/см өгөгдсөн бол хамгийн их хазайлтын цэгийг <strong>(a)</strong> график аргаар ба <strong>(b)</strong> <span class="math inline">\(x_l = 0\)</span> ба <span class="math inline">\(x_u = L\)</span> анхны таамагтайгаар ойролцоо алдаа <span class="math inline">\(\varepsilon_s = 5\%\)</span>-аас буурах хүртэл алтан огтлолын хайлтаар ол.</p>
+<p><strong>13.19</strong> 120 кг масстай биеийг дэлхийн гадаргаас 55 м/с хурдтайгаар дээш шидэв. Хэрэв бие шугаман эсэргүүцлийн хүчинд (<span class="math inline">\(c = 16\)</span> кг/с) өртөж байвал биеийн хүрэх хамгийн их өндөр болон түүнд хүрэх хугацааг алтан огтлолын хайлтаар ол. Сануулга: <a href="./p4.html#sec-pt4-1-2">PT4.1.2</a> хэсгийг санаарай.</p>
 <p><strong>13.20</strong> Хэвийн тархалт нь</p>
 <p><span class="math display">\[
 y = e^{-x^2}
@@ -1514,14 +1541,28 @@ y = e^{-x^2}
 <p><span class="math display">\[
 z = z_0 + \frac{m}{c}\left(v_0 + \frac{mg}{c}\right)\left(1 - e^{-(c/m)t}\right) - \frac{mg}{c}t
 \]</span></p>
-<p>Энд <span class="math inline">\(z\)</span> = дэлхийн гадаргаас дээших өндөр (м) (<span class="math inline">\(z = 0\)</span> гэж тодорхойлно), <span class="math inline">\(z_0\)</span> = анхны өндөр (м), <span class="math inline">\(m\)</span> = масс (кг), <span class="math inline">\(c\)</span> = шугаман эсэргүүцлийн коэффициент (кг/с), <span class="math inline">\(v_0\)</span> = анхны хурд (м/с), <span class="math inline">\(t\)</span> = хугацаа (с). Энэ томьёололд дээш чиглэсэн хурдыг эерэг гэж үзэж байгааг анхаараарай. Дараах параметрийн утгууд өгөгдсөн: <span class="math inline">\(g = 9.81\)</span> м/с², <span class="math inline">\(z_0 = 100\)</span> м, <span class="math inline">\(v_0 = 60\)</span> м/с, <span class="math inline">\(m = 90\)</span> кг, <span class="math inline">\(c = 14\)</span> кг/с. Тэгшитгэлийг биеийн өндрийг тооцоолоход ашиглаж болно. Оргил өндрийн хугацаа ба өндрийг <strong>(a)</strong> график аргаар, <strong>(b)</strong> аналитик аргаар, <strong>(c)</strong> <span class="math inline">\(t_l = 0\)</span> ба <span class="math inline">\(t_u = 10\)</span> с анхны таамаглалтайгаар ойролцоо алдаа <span class="math inline">\(\varepsilon_s = 1\%\)</span>-аас буурах хүртэл алтан огтлолын хайлтаар тодорхойл.</p>
+<p>Энд <span class="math inline">\(z\)</span> = дэлхийн гадаргаас дээших өндөр (м) (<span class="math inline">\(z = 0\)</span> гэж тодорхойлно), <span class="math inline">\(z_0\)</span> = анхны өндөр (м), <span class="math inline">\(m\)</span> = масс (кг), <span class="math inline">\(c\)</span> = шугаман эсэргүүцлийн коэффициент (кг/с), <span class="math inline">\(v_0\)</span> = анхны хурд (м/с), <span class="math inline">\(t\)</span> = хугацаа (с). Энэ томьёололд дээш чиглэсэн хурдыг эерэг гэж үзэж байгааг анхаараарай. Дараах параметрийн утгууд өгөгдсөн: <span class="math inline">\(g = 9.81\)</span> м/с², <span class="math inline">\(z_0 = 100\)</span> м, <span class="math inline">\(v_0 = 60\)</span> м/с, <span class="math inline">\(m = 90\)</span> кг, <span class="math inline">\(c = 14\)</span> кг/с. Тэгшитгэлийг биеийн өндрийг тооцоолоход ашиглаж болно. Оргил өндрийн хугацаа ба өндрийг <strong>(a)</strong> график аргаар, <strong>(b)</strong> аналитик аргаар, <strong>(c)</strong> <span class="math inline">\(t_l = 0\)</span> ба <span class="math inline">\(t_u = 10\)</span> с анхны таамагтайгаар ойролцоо алдаа <span class="math inline">\(\varepsilon_s = 1\%\)</span>-аас буурах хүртэл алтан огтлолын хайлтаар тодорхойл.</p>
 <p><strong>13.22</strong> Алтан огтлолын хайлтыг ашиглан газраас хашааны дээгүүр гарч барилгын ханыг шүргэх хамгийн богино шатын уртыг ол (<a href="#pfig-13-22">Зураг P13.22</a>). <span class="math inline">\(h = d = 4\)</span> м тохиолдолд шалга.</p>
 <div id="pfig-13-22" class="prob-figure">
 <p><img src="images/fig-p13-22.png" class="img-fluid"></p>
-<p><strong>Зураг P13.22.</strong> Хашаанд налж, ханыг дөнгөж шүргэж буй шат. <span class="math inline">\(h\)</span> ба <span class="math inline">\(d\)</span> хэмжээсүүд.</p>
+<p><strong>Зураг P13.22.</strong> Хашаанд налж, ханыг дөнгөж шүргэж буй шат.</p>
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-moler2004" class="csl-entry" role="listitem">
+Moler, C. B. 2004. <em>Numerical Computing with MATLAB</em>. SIAM.
+</div>
+</div>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 365-р хуудсанд <span class="math inline">\(f(0.994) = 1.531\)</span> гэж хэвлэжээ. <span class="math inline">\(f(0.994) = 1.578\)</span> бөгөөд 1.531 нь <span class="math inline">\(x_2 = 0.944\)</span> цэг дээрх утга тул зассан.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 368-р хуудсанд <span class="math inline">\(z_0 = z_1\)</span>, <span class="math inline">\(z_1 = z_2\)</span>, <span class="math inline">\(z_2 = z_3\)</span> гэж хэвлэжээ. Энд <span class="math inline">\(x\)</span> цэгүүдийн тухай ярьж байгаа тул зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 372-р хуудасны псевдокод төгсгөлдөө <code>fu</code>-г буцаадаг. <code>fu</code> нь сүүлд туршсан цэг дээрх утга, харин олдсон хамгийн бага утга нь <code>fx</code> (цэг нь <code>x</code>) юм. Нийлсэн үед хоёрын зөрүү өчүүхэн ч <code>fminsimp = fx</code> гэвэл илүү зөв.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 373-р хуудсанд <span class="math inline">\(f''\)</span>-ийн хүртвэрийн сүүлийн гишүүнийг <span class="math inline">\(-f(x_i - \delta x_i)\)</span> гэж хэвлэжээ. Төвийн ялгаврын томьёонд нэмэх тэмдэгтэй байх ёстой тул зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
