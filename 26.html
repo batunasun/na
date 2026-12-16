@@ -620,7 +620,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./27.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын утгатай ба хувийн утгын бодлогууд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй ба хувийн утгын бодлогууд</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -886,8 +886,8 @@ y_{2,i+1} &amp;= y_{2,i} + \left(100y_{1,i+1} - 301y_{2,i+1}\right)h
 -100hy_{1,i+1} + (1 + 301h)y_{2,i+1} &amp;= y_{2,i}
 \end{aligned}
 \tag{26.9}\]</span></span></p>
-<p>Иймд бодлого нь хугацааны алхам бүрт зэрэг тэгшитгэлийн олонлог бодохоос бүрдэж байгааг харж болно.</p>
-<p>Шугаман бус ЕДТ-ийн хувьд шийд бүр ч хэцүү болно. Учир нь шугаман бус зэрэг тэгшитгэлийн систем бодох шаардлагатай (<a href="6.html#sec-6-6" class="quarto-xref"><span>6.6</span></a> хэсгийг санана уу). Иймд далд аргаар тогтворжилт олж авдаг ч шийдийн нарийн төвөгтэй байдал нэмэгдэх хэлбэрээр үнэ төлдөг.</p>
+<p>Иймд бодлого нь хугацааны алхам бүрт тэгшитгэлийн систем бодохоос бүрдэж байгааг харж болно.</p>
+<p>Шугаман бус ЕДТ-ийн хувьд шийд бүр ч хэцүү болно. Учир нь шугаман бус тэгшитгэлийн систем бодох шаардлагатай (<a href="6.html#sec-6-6" class="quarto-xref"><span>6.6</span></a> хэсгийг санана уу). Иймд далд аргаар тогтворжилт олж авдаг ч шийдийн нарийн төвөгтэй байдал нэмэгдэх хэлбэрээр үнэ төлдөг.</p>
 <p>Далд Эйлерийн арга нь болзолгүйгээр тогтвортой боловч зөвхөн нэгдүгээр эрэмбийн үнэн зөв байдалтай. Үүнтэй адил аргаар хатуу системд зориулсан хоёрдугаар эрэмбийн үнэн зөв байдалтай далд трапецын дүрмийн интегралчлалын схемийг боловсруулах бас боломжтой. Ихэвчлэн өндөр эрэмбийн аргууд хүсэмжлэгддэг. Энэ бүлгийн дараа тайлбарлах Адамс–Моултоны томьёог мөн өндөр эрэмбийн далд арга зохиоход хэрэглэж болно. Гэвч хатуу системд ийм аргын тогтворжилтын хязгаар маш чанга. Gear <span class="citation" data-cites="gear1971">(<a href="biblio.html#ref-gear1971" role="doc-biblioref">1971</a>)</span> буцаах ялгаврын томьёонд суурилсан, тогтворжилтын хязгаар хамаагүй том далд схемүүдийн тусгай цувааг боловсруулсан. Gear-ийн аргыг үр ашигтай хэрэгжүүлэх программ хангамж бүтээхэд асар их хүчин чармайлт гаргасан. Иймээс энэ нь хатуу системийг бодоход хамгийн өргөн хэрэглэгддэг арга болов уу. Үүнээс гадна Rosenbrock болон бусад хүмүүс (Press нар <span class="citation" data-cites="press2007">(<a href="biblio.html#ref-press2007" role="doc-biblioref">2007</a>)</span>-г үз) <span class="math inline">\(k\)</span> гишүүд далд хэлбэрээр орсон далд Рунге–Куттын алгоритмуудыг санал болгосон. Эдгээр арга тогтворжилтын сайн шинж чанартай бөгөөд хатуу ердийн дифференциал тэгшитгэлийн системийг бодоход нэлээд тохиромжтой.</p>
 </section>
 <section id="sec-26-2" class="level2" data-number="26.2">
@@ -917,7 +917,7 @@ y_{i+1} = y_i + \frac{f(x_i, y_i) + f(x_{i+1}, y_{i+1}^0)}{2}h
 <p><span id="eq-26-12"><span class="math display">\[
 y_{i+1}^0 = y_{i-1} + f(x_i, y_i)2h
 \tag{26.12}\]</span></span></p>
-<p>(<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>) нь илүү том алхмын хэмжээ <span class="math inline">\(2h\)</span> ашиглах үнээр <span class="math inline">\(O(h^3)\)</span>-д хүрч байгааг анхаарна уу. Түүнчлэн (<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>) нь хамаарагч хувьсагчийн өмнөх утга <span class="math inline">\(y_{i-1}\)</span>-ийг агуулдаг тул өөрөө эхлэхгүй гэдгийг анхаарна уу. Ердийн анхны утгын бодлогод ийм утга байдаггүй. Энэ учраас (<a href="#eq-26-11" class="quarto-xref"><span>26.11</span></a>) ба (<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>)-ыг <em>өөрөө эхэлдэггүй Хойны арга</em> гэнэ.</p>
+<p>(<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>) нь илүү том алхмын хэмжээ <span class="math inline">\(2h\)</span> ашиглах үнээр <span class="math inline">\(O(h^3)\)</span>-д хүрч байгааг анхаарна уу. Түүнчлэн (<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>) нь хамаарагч хувьсагчийн өмнөх утга <span class="math inline">\(y_{i-1}\)</span>-ийг агуулдаг тул өөрөө эхлэхгүй гэдгийг анхаарна уу. Ердийн анхны нөхцөлтэй бодлогод ийм утга байдаггүй. Энэ учраас (<a href="#eq-26-11" class="quarto-xref"><span>26.11</span></a>) ба (<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>)-ыг <em>өөрөө эхэлдэггүй Хойны арга</em> гэнэ.</p>
 <p><a href="#fig-26-4" class="quarto-xref">Зураг&nbsp;<span>26.4</span></a><span></span>-д харуулснаар (<a href="#eq-26-12" class="quarto-xref"><span>26.12</span></a>) дахь уламжлалын тооцоо нь одоо таамаглал хийж буй завсрын эхэнд биш, дунд цэгт байрлана. Дараа нь харуулах ёсоор ингэж төвд байрлуулах нь таамаглагчийн алдааг <span class="math inline">\(O(h^3)\)</span> болгон сайжруулна. Гэхдээ өөрөө эхэлдэггүй Хойны аргыг албан ёсоор гаргахаасаа өмнө аргыг дүгнэж, бага зэрэг өөрчилсөн тэмдэглэгээгээр илэрхийлье:</p>
 <p>Таамаглагч:</p>
 <p><span id="eq-26-13"><span class="math display">\[
@@ -1609,23 +1609,23 @@ E_c = -\frac{9}{121}\left(y_{i+1}^m - y_{i+1}^0\right)
 \frac{dx_1}{dt} = 999x_1 + 1999x_2 \qquad \frac{dx_2}{dt} = -1000x_1 - 2000x_2
 \]</span></p>
 <p>Хэрэв <span class="math inline">\(x_1(0) = x_2(0) = 1\)</span> бол <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(0.2\)</span> хүртэл <span class="math inline">\(0.05\)</span> алхмаар <strong>(a)</strong> ил ба <strong>(b)</strong> далд Эйлерийн аргаар шийд гарга.</p>
-<p><strong>26.4</strong> Дараах анхны утгын бодлогыг <span class="math inline">\(t = 2\)</span>-оос <span class="math inline">\(3\)</span> хүртэлх завсарт бод:</p>
+<p><strong>26.4</strong> Дараах анхны нөхцөлтэй бодлогыг <span class="math inline">\(t = 2\)</span>-оос <span class="math inline">\(3\)</span> хүртэлх завсарт бод:</p>
 <p><span class="math display">\[
 \frac{dy}{dt} = -0.5y + e^{-t}
 \]</span></p>
 <p>Өөрөө эхэлдэггүй Хойны аргыг <span class="math inline">\(0.5\)</span> алхмаар, <span class="math inline">\(y(1.5) = 5.222138\)</span> ба <span class="math inline">\(y(2.0) = 4.143883\)</span> анхны нөхцөлтэйгээр ашигла. Залруулагчийг <span class="math inline">\(\varepsilon_s = 0.1\%\)</span> хүртэл давт. Аналитик шийдэд үндэслэн үр дүнгийн харьцангуй бодит алдаа (хувиар) <span class="math inline">\(\varepsilon_t\)</span>-г тооц.</p>
 <p><strong>26.5</strong> 26.4-р бодлогыг давт, гэхдээ дөрөвдүгээр эрэмбийн Адамсын аргыг ашигла. [Анхаарах: <span class="math inline">\(y(0.5) = 8.132548\)</span> ба <span class="math inline">\(y(1.0) = 6.542609\)</span>.] Залруулагчийг <span class="math inline">\(\varepsilon_s = 0.01\%\)</span> хүртэл давт.</p>
-<p><strong>26.6</strong> Дараах анхны утгын бодлогыг <span class="math inline">\(t = 4\)</span>-өөс <span class="math inline">\(5\)</span> хүртэл бод:</p>
+<p><strong>26.6</strong> Дараах анхны нөхцөлтэй бодлогыг <span class="math inline">\(t = 4\)</span>-өөс <span class="math inline">\(5\)</span> хүртэл бод:</p>
 <p><span class="math display">\[
 \frac{dy}{dt} = -\frac{2y}{t}
 \]</span></p>
 <p>Алхмын хэмжээ <span class="math inline">\(0.5\)</span>, анхны утгууд <span class="math inline">\(y(2.5) = 0.48\)</span>, <span class="math inline">\(y(3) = 0.333333\)</span>, <span class="math inline">\(y(3.5) = 0.244898\)</span>, <span class="math inline">\(y(4) = 0.1875\)</span>. Шийдээ дараах аргуудаар гарга: <strong>(a)</strong> өөрөө эхэлдэггүй Хойны арга (<span class="math inline">\(\varepsilon_s = 1\%\)</span>), <strong>(b)</strong> дөрөвдүгээр эрэмбийн Адамсын арга (<span class="math inline">\(\varepsilon_s = 0.01\%\)</span>). [Анхаарах: аналитик аргаар гарсан яг хариу <span class="math inline">\(y(4.5) = 0.148148\)</span> ба <span class="math inline">\(y(5) = 0.12\)</span>.] Үр дүнгийн харьцангуй бодит алдаа (хувиар) <span class="math inline">\(\varepsilon_t\)</span>-г тооц.</p>
-<p><strong>26.7</strong> Дараах анхны утгын бодлогыг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(x = 0.75\)</span> хүртэл бод:</p>
+<p><strong>26.7</strong> Дараах анхны нөхцөлтэй бодлогыг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(x = 0.75\)</span> хүртэл бод:</p>
 <p><span class="math display">\[
 \frac{dy}{dx} = yx^2 - y
 \]</span></p>
 <p>Өөрөө эхэлдэггүй Хойны аргыг <span class="math inline">\(0.25\)</span> алхмаар ашигла. Хэрэв <span class="math inline">\(y(0) = 1\)</span> бол <span class="math inline">\(y(0.25)\)</span> эхлэх утгыг таамаглахад дөрөвдүгээр эрэмбийн РК аргыг <span class="math inline">\(0.25\)</span> алхмаар хэрэглэ.</p>
-<p><strong>26.8</strong> Дараах анхны утгын бодлогыг <span class="math inline">\(t = 1.5\)</span>-аас <span class="math inline">\(t = 2.5\)</span> хүртэл бод:</p>
+<p><strong>26.8</strong> Дараах анхны нөхцөлтэй бодлогыг <span class="math inline">\(t = 1.5\)</span>-аас <span class="math inline">\(t = 2.5\)</span> хүртэл бод:</p>
 <p><span class="math display">\[
 \frac{dy}{dt} = \frac{-2y}{1 + t}
 \]</span></p>
@@ -2228,8 +2228,8 @@ Ralston, A., and P. Rabinowitz. 1978. <em>A First Course in Numerical Analysis</
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./27.html" class="pagination-link" aria-label="Захын утгатай ба хувийн утгын бодлогууд">
-        <span class="nav-page-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын утгатай ба хувийн утгын бодлогууд</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./27.html" class="pagination-link" aria-label="Захын нөхцөлтэй ба хувийн утгын бодлогууд">
+        <span class="nav-page-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй ба хувийн утгын бодлогууд</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

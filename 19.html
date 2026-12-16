@@ -655,7 +655,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./27.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын утгатай ба хувийн утгын бодлогууд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй ба хувийн утгын бодлогууд</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -768,7 +768,7 @@ window.Quarto = {
   <li><a href="#sec-19-2" id="toc-sec-19-2" class="nav-link" data-scroll-target="#sec-19-2"><span class="header-section-number">19.2</span> Тасралтгүй Фурьегийн цуваа</a></li>
   <li><a href="#sec-19-3" id="toc-sec-19-3" class="nav-link" data-scroll-target="#sec-19-3"><span class="header-section-number">19.3</span> Давтамж ба хугацааны муж</a></li>
   <li><a href="#sec-19-4" id="toc-sec-19-4" class="nav-link" data-scroll-target="#sec-19-4"><span class="header-section-number">19.4</span> Фурьегийн интеграл ба хувиргалт</a></li>
-  <li><a href="#sec-19-5" id="toc-sec-19-5" class="nav-link" data-scroll-target="#sec-19-5"><span class="header-section-number">19.5</span> Салангид Фурьегийн хувиргалт (DFT)</a></li>
+  <li><a href="#sec-19-5" id="toc-sec-19-5" class="nav-link" data-scroll-target="#sec-19-5"><span class="header-section-number">19.5</span> Дискрет Фурьегийн хувиргалт (DFT)</a></li>
   <li><a href="#sec-19-6" id="toc-sec-19-6" class="nav-link" data-scroll-target="#sec-19-6"><span class="header-section-number">19.6</span> Хурдан Фурьегийн хувиргалт (FFT)</a>
   <ul class="collapse">
   <li><a href="#sec-19-6-1" id="toc-sec-19-6-1" class="nav-link" data-scroll-target="#sec-19-6-1"><span class="header-section-number">19.6.1</span> Санде–Тьюкигийн алгоритм</a></li>
@@ -821,7 +821,7 @@ window.Quarto = {
 </figure>
 </div>
 <p><em>Фурьегийн ойролцоолол</em> (Fourier approximation) нь энэ зорилгоор тригонометрийн цувааг ашиглах системтэй тогтолцоог илэрхийлнэ.</p>
-<p>Фурьегийн шинжилгээний онцлог шинж чанаруудын нэг нь цаг хугацааны муж ба давтамжийн мужийг хоёуланг нь авч үздэг явдал юм. Зарим инженерүүд сүүлийнхтэй танил биш тул бид дараагийн материалын томоохон хэсгийг Фурьегийн ойролцооллын ерөнхий тоймд зориулсан. Энэ тоймын чухал тал нь таныг давтамжийн мужтай танилцуулах явдал юм. Дараа нь салангид Фурьегийн хувиргалтыг тооцоолох тоон аргуудын танилцуулга орно.</p>
+<p>Фурьегийн шинжилгээний онцлог шинж чанаруудын нэг нь цаг хугацааны муж ба давтамжийн мужийг хоёуланг нь авч үздэг явдал юм. Зарим инженерүүд сүүлийнхтэй танил биш тул бид дараагийн материалын томоохон хэсгийг Фурьегийн ойролцооллын ерөнхий тоймд зориулсан. Энэ тоймын чухал тал нь таныг давтамжийн мужтай танилцуулах явдал юм. Дараа нь дискрет Фурьегийн хувиргалтыг тооцоолох тоон аргуудын танилцуулга орно.</p>
 <section id="sec-19-1" class="level2" data-number="19.1">
 <h2 data-number="19.1" class="anchored" data-anchor-id="sec-19-1"><span class="header-section-number">19.1</span> Синусоид функцээр муруй тааруулах</h2>
 <p><em>Үелэх функц</em> (periodic function) <span class="math inline">\(f(t)\)</span> нь дараах нөхцөлийг хангадаг функц юм:</p>
@@ -963,7 +963,7 @@ A_1 = \frac{2}{N}\sum y\cos(\omega_0 t)
 B_1 = \frac{2}{N}\sum y\sin(\omega_0 t)
 \tag{19.16}\]</span></span></p>
 <div id="exm-19-1" class="theorem example">
-<p><span class="theorem-title"><strong>Жишээ 19.1 (Синусоидын хамгийн бага квадратын тохируулга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-19-3" class="quarto-xref">Зураг&nbsp;<span>19.3</span></a> дахь муруй нь <span class="math inline">\(y = 1.7 + \cos(4.189t + 1.0472)\)</span>-аар дүрслэгдэнэ. Энэ муруйн <span class="math inline">\(t = 0\)</span>-ээс 1.35 хүртэлх мужид <span class="math inline">\(\Delta t = 0.15\)</span> алхамтай 10 салангид утгыг гарга. Энэ мэдээллийг ашиглан (<a href="#eq-19-11" class="quarto-xref"><span>19.11</span></a>)-ийн коэффициентүүдийг хамгийн бага квадратын тохируулгаар тодорхойл.</p>
+<p><span class="theorem-title"><strong>Жишээ 19.1 (Синусоидын хамгийн бага квадратын тохируулга)</strong></span> <strong>Бодлогын өгүүлбэр.</strong> <a href="#fig-19-3" class="quarto-xref">Зураг&nbsp;<span>19.3</span></a> дахь муруй нь <span class="math inline">\(y = 1.7 + \cos(4.189t + 1.0472)\)</span>-аар дүрслэгдэнэ. Энэ муруйн <span class="math inline">\(t = 0\)</span>-ээс 1.35 хүртэлх мужид <span class="math inline">\(\Delta t = 0.15\)</span> алхамтай 10 дискрет утгыг гарга. Энэ мэдээллийг ашиглан (<a href="#eq-19-11" class="quarto-xref"><span>19.11</span></a>)-ийн коэффициентүүдийг хамгийн бага квадратын тохируулгаар тодорхойл.</p>
 <p><strong>Бодолт.</strong> <span class="math inline">\(\omega_0 = 4.189\)</span> үед коэффициентүүдийг тодорхойлоход шаардлагатай өгөгдөл:</p>
 <table class="caption-top table">
 <thead>
@@ -1120,7 +1120,7 @@ a_0 = \frac{1}{T}\int_0^T f(t)\,dt
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>19.1.1 хэсгийн салангид өгөгдлийн хувьд хийсэнтэй адил дараах хамаарлуудыг тогтоож болно:</p>
+<p>19.1.1 хэсгийн дискрет өгөгдлийн хувьд хийсэнтэй адил дараах хамаарлуудыг тогтоож болно:</p>
 <p><span class="math display">\[
 \int_0^T \sin(k\omega_0 t)\,dt = \int_0^T \cos(k\omega_0 t)\,dt = 0
 \tag{B19.1.1}
@@ -1362,8 +1362,8 @@ f(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty}F(i\omega)e^{i\omega t}\,d\omega
 F(i\omega) = \int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt
 \tag{19.26}\]</span></span></p>
 <p>(<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>)-аар тодорхойлогдсон <span class="math inline">\(F(i\omega)\)</span> функцийг <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн интеграл</em> гэнэ. Нэмж хэлэхэд (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>) ба (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>) тэгшитгэлүүдийг хамтад нь <em>Фурьегийн хувиргалтын хос</em> (Fourier transform pair) гэнэ. Иймд Фурьегийн интеграл гэж нэрлэгдэхээс гадна <span class="math inline">\(F(i\omega)\)</span>-г <span class="math inline">\(f(t)\)</span>-ийн <em>Фурьегийн хувиргалт</em> гэж бас нэрлэдэг. Үүнтэй адил (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>)-аар тодорхойлогдсон <span class="math inline">\(f(t)\)</span>-ийг <span class="math inline">\(F(i\omega)\)</span>-ийн <em>урвуу Фурьегийн хувиргалт</em> гэнэ. Иймд энэ хос нь үелэх бус дохионы хувьд хугацааны муж ба давтамжийн мужийн хооронд хоёр чиглэлд шилжих боломж олгоно.</p>
-<p>Фурьегийн цуваа ба хувиргалтын ялгаа одоо маш тодорхой болсон байх ёстой. Гол ялгаа нь тус бүр өөр ангийн функцэд хамаарах явдал, өөрөөр хэлбэл цуваа нь үелэх, хувиргалт нь үелэх бус долгионы хэлбэрт хамаарна. Энэ гол ялгаанаас гадна хоёр арга нь хугацааны муж ба давтамжийн мужийн хооронд шилжих замаараа ялгаатай. Фурьегийн цуваа нь тасралтгүй, үелэх хугацааны мужийн функцийг салангид давтамжууд дахь давтамжийн мужийн хэмжээ болгон хөрвүүлдэг. Харин Фурьегийн хувиргалт нь тасралтгүй хугацааны мужийн функцийг тасралтгүй давтамжийн мужийн функц болгон хөрвүүлнэ. Иймд Фурьегийн цувааны үүсгэсэн салангид давтамжийн спектр нь Фурьегийн хувиргалтын үүсгэсэн тасралтгүй давтамжийн спектртэй аналоги юм.</p>
-<p>Салангид спектрээс тасралтгүй спектр рүү шилжилтийг график байдлаар дүрсэлж болно. <a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (a) дээр импульсийн өргөн нь үеийн хагастай тэнцүү тэгш өнцөгт долгионы импульсийн цуваа ба түүнтэй холбоотой салангид спектрийг харж болно. Энэ нь босоогоор шилжсэнээс бусад тохиолдолд 19.2-р жишээнд судалсан функцтэй ижил юм.</p>
+<p>Фурьегийн цуваа ба хувиргалтын ялгаа одоо маш тодорхой болсон байх ёстой. Гол ялгаа нь тус бүр өөр ангийн функцэд хамаарах явдал, өөрөөр хэлбэл цуваа нь үелэх, хувиргалт нь үелэх бус долгионы хэлбэрт хамаарна. Энэ гол ялгаанаас гадна хоёр арга нь хугацааны муж ба давтамжийн мужийн хооронд шилжих замаараа ялгаатай. Фурьегийн цуваа нь тасралтгүй, үелэх хугацааны мужийн функцийг дискрет давтамжууд дахь давтамжийн мужийн хэмжээ болгон хөрвүүлдэг. Харин Фурьегийн хувиргалт нь тасралтгүй хугацааны мужийн функцийг тасралтгүй давтамжийн мужийн функц болгон хөрвүүлнэ. Иймд Фурьегийн цувааны үүсгэсэн дискрет давтамжийн спектр нь Фурьегийн хувиргалтын үүсгэсэн тасралтгүй давтамжийн спектртэй аналоги юм.</p>
+<p>Дискрет спектрээс тасралтгүй спектр рүү шилжилтийг график байдлаар дүрсэлж болно. <a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (a) дээр импульсийн өргөн нь үеийн хагастай тэнцүү тэгш өнцөгт долгионы импульсийн цуваа ба түүнтэй холбоотой дискрет спектрийг харж болно. Энэ нь босоогоор шилжсэнээс бусад тохиолдолд 19.2-р жишээнд судалсан функцтэй ижил юм.</p>
 <p><a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (b) дээр импульсийн цувааны үеийг хоёр дахин нэмэгдүүлэх нь спектрт хоёр нөлөө үзүүлнэ. Нэгдүгээрт, анхны бүрэлдэхүүн хэсгүүдийн хоёр талд давтамжийн хоёр нэмэлт шугам нэмэгдэнэ. Хоёрдугаарт, бүрэлдэхүүн хэсгүүдийн далайц буурна.</p>
 <div id="fig-19-10" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1371,16 +1371,16 @@ F(i\omega) = \int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt
 <img src="images/fig-19-10.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-19-10-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;19.10: Импульсийн цувааны Фурьегийн цувааны салангид давтамжийн спектр (a) нь үеийг хязгааргүйд тэмүүлүүлэхэд (c) Фурьегийн интегралын тасралтгүй давтамжийн спектрт хэрхэн ойртохыг харуулсан дүрслэл.
+Зураг&nbsp;19.10: Импульсийн цувааны Фурьегийн цувааны дискрет давтамжийн спектр (a) нь үеийг хязгааргүйд тэмүүлүүлэхэд (c) Фурьегийн интегралын тасралтгүй давтамжийн спектрт хэрхэн ойртохыг харуулсан дүрслэл.
 </figcaption>
 </figure>
 </div>
 <p>Үеийг хязгааргүйд тэмүүлүүлэх тусам спектрийн шугамууд улам бүр нягт багцлагдаж, шугамуудын хоорондох зай тэг болтол эдгээр нөлөө үргэлжилнэ. Хязгаарт цуваа нь <a href="#fig-19-10" class="quarto-xref">Зураг&nbsp;<span>19.10</span></a> (c) дээр дүрсэлсэн тасралтгүй Фурьегийн интеграл руу нийлнэ.</p>
-<p>Үелэх бус дохиог шинжлэх аргыг танилцуулсан тул бид хөгжүүлэлтийнхээ эцсийн алхамыг хийнэ. Дараагийн хэсэгт дохио нь (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>)-г хэрэгжүүлэхэд шаардлагатай төрлийн тасралтгүй функцээр ховор тодорхойлогддог гэдгийг хүлээн зөвшөөрнө. Харин эдгээр өгөгдөл үргэлж салангид хэлбэртэй байдаг. Иймд бид одоо ийм салангид хэмжилтүүдийн Фурьегийн хувиргалтыг хэрхэн тооцоолохыг үзүүлнэ.</p>
+<p>Үелэх бус дохиог шинжлэх аргыг танилцуулсан тул бид хөгжүүлэлтийнхээ эцсийн алхамыг хийнэ. Дараагийн хэсэгт дохио нь (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>)-г хэрэгжүүлэхэд шаардлагатай төрлийн тасралтгүй функцээр ховор тодорхойлогддог гэдгийг хүлээн зөвшөөрнө. Харин эдгээр өгөгдөл үргэлж дискрет хэлбэртэй байдаг. Иймд бид одоо ийм дискрет хэмжилтүүдийн Фурьегийн хувиргалтыг хэрхэн тооцоолохыг үзүүлнэ.</p>
 </section>
 <section id="sec-19-5" class="level2" data-number="19.5">
-<h2 data-number="19.5" class="anchored" data-anchor-id="sec-19-5"><span class="header-section-number">19.5</span> Салангид Фурьегийн хувиргалт (DFT)</h2>
-<p>Инженерчлэлд функцүүдийг ихэвчлэн салангид утгуудын төгсгөлөг олонлогоор илэрхийлдэг. Нэмж хэлэхэд өгөгдлийг ихэвчлэн ийм салангид хэлбэрээр цуглуулдаг эсвэл ийм хэлбэрт хөрвүүлдэг. <a href="#fig-19-11" class="quarto-xref">Зураг&nbsp;<span>19.11</span></a> дээр дүрсэлсэнчлэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(T\)</span> хүртэлх завсрыг<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <span class="math inline">\(\Delta t = T/N\)</span> өргөнтэй <span class="math inline">\(N\)</span> тэнцүү дэд завсарт хувааж болно. <span class="math inline">\(n\)</span> дэд тэмдэглэгээг дээж авах салангид хугацаануудыг заахад хэрэглэнэ. Иймд <span class="math inline">\(f_n\)</span> нь <span class="math inline">\(t_n\)</span> дахь тасралтгүй функц <span class="math inline">\(f(t)\)</span>-ийн утгыг заана.</p>
+<h2 data-number="19.5" class="anchored" data-anchor-id="sec-19-5"><span class="header-section-number">19.5</span> Дискрет Фурьегийн хувиргалт (DFT)</h2>
+<p>Инженерчлэлд функцүүдийг ихэвчлэн дискрет утгуудын төгсгөлөг олонлогоор илэрхийлдэг. Нэмж хэлэхэд өгөгдлийг ихэвчлэн ийм дискрет хэлбэрээр цуглуулдаг эсвэл ийм хэлбэрт хөрвүүлдэг. <a href="#fig-19-11" class="quarto-xref">Зураг&nbsp;<span>19.11</span></a> дээр дүрсэлсэнчлэн <span class="math inline">\(0\)</span>-ээс <span class="math inline">\(T\)</span> хүртэлх завсрыг<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> <span class="math inline">\(\Delta t = T/N\)</span> өргөнтэй <span class="math inline">\(N\)</span> тэнцүү дэд завсарт хувааж болно. <span class="math inline">\(n\)</span> дэд тэмдэглэгээг дээж авах дискрет хугацаануудыг заахад хэрэглэнэ. Иймд <span class="math inline">\(f_n\)</span> нь <span class="math inline">\(t_n\)</span> дахь тасралтгүй функц <span class="math inline">\(f(t)\)</span>-ийн утгыг заана.</p>
 <p>Өгөгдлийн цэгүүд <span class="math inline">\(n = 0, 1, 2, \dots, N - 1\)</span>-д тодорхойлогддог гэдгийг анхаарна уу. <span class="math inline">\(n = N\)</span>-д утга ороогүй. (<span class="math inline">\(f_N\)</span>-ийг оруулахгүй байх үндэслэлийг Ramirez, 1985-аас үзнэ үү.)</p>
 <div id="fig-19-11" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1388,11 +1388,11 @@ F(i\omega) = \int_{-\infty}^{\infty}f(t)e^{-i\omega t}\,dt
 <img src="images/fig-19-11.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-19-11-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;19.11: Салангид Фурьегийн цувааны дээж авах цэгүүд.
+Зураг&nbsp;19.11: Дискрет Фурьегийн цувааны дээж авах цэгүүд.
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-19-11" class="quarto-xref">Зураг&nbsp;<span>19.11</span></a> дэх системийн хувьд <em>салангид Фурьегийн хувиргалт</em> (discrete Fourier transform, DFT)-ыг дараах байдлаар бичиж болно:</p>
+<p><a href="#fig-19-11" class="quarto-xref">Зураг&nbsp;<span>19.11</span></a> дэх системийн хувьд <em>дискрет Фурьегийн хувиргалт</em> (discrete Fourier transform, DFT)-ыг дараах байдлаар бичиж болно:</p>
 <p><span id="eq-19-27"><span class="math display">\[
 F_k = \sum_{n=0}^{N-1}f_n e^{-ik\omega_0 n} \qquad k = 0 \text{-ээс } N - 1 \text{ хүртэл}
 \tag{19.27}\]</span></span></p>
@@ -1401,7 +1401,7 @@ F_k = \sum_{n=0}^{N-1}f_n e^{-ik\omega_0 n} \qquad k = 0 \text{-ээс } N - 1 \
 f_n = \frac{1}{N}\sum_{k=0}^{N-1}F_k e^{ik\omega_0 n} \qquad n = 0 \text{-ээс } N - 1 \text{ хүртэл}
 \tag{19.28}\]</span></span></p>
 <p>энд <span class="math inline">\(\omega_0 = 2\pi/N\)</span>.</p>
-<p>(<a href="#eq-19-27" class="quarto-xref"><span>19.27</span></a>) ба (<a href="#eq-19-28" class="quarto-xref"><span>19.28</span></a>) тэгшитгэлүүд нь (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>) ба (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>)-ын салангид аналогууд юм<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>. Иймд тэдгээрийг салангид өгөгдлийн шууд ба урвуу Фурьегийн хувиргалтыг тооцоолоход ашиглаж болно.</p>
+<p>(<a href="#eq-19-27" class="quarto-xref"><span>19.27</span></a>) ба (<a href="#eq-19-28" class="quarto-xref"><span>19.28</span></a>) тэгшитгэлүүд нь (<a href="#eq-19-26" class="quarto-xref"><span>19.26</span></a>) ба (<a href="#eq-19-25" class="quarto-xref"><span>19.25</span></a>)-ын дискрет аналогууд юм<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>. Иймд тэдгээрийг дискрет өгөгдлийн шууд ба урвуу Фурьегийн хувиргалтыг тооцоолоход ашиглаж болно.</p>
 <p>Цааш үргэлжлүүлэхийн өмнө DFT-ийн бусад хэд хэдэн талыг дурдах нь зүйтэй. Дохиогоос хэмжиж болох хамгийн өндөр давтамжийг <em>Найквистын давтамж</em> (Nyquist frequency) гэх бөгөөд энэ нь дээж авах давтамжийн хагас юм. Хамгийн богино дээж авах завсараас илүү хурдан тохиолдох үелэх өөрчлөлтийг илрүүлэх боломжгүй. Илрүүлж болох хамгийн бага давтамж нь нийт дээжийн уртын урвуу юм.</p>
 <p>Жишээ болгон <span class="math inline">\(f_s = 1000\)</span> Гц (өөрөөр хэлбэл секундэд 1000 дээж) дээж авах давтамжтайгаар 100 дээж (<span class="math inline">\(n = 100\)</span> дээж) авсан гэж үзье. Энэ нь дээж авах завсар</p>
 <p><span class="math display">\[
@@ -1518,7 +1518,7 @@ END DO</code></pre>
 </figcaption>
 </figure>
 </div>
-<p>Анхны FFT алгоритмыг XIX зууны эхээр Гаусс боловсруулсан <span class="citation" data-cites="heideman1984">(<a href="biblio.html#ref-heideman1984" role="doc-biblioref">Heideman et al. 1984</a>)</span>. Бусад гол хувь нэмрийг XX зууны эхээр Рунге, Даниэльсон, Ланцош болон бусад хүмүүс оруулсан. Гэвч салангид хувиргалтыг гараар тооцоолоход ихэвчлэн хэдэн өдрөөс хэдэн долоо хоног зарцуулдаг байсан тул орчин үеийн тоон компьютер бий болохоос өмнө өргөн сонирхол татаагүй.</p>
+<p>Анхны FFT алгоритмыг XIX зууны эхээр Гаусс боловсруулсан <span class="citation" data-cites="heideman1984">(<a href="biblio.html#ref-heideman1984" role="doc-biblioref">Heideman et al. 1984</a>)</span>. Бусад гол хувь нэмрийг XX зууны эхээр Рунге, Даниэльсон, Ланцош болон бусад хүмүүс оруулсан. Гэвч дискрет хувиргалтыг гараар тооцоолоход ихэвчлэн хэдэн өдрөөс хэдэн долоо хоног зарцуулдаг байсан тул орчин үеийн тоон компьютер бий болохоос өмнө өргөн сонирхол татаагүй.</p>
 <p>1965 онд Ж. В. Кули (J. W. Cooley) ба Ж. В. Тьюки (J. W. Tukey) FFT-ийг тооцоолох алгоритмыг тоймлосон гол өгүүлэл нийтэлсэн. Гаусс болон бусад өмнөх судлаачдын схемтэй төстэй энэ схемийг <em>Кули–Тьюкигийн алгоритм</em> гэнэ. Өнөөдөр энэ аргын салаа болох бусад олон арга бий.</p>
 <p>Эдгээр алгоритм бүрийн үндсэн санаа нь урт <span class="math inline">\(N\)</span>-ийн DFT-ийг улам жижиг DFT-үүд болгон задлах буюу “сийрэгжүүлэх” (decimate) явдал юм. Энэ зарчмыг хэрэгжүүлэх олон янзын арга бий. Жишээлбэл, Кули–Тьюкигийн алгоритм нь <em>хугацаагаар сийрэгжүүлэх</em> (decimation-in-time) аргуудын нэг юм. Энэ хэсэгт бид <em>Санде–Тьюкигийн алгоритм</em> гэж нэрлэгдэх өөр аргыг тайлбарлана. Энэ арга нь <em>давтамжаар сийрэгжүүлэх</em> (decimation-in-frequency) аргуудын өөр нэг ангид хамаарна. Хоёр ангийн ялгааг аргыг дэлгэрүүлсний дараа хэлэлцэнэ.</p>
 <section id="sec-19-6-1" class="level3" data-number="19.6.1">

@@ -636,7 +636,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./27.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын утгатай ба хувийн утгын бодлогууд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Захын нөхцөлтэй ба хувийн утгын бодлогууд</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1070,7 +1070,7 @@ q(z = 0) = -3.5 \times 10^{-7}\,\frac{\text{м}^2}{\text{с}}\left(1800\,\frac{\
 <section id="sec-23-6-1" class="level3" data-number="23.6.1">
 <h3 data-number="23.6.1" class="anchored" data-anchor-id="sec-23-6-1"><span class="header-section-number">23.6.1</span> MATLAB</h3>
 <p>MATLAB программ хангамж нь функц ба өгөгдлийг интегралчлах, дифференциалчлах боломж олгодог олон суурилсан функцтэй (<a href="#tbl-23-1" class="quarto-xref">Хүснэгт&nbsp;<span>23.1</span></a>). Энэ хэсэгт бид эдгээр боломжийн зарим хэсгийг харуулна.</p>
-<p>MATLAB нь салангид өгөгдөл ба функцийг хоёуланг нь интегралчилж чадна. Жишээлбэл, <code>trapz</code> нь салангид утгуудын интегралыг олон удаа хэрэглэсэн трапецын дүрмээр тооцоолно. Түүний синтаксийн энгийн илэрхийлэл нь:</p>
+<p>MATLAB нь дискрет өгөгдөл ба функцийг хоёуланг нь интегралчилж чадна. Жишээлбэл, <code>trapz</code> нь дискрет утгуудын интегралыг олон удаа хэрэглэсэн трапецын дүрмээр тооцоолно. Түүний синтаксийн энгийн илэрхийлэл нь:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">q</span><span class="op">=</span><span class="va">trapz</span>(<span class="va">x</span><span class="op">,</span><span class="va">y</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>энд <span class="math inline">\(x\)</span> ба <span class="math inline">\(y\)</span> гэсэн хоёр вектор нь харгалзан хамааралгүй ба хамаарагч хувьсагчийг агуулах бөгөөд <span class="math inline">\(q\)</span> нь гарсан интегралыг агуулна. MATLAB нь мөн хуримтлагдсан интегралыг тооцоолдог <code>cumtrapz</code> гэсэн өөр функцтэй. Энэ тохиолдолд үр дүн нь <span class="math inline">\(q(k)\)</span> элемент нь <span class="math inline">\(x(1)\)</span>-ээс <span class="math inline">\(x(k)\)</span> хүртэлх интегралыг агуулсан вектор байна.</p>
 <div id="tbl-23-1" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1137,7 +1137,7 @@ q(z = 0) = -3.5 \times 10^{-7}\,\frac{\text{м}^2}{\text{с}}\left(1800\,\frac{\
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>del2</code></td>
-<td style="text-align: left;">Салангид Лапласиан</td>
+<td style="text-align: left;">Дискрет Лапласиан</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>diff</code></td>
