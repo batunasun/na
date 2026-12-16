@@ -7,7 +7,7 @@ Back substitution,,Буцаан орлуулалт,,
 Forward elimination of unknowns,,Үл мэдэгдэгчийг шууд зайлуулах,,
 Elimination of unknowns,,Үл мэдэгдэгчийг зайлуулах,,
 Backward difference,Хойш ялгавар,,,
-Boundary-value problem,,Захын утгатай бодлого,,
+Boundary-value problem,,Захын утгатай бодлого,,Захын нөхцөлтэй бодлого
 Boundary condition,,Захын нөхцөл,,
 Ordinary differential equation (ODE),Ердийн дифференциал тэгшитгэл (ЕДТ),,,
 Interpolation,Интерполяц,,,
@@ -57,3 +57,8 @@ Simultaneous equations (nonlinear),Шугаман бус тэгшитгэлий�
 Jacobian,Якобиан,,,
 Fundamental frequency,,Суурь давтамж,,
 Strange attractor,,Гайхалтай аттрактор,,
+Initial-value problem,,,,Анхны нөхцөлтэй бодлого
+Simultaneous equations,,,,Систем тэгшитгэл
+Discrete,,,,Дискрет
+Improper integral,,,,Өргөтгөсөн интеграл
+Convolution,,,,Хуниас
