@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -847,7 +847,7 @@ H = m\int_{T_1}^{T_2}c(T)\,dT
 </tbody>
 </table>
 <p>Эдгээр цэгийг зургаан сегменттэй Симпсоны 1/3 дүрэмтэй хамт ашиглан интегралын тооцоо 42,732 гаргаж болно. Энэ үр дүнг (<a href="#eq-24-4" class="quarto-xref"><span>24.4</span></a>)-д орлуулбал <span class="math inline">\(H = 42{,}732\)</span> кал гарах бөгөөд энэ нь аналитик шийдтэй яг тохирно. Хичнээн сегмент ашигласан ч энэ яг тохирол гарна. Учир нь <span class="math inline">\(c\)</span> нь квадрат функц бөгөөд Симпсоны дүрэм нь гуравдугаар эрэмбийн болон түүнээс бага олон гишүүнтийн хувьд яг үр дүн өгдөг (21.2.1-ийг үз) тул үүнийг хүлээж болно.</p>
-<p>Трапецын дүрмийн үр дүнг <a href="#tbl-24-1" class="quarto-xref">Хүснэгт&nbsp;<span>24.1</span></a><span></span>-д жагсаав. Трапецын дүрэм мөн дулааны нийт хэмжээг маш үнэн зөв тооцоолж чаддаг нь харагдана. Гэвч таван оронтой нарийвчлалд хүрэхэд жижиг алхам (<span class="math inline">\(&lt; 10\)</span> °C) шаардлагатай. Ижил тооцоог програм хангамжаар мөн гүйцэтгэж болно. Жишээлбэл, MATLAB дараах үр дүнг өгнө:</p>
+<p>Трапецын дүрмийн үр дүнг <a href="#tbl-24-1" class="quarto-xref">Хүснэгт&nbsp;<span>24.1</span></a><span></span>-д жагсаав. Трапецын дүрэм мөн дулааны нийт хэмжээг маш үнэн зөв тооцоолж чаддаг нь харагдана. Гэвч таван оронтой нарийвчлалд хүрэхэд жижиг алхам (<span class="math inline">\(&lt; 10\)</span> °C) шаардлагатай. Ижил тооцоог программ хангамжаар мөн гүйцэтгэж болно. Жишээлбэл, MATLAB дараах үр дүнг өгнө:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode matlab code-with-copy"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span> <span class="va">m</span><span class="op">=</span><span class="fl">1000</span><span class="op">;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="op">&gt;&gt;</span> <span class="va">DH</span><span class="op">=</span><span class="va">m</span><span class="op">*</span><span class="va">quad</span>(<span class="op">@</span>(<span class="va">T</span>) <span class="fl">0.132</span><span class="op">+</span><span class="fl">1.56e-4</span><span class="op">*</span><span class="va">T</span><span class="op">+</span><span class="fl">2.64e-7</span><span class="op">*</span><span class="va">T</span><span class="op">.^</span><span class="fl">2</span><span class="op">,-</span><span class="fl">100</span><span class="op">,</span><span class="fl">200</span>)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -862,7 +862,7 @@ H = m\int_{T_1}^{T_2}c(T)\,dT
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th style="text-align: center;">Алхамын хэмжээ, °C</th>
+<th style="text-align: center;">Алхмын хэмжээ, °C</th>
 <th style="text-align: center;"><span class="math inline">\(H\)</span></th>
 <th style="text-align: center;"><span class="math inline">\(\varepsilon_t\)</span> (%)</th>
 </tr>
@@ -936,7 +936,7 @@ H = m\int_{T_1}^{T_2}c(T)\,dT
 <p><span id="eq-24-5"><span class="math display">\[
 F = \int_0^{30}200\left(\frac{z}{5 + z}\right)e^{-2z/30}\,dz
 \tag{24.5}\]</span></span></p>
-<p>Энэ шугаман бус интегралыг аналитик аргаар бодоход хэцүү. Иймд энэ бодлогод Симпсоны дүрэм ба трапецын дүрэм зэрэг тоон аргыг хэрэглэх нь тохиромжтой. Үүнийг <span class="math inline">\(z\)</span>-ийн янз бүрийн утгад <span class="math inline">\(f(z)\)</span>-ийг тооцоолж, дараа нь (<a href="21.html#eq-21-10" class="quarto-xref"><span>21.10</span></a>) эсвэл (<a href="21.html#eq-21-18" class="quarto-xref"><span>21.18</span></a>)-ыг хэрэглэж гүйцэтгэнэ. Жишээлбэл, <a href="#tbl-24-2" class="quarto-xref">Хүснэгт&nbsp;<span>24.2</span></a><span></span>-т 3 фут алхамтай <span class="math inline">\(f(z)\)</span>-ийн утгууд байгаа бөгөөд тэдгээр нь Симпсоны 1/3 дүрэм буюу трапецын дүрмийн өгөгдлийг өгнө. Хэд хэдэн алхмын хэмжээний үр дүнг <a href="#tbl-24-3" class="quarto-xref">Хүснэгт&nbsp;<span>24.3</span></a><span></span>-т өгөв. Алхамын хэмжээ жижиг болох тусам хоёр арга хоёулаа <span class="math inline">\(F = 1480.6\)</span> фунт гэсэн утгыг өгч байгаа нь ажиглагдана. Энэ тохиолдолд трапецын дүрмийн хувьд 0.05 фут, Симпсоны дүрмийн хувьд 0.5 фут алхмын хэмжээ сайн үр дүн өгдөг.</p>
+<p>Энэ шугаман бус интегралыг аналитик аргаар бодоход хэцүү. Иймд энэ бодлогод Симпсоны дүрэм ба трапецын дүрэм зэрэг тоон аргыг хэрэглэх нь тохиромжтой. Үүнийг <span class="math inline">\(z\)</span>-ийн янз бүрийн утгад <span class="math inline">\(f(z)\)</span>-ийг тооцоолж, дараа нь (<a href="21.html#eq-21-10" class="quarto-xref"><span>21.10</span></a>) эсвэл (<a href="21.html#eq-21-18" class="quarto-xref"><span>21.18</span></a>)-ыг хэрэглэж гүйцэтгэнэ. Жишээлбэл, <a href="#tbl-24-2" class="quarto-xref">Хүснэгт&nbsp;<span>24.2</span></a><span></span>-т 3 фут алхамтай <span class="math inline">\(f(z)\)</span>-ийн утгууд байгаа бөгөөд тэдгээр нь Симпсоны 1/3 дүрэм буюу трапецын дүрмийн өгөгдлийг өгнө. Хэд хэдэн алхмын хэмжээний үр дүнг <a href="#tbl-24-3" class="quarto-xref">Хүснэгт&nbsp;<span>24.3</span></a><span></span>-т өгөв. Алхмын хэмжээ жижиг болох тусам хоёр арга хоёулаа <span class="math inline">\(F = 1480.6\)</span> фунт гэсэн утгыг өгч байгаа нь ажиглагдана. Энэ тохиолдолд трапецын дүрмийн хувьд 0.05 фут, Симпсоны дүрмийн хувьд 0.5 фут алхмын хэмжээ сайн үр дүн өгдөг.</p>
 <div id="fig-24-2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-24-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1014,7 +1014,7 @@ F = \int_0^{30}200\left(\frac{z}{5 + z}\right)e^{-2z/30}\,dz
 <thead>
 <tr class="header">
 <th style="text-align: left;">Арга</th>
-<th style="text-align: center;">Алхамын хэмжээ, фут</th>
+<th style="text-align: center;">Алхмын хэмжээ, фут</th>
 <th style="text-align: center;">Сегмент</th>
 <th style="text-align: center;"><span class="math inline">\(F\)</span>, фунт</th>
 </tr>
@@ -1140,7 +1140,7 @@ T = \frac{V}{\cos\theta} = \frac{6440.6}{0.995} = 6473\ \text{фунт}
 <p><span class="math display">\[
 H = F - T\sin\theta = 1480.6 - (6473)(0.0995) = 836.54\ \text{фунт}
 \]</span></p>
-<p>Эдгээр хүч нь та завийн бусад хэсэг, тухайлбал кабель болон шонгийн тавцангийн тулгуур системийн инженерийн зураглалыг үргэлжлүүлэх боломж олгоно. Энэ бодлого нь байгууламжийн инженерийн зураг төсөлд тохиолдож болох тоон интегралчлалын хоёр хэрэглээг сайн харуулж байна. Трапецын дүрэм ба Симпсоны 1/3 дүрэм хоёулаа хэрэглэхэд хялбар, практик бодлого шийдэх хэрэгсэл болохыг харж болно. Симпсоны 1/3 дүрэм нь ижил алхмын хэмжээнд трапецын дүрмээс үнэн зөв байдалтай тул ихэвчлэн илүүд үзэгдэж болно.</p>
+<p>Эдгээр хүч нь та завийн бусад хэсэг, тухайлбал кабель болон шонгийн тавцангийн тулгуур системийн инженерийн зураглалыг үргэлжлүүлэх боломж олгоно. Энэ бодлого нь байгууламжийн инженерийн зураг төсөлд тохиолдож болох тоон интегралчлалын хоёр хэрэглээг сайн харуулж байна. Трапецын дүрэм ба Симпсоны 1/3 дүрэм хоёулаа хэрэглэхэд хялбар, практик бодлого шийдэх хэрэгсэл болохыг харж болно. Симпсоны 1/3 дүрэм нь ижил алхмын хэмжээнд трапецын дүрмээс илүү үнэн зөв тул ихэвчлэн илүүд үзэгдэж болно.</p>
 </section>
 <section id="sec-24-3" class="level2" data-number="24.3">
 <h2 data-number="24.3" class="anchored" data-anchor-id="sec-24-3"><span class="header-section-number">24.3</span> Дундаж квадрат утгын гүйдлийг тоон интегралчлалаар тодорхойлох (цахилгааны инженерчлэл)</h2>
@@ -1163,8 +1163,8 @@ I_{RMS} = \sqrt{\frac{1}{T}\int_0^T i^2(t)\,dt}
 </figcaption>
 </figure>
 </div>
-<p><strong>Шийдэл.</strong> Трапецын дүрэм ба Симпсоны 1/3 дүрмийн янз бүрийн хэрэглээний интегралын тооцоог <a href="#tbl-24-4" class="quarto-xref">Хүснэгт&nbsp;<span>24.4</span></a><span></span>-т жагсаав. Симпсоны дүрэм нь трапецын дүрмээс үнэн зөв байдалтай болохыг анхаарна уу.</p>
-<p>Интегралын яг утга нь 15.41261. Энэ үр дүнг 128 сегменттэй трапецын дүрэм буюу 32 сегменттэй Симпсоны дүрмээр гаргана. Ижил тооцоог Ромбергийн интегралчлалаар мөн гаргана (<a href="#fig-24-4" class="quarto-xref">Зураг&nbsp;<span>24.4</span></a>).</p>
+<p><strong>Шийдэл.</strong> Трапецын дүрэм ба Симпсоны 1/3 дүрмийн янз бүрийн хэрэглээний интегралын тооцоог <a href="#tbl-24-4" class="quarto-xref">Хүснэгт&nbsp;<span>24.4</span></a><span></span>-т жагсаав. Симпсоны дүрэм нь трапецын дүрмээс илүү үнэн зөв болохыг анхаарна уу.</p>
+<p>Интегралын яг утга нь 15.41261. Энэ үр дүнг 128 сегменттэй трапецын дүрэм буюу 32 сегменттэй Симпсоны дүрмээр гаргана. Ижил тооцоог Ромбергийн интегралчлалаар мөн гаргана (<a href="#fig-24-4" class="quarto-xref">Зураг&nbsp;<span>24.4</span></a>).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 <div id="tbl-24-4" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-24-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1251,7 +1251,7 @@ I_{RMS} = \sqrt{\frac{1}{T}\int_0^T i^2(t)\,dt}
 <td style="text-align: left;"></td>
 <td style="text-align: center;">16</td>
 <td style="text-align: center;">15.41277</td>
-<td style="text-align: center;"><span class="math inline">\(1.06 \times 10^{-3}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(-1.06 \times 10^{-3}\)</span><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"></td>
@@ -1270,7 +1270,7 @@ I_{RMS} = \sqrt{\frac{1}{T}\int_0^T i^2(t)\,dt}
 <pre class="text"><code>O(h^2)      O(h^4)      O(h^6)      O(h^8)      O(h^10)     O(h^12)
 0           20.21769    15.16503    15.41502    15.41261    15.41261
 15.16327    15.48082    15.41111    15.41262    15.41261
-15.40143    15.41547    15.41225    15.41261
+15.40143    15.41547    15.41259    15.41261
 15.41196    15.41277    15.41261
 15.41257    15.41262
 15.41261</code></pre>
@@ -1288,16 +1288,16 @@ I = \int_0^{1/2}\left(10e^{-t}\sin 2\pi t\right)^2dt
 <p><span class="math display">\[
 t = \frac{1}{4} + \frac{1}{4}t_d \qquad dt = \frac{1}{4}dt_d
 \]</span></p>
-<p>Эдгээр хамаарлыг (<a href="#eq-24-12" class="quarto-xref"><span>24.12</span></a>)-д орлуулбал:</p>
+<p>Эдгээр хамаарлыг (<a href="#eq-24-12" class="quarto-xref"><span>24.12</span></a>)-д орлуулбал:<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
 <p><span id="eq-24-13"><span class="math display">\[
 I = \int_{-1}^{1}\left\{10e^{-[1/4 + (1/4)t_d]}\sin\left[2\pi\left(\frac{1}{4} + \frac{1}{4}t_d\right)\right]\right\}^2\frac{1}{4}\,dt_d
 \tag{24.13}\]</span></span></p>
-<p>Хоёр цэгтэй Гаусс–Лежандрын томьёоны хувьд энэ функцийг <span class="math inline">\(t_d = -1/\sqrt{3}\)</span> ба <span class="math inline">\(1/\sqrt{3}\)</span> цэгт тооцоолбол харгалзан 7.684096 ба 4.313728 гарна. Эдгээр утгыг (<a href="22.html#eq-22-23" class="quarto-xref"><span>22.23</span></a>)-д орлуулбал интегралын тооцоо 11.99782 гарах бөгөөд энэ нь <span class="math inline">\(\varepsilon_t = 22.1\%\)</span> алдааг илэрхийлнэ.</p>
+<p>Хоёр цэгтэй Гаусс–Лежандрын томьёоны хувьд энэ функцийг <span class="math inline">\(t_d = -1/\sqrt{3}\)</span> ба <span class="math inline">\(1/\sqrt{3}\)</span> цэгт тооцоолбол харгалзан 7.684096 ба 4.313728 гарна. Эдгээр утгыг (<a href="22.html#eq-22-23" class="quarto-xref"><span>22.23</span></a>)-д орлуулбал интегралын тооцоо 11.99782 гарах бөгөөд энэ нь <span class="math inline">\(\varepsilon_t = 22.2\%\)</span> алдааг илэрхийлнэ.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
 <p>Гурван цэгтэй томьёо нь (<a href="22.html#tbl-22-1" class="quarto-xref">Хүснэгт&nbsp;<span>22.1</span></a>):</p>
 <p><span class="math display">\[
 \begin{aligned}
 I &amp;= 0.5555556(1.237449) + 0.8888889(15.16327) + 0.5555556(2.684915) \\
-&amp;= 15.65755 \qquad \varepsilon_t = 1.6\%
+&amp;= 15.65755 \qquad \lvert\varepsilon_t\rvert = 1.6\%
 \end{aligned}
 \]</span></p>
 <p>Илүү олон цэгтэй томьёоны үр дүнг <a href="#tbl-24-5" class="quarto-xref">Хүснэгт&nbsp;<span>24.5</span></a><span></span>-д нэгтгэв.</p>
@@ -1319,7 +1319,7 @@ I &amp;= 0.5555556(1.237449) + 0.8888889(15.16327) + 0.5555556(2.684915) \\
 <tr class="odd">
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">11.9978243</td>
-<td style="text-align: center;">22.1</td>
+<td style="text-align: center;">22.2</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">3</td>
@@ -1346,7 +1346,7 @@ I &amp;= 0.5555556(1.237449) + 0.8888889(15.16327) + 0.5555556(2.684915) \\
 </div>
 </figure>
 </div>
-<p>Интегралын тооцоо 15.41261-ийг (<a href="#eq-24-11" class="quarto-xref"><span>24.11</span></a>)-д орлуулж <span class="math inline">\(I_{RMS} = 3.925890\)</span> А гэж тооцоолно. Энэ үр дүнг дараа нь хэлхээний зураг төсөл болон ажиллагааны бусад талыг удирдахад ашиглаж болно.</p>
+<p>Интегралын тооцоо 15.41261-ийг (<a href="#eq-24-11" class="quarto-xref"><span>24.11</span></a>)-д орлуулж <span class="math inline">\(I_{RMS} = 3.925890\)</span> А гэж тооцоолно.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Энэ үр дүнг дараа нь хэлхээний зураг төсөл болон ажиллагааны бусад талыг удирдахад ашиглаж болно.</p>
 </section>
 <section id="sec-24-4" class="level2" data-number="24.4">
 <h2 data-number="24.4" class="anchored" data-anchor-id="sec-24-4"><span class="header-section-number">24.4</span> Ажлыг тоон интегралчлалаар тооцоолох (механик ба сансар агаарын инженерчлэл)</h2>
@@ -1371,11 +1371,11 @@ W = \int_{x_0}^{x_n}F(x)\cos\left[\theta(x)\right]dx
 <img src="images/fig-24-5.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-24-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;24.5: Блок дээр өөрчлөгдөх хүч үйлчилж буй тохиолдол. Энэ тохиолдолд хүчний хэмжээ ба өнцөг хоёулаа өөрчлөгдөнө. (Дээд график: <span class="math inline">\(F(x)\)</span>, фунт, 0–10; доод график: <span class="math inline">\(\theta(x)\)</span>, рад, 0–1; <span class="math inline">\(x\)</span>, фут, 0–30.)
+Зураг&nbsp;24.5: Блок дээр өөрчлөгдөх хүч үйлчилж буй тохиолдол. Энэ тохиолдолд хүчний хэмжээ ба өнцөг хоёулаа өөрчлөгдөнө. (Дээд график: <span class="math inline">\(F(x)\)</span>, фунт; доод график: <span class="math inline">\(\theta(x)\)</span>, рад; <span class="math inline">\(x\)</span>, фут, 0–30.)
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-24-5" class="quarto-xref">Зураг&nbsp;<span>24.5</span></a><span></span>-д дүрсэлсэн нөхцөлд тооцоо хийх ёстой гэж бодъё. Зураг дээр <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(\theta(x)\)</span>-ийн тасралтгүй утгыг харуулсан хэдий ч туршилтын хязгаарлалтаас болж танд зөвхөн <span class="math inline">\(x = 5\)</span> фут завсартай дискрет хэмжилт өгөгдсөн гэж үзье (<a href="#tbl-24-6" class="quarto-xref">Хүснэгт&nbsp;<span>24.6</span></a>). Энэ өгөгдөлд зориулан ажлыг тооцоолохын тулд трапецын дүрэм болон Симпсоны 1/3, 3/8 дүрмийг нэг ба олон удаа хэрэглэ.</p>
+<p><a href="#fig-24-5" class="quarto-xref">Зураг&nbsp;<span>24.5</span></a><span></span>-д дүрсэлсэн нөхцөлд тооцоо хийх ёстой гэж бодъё. Зураг дээр <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(\theta(x)\)</span>-ийн тасралтгүй утгыг харуулсан хэдий ч туршилтын хязгаарлалтаас болж танд зөвхөн <span class="math inline">\(x = 5\)</span> фут завсартай салангид хэмжилт өгөгдсөн гэж үзье (<a href="#tbl-24-6" class="quarto-xref">Хүснэгт&nbsp;<span>24.6</span></a>). Энэ өгөгдөлд зориулан ажлыг тооцоолохын тулд трапецын дүрэм болон Симпсоны 1/3, 3/8 дүрмийг нэг ба олон удаа хэрэглэ.</p>
 <div id="tbl-24-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-24-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1466,7 +1466,7 @@ W = \int_{x_0}^{x_n}F(x)\cos\left[\theta(x)\right]dx
 <td style="text-align: left;"></td>
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">133.19</td>
-<td style="text-align: center;">2.84</td>
+<td style="text-align: center;">−2.84<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"></td>
@@ -1503,7 +1503,7 @@ W = \int_{x_0}^{x_n}F(x)\cos\left[\theta(x)\right]dx
 </div>
 </figure>
 </div>
-<p>Үр дүн сонирхолтой нь хамгийн үнэн зөв үр дүн нь хоёр сегменттэй энгийн трапецын дүрмээр гарч байна. Илүү олон сегмент хэрэглэсэн, мөн Симпсоны дүрмүүдийг хэрэглэсэн илүү нарийн тооцоо үнэн зөв байдал муутай үр дүн өгч байна.</p>
+<p>Үр дүн сонирхолтой нь хамгийн үнэн зөв үр дүн нь хоёр сегменттэй энгийн трапецын дүрмээр гарч байна. Илүү олон сегмент хэрэглэсэн, мөн Симпсоны дүрмүүдийг хэрэглэсэн илүү нарийн тооцоо нь үнэн зөв багатай үр дүн өгч байна.</p>
 <p>Энэ илт зөрчилтэй санагдах үр дүнгийн шалтгаан нь цэгүүдийн сийрэг зай нь хүч ба өнцгийн өөрчлөлтийг дүрслэхэд хангалтгүй байгаад оршино. Үүнийг <span class="math inline">\(F(x)\)</span> ба <span class="math inline">\(\cos[\theta(x)]\)</span>-ийн үржвэрийн тасралтгүй муруйг зурсан <a href="#fig-24-6" class="quarto-xref">Зураг&nbsp;<span>24.6</span></a><span></span>-д онцгой тод харж болно. Тасралтгүй өөрчлөгдөх функцийг дүрслэхэд долоон цэг хэрэглэсэн нь <span class="math inline">\(x = 2.5\)</span> ба <span class="math inline">\(12.5\)</span> фут дахь хоёр оргилыг алдаж байгааг анхаарна уу. Эдгээр хоёр цэгийг орхигдуулсан нь <a href="#tbl-24-7" class="quarto-xref">Хүснэгт&nbsp;<span>24.7</span></a><span></span>-д дурдсан тоон интегралын тооцооны үнэн зөв байдлыг үр дүнтэйгээр хязгаарлаж байна. Хоёр сегменттэй трапецын дүрэм хамгийн үнэн зөв үр дүн өгч байгаа нь энэ тодорхой бодлогод цэгүүдийн санамсаргүй байрлалтай холбоотой (<a href="#fig-24-7" class="quarto-xref">Зураг&nbsp;<span>24.7</span></a>).</p>
 <div id="fig-24-6" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1511,7 +1511,7 @@ W = \int_{x_0}^{x_n}F(x)\cos\left[\theta(x)\right]dx
 <img src="images/fig-24-6.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-24-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;24.6: <span class="math inline">\(F(x)\cos[\theta(x)]\)</span>-ийг байрлалын эсрэг дүрсэлсэн тасралтгүй график ба <a href="#tbl-24-7" class="quarto-xref">Хүснэгт&nbsp;<span>24.7</span></a><span></span>-ийн тоон интегралын тооцоог гаргахад хэрэглэсэн долоон дискрет цэг. Тасралтгүй өөрчлөгдөх энэ функцийг дүрслэхэд долоон цэг хэрэглэсэн нь <span class="math inline">\(x = 2.5\)</span> ба <span class="math inline">\(12.5\)</span> фут дахь хоёр оргилыг алдаж байгааг анхаарна уу. (<span class="math inline">\(x\)</span>, фут, 0–30.)
+Зураг&nbsp;24.6: <span class="math inline">\(F(x)\cos[\theta(x)]\)</span>-ийг байрлалын эсрэг дүрсэлсэн тасралтгүй график ба <a href="#tbl-24-7" class="quarto-xref">Хүснэгт&nbsp;<span>24.7</span></a><span></span>-ийн тоон интегралын тооцоог гаргахад хэрэглэсэн долоон салангид цэг. Тасралтгүй өөрчлөгдөх энэ функцийг дүрслэхэд долоон цэг хэрэглэсэн нь <span class="math inline">\(x = 2.5\)</span> ба <span class="math inline">\(12.5\)</span> фут дахь хоёр оргилыг алдаж байгааг анхаарна уу. (<span class="math inline">\(x\)</span>, фут, 0–30.)
 </figcaption>
 </figure>
 </div>
@@ -1525,14 +1525,14 @@ W = \int_{x_0}^{x_n}F(x)\cos\left[\theta(x)\right]dx
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-24-6" class="quarto-xref">Зураг&nbsp;<span>24.6</span></a><span></span>-аас гарах дүгнэлт нь интегралыг үнэн зөв байдалтай тооцоолохын тулд хангалттай тооны хэмжилт хийх ёстой гэсэн явдал юм. Одоогийн тохиолдолд хэрэв <span class="math inline">\(F(2.5)\cos[\theta(2.5)] = 4.3500\)</span> ба <span class="math inline">\(F(12.5)\cos[\theta(12.5)] = 11.3600\)</span> гэсэн өгөгдөл байсан бол бид 21.3-т дурдсан тэнцүү биш зайтай өгөгдлийн алгоритмыг ашиглан интегралын тооцоо гаргаж чадах байсан. <a href="#fig-24-8" class="quarto-xref">Зураг&nbsp;<span>24.8</span></a> нь энэ тохиолдлын тэнцүү биш сегментчлэлийг дүрсэлнэ. Хоёр нэмэлт цэгийг оруулснаар интегралын сайжруулсан тооцоо 126.9 (<span class="math inline">\(\varepsilon_t = 2.02\%\)</span>) гарна. Иймд нэмэлт өгөгдлийг оруулснаар өмнө нь алдагдсан оргилуудыг хамруулж, үр дүнд нь илүү сайн үр дүнд хүрнэ.</p>
+<p><a href="#fig-24-6" class="quarto-xref">Зураг&nbsp;<span>24.6</span></a><span></span>-аас гарах дүгнэлт нь интегралыг үнэн зөв тооцоолохын тулд хангалттай тооны хэмжилт хийх ёстой гэсэн явдал юм. Одоогийн тохиолдолд хэрэв <span class="math inline">\(F(2.5)\cos[\theta(2.5)] = 4.3500\)</span> ба <span class="math inline">\(F(12.5)\cos[\theta(12.5)] = 11.3600\)</span> гэсэн өгөгдөл байсан бол бид 21.3-т дурдсан тэнцүү биш зайтай өгөгдлийн алгоритмыг ашиглан интегралын тооцоо гаргаж чадах байсан. <a href="#fig-24-8" class="quarto-xref">Зураг&nbsp;<span>24.8</span></a> нь энэ тохиолдлын тэнцүү биш сегментчлэлийг дүрсэлнэ. Хоёр нэмэлт цэгийг оруулснаар интегралын сайжруулсан тооцоо 126.9 (<span class="math inline">\(\varepsilon_t = 2.02\%\)</span>) гарна.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a> Иймд нэмэлт өгөгдлийг оруулснаар өмнө нь алдагдсан оргилуудыг хамруулж, үр дүнд нь илүү сайн үр дүнд хүрнэ.</p>
 <div id="fig-24-8" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-24-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig-24-8.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-24-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Зураг&nbsp;24.8: <a href="#tbl-24-6" class="quarto-xref">Хүснэгт&nbsp;<span>24.6</span></a><span></span>-ийн өгөгдөлд <span class="math inline">\(x = 2.5\)</span> ба <span class="math inline">\(12.5\)</span> дахь хоёр нэмэлт цэгийг оруулснаас үүссэн тэнцүү биш сегментчлэлийн схем. Сегментийн олонлог бүрд хэрэглэсэн тоон интегралчлалын томьёог үзүүлэв. (Сегментүүд: Симпсоны 1/3, трапец, Симпсоны 1/3, Симпсоны 3/8, Симпсоны 1/3; <span class="math inline">\(x\)</span>, фут, 0–30.)
+Зураг&nbsp;24.8: <a href="#tbl-24-6" class="quarto-xref">Хүснэгт&nbsp;<span>24.6</span></a><span></span>-ийн өгөгдөлд <span class="math inline">\(x = 2.5\)</span> ба <span class="math inline">\(12.5\)</span> дахь хоёр нэмэлт цэгийг оруулснаас үүссэн тэнцүү биш сегментчлэлийн схем. Сегментийн олонлог бүрд хэрэглэсэн тоон интегралчлалын томьёог үзүүлэв. (Сегментүүд: Симпсоны 1/3, трапец, Симпсоны 1/3, Симпсоны 3/8; <span class="math inline">\(x\)</span>, фут, 0–30.)
 </figcaption>
 </figure>
 </div>
@@ -1676,15 +1676,15 @@ M = Q\int_{t_1}^{t_2}c\,dt
 </table>
 <p>Урсгалын хурд <span class="math inline">\(Q\)</span> (өөрөөр хэлбэл <span class="math inline">\(dV/dt\)</span>)-ийг цаг бүрд <span class="math inline">\(O(h^2)\)</span> алдаатайгаар тооцоол.</p>
 <p><strong>24.8</strong> Та нефтийн үйлдвэрийн хоёр байршлын хооронд газрын тосны хаягдал зөөвөрлөж буй нарийн тэгш өнцөгт нээлттэй сувгийн шингэний хурдыг хэмжих сонирхолтой байна. Ёроолын үрэлтийн улмаас хурд нь сувгийн гүнээс хамаарч өөрчлөгддөг гэдгийг та мэднэ. Хэрэв таны техникч ердөө хоёр хурдны хэмжилт хийх хугацаатай бол дундаж хурдны хамгийн сайн тооцоог авахын тулд ямар гүнд хэмжих вэ? Зөвлөмжөө шингэний гадаргуугаас хэмжсэн нийт гүн <span class="math inline">\(d\)</span>-ийн хувиар илэрхийл. Жишээлбэл, дээд хэсэгт хэмжих нь <span class="math inline">\(0\%d\)</span>, яг ёроолд нь хэмжих нь <span class="math inline">\(100\%d\)</span> байна.</p>
-<p><strong>24.9</strong> Зөөлөн эд нь физиологийн буюу хэвийн суналтын мужид нэг тэнхлэгийн таталтад экспоненциал хэв гажилтын шинж чанартай байдаг. Үүнийг дараах байдлаар илэрхийлж болно:</p>
+<p><strong>24.9</strong> Зөөлөн эд нь физиологийн буюу хэвийн суналтын мужид нэг тэнхлэгийн таталтад экспоненциал деформацын шинж чанартай байдаг. Үүнийг дараах байдлаар илэрхийлж болно:</p>
 <p><span class="math display">\[
 \sigma = \frac{E_0}{a}\left(e^{a\varepsilon} - 1\right)
 \]</span></p>
-<p>энд <span class="math inline">\(\sigma\)</span> — хүчдэл, <span class="math inline">\(\varepsilon\)</span> — хэв гажилт, <span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span> — туршилтаар тодорхойлогддог материалын тогтмолууд. Хоёр материалын тогтмолыг тооцоолохын тулд дээрх тэгшитгэлийг <span class="math inline">\(\varepsilon\)</span>-оор дифференциалчилж, зөөлөн эдийн үндсэн хамаарлыг гаргана:</p>
+<p>энд <span class="math inline">\(\sigma\)</span> — хүчдэл, <span class="math inline">\(\varepsilon\)</span> — деформац, <span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span> — туршилтаар тодорхойлогддог материалын тогтмолууд. Хоёр материалын тогтмолыг тооцоолохын тулд дээрх тэгшитгэлийг <span class="math inline">\(\varepsilon\)</span>-оор дифференциалчилж, зөөлөн эдийн үндсэн хамаарлыг гаргана:</p>
 <p><span class="math display">\[
 \frac{d\sigma}{d\varepsilon} = E_0 + a\sigma
 \]</span></p>
-<p><span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span>-г тооцоолохын тулд хүчдэл–хэв гажилтын өгөгдлөөр <span class="math inline">\(d\sigma/d\varepsilon\)</span>-ийг <span class="math inline">\(\sigma\)</span>-ийн эсрэг зурах бөгөөд энэ графикийн налалт ба огтлолцол нь харгалзан хоёр материалын тогтмол болно. Доорх хүснэгтэд зүрхний хөвч шөрмөс (зүрхний булчин агших үед зүрхний хавхлагыг хаалттай барьдаг жижиг шөрмөс)-ний хүчдэл–хэв гажилтын өгөгдөл байна. Эдгээр нь эдийг ачаалах үеийн өгөгдөл бөгөөд ачааллыг авахад өөр муруй гарна.</p>
+<p><span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span>-г тооцоолохын тулд хүчдэл–деформацын өгөгдлөөр <span class="math inline">\(d\sigma/d\varepsilon\)</span>-ийг <span class="math inline">\(\sigma\)</span>-ийн эсрэг зурах бөгөөд энэ графикийн налуу нь <span class="math inline">\(a\)</span>, огтлол нь <span class="math inline">\(E_0\)</span> болно.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a> Доорх хүснэгтэд зүрхний хөвч шөрмөс (зүрхний булчин агших үед зүрхний хавхлагыг хаалттай барьдаг жижиг шөрмөс)-ний хүчдэл–деформацын өгөгдөл байна. Эдгээр нь эдийг ачаалах үеийн өгөгдөл бөгөөд ачааллыг авахад өөр муруй гарна.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 5%">
@@ -1740,14 +1740,14 @@ M = Q\int_{t_1}^{t_2}c\,dt
 </tbody>
 </table>
 <ul>
-<li><strong>(a)</strong> Хоёрдугаар эрэмбийн үнэн зөв байдалтай төгсгөлөг ялгавараар <span class="math inline">\(d\sigma/d\varepsilon\)</span>-ийг тооц. Өгөгдлийг зурж, шулуун хамаарлыг дагахгүй мэт санагдах тэг орчмын өгөгдлийн цэгүүдийг хас. Эдгээр өгөгдлийн алдаа нь багаж төхөөрөмж энэ мужийн жижиг утгыг уншиж чадахгүйгээс үүсдэг. Үлдсэн өгөгдлийн цэгүүдэд регрессийн шинжилгээ хийж <span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span>-ийн утгыг тодорхойл. Хүчдэл–хэв гажилтын өгөгдлийн цэгүүдийг эхний тэгшитгэлээр илэрхийлэгдэх аналитик муруйтай хамт зур. Энэ нь аналитик муруй өгөгдөлтэй хэр сайн тохирч байгааг харуулна.</li>
+<li><strong>(a)</strong> Хоёрдугаар эрэмбийн үнэн зөв байдалтай төгсгөлөг ялгавараар <span class="math inline">\(d\sigma/d\varepsilon\)</span>-ийг тооц. Өгөгдлийг зурж, шулуун хамаарлыг дагахгүй мэт санагдах тэг орчмын өгөгдлийн цэгүүдийг хас. Эдгээр өгөгдлийн алдаа нь багаж төхөөрөмж энэ мужийн жижиг утгыг уншиж чадахгүйгээс үүсдэг. Үлдсэн өгөгдлийн цэгүүдэд регрессийн шинжилгээ хийж <span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span>-ийн утгыг тодорхойл. Хүчдэл–деформацын өгөгдлийн цэгүүдийг эхний тэгшитгэлээр илэрхийлэгдэх аналитик муруйтай хамт зур. Энэ нь аналитик муруй өгөгдөлтэй хэр сайн тохирч байгааг харуулна.</li>
 <li><strong>(b)</strong> Өмнөх шинжилгээ ихэвчлэн сайн ажилладаггүй, учир нь <span class="math inline">\(E_0\)</span>-ийн утгыг тодорхойлоход хэцүү. Энэ асуудлыг шийдэхийн тулд <span class="math inline">\(E_0\)</span>-ийг ашиглахгүй. Регрессийн шинжилгээнд хэрэглэсэн мужийн дундаас өгөгдлийн цэг <span class="math inline">\((\varepsilon_m, \sigma_m)\)</span>-ийг сонгоно. Эдгээр утгыг эхний тэгшитгэлд орлуулж <span class="math inline">\(E_0/a\)</span>-ийн утгыг тодорхойлоод, эхний тэгшитгэлд буцаан орлуулна:</li>
 </ul>
 <p><span class="math display">\[
 \sigma = \frac{\sigma_m}{e^{a\varepsilon_m} - 1}\left(e^{a\varepsilon} - 1\right)
 \]</span></p>
-<p>Сайн тодорхойлогдсон туршилтын өгөгдөл энэ аргаар өгөгдлийн цэгүүд ба аналитик муруйн сайн тохирол өгнө. Энэ шинэ хамаарлыг ашиглан хүчдэл–хэв гажилтын өгөгдлийн цэгүүд болон шинэ аналитик муруйг дахин зур.</p>
-<p><strong>24.10</strong> Зүрхний гаралтыг тодорхойлох стандарт арга нь Хэмилтоны боловсруулсан заагч шингэрүүлэх арга юм. Жижиг катетерийн нэг үзүүрийг гадаад артерид хийж, нөгөө үзүүрийг цусан дахь будгийн концентрацийг автоматаар бүртгэдэг денситометртэй холбоно. Мэдэгдэж буй хэмжээний будаг, 5.6 мг-ийг хурдан тарьж, дараах өгөгдлийг гаргасан:</p>
+<p>Сайн тодорхойлогдсон туршилтын өгөгдөл энэ аргаар өгөгдлийн цэгүүд ба аналитик муруйн сайн тохирол өгнө. Энэ шинэ хамаарлыг ашиглан хүчдэл–деформацын өгөгдлийн цэгүүд болон шинэ аналитик муруйг дахин зур.</p>
+<p><strong>24.10</strong> Зүрхний гаралтыг тодорхойлох стандарт арга нь Хэмилтоны боловсруулсан заагч шингэрүүлэх арга юм. Жижиг катетерийн нэг үзүүрийг шууны (radial) артерид хийж, нөгөө үзүүрийг цусан дахь будгийн концентрацийг автоматаар бүртгэдэг денситометртэй холбоно. Мэдэгдэж буй хэмжээний будаг, 5.6 мг-ийг хурдан тарьж, дараах өгөгдлийг гаргасан:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2139,7 +2139,7 @@ VL = A\exp\left(k\int_{25}^{t}(P - 13)\,dt\right)
 <p><span class="math display">\[
 \left(p + \frac{a}{v^2}\right)(v - b) = k
 \]</span></p>
-<p>энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> ба <span class="math inline">\(k\)</span> — тогтмолууд. <span class="math inline">\(p\)</span>-г <span class="math inline">\(v\)</span>-ээр илэрхийлж, хий эхний эзэлхүүнээс эцсийн эзэлхүүн хүртэл тэлэхэд гүйцэтгэх ажлыг тооцоолох скрипт бич. Шийдлээ <span class="math inline">\(a = 0.01\)</span>, <span class="math inline">\(b = 0.001\)</span>, эхний даралт ба эзэлхүүн харгалзан 100 кПа ба 1 м³, эцсийн эзэлхүүн 2 м³ утгаар шалга.</p>
+<p>энд <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> ба <span class="math inline">\(k\)</span> — тогтмолууд.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a> <span class="math inline">\(p\)</span>-г <span class="math inline">\(v\)</span>-ээр илэрхийлж, хий эхний эзэлхүүнээс эцсийн эзэлхүүн хүртэл тэлэхэд гүйцэтгэх ажлыг тооцоолох скрипт бич. Шийдлээ <span class="math inline">\(a = 0.01\)</span>, <span class="math inline">\(b = 0.001\)</span>, эхний даралт ба эзэлхүүн харгалзан 100 кПа ба 1 м³, эцсийн эзэлхүүн 2 м³ утгаар шалга.</p>
 </section>
 <section id="барилга-ба-байгаль-орчны-инженерчлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="барилга-ба-байгаль-орчны-инженерчлэл">Барилга ба байгаль орчны инженерчлэл</h3>
@@ -2149,7 +2149,7 @@ VL = A\exp\left(k\int_{25}^{t}(P - 13)\,dt\right)
 <p><span class="math display">\[
 F = \int_0^{30}\frac{250z}{6 + z}e^{-z/10}\,dz
 \]</span></p>
-<p><strong>24.19</strong> Голын хөндлөн огтлолын талбай (<span class="math inline">\(A\)</span>)-ыг үерийн урьдчилсан мэдээ, усан сангийн зураг төсөл зэрэг усны нөөцийн инженерчлэлийн хэд хэдэн ажилд хэрэглэнэ. Сувгийн ёроолын тасралтгүй профайлыг авах электрон дууны төхөөрөмж байхгүй бол инженер талбайг тооцоолохын тулд дискрет гүнгийн хэмжилтэд найдах ёстой. Голын хөндлөн огтлолын энгийн жишээг <a href="#pfig-24-19">Зураг P24.19</a>-д үзүүлэв. Өгөгдлийн цэгүүд нь завийг зангууддаг, гүнийг уншсан байршлуудыг илэрхийлнэ. Хоёр удаагийн трапецын дүрэм (<span class="math inline">\(h = 4\)</span> ба <span class="math inline">\(2\)</span> м) ба Симпсоны 1/3 дүрэм (<span class="math inline">\(h = 2\)</span> м)-ийг ашиглан эдгээр өгөгдлөөс хөндлөн огтлолын талбайг тооцоол.</p>
+<p><strong>24.19</strong> Голын хөндлөн огтлолын талбай (<span class="math inline">\(A\)</span>)-ыг үерийн урьдчилсан мэдээ, усан сангийн зураг төсөл зэрэг усны нөөцийн инженерчлэлийн хэд хэдэн ажилд хэрэглэнэ. Сувгийн ёроолын тасралтгүй профайлыг авах электрон дууны төхөөрөмж байхгүй бол инженер талбайг тооцоолохын тулд салангид гүнгийн хэмжилтэд найдах ёстой. Голын хөндлөн огтлолын ердийн жишээг <a href="#pfig-24-19">Зураг P24.19</a>-д үзүүлэв. Өгөгдлийн цэгүүд нь завийг зангууддаг, гүнийг уншсан байршлуудыг илэрхийлнэ. Хоёр удаагийн трапецын дүрэм (<span class="math inline">\(h = 4\)</span> ба <span class="math inline">\(2\)</span> м) ба Симпсоны 1/3 дүрэм (<span class="math inline">\(h = 2\)</span> м)-ийг ашиглан эдгээр өгөгдлөөс хөндлөн огтлолын талбайг тооцоол.</p>
 <div id="pfig-24-19" class="prob-figure">
 <p><img src="images/fig-p24-19.png" class="img-fluid"></p>
 <p><strong>Зураг P24.19.</strong> Голын хөндлөн огтлол. (Зүүн эргээс авсан зай 0–20 м; гүн 0–6 м; хэмжсэн гүнүүд: 0, 1.8, 2, 4, 4, 6, 4, 3.6, 3.4, 2.8 м.)</p>
@@ -2200,13 +2200,13 @@ Q = \int_0^B U(y)H(y)\,dy
 <p><span class="math display">\[
 \frac{dy}{dx} = \theta(x) \qquad \frac{d\theta}{dx} = \frac{M(x)}{EI} \qquad \frac{dM}{dx} = V(x) \qquad \frac{dV}{dx} = -w(x)
 \]</span></p>
-<p>энд <span class="math inline">\(x\)</span> — дам нуруугийн дагуух зай (м), <span class="math inline">\(y\)</span> — хотгор (м), <span class="math inline">\(\theta(x)\)</span> — налуу (м/м), <span class="math inline">\(E\)</span> — уян хатан чанарын модуль (Па = Н/м²), <span class="math inline">\(I\)</span> — инерцийн момент (м⁴), <span class="math inline">\(M(x)\)</span> — момент (Н·м), <span class="math inline">\(V(x)\)</span> — хөндлөн хүч (Н), <span class="math inline">\(w(x)\)</span> — тархсан ачаалал (Н/м). Шугаман өсөх ачааллын хувьд (P8.21-р зургийг санана уу) налууг аналитик аргаар дараах байдлаар тооцоолж болно:</p>
+<p>энд <span class="math inline">\(x\)</span> — дам нуруугийн дагуух зай (м), <span class="math inline">\(y\)</span> — хотойлт (м), <span class="math inline">\(\theta(x)\)</span> — налуу (м/м), <span class="math inline">\(E\)</span> — уян хатан чанарын модуль (Па = Н/м²), <span class="math inline">\(I\)</span> — инерцийн момент (м⁴), <span class="math inline">\(M(x)\)</span> — момент (Н·м), <span class="math inline">\(V(x)\)</span> — хөндлөн хүч (Н), <span class="math inline">\(w(x)\)</span> — тархсан ачаалал (Н/м). Шугаман өсөх ачааллын хувьд (P8.21-р зургийг санана уу) налууг аналитик аргаар дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
 \theta(x) = \frac{w_0}{120EIL}\left(-5x^4 + 6L^2x^2 - L^4\right)
 \tag{P24.21.1}
 \]</span></p>
-<p><strong>(a)</strong> тоон интегралчлалыг ашиглан хотгорыг (м), <strong>(b)</strong> тоон дифференциалчлалыг ашиглан моментыг (Н·м) ба хөндлөн хүчийг (Н) тооцоол. Тоон тооцоогоо 3 м дам нуруу дагуу <span class="math inline">\(\Delta x = 0.125\)</span> м тэнцүү завсарт (P24.21.1)-ээр тооцоолсон налууны утгууд дээр үндэслэ. Тооцоондоо дараах параметрийн утгыг ашигла: <span class="math inline">\(E = 200\)</span> ГПа, <span class="math inline">\(I = 0.0003\)</span> м⁴, <span class="math inline">\(w_0 = 2.5\)</span> кН/см. Түүнчлэн дам нуруугийн төгсгөлүүд дэх хотгорыг <span class="math inline">\(y(0) = y(L) = 0\)</span> гэж тогтоо. Нэгжид анхаар.</p>
-<p><strong>24.22</strong> Та бүх урттай нь жигд, хоёр үзүүрээрээ тулгуурлан тавигдсан дам нуруу (24.21-ийг үз)-ны дагуух хотгорыг дараах байдлаар хэмжив:</p>
+<p><strong>(a)</strong> тоон интегралчлалыг ашиглан хотойлтыг (м), <strong>(b)</strong> тоон дифференциалчлалыг ашиглан моментыг (Н·м) ба хөндлөн хүчийг (Н) тооцоол. Тоон тооцоогоо 3 м дам нуруу дагуу <span class="math inline">\(\Delta x = 0.125\)</span> м тэнцүү завсарт (P24.21.1)-ээр тооцоолсон налууны утгууд дээр үндэслэ. Тооцоондоо дараах параметрийн утгыг ашигла: <span class="math inline">\(E = 200\)</span> ГПа, <span class="math inline">\(I = 0.0003\)</span> м⁴, <span class="math inline">\(w_0 = 2.5\)</span> кН/см. Түүнчлэн дам нуруугийн төгсгөлүүд дэх хотойлтыг <span class="math inline">\(y(0) = y(L) = 0\)</span> гэж тогтоо. Нэгжид анхаар.</p>
+<p><strong>24.22</strong> Та бүх урттай нь жигд, хоёр үзүүрээрээ тулгуурлан тавигдсан дам нуруу (24.21-ийг үз)-ны дагуух хотойлтыг дараах байдлаар хэмжив:<a href="#fn10" class="footnote-ref" id="fnref10" role="doc-noteref"><sup>10</sup></a></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 8%">
@@ -2374,7 +2374,7 @@ Q = \int_0^B U(y)H(y)\,dy
 </tbody>
 </table>
 <p>Энэ тархсан салхины хүчний нийт хүч ба үйлчлэх шугамыг тооцоол.</p>
-<p><strong>24.25</strong> Ус нь далангийн дээд талын гадаргуу дээр <a href="#pfig-24-25">Зураг P24.25</a>-д үзүүлснээр даралт үйлчилнэ. Даралтыг дараах байдлаар тодорхойлж болно:</p>
+<p><strong>24.25</strong> <a href="#pfig-24-25">Зураг P24.25</a>-д үзүүлснээр ус далангийн дээд талын (урсгалын өөдөөс харсан) гадаргууд даралт үзүүлнэ. Даралтыг дараах байдлаар тодорхойлж болно:</p>
 <p><span class="math display">\[
 p(z) = \rho g(D - z)
 \tag{P24.25.1}
@@ -2387,10 +2387,10 @@ f_t = \int_0^D\rho g\,w(z)(D - z)\,dz
 <p><span class="math display">\[
 d = \frac{\displaystyle\int_0^D\rho g\,z\,w(z)(D - z)\,dz}{\displaystyle\int_0^D\rho g\,w(z)(D - z)\,dz}
 \]</span></p>
-<p><span class="math inline">\(f_t\)</span> ба <span class="math inline">\(d\)</span>-г тооцоолоход Симпсоны дүрмийг хэрэглэ. Үр дүнг өөрийн трапецын дүрмийн компьютер програмаар шалга.</p>
+<p><span class="math inline">\(f_t\)</span> ба <span class="math inline">\(d\)</span>-г тооцоолоход Симпсоны дүрмийг хэрэглэ. Үр дүнг өөрийн трапецын дүрмийн компьютерын программаар шалга.</p>
 <div id="pfig-24-25" class="prob-figure">
 <p><img src="images/fig-p24-25.png" class="img-fluid"></p>
-<p><strong>Зураг P24.25.</strong> Усны далангийн дээд талын гадаргуу дээр үзүүлэх даралт: (a) гүнтэй шугаман өсөх даралтыг харуулсан хажуугийн харагдац; (b) далангийн өргөнийг метрээр харуулсан урд харагдац. (Өргөн 0–60 м, <span class="math inline">\(z\)</span> тэнхлэг дагуух хуваарь 20, 40, 60.)</p>
+<p><strong>Зураг P24.25.</strong> Усны далангийн дээд талын гадаргуу дээр үзүүлэх даралт: (a) гүнтэй шугаман өсөх даралтыг харуулсан хажуугийн харагдац; (b) далангийн өргөнийг метрээр харуулсан урд харагдац. (Өндөр <span class="math inline">\(z\)</span> 0–60 м; өргөн ёроолд 122 м-ээс дээд ирмэгт 200 м хүртэл.)</p>
 </div>
 <p><strong>24.26</strong> Шинэ далангийн хэмжээг тооцоолохын тулд та жилийн хугацаанд голоор урсах усны нийт эзэлхүүн (м³)-ийг тодорхойлох ёстой. Танд голын дараах урт хугацааны дундаж өгөгдөл байна:</p>
 <table class="caption-top table">
@@ -2535,7 +2535,7 @@ A_s(z) = -\frac{dV}{dz}(z)
 <p><strong>24.30</strong> Шуурганы үеэр тэгш өнцөгт тэнгэр баганадсан барилгын нэг талаар хүчтэй салхи салхилна (<a href="#pfig-24-30">Зураг P24.30</a>). Доод эрэмбийн хамгийн сайн Ньютон–Котесын томьёонуудыг (трапецын дүрэм, Симпсоны 1/3 ба 3/8 дүрэм) ашиглан <strong>(a)</strong> барилгад үйлчлэх хүчийг ньютоноор, <strong>(b)</strong> хүчний шугамыг метрээр тодорхойл.</p>
 <div id="pfig-24-30" class="prob-figure">
 <p><img src="images/fig-p24-30.png" class="img-fluid"></p>
-<p><strong>Зураг P24.30.</strong> Тэнгэр баганадсан барилгын дагуух салхины хүчний тархалт. (<span class="math inline">\(z\)</span>, м, 0–600; <span class="math inline">\(F\)</span>, кН/м, 0–100; өгөгдлийн утгууд зургаас уншигдахгүй байна.)</p>
+<p><strong>Зураг P24.30.</strong> Тэнгэр баганадсан барилгын дагуух салхины хүчний тархалт. (<span class="math inline">\(z\)</span>, м, 0–600; <span class="math inline">\(F\)</span>, кН/м, 0–100.)</p>
 </div>
 <p><strong>24.31</strong> Интегралчлалын нэг хэрэгтэй хэрэглээ бол муруйн нумын уртыг олох явдал юм. Хэрэв декартын (<span class="math inline">\(x\)</span>–<span class="math inline">\(y\)</span>) координат дахь муруйг <span class="math inline">\(y = f(x)\)</span> функцээр өгсөн бол <span class="math inline">\(x = a\)</span>-аас <span class="math inline">\(b\)</span> хүртэлх муруйн уртыг дараах байдлаар тооцоолж болно:</p>
 <p><span class="math display">\[
@@ -2554,24 +2554,24 @@ f(x) = \frac{1}{(0.0025x - 0.3)^2 + 0.01} + \frac{1}{(0.0025x - 0.9)^2 + 0.04} -
 <p><span class="math display">\[
 y = \frac{T_H}{w}\cosh\left(\frac{w}{T_H}x\right) + y_0 - \frac{T_H}{w}
 \]</span></p>
-<p>энд <span class="math inline">\(T_H\)</span> — хамгийн доод цэг дэх хэвтээ таталтын хүч (Н), <span class="math inline">\(w\)</span> — кабелийн жингээс үүссэн доош чиглэсэн хүч бөгөөд нэгж урт тутамд жигд ачаалал хэлбэрээр илэрхийлэгдсэн (Н/м), <span class="math inline">\(y_0\)</span> — хамгийн доод цэгийн <span class="math inline">\(x\)</span> тэнхлэгээс дээших өндөр (м). Параметрийн дараах утгыг өгвөл: <span class="math inline">\(w = 10\)</span> Н/м, <span class="math inline">\(y_0 = 5\)</span> м, <span class="math inline">\(T_H = 1.266 \times 10^{-2}\)</span> Н,</p>
+<p>энд <span class="math inline">\(T_H\)</span> — хамгийн доод цэг дэх хэвтээ таталтын хүч (Н), <span class="math inline">\(w\)</span> — кабелийн жингээс үүссэн доош чиглэсэн хүч бөгөөд нэгж урт тутамд жигд ачаалал хэлбэрээр илэрхийлэгдсэн (Н/м), <span class="math inline">\(y_0\)</span> — хамгийн доод цэгийн <span class="math inline">\(x\)</span> тэнхлэгээс дээших өндөр (м). Параметрийн дараах утгыг өгвөл: <span class="math inline">\(w = 10\)</span> Н/м, <span class="math inline">\(y_0 = 5\)</span> м, <span class="math inline">\(T_H = 1.266 \times 10^{3}\)</span> Н<a href="#fn11" class="footnote-ref" id="fnref11" role="doc-noteref"><sup>11</sup></a>,</p>
 <ul>
 <li><strong>(a)</strong> <span class="math inline">\(y\)</span>-ийн <span class="math inline">\(x = -50\)</span>-аас <span class="math inline">\(100\)</span> м хүртэлх графикийг байгуул.</li>
 <li><strong>(b)</strong> 24.31-р бодлогод тайлбарласны дагуу интегралчлалыг ашиглан кабелийн уртыг тодорхойл. Үүний тулд <span class="math inline">\(y\)</span>-ийн утгыг <span class="math inline">\(\Delta x = 2.5\)</span> м завсартай үүсгэ. Дараа нь тоон дифференциалчлал ба интегралчлалыг ашиглан уртыг тодорхойл.</li>
 </ul>
 <div id="pfig-24-32" class="prob-figure">
 <p><img src="images/fig-p24-32.png" class="img-fluid"></p>
-<p><strong>Зураг P24.32.</strong> Катенарийн кабель. (A ба B — өлгөх цэгүүд, <span class="math inline">\(w\)</span> — жин, <span class="math inline">\(y_0\)</span> — хамгийн доод цэгийн өндөр.)</p>
+<p><strong>Зураг P24.32.</strong> Катенарийн кабель. (<span class="math inline">\(A\)</span> — хамгийн доод цэг, <span class="math inline">\(B\)</span> — кабелийн дурын цэг, <span class="math inline">\(w\)</span> — жин, <span class="math inline">\(y_0\)</span> — хамгийн доод цэгийн өндөр.)</p>
 </div>
 </section>
 <section id="цахилгааны-инженерчлэл" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="цахилгааны-инженерчлэл">Цахилгааны инженерчлэл</h3>
 <p><strong>24.33</strong> 24.3-т хийсэн тооцоог давт, гэхдээ гүйдлийг дараах байдлаар өгсөн гэж үз:</p>
 <p><span class="math display">\[
-i(t) = 5e^{-1.25t}\sin 2\pi t \quad \text{ба } 0 \le t \le T/2
+i(t) = 5e^{-1.25t}\sin 2\pi t \quad 0 \le t \le T/2 \text{ үед}
 \]</span></p>
 <p><span class="math display">\[
-i(t) = 0 \quad \text{ба } T/2 &lt; t \le T
+i(t) = 0 \quad T/2 &lt; t \le T \text{ үед}
 \]</span></p>
 <p>энд <span class="math inline">\(T = 1\)</span> с. Интегралыг таван цэгтэй Гауссын квадратураар тооцоол.</p>
 <p><strong>24.34</strong> 24.33-р бодлогыг давт, гэхдээ Симпсоны 1/3 дүрмийг таван удаа хэрэглэ.</p>
@@ -2708,7 +2708,7 @@ F(x) = 1.6x - 0.045x^2
 \theta(x) = -0.00055x^3 + 0.0123x^2 + 0.13x
 \]</span></p>
 <p>Хүч нь ньютоноор, өнцөг нь радианаар өгөгдсөн. Интегралчлалыг <span class="math inline">\(x = 0\)</span>-ээс <span class="math inline">\(30\)</span> м хүртэл гүйцэтгэ.</p>
-<p><strong>24.43</strong> 24.4-д хийснийг дагаж, өнцөг <span class="math inline">\(\theta\)</span>-ээр үйлчилсэн 1 Н тогтмол хүч дараах шилжилтийг үүсгэдэг бол гүйцэтгэсэн ажлыг тодорхойл. MATLAB-ын <code>cumtrapz</code> функцийг ашиглан хуримтлагдсан ажлыг тодорхойлж, үр дүнг <span class="math inline">\(\theta\)</span>-ийн эсрэг зур.</p>
+<p><strong>24.43</strong> 24.4-т хийснийг дагаж, өнцөг <span class="math inline">\(\theta\)</span>-ээр үйлчилсэн 1 Н тогтмол хүч дараах шилжилтийг үүсгэдэг бол гүйцэтгэсэн ажлыг тодорхойл. MATLAB-ын <code>cumtrapz</code> функцийг ашиглан хуримтлагдсан ажлыг тодорхойлж, үр дүнг <span class="math inline">\(\theta\)</span>-ийн эсрэг зур.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2777,10 +2777,10 @@ v = 16 + (4 - t)^2 \qquad 4 \le t \le 14
 <p><img src="images/fig-p24-45.png" class="img-fluid"></p>
 <p><strong>Зураг P24.45.</strong> Биеийн хөргөлт. (Температур <span class="math inline">\(T\)</span>-тэй бие, <span class="math inline">\(T_a\)</span> температуртай орчин.)</p>
 </div>
-<p><strong>24.46</strong> Тэнхлэгийн ачаалал үйлчилсэн саваа (<a href="#pfig-24-46">Зураг P24.46</a> (a)) хэв гажна, үүнийг <a href="#pfig-24-46">Зураг P24.46</a> (b)-д хүчдэл–хэв гажилтын муруйгаар үзүүлэв. Хүчдэл тэгээс эвдрэх цэг хүртэлх муруйн доорх талбайг материалын <em>бат бөх чанарын модуль</em> гэнэ. Энэ нь материалыг эвдрүүлэхэд нэгж эзэлхүүнд шаардагдах энергийн хэмжүүр юм. Иймд энэ нь материалын цохилтын ачааллыг тэсвэрлэх чадварыг илэрхийлнэ. Тоон интегралчлалыг ашиглан <a href="#pfig-24-46">Зураг P24.46</a> (b)-д үзүүлсэн хүчдэл–хэв гажилтын муруйны бат бөх чанарын модулийг тооцоол.</p>
+<p><strong>24.46</strong> Тэнхлэгийн ачаалал үйлчилсэн саваа (<a href="#pfig-24-46">Зураг P24.46</a> (a)) деформацлагдана, үүнийг <a href="#pfig-24-46">Зураг P24.46</a> (b)-д хүчдэл–деформацын муруйгаар үзүүлэв. Хүчдэл тэгээс эвдрэх цэг хүртэлх муруйн доорх талбайг материалын <em>бат бөх чанарын модуль</em> гэнэ. Энэ нь материалыг эвдрүүлэхэд нэгж эзэлхүүнд шаардагдах энергийн хэмжүүр юм. Иймд энэ нь материалын цохилтын ачааллыг тэсвэрлэх чадварыг илэрхийлнэ. Тоон интегралчлалыг ашиглан <a href="#pfig-24-46">Зураг P24.46</a> (b)-д үзүүлсэн хүчдэл–деформацын муруйны бат бөх чанарын модулийг тооцоол.</p>
 <div id="pfig-24-46" class="prob-figure">
 <p><img src="images/fig-p24-46.png" class="img-fluid"></p>
-<p><strong>Зураг P24.46.</strong> (a) Тэнхлэгийн ачаалал үйлчилсэн саваа ба (b) үүнээс үүссэн хүчдэл–хэв гажилтын муруй. Хүчдэл нь кси (10³ фунт/дюйм²)-ээр, хэв гажилт хэмжээсгүй. (<span class="math inline">\(\sigma\)</span>, ksi, 0–60; <span class="math inline">\(\varepsilon\)</span>, 0–0.2; “Эвдрэл” (“Rupture”) цэг; “Бат бөх чанарын модуль” (“Modulus of toughness”) муруйн доорх талбай.)</p>
+<p><strong>Зураг P24.46.</strong> (a) Тэнхлэгийн ачаалал үйлчилсэн саваа ба (b) үүнээс үүссэн хүчдэл–деформацын муруй. Хүчдэл нь кси (10³ фунт/дюйм²)-ээр, деформац хэмжээсгүй. (Зурагт хүчдэлийг <span class="math inline">\(s\)</span> (ksi), деформацыг <span class="math inline">\(e\)</span> гэж тэмдэглэсэн; “Эвдрэл” (“Rupture”) цэг; “Бат бөх чанарын модуль” (“Modulus of toughness”) муруйн доорх талбай.)</p>
 </div>
 <p><strong>24.47</strong> Хоолойгоор урсах шингэний хурдны тархалтыг мэдэж байвал (<a href="#pfig-24-47">Зураг P24.47</a>) урсгалын хурд <span class="math inline">\(Q\)</span> (өөрөөр хэлбэл нэгж хугацаанд хоолойгоор өнгөрөх усны эзэлхүүн)-ийг <span class="math inline">\(Q = \int v\,dA\)</span> гэж тооцоолж болно, энд <span class="math inline">\(v\)</span> — хурд, <span class="math inline">\(A\)</span> — хоолойн хөндлөн огтлолын талбай. (Энэ хамаарлын физик утгыг ойлгохын тулд нийлбэр ба интегралчлалын хоорондох ойр холбоог санана уу.) Дугуй хоолойн хувьд <span class="math inline">\(A = \pi r^2\)</span> ба <span class="math inline">\(dA = 2\pi r\,dr\)</span>. Иймд:</p>
 <p><span class="math display">\[
@@ -2795,7 +2795,7 @@ v = 2\left(1 - \frac{r}{r_0}\right)^{1/6}
 <p><img src="images/fig-p24-47.png" class="img-fluid"></p>
 <p><strong>Зураг P24.47.</strong> Хоолойгоор урсах шингэний хурдны тархалт. (Хөндлөн огтлолын талбай <span class="math inline">\(A\)</span>, радиаль зай <span class="math inline">\(r\)</span>.)</p>
 </div>
-<p><strong>24.48</strong> Дараах өгөгдлийг ашиглан пүрш хөшүүн чанар <span class="math inline">\(k = 300\)</span> Н/м-тэй пүршийг <span class="math inline">\(x = 0.35\)</span> м хүртэл сунгахад гүйцэтгэсэн ажлыг тооцоол:</p>
+<p><strong>24.48</strong> Дараах өгөгдлийг ашиглан пүршний тогтмол нь <span class="math inline">\(k = 300\)</span> Н/м байх пүршийг <span class="math inline">\(x = 0.35\)</span> м хүртэл сунгахад гүйцэтгэсэн ажлыг тооцоол:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 9%">
@@ -2873,13 +2873,13 @@ v = 1100 - 5t \qquad 10 \le t \le 20
 <p><span class="math display">\[
 v = 50t + 2(t - 20)^2 \qquad 20 \le t \le 30
 \]</span></p>
-<p>Үүнээс гадна тоон дифференциалчлалыг ашиглан <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(30\)</span> с хүртэлх хурдатгал (<span class="math inline">\(dv/dt\)</span>) ба хурдатгалын өөрчлөлтийн хурд (<span class="math inline">\(d^2v/dt^2\)</span>) буюу <em>jerk</em>-ийн цагийн графикийг байгуул. Jerk нь хүзүүний шарх зэрэг гэмтэлтэй өндөр хамааралтай тул маш чухал гэдгийг анхаарна уу.</p>
+<p>Үүнээс гадна тоон дифференциалчлалыг ашиглан <span class="math inline">\(t = 0\)</span>-ээс <span class="math inline">\(30\)</span> с хүртэлх хурдатгал (<span class="math inline">\(dv/dt\)</span>) ба хурдатгалын өөрчлөлтийн хурд (<span class="math inline">\(d^2v/dt^2\)</span>) буюу <em>jerk</em>-ийн цагийн графикийг байгуул. Jerk нь хүзүүний огцом савалтын гэмтэл (whiplash) зэрэг бэртэлтэй өндөр хамааралтай тул маш чухал гэдгийг анхаарна уу.</p>
 <p><strong>24.51</strong> Пуужингийн дээш чиглэсэн хурдыг дараах томьёогоор тооцоолж болно:</p>
 <p><span class="math display">\[
 v = u\ln\left(\frac{m_0}{m_0 - qt}\right) - gt
 \]</span></p>
 <p>энд <span class="math inline">\(v\)</span> — дээш чиглэсэн хурд, <span class="math inline">\(u\)</span> — пуужинтай харьцангуй түлш гадагшлах хурд, <span class="math inline">\(m_0\)</span> — <span class="math inline">\(t = 0\)</span> үед пуужингийн анхны масс, <span class="math inline">\(q\)</span> — түлшний зарцуулалтын хурд, <span class="math inline">\(g\)</span> — доош чиглэсэн хүндийн хүчний хурдатгал (тогтмол <span class="math inline">\(9.8\)</span> м/с² гэж үзнэ). Хэрэв <span class="math inline">\(u = 1800\)</span> м/с, <span class="math inline">\(m_0 = 160{,}000\)</span> кг, <span class="math inline">\(q = 2500\)</span> кг/с бол зургаан сегменттэй трапец ба Симпсоны 1/3 дүрэм, зургаан цэгтэй Гауссын квадратур, <span class="math inline">\(O(h^8)\)</span> Ромбергийн интегралчлалыг ашиглан пуужин 30 секундэд хэр өндөрт нисэхийг тодорхойл. Түүнчлэн тоон дифференциалчлалыг ашиглан хурдатгалыг хугацааны функцээр графикаар үзүүл.</p>
-<p><strong>24.52</strong> 20.61-р бодлогын өгөгдлийг ашиглан төгсгөлөг ялгаврын аргаар хэв гажилтын хурдыг ол. Хоёрдугаар эрэмбийн үнэн зөв байдалтай уламжлалын ойролцооллыг хэрэглэж, үр дүнг зур. Графикаас харахад туршилтын эхлэлтийн зарим алдаа байгаа нь илт. Туршилтын эхлэлтийн алдааг илэрхийлэх өгөгдлийн цэгүүдийг хассаны дараа хэв гажилтын хурдны дундаж ба стандарт хазайлтыг ол.</p>
+<p><strong>24.52</strong> 20.61-р бодлогын өгөгдлийг ашиглан төгсгөлөг ялгаврын аргаар деформацын хурдыг ол. Хоёрдугаар эрэмбийн үнэн зөв байдалтай уламжлалын ойролцооллыг хэрэглэж, үр дүнг зур. Графикаас харахад туршилтын эхлэлтийн зарим алдаа байгаа нь илт. Туршилтын эхлэлтийн алдааг илэрхийлэх өгөгдлийн цэгүүдийг хассаны дараа деформацын хурдны дундаж ба стандарт хазайлтыг ол.</p>
 <p><strong>24.53</strong> 40 см диаметртэй хоолойгоор урсах бүрэн хөгжсөн урсгал дараах хурдны профайлтай:</p>
 <table class="caption-top table">
 <colgroup>
@@ -2929,7 +2929,7 @@ v = u\ln\left(\frac{m_0}{m_0 - qt}\right) - gt
 <li><strong>(b)</strong> Олон удаа хэрэглэсэн Симпсоны 1/3 дүрмийг ашиглан интегралч.</li>
 <li><strong>(c)</strong> Олон гишүүнт тохируулгын интегралыг илүү зөв утга гэж үзэн хувийн алдааг ол.</li>
 </ul>
-<p><strong>24.54</strong> 12 дюймийн диаметртэй хоолойгоор урсах Бингамын уян хатан шингэний бүрэн хөгжсөн урсгал өгөгдсөн хурдны профайлтай. Бингамын шингэний урсгал нь төвийн цөмийг зүсэхгүй бөгөөд төвийн шугамын орчимд бүхэлдээ хөдөлгөөнтэй мужийг үүсгэнэ.</p>
+<p><strong>24.54</strong> 12 дюймийн диаметртэй хоолойгоор урсах Бингамын хуванцар шингэний бүрэн хөгжсөн урсгал өгөгдсөн хурдны профайлтай. Бингамын шингэний урсгал нь төвийн цөмийг зүсэхгүй бөгөөд төвийн шугамын орчимд бүхэлдээ хөдөлгөөнтэй мужийг үүсгэнэ.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -3262,6 +3262,22 @@ PV^{1.3} = c
 
 
 </section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 691-р хуудсанд <a href="#fig-24-4" class="quarto-xref">Зураг&nbsp;<span>24.4</span></a><span></span>-ийн <span class="math inline">\(O(h^6)\)</span> баганын гурав дахь утгыг 15.41225 гэж хэвлэжээ. <span class="math inline">\((16 \times 15.41277 - 15.41547)/15 = 15.41259\)</span> тул зассан.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 691-р хуудсанд <span class="math inline">\(1.06 \times 10^{-3}\)</span> гэж хэвлэжээ. 15.41277 нь жинхэнэ утга 15.41261-ээс их тул алдаа сөрөг байх ёстой учир зассан.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 691-р хуудсанд (<a href="#eq-24-13" class="quarto-xref"><span>24.13</span></a>)-ын төгсгөлд <span class="math inline">\(dt\)</span> гэж хэвлэжээ. Интегралчлах хувьсагч нь <span class="math inline">\(t_d\)</span> тул <span class="math inline">\(dt_d\)</span> болгож зассан.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 691, 692-р хуудсанд 22.1% гэж хэвлэжээ. <span class="math inline">\((15.41261 - 11.99782)/15.41261 = 22.16\%\)</span> тул зассан.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 692-р хуудсанд (24.12)-т орлуулна гэж хэвлэжээ. <span class="math inline">\(I_{RMS}\)</span>-ийн тодорхойлолт нь (<a href="#eq-24-11" class="quarto-xref"><span>24.11</span></a>) тул зассан.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 694-р хуудсанд 2.84 гэж хэвлэжээ. 133.19 нь жинхэнэ утга 129.52-оос их тул алдаа сөрөг байх ёстой учир зассан.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 695-р хуудсан дахь утгыг хэвээр үлдээв. Гэвч <a href="#fig-24-8" class="quarto-xref">Зураг&nbsp;<span>24.8</span></a><span></span>-д үзүүлсэн схемээр дахин тооцоход 135.3 (<span class="math inline">\(\varepsilon_t = -4.5\%\)</span>) гарч байна.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 696-р хуудсанд налуу ба огтлол нь “харгалзан” <span class="math inline">\(E_0\)</span> ба <span class="math inline">\(a\)</span> гэсэн утгаар бичжээ. <span class="math inline">\(d\sigma/d\varepsilon = E_0 + a\sigma\)</span> тул налуу нь <span class="math inline">\(a\)</span>, огтлол нь <span class="math inline">\(E_0\)</span> байх ёстой учир зассан.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 699-р хуудсанд тэгшитгэлийн баруун тал “<span class="math inline">\(= k\)</span>” дутуу хэвлэгдсэнийг нөхөв.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn10"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 700-р хуудсан дахь өгөгдлийг хэвээр үлдээв. Гэвч хоёр үзүүрээрээ тулгуурласан дам нурууны <span class="math inline">\(x = 3\)</span> м дэх хотойлт тэг байх ёстой. Энэ өгөгдөл нь <span class="math inline">\(x = 0\)</span> дээр хатуу бэхлэгдсэн консол дам нуруутай илүү нийцнэ.<a href="#fnref10" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn11"><p><strong>Орчуулагчийн тайлбар.</strong> Эх номын 702-р хуудсанд <span class="math inline">\(1.266 \times 10^{-2}\)</span> Н гэж хэвлэжээ. Энэ утгаар <span class="math inline">\(y\)</span> хэт их болж бодит утгагүй болно. <span class="math inline">\(T_H = 1.266 \times 10^{3}\)</span> Н үед <span class="math inline">\(y(50) = 15\)</span> м гарах тул зассан.<a href="#fnref11" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
