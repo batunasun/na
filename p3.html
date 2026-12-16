@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7374b896a277eb21a55fdb3f6d283022.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-2c3b3811bdcb14cc328775a77204add7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b3dafd8cc5e5d05e6459be86de5c37a4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-06d6bd6e489181030889a02c125f20ad.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -402,7 +402,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./8.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тэгшитгэлийн язгуур олох инженерийн жишээнүүд</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Тохиолдлын судалгаа: тэгшитгэлийн язгуур</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -425,7 +425,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./9.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -837,8 +837,8 @@ a_{41} &amp; a_{42} &amp; a_{43} &amp; a_{44}
 \]</span></p>
 <p><span class="math inline">\(a_{11}\)</span>, <span class="math inline">\(a_{22}\)</span>, <span class="math inline">\(a_{33}\)</span>, <span class="math inline">\(a_{44}\)</span> элементүүдээс бүрдэх диагоналийг матрицын <em>үндсэн</em> буюу <em>гол диагональ</em> (principal diagonal) гэнэ.</p>
 <p>Квадрат матрицууд нь зэрэг шугаман тэгшитгэлийн системийг бодоход онцгой ач холбогдолтой. Ийм системийн хувьд цор ганц шийдтэй байхын тулд тэгшитгэлийн тоо (мөрүүдэд харгалзана) болон үл мэдэгдэгчийн тоо (баганад харгалзана) тэнцүү байх ёстой. Иймээс ийм системтэй ажиллахад коэффициентүүдийн квадрат матриц тулгардаг. Квадрат матрицын зарим тусгай төрлийг Хайрцаг PT3.1-д тайлбарлав.</p>
-<section id="хайрцаг-pt3.1.-квадрат-матрицын-тусгай-төрлүүд" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="хайрцаг-pt3.1.-квадрат-матрицын-тусгай-төрлүүд">Хайрцаг PT3.1. Квадрат матрицын тусгай төрлүүд</h4>
+<section id="box-pt3-1" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="box-pt3-1">Хайрцаг PT3.1. Квадрат матрицын тусгай төрлүүд</h4>
 <p>Анхаарах нь зүйтэй квадрат матрицын хэд хэдэн тусгай хэлбэр бий.</p>
 <p><em>Тэгш хэмт матриц</em> (symmetric matrix) нь бүх <span class="math inline">\(i\)</span>, <span class="math inline">\(j\)</span>-ийн хувьд <span class="math inline">\(a_{ij} = a_{ji}\)</span> байх матриц юм. Жишээлбэл,</p>
 <p><span class="math display">\[
@@ -941,8 +941,8 @@ c_{ij} = \sum_{k=1}^{n} a_{ik}b_{kj}
 \]</span></p>
 <p>Энд <span class="math inline">\(n\)</span> нь <span class="math inline">\([A]\)</span>-ийн баганын хэмжээс ба <span class="math inline">\([B]\)</span>-ийн мөрийн хэмжээс юм. Өөрөөр хэлбэл, <span class="math inline">\(c_{ij}\)</span> элементийг эхний матриц, энэ тохиолдолд <span class="math inline">\([A]\)</span>-ийн <span class="math inline">\(i\)</span>-р мөрийн элементүүдийг хоёр дахь матриц <span class="math inline">\([B]\)</span>-ийн <span class="math inline">\(j\)</span>-р баганын харгалзах элементүүдээр үржүүлж нэмэх замаар гаргана.</p>
 <p>Энэ тодорхойлолтоор хоёр матрицыг үржүүлэхэд эхний матрицын баганын тоо хоёр дахь матрицын мөрийн тоотой тэнцүү байх ёстой. Иймд <span class="math inline">\([A]\)</span> нь <span class="math inline">\(n \times m\)</span> матриц бол <span class="math inline">\([B]\)</span> нь <span class="math inline">\(m \times l\)</span> матриц байж болно. Энэ тохиолдолд гарах <span class="math inline">\([C]\)</span> матрицын хэмжээс <span class="math inline">\(n \times l\)</span> болно. Гэвч <span class="math inline">\([B]\)</span> нь <span class="math inline">\(l \times m\)</span> матриц байвал үржүүлэх боломжгүй. <a href="#ptfig-3-3">Зураг PT3.3</a> зурагт хоёр матрицыг үржүүлж болох эсэхийг шалгах хялбар аргыг үзүүлэв.</p>
-<section id="хайрцаг-pt3.2.-хоёр-матрицыг-үржүүлэх-энгийн-арга" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="хайрцаг-pt3.2.-хоёр-матрицыг-үржүүлэх-энгийн-арга">Хайрцаг PT3.2. Хоёр матрицыг үржүүлэх энгийн арга</h4>
+<section id="box-pt3-2" class="level4 unnumbered">
+<h4 class="unnumbered anchored" data-anchor-id="box-pt3-2">Хайрцаг PT3.2. Хоёр матрицыг үржүүлэх энгийн арга</h4>
 <p>(PT3.2) тэгшитгэл нь компьютерт хэрэгжүүлэхэд тохиромжтой боловч матриц үржүүлэх механизмыг дүрслэхэд хамгийн энгийн арга биш. Дараах нь уг үйлдлийг илүү бодитоор харуулна.</p>
 <p><span class="math inline">\([X]\)</span>-ийг <span class="math inline">\([Y]\)</span>-д үржүүлж <span class="math inline">\([Z]\)</span>-ийг гаргая:</p>
 <p><span class="math display">\[
@@ -1786,8 +1786,8 @@ a_{31} &amp; a_{32} &amp; a_{33} &amp; b_3
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./9.html" class="pagination-link" aria-label="Гауссын арга">
-        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын арга</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./9.html" class="pagination-link" aria-label="Гауссын зайлуулах арга">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Гауссын зайлуулах арга</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
